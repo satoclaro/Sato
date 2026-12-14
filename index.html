@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fernando Sato — Games • Galeria • Timão • Trabalho</title>
+<meta name="description" content="Site pessoal de Fernando Sato: Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-interno">
+    <a class="logo" href="#inicio">FERNANDO <span>SATO</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#games">Games</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#timao">Timão</a>
+      <a href="#trabalho">Trabalho</a>
+      <a href="#download">Download</a>
+      <a href="#links">Links</a>
+      <a href="#adm">ADM</a>
+      <a href="#contato" class="btn-contato">Contato</a>
+    </nav>
+    <button class="menu-mobile" id="menuMobile" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="tag">SATO.GAMER.GD • VERSÃO 1.3</p>
+        <h1>Games, Timão<br>e trabalho.<br><span>Tudo em um só lugar.</span></h1>
+        <p class="sub">Arcade, Nintendo, Super NES, Mega Drive, emuladores e ROMs. Galeria, história do Corinthians, ferramentas de estoque e todos os meus links.</p>
+        <div class="hero-botoes">
+          <a class="btn btn-primario" href="#games">Explorar Games</a>
+          <a class="btn btn-secundario" href="#timao">Vai, Corinthians!</a>
+        </div>
+      </div>
+      <div class="hero-carrossel">
+        <div class="carrossel" data-carrossel="hero">
+          <div class="slides"></div>
+          <button class="seta prev" aria-label="Anterior">‹</button>
+          <button class="seta next" aria-label="Próximo">›</button>
+          <div class="dots"></div>
+        </div>
+        <p class="legenda-carrossel">Carrossel aleatório — as imagens mudam a cada visualização / recarregamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES -->
+  <section id="games" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>🎮 Games</h2>
+        <p>Do fliperama ao emulador. Escolha uma plataforma e mergulhe.</p>
+      </div>
+      <div class="carrossel carrossel-secao" data-carrossel="games">
+        <div class="slides"></div>
+        <button class="seta prev" aria-label="Anterior">‹</button>
+        <button class="seta next" aria-label="Próximo">›</button>
+        <div class="dots"></div>
+      </div>
+      <div class="grid-blocos">
+        <article class="bloco">
+          <div class="bloco-icone">🕹️</div>
+          <h3>Arcade</h3>
+          <p>Clássicos de fliperama, beat 'em up, shoot 'em up e jogos de luta.</p>
+          <span class="bloco-tag">Fliperama</span>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">🔴</div>
+          <h3>Nintendo</h3>
+          <p>NES / Nintendinho: Mario, Zelda, Mega Man, Contra e muito mais.</p>
+          <span class="bloco-tag">NES • 8-bit</span>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">🟣</div>
+          <h3>Super NES</h3>
+          <p>Super Nintendo: Super Mario World, Chrono Trigger, Donkey Kong Country.</p>
+          <span class="bloco-tag">SNES • 16-bit</span>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">🔵</div>
+          <h3>Mega Drive</h3>
+          <p>Sega Mega Drive / Genesis: Sonic, Streets of Rage, Golden Axe.</p>
+          <span class="bloco-tag">Sega • 16-bit</span>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">💻</div>
+          <h3>Emuladores</h3>
+          <p>Emuladores para PC e celular para rodar Arcade, NES, SNES e Mega Drive.</p>
+          <span class="bloco-tag">PC • Android</span>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">💾</div>
+          <h3>ROMs</h3>
+          <p>ROMs dos seus jogos favoritos. Use apenas ROMs de jogos que você possui.</p>
+          <span class="bloco-tag">Biblioteca</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="secao secao-escura">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>🖼️ Galeria</h2>
+        <p>Fotos e imagens em destaque. O carrossel embaralha a cada visita.</p>
+      </div>
+      <div class="carrossel carrossel-secao" data-carrossel="galeria">
+        <div class="slides"></div>
+        <button class="seta prev" aria-label="Anterior">‹</button>
+        <button class="seta next" aria-label="Próximo">›</button>
+        <div class="dots"></div>
+      </div>
+      <div class="grid-blocos">
+        <article class="bloco"><h3>Games</h3><p>Capturas, capas e artes dos jogos.</p></article>
+        <article class="bloco"><h3>Timão</h3><p>Momentos do Corinthians.</p></article>
+        <article class="bloco"><h3>Trabalho</h3><p>Prints e registros dos projetos.</p></article>
+        <article class="bloco"><h3>Pessoal</h3><p>Fotos e memórias.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMÃO -->
+  <section id="timao" class="secao secao-timao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>⚽ Timão</h2>
+        <p>Sport Club Corinthians Paulista — o time do povo.</p>
+      </div>
+      <div class="carrossel carrossel-secao" data-carrossel="timao">
+        <div class="slides"></div>
+        <button class="seta prev" aria-label="Anterior">‹</button>
+        <button class="seta next" aria-label="Próximo">›</button>
+        <div class="dots"></div>
+      </div>
+      <div class="grid-blocos">
+        <article class="bloco bloco-timao">
+          <h3>História</h3>
+          <p>Fundado em 1º de setembro de 1910, no Bom Retiro, em São Paulo, por operários. O Corinthians nasceu do povo e se tornou uma das maiores torcidas do Brasil. A Neo Química Arena é a sua casa desde 2014.</p>
+        </article>
+        <article class="bloco bloco-timao">
+          <h3>Títulos</h3>
+          <ul class="lista">
+            <li>🏆 Mundial de Clubes: 2000 e 2012</li>
+            <li>🏆 Libertadores: 2012</li>
+            <li>🏆 Brasileirão: 1990, 1998, 1999, 2005, 2011, 2015 e 2017</li>
+            <li>🏆 Copa do Brasil: 1995, 2002 e 2009</li>
+            <li>🏆 Paulistão: 30 títulos</li>
+          </ul>
+        </article>
+        <article class="bloco bloco-timao">
+          <h3>Fotos</h3>
+          <p>Fotos do time, da torcida, da Arena e dos jogos históricos. Veja o carrossel acima — ele muda a cada visita.</p>
+          <a class="link-bloco" href="#galeria">Ver galeria →</a>
+        </article>
+        <article class="bloco bloco-timao">
+          <h3>Wallpaper</h3>
+          <p>Wallpapers do Timão para celular e PC. Baixe na seção Download.</p>
+          <a class="link-bloco" href="#download">Ir para Download →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRABALHO -->
+  <section id="trabalho" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>💼 Trabalho</h2>
+        <p>Ferramentas de estoque e sistemas que uso no dia a dia.</p>
+      </div>
+      <div class="carrossel carrossel-secao" data-carrossel="trabalho">
+        <div class="slides"></div>
+        <button class="seta prev" aria-label="Anterior">‹</button>
+        <button class="seta next" aria-label="Próximo">›</button>
+        <div class="dots"></div>
+      </div>
+      <div class="grid-blocos">
+        <article class="bloco">
+          <h3>Claro Estoque</h3>
+          <p>Controle de estoque — versão principal.</p>
+          <a class="btn btn-bloco" href="https://satoclaro.github.io/Claro-Estoque/" target="_blank" rel="noopener">Abrir ↗</a>
+        </article>
+        <article class="bloco">
+          <h3>Claro Estoque 2</h3>
+          <p>Controle de estoque — segunda versão.</p>
+          <a class="btn btn-bloco" href="https://satoclaro.github.io/Claro-Estoque2/" target="_blank" rel="noopener">Abrir ↗</a>
+        </article>
+        <article class="bloco">
+          <h3>Equipamentos</h3>
+          <p>Gestão de equipamentos.</p>
+          <a class="btn btn-bloco" href="https://satoclaro.github.io/Equipamentos-/" target="_blank" rel="noopener">Abrir ↗</a>
+        </article>
+        <article class="bloco">
+          <h3>Tivit</h3>
+          <p>Sistema Tivit.</p>
+          <a class="btn btn-bloco" href="https://satoclaro.github.io/Tivit/" target="_blank" rel="noopener">Abrir ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download" class="secao secao-escura">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>⬇️ Download</h2>
+        <p>Arquivos organizados por categoria. Clique em um bloco para baixar.</p>
+      </div>
+      <div class="grid-blocos">
+        <article class="bloco">
+          <div class="bloco-icone">🎮</div>
+          <h3>Games</h3>
+          <p>Emuladores, ROMs e arquivos de jogos.</p>
+          <a class="btn btn-bloco" href="#links">Ver arquivos</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">💼</div>
+          <h3>Trabalho</h3>
+          <p>Planilhas, modelos e arquivos de estoque.</p>
+          <a class="btn btn-bloco" href="#trabalho">Ver ferramentas</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">🖼️</div>
+          <h3>Fotos</h3>
+          <p>Fotos em alta resolução da galeria.</p>
+          <a class="btn btn-bloco" href="#galeria">Ver galeria</a>
+        </article>
+        <article class="bloco">
+          <div class="bloco-icone">📱</div>
+          <h3>Wallpaper</h3>
+          <p>Wallpapers do Timão e de games para celular e PC.</p>
+          <a class="btn btn-bloco" href="#timao">Ver Timão</a>
+        </article>
+      </div>
+      <p class="nota">Para adicionar um arquivo para download, coloque o arquivo na pasta do site e crie um link <code>&lt;a href="arquivo.zip" download&gt;</code> — veja o README.md.</p>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section id="links" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>🔗 Links</h2>
+        <p>Todos os meus sites e projetos em um só lugar.</p>
+      </div>
+      <div class="lista-links">
+        <a href="https://sato.gamer.gd/?i=1" target="_blank" rel="noopener"><strong>Site principal</strong><span>sato.gamer.gd</span></a>
+        <a href="https://satoclaro.github.io/Claro-Estoque/" target="_blank" rel="noopener"><strong>Claro Estoque</strong><span>satoclaro.github.io/Claro-Estoque/</span></a>
+        <a href="https://satoclaro.github.io/Claro-Estoque2/" target="_blank" rel="noopener"><strong>Claro Estoque 2</strong><span>satoclaro.github.io/Claro-Estoque2/</span></a>
+                <a href="https://satoclaro.github.io/Equipamentos-/" target="_blank" rel="noopener"><strong>Equipamentos</strong><span>satoclaro.github.io/Equipamentos-/</span></a>
+        <a href="https://satoclaro.github.io/Tivit/" target="_blank" rel="noopener"><strong>Tivit</strong><span>satoclaro.github.io/Tivit/</span></a>
+        <a href="https://satoclaro.github.io/Guizzi/" target="_blank" rel="noopener"><strong>Guizzi</strong><span>satoclaro.github.io/Guizzi/</span></a>
+        <a href="https://github.com/satoclaro/Teste" target="_blank" rel="noopener"><strong>GitHub — Teste</strong><span>github.com/satoclaro/Teste</span></a>
+        <a href="https://satoclaro.github.io/Links/" target="_blank" rel="noopener"><strong>Links</strong><span>satoclaro.github.io/Links/</span></a>
+        <a href="https://estoque-sooty-kappa.vercel.app/" target="_blank" rel="noopener"><strong>Estoque — Vercel</strong><span>estoque-sooty-kappa.vercel.app</span></a>
+        <a href="https://estoque2-gules.vercel.app/" target="_blank" rel="noopener"><strong>Estoque 2 — Vercel</strong><span>estoque2-gules.vercel.app</span></a>
+                <a href="https://noisy-mode-01d5.satoclaro78.workers.dev/" target="_blank" rel="noopener"><strong>Worker — Noisy Mode</strong><span>noisy-mode-01d5.satoclaro78.workers.dev</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADM -->
+  <section id="adm" class="secao secao-escura">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>🔐 ADM</h2>
+        <p>Área restrita. Digite a senha para acessar o painel.</p>
+      </div>
+      <div class="adm-caixa" id="admLogin">
+        <form id="formSenha" autocomplete="off">
+          <label for="senhaAdm">Senha de administrador</label>
+          <input type="password" id="senhaAdm" placeholder="Digite a senha" required>
+          <button class="btn btn-primario" type="submit">Entrar</button>
+          <p class="adm-erro" id="admErro" hidden>Senha incorreta. Tente novamente.</p>
+        </form>
+      </div>
+      <div class="adm-painel" id="admPainel" hidden>
+        <div class="adm-painel-topo">
+          <h3>Painel ADM — bem-vindo, Fernando</h3>
+          <button class="btn btn-secundario" id="btnSairAdm">Sair</button>
+        </div>
+        <div class="grid-blocos">
+          <article class="bloco"><h3>Versão atual</h3><p><strong>Versão 1.3</strong><br>14/12/2026 14:47</p><p class="nota">A cada atualização aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada.</p></article>
+          <article class="bloco"><h3>Seções</h3><p>8 seções ativas: Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato.</p></article>
+          <article class="bloco"><h3>Links</h3><p>11 links na seção Links.<br>4 links na seção Trabalho.</p></article>
+          <article class="bloco"><h3>Próximos passos</h3><p>Trocar as imagens de exemplo em <code>script.js</code> pelas suas fotos na pasta <code>img/</code>.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2>✉️ Contato</h2>
+        <p>Fala comigo — respondo assim que der.</p>
+      </div>
+      <div class="contato-grid">
+        <form class="form-contato" id="formContato">
+          <label>Nome<input type="text" name="nome" placeholder="Seu nome" required></label>
+          <label>E-mail<input type="email" name="email" placeholder="seu@email.com" required></label>
+          <label>Mensagem<textarea name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea></label>
+          <button class="btn btn-primario" type="submit">Enviar mensagem</button>
+          <p class="nota" id="contatoOk" hidden>Mensagem pronta — seu app de e-mail vai abrir para enviar.</p>
+        </form>
+        <div>
+          <article class="bloco"><h3>Site principal</h3><p><a href="https://sato.gamer.gd/?i=1" target="_blank" rel="noopener">sato.gamer.gd</a></p></article>
+          <article class="bloco"><h3>GitHub</h3><p><a href="https://github.com/satoclaro/Teste" target="_blank" rel="noopener">github.com/satoclaro/Teste</a></p></article>
+          <article class="bloco"><h3>Links</h3><p><a href="https://satoclaro.github.io/Links/" target="_blank" rel="noopener">satoclaro.github.io/Links/</a></p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-interno">
+    <p>Fernando Sato - Versão 1.3 - 14/12/2026 14:47</p>
+    <p class="rodape-sub">Games • Galeria • Timão • Trabalho • Download • Links • ADM • Contato</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
