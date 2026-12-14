@@ -1,4 +1,4 @@
-// Fernando Sato — site v1.3 — 14/12/2026 14:47
+// Fernando Sato — site v1.5 — 14/12/2026 16:01
 // Carrosséis aleatórios: a ordem das imagens é embaralhada a cada carregamento.
 // Para usar suas próprias fotos, troque as URLs abaixo por "img/sua-foto.jpg"
 // e coloque os arquivos na pasta img/.
@@ -101,10 +101,28 @@ const admLogin = document.getElementById("admLogin");
 const admPainel = document.getElementById("admPainel");
 const btnSairAdm = document.getElementById("btnSairAdm");
 
+// Links pessoais da área secreta: guardados codificados e só montados após a senha.
+// Atenção: site estático não tem segredo de verdade — quem olhar o código com calma encontra.
+const LINKS_SECRETOS_COD = "W3sibm9tZSI6ICJGaWxtZXMgT25saW5lIiwgInVybCI6ICJodHRwczovL21lZ2FmaWxtZXNoZDEuY29tLyIsICJkZXNjIjogIkVudHJldGVuaW1lbnRvIn0sIHsibm9tZSI6ICJNaWRvcmkiLCAidXJsIjogImh0dHBzOi8vcHQuYmlndXoubmV0L3ZpZGVvLXB0LW9qaXVhYmJrL2EtYnJhc2lsZWlyYS1hbm5lLW1pZG9yaS1wb3JyYS1kZS11bS1hbmFvLW5hLXBpc2NpbmEiLCAiZGVzYyI6ICJYWFgifV0=";
+function montarLinksSecretos(){
+  const caixa = document.getElementById("linksSecretos");
+  if(!caixa || caixa.children.length) return;
+  try{
+    const itens = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(LINKS_SECRETOS_COD), c=>c.charCodeAt(0))));
+    itens.forEach(it=>{
+      const a = document.createElement("a");
+      a.href = it.url; a.target = "_blank"; a.rel = "noopener";
+      const strong = document.createElement("strong"); strong.textContent = it.nome;
+      const span = document.createElement("span"); span.textContent = it.desc;
+      a.append(strong, span); caixa.appendChild(a);
+    });
+  }catch(e){}
+}
 function abrirAdm(){
   admLogin.hidden = true;
   admPainel.hidden = false;
   sessionStorage.setItem("sato_adm","1");
+  montarLinksSecretos();
 }
 function fecharAdm(){
   admPainel.hidden = true;

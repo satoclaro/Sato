@@ -88,3 +88,5 @@ a{color:inherit}
   .carrossel .slides{height:260px}
   .carrossel-secao .slides{height:240px}
 }
+
+.bloco-largo{grid-column:1/-1}

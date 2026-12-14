@@ -1,11 +1,15 @@
 # Fernando Sato — Site pessoal
 
-Versão 1.3 — 14/12/2026 14:47
+Versão 1.5 — 14/12/2026 16:01
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **1.2 — 07/12/2026 06:56**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.3 — 14/12/2026 14:47**.
+> Histórico de versão: a versão anterior era **1.4 — 14/12/2026 15:52** (não publicada; as correções dela entraram nesta). A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.5 — 14/12/2026 16:01**.
 
+> O que mudou na 1.5: entraram na seção Links os links arquivados no sato.gamer.gd que ainda não estavam no site (17 novos, total 28; duplicados e os 2 quebrados conhecidos ficaram de fora). Dois links pessoais foram para a área secreta do painel ADM, guardados codificados no script e montados só depois da senha — lembrando que site estático não tem segredo absoluto contra quem lê o código. Inclui também as correções da 1.4.
+>
+> O que mudou na 1.4: o topo agora mostra o endereço real do site (`satoclaro.github.io/Sato`) em vez de `sato.gamer.gd`, e saiu da seção Download a nota técnica de como adicionar arquivo, que aparecia para qualquer visitante. Links conferidos um a um em 14/12/2026: os 11 da seção Links e os 4 da seção Trabalho abrem. Pendências que continuam: imagens dos carrosséis ainda são de exemplo (picsum) e o formulário de Contato abre o app de e-mail sem destinatário definido (`mailto:` vazio em `script.js`) — falta o e-mail de destino do Fernando.
+>
 > O que mudou na 1.3: site publicado no repositório `satoclaro/Sato` (GitHub Pages) e a senha do ADM não fica mais escrita no código — a conferência é por hash (SHA-256) em `script.js`.
 
 ## Arquivos
@@ -69,7 +73,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 1.3 - 14/12/2026 14:47
+Fernando Sato - Versão 1.5 - 14/12/2026 16:01
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
