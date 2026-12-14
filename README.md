@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 1.7 — 14/12/2026 18:03
+Versão 1.8 — 14/12/2026 19:01
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **1.6 — 14/12/2026 17:51** (não publicada). A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.7 — 14/12/2026 18:03**.
+> Histórico de versão: a versão anterior era **1.7 — 14/12/2026 18:03**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.8 — 14/12/2026 19:01**.
+>
+> O que mudou na 1.8: removidos os traços brancos atrás das fotos dos aparelhos (o fundo branco da foto aparecia como faixas acima e abaixo de cada aparelho no celular, print do Fernando); a foto agora fica direto no cartão escuro, sem fundo branco.
 >
 > O que mudou na 1.7: a página Aparelhos ficou curta — as 3 seções (Apps na TV, Equipamentos de TV e Internet Fixa) abrem **recolhidas** e expandem ao tocar no título ou no botão "Abrir seção"; buscar um modelo ou tocar numa aba abre sozinha a seção com resultado, e os botões do topo abrem a seção antes de rolar até ela. Pedido do Fernando depois de ver a prévia da 1.6 ("ficou muito comprido").
 >
@@ -79,7 +81,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 1.7 - 14/12/2026 18:03
+Fernando Sato - Versão 1.8 - 14/12/2026 19:01
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
