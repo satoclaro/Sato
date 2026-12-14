@@ -1,10 +1,14 @@
 # Fernando Sato — Site pessoal
 
-Versão 1.5 — 14/12/2026 16:01
+Versão 1.7 — 14/12/2026 18:03
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **1.4 — 14/12/2026 15:52** (não publicada; as correções dela entraram nesta). A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.5 — 14/12/2026 16:01**.
+> Histórico de versão: a versão anterior era **1.6 — 14/12/2026 17:51** (não publicada). A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.7 — 14/12/2026 18:03**.
+>
+> O que mudou na 1.7: a página Aparelhos ficou curta — as 3 seções (Apps na TV, Equipamentos de TV e Internet Fixa) abrem **recolhidas** e expandem ao tocar no título ou no botão "Abrir seção"; buscar um modelo ou tocar numa aba abre sozinha a seção com resultado, e os botões do topo abrem a seção antes de rolar até ela. Pedido do Fernando depois de ver a prévia da 1.6 ("ficou muito comprido").
+>
+> O que mudou na 1.6: entrou a página **Configurar Aparelhos** (`aparelhos.html`), versão do site para os links oficiais da Claro que o Fernando mandou: **Como ver os aplicativos na TV** (passos resumidos + 18 aparelhos compatíveis, cada um abrindo o tutorial da interface da tela dele), **Equipamentos de TV** (37 aparelhos) e **Internet Fixa** (54 aparelhos), todos com foto, busca por modelo/fabricante e abas Todos / Apps na TV / TV / Internet Fixa. Tocar num aparelho abre os tutoriais oficiais dele em configuraraparelhos.claro.com.br. A página entrou no menu (Aparelhos), na seção Trabalho e na seção Links (29 links). Fotos e tutoriais são da Claro, carregados do site oficial.
 
 > O que mudou na 1.5: entraram na seção Links os links arquivados no sato.gamer.gd que ainda não estavam no site (17 novos, total 28; duplicados e os 2 quebrados conhecidos ficaram de fora). Dois links pessoais foram para a área secreta do painel ADM, guardados codificados no script e montados só depois da senha — lembrando que site estático não tem segredo absoluto contra quem lê o código. Inclui também as correções da 1.4.
 >
@@ -17,6 +21,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Li
 | Arquivo | O que é |
 |---|---|
 | `index.html` | Página principal com todas as seções |
+| `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
@@ -27,7 +32,8 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Li
 - **Games** — subseções em blocos: Arcade, Nintendo, Super NES, Mega Drive, Emuladores, ROMs
 - **Galeria** — carrossel + blocos Games, Timão, Trabalho e Pessoal
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
-- **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos e Tivit
+- **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
+- **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
 - **ADM** — área restrita por senha
@@ -73,7 +79,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 1.5 - 14/12/2026 16:01
+Fernando Sato - Versão 1.7 - 14/12/2026 18:03
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
