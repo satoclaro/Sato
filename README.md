@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 1.9 — 14/12/2026 22:23
+Versão 2.0 — 14/12/2026 22:54
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **1.8 — 14/12/2026 19:01**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.9 — 14/12/2026 22:23**.
+> Histórico de versão: a versão anterior era **1.9 — 14/12/2026 22:23**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.0 — 14/12/2026 22:54**.
+>
+> O que mudou na 2.0: os cartões da seção Games ganharam os banners do Drive no lugar dos ícones — Arcade, Nintendo, Super NES, Mega Drive, Emuladores (banner Emuladores & ROMs) e ROMs (banner Download).
 >
 > O que mudou na 1.9: os carrosséis saíram das imagens de exemplo (picsum) e agora usam os 13 banners que o Fernando subiu na pasta "Banners" do Google Drive (Games, Arcade, Nintendo, Super NES, Mega Drive, Emuladores & ROMs, Galeria, Timão, Trabalho, Download, Links, Área Secreta e Contato), carregados direto do Drive por `drive.google.com/thumbnail?id=...&sz=w1600`, com a pasta liberada para visualização de quem tem o link. Download, Links, ADM e Contato ganharam o banner da seção no topo; Timão e Trabalho ficaram com o banner único da seção, sem setas/bolinhas.
 >
@@ -83,7 +85,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 1.9 - 14/12/2026 22:23
+Fernando Sato - Versão 2.0 - 14/12/2026 22:54
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
