@@ -226,3 +226,73 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(1200);
 })();
+
+// Fundo "Pattern Waves" da seção Galeria — superfície de pontinhos (halftone)
+// ondulando como seda, adaptado do componente PatternWaves do React Bits
+// (reactbits.dev/backgrounds/pattern-waves, preset "silk") para JavaScript
+// puro, sem React. Só anima quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("galeria");
+  const canvas = document.getElementById("patternWaves");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:-9999,y:-9999,forca:0};
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  // altura da "seda": soma de ondas giradas (direção de 20 graus, como no preset)
+  function altura(x,y,t){
+    const cos = 0.94, sin = 0.342;
+    const u = (x*cos + y*sin)/520, v = (-x*sin + y*cos)/520;
+    return Math.sin(u*6.28 - t*0.9 + Math.sin(v*4.1 + t*0.35)*1.3)
+         + 0.55*Math.sin(v*9.4 + t*0.55 + Math.sin(u*3.2 - t*0.25)*1.1)
+         + 0.3*Math.sin((u+v)*14.0 - t*1.25);
+  }
+  function desenhar(agora){
+    const t = agora*0.001*0.9;
+    ctx.clearRect(0,0,W,H);
+    const espaco = W < 520 ? 13 : 11;
+    const cols = Math.ceil(W/espaco), rows = Math.ceil(H/espaco);
+    for(let i=0;i<=cols;i++){
+      for(let j=0;j<=rows;j++){
+        const x = i*espaco, y = j*espaco;
+        const h = altura(x,y,t);
+        const hx = altura(x+espaco,y,t) - h;   // inclinação = luz na dobra
+        let tom = 0.5 + hx*1.15 + h*0.10;
+        const dx=x-mouse.x, dy=y-mouse.y, dist=Math.sqrt(dx*dx+dy*dy);
+        if(dist<150) tom += (1-dist/150)*0.55*mouse.forca;
+        tom = Math.max(0, Math.min(1.25, tom));
+        const fadeX = Math.min(x, W-x)/90, fadeY = Math.min(y, H-y)/90;
+        const fade = Math.max(0, Math.min(1, Math.min(fadeX,fadeY)));
+        const raio = espaco*0.46*Math.pow(Math.min(tom,1),1.35);
+        if(raio < 0.35) continue;
+        ctx.globalAlpha = (0.10 + Math.min(tom,1)*0.75) * fade;
+        ctx.fillStyle = tom > 0.92 ? "#ffffff" : "#cfe9dc";
+        ctx.beginPath();
+        ctx.arc(x, y + h*2.2, raio, 0, 6.2832);
+        ctx.fill();
+      }
+    }
+    ctx.globalAlpha = 1;
+    mouse.forca *= 0.96;
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top; mouse.forca = 1;
+  });
+  secao.addEventListener("pointerleave",()=>{ mouse.x=-9999; mouse.y=-9999; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(1400);
+})();

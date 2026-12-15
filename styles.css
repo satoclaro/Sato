@@ -100,3 +100,9 @@ a{color:inherit}
 .secao-neon #neonGlyphs{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .secao-neon .container{position:relative;z-index:1}
 .secao-neon .lista-links a{background:rgba(20,24,36,.78);backdrop-filter:blur(3px)}
+
+/* Fundo Pattern Waves (inspirado no componente do React Bits) na seção Galeria */
+.secao-ondas{position:relative;overflow:hidden;background:#05070c}
+.secao-ondas #patternWaves{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.secao-ondas .container{position:relative;z-index:1}
+.secao-ondas .bloco{background:rgba(20,24,36,.78);backdrop-filter:blur(3px)}
