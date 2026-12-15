@@ -797,3 +797,74 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido){ raio = gerarRaio(W*0.5,H*0.85); desenhar(2600); }
 })();
+
+// Fundo "Light Rays" do menu do topo e do cabeçalho (hero) — raios de luz
+// volumétricos descendo do topo, com brilho na fonte e névoa, inclinando
+// para o dedo/mouse. Adaptado do componente LightRays do React Bits
+// (reactbits.dev/backgrounds/light-rays) para JavaScript puro, sem React.
+// Só anima quando a área está na tela.
+document.querySelectorAll(".raios-luz").forEach((canvas)=>{
+  const area = canvas.parentElement;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,alvoX=0.5,fonteX=0.5;
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = area.clientWidth; H = area.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function desenhar(agora){
+    const t = agora*0.001;
+    fonteX += (alvoX-fonteX)*0.04;
+    ctx.clearRect(0,0,W,H);
+    const ox = W*fonteX, oy = -H*0.25;
+    ctx.globalCompositeOperation = "lighter";
+    // brilho da fonte
+    const brilho = ctx.createRadialGradient(ox,0,0,ox,0,W*0.55);
+    brilho.addColorStop(0,"rgba(255,244,214,0.55)");
+    brilho.addColorStop(0.35,"rgba(190,255,214,0.20)");
+    brilho.addColorStop(1,"rgba(190,255,214,0)");
+    ctx.fillStyle = brilho; ctx.fillRect(0,0,W,H);
+    // feixes
+    const feixes = 14;
+    for(let i=0;i<feixes;i++){
+      const f = i/(feixes-1)-0.5;
+      const balanco = Math.sin(t*0.35 + i*1.7)*0.045;
+      const angulo = Math.PI/2 + f*1.25 + balanco + (fonteX-0.5)*0.35;
+      const comprimento = H*1.9;
+      const largura = (0.028 + 0.02*Math.sin(t*0.7+i*2.3)) * W;
+      const pulso = 0.55 + 0.45*Math.sin(t*0.9 + i*1.31);
+      const x1 = ox + Math.cos(angulo-Math.PI/2)*largura*0.15;
+      const x2 = ox + Math.cos(angulo)*comprimento;
+      const y2 = oy + Math.sin(angulo)*comprimento;
+      const grad = ctx.createLinearGradient(ox,oy,x2,y2);
+      grad.addColorStop(0,"rgba(255,248,224,"+(0.34*pulso)+")");
+      grad.addColorStop(0.55,"rgba(190,255,214,"+(0.13*pulso)+")");
+      grad.addColorStop(1,"rgba(190,255,214,0)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(x1-largura*0.12, oy);
+      ctx.lineTo(x1+largura*0.12, oy);
+      ctx.lineTo(x2+largura, y2);
+      ctx.lineTo(x2-largura, y2);
+      ctx.closePath(); ctx.fill();
+    }
+    ctx.globalCompositeOperation = "source-over";
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(area);
+  area.addEventListener("pointermove",(e)=>{
+    const r = area.getBoundingClientRect();
+    alvoX = (e.clientX-r.left)/r.width;
+  });
+  area.addEventListener("pointerleave",()=>{ alvoX = 0.5; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(area);
+  if(reduzido) desenhar(2800);
+});

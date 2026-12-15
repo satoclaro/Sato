@@ -1,12 +1,14 @@
 # Fernando Sato — Site pessoal
 
-Versão 3.0 — 14/12/2026 23:50
+Versão 3.1 — 14/12/2026 23:55
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **2.9 — 14/12/2026 23:44**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **3.0 — 14/12/2026 23:50**.
+> Histórico de versão: a versão anterior era **3.0 — 14/12/2026 23:50**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **3.1 — 14/12/2026 23:55**.
 >
-> O que mudou na 3.0: correção do fundo Lightning da seção Trabalho, que o Fernando não viu no celular — agora tem um raio ambiente permanente estalando, as quedas são mais frequentes e duram mais, e `styles.css`/`script.js` são chamados com `?v=3.0` para o celular não usar a versão guardada em cache (atualizar esse número a cada versão nova).
+> O que mudou na 3.1: o menu do topo e o cabeçalho (hero) ganharam o fundo animado Light Rays (raios de luz descendo do topo, inclinando para o dedo/mouse), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/light-rays) para JavaScript puro em `script.js`, sem React; anima só quando a área está na tela.
+>
+> O que mudou na 3.0: correção do fundo Lightning da seção Trabalho, que o Fernando não viu no celular — agora tem um raio ambiente permanente estalando, as quedas são mais frequentes e duram mais, e `styles.css`/`script.js` são chamados com `?v=3.1` para o celular não usar a versão guardada em cache (atualizar esse número a cada versão nova).
 >
 > O que mudou na 2.9: a seção Trabalho ganhou o fundo animado Lightning (raio azul ramificado estalando, inclinando para o dedo/mouse e caindo onde tocar), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/lightning) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela. Com isso, as 8 seções têm fundo animado.
 >
@@ -105,7 +107,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 3.0 - 14/12/2026 23:50
+Fernando Sato - Versão 3.1 - 14/12/2026 23:55
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
