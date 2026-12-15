@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 1.8 — 14/12/2026 19:01
+Versão 1.9 — 14/12/2026 22:23
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **1.7 — 14/12/2026 18:03**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.8 — 14/12/2026 19:01**.
+> Histórico de versão: a versão anterior era **1.8 — 14/12/2026 19:01**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **1.9 — 14/12/2026 22:23**.
+>
+> O que mudou na 1.9: os carrosséis saíram das imagens de exemplo (picsum) e agora usam os 13 banners que o Fernando subiu na pasta "Banners" do Google Drive (Games, Arcade, Nintendo, Super NES, Mega Drive, Emuladores & ROMs, Galeria, Timão, Trabalho, Download, Links, Área Secreta e Contato), carregados direto do Drive por `drive.google.com/thumbnail?id=...&sz=w1600`, com a pasta liberada para visualização de quem tem o link. Download, Links, ADM e Contato ganharam o banner da seção no topo; Timão e Trabalho ficaram com o banner único da seção, sem setas/bolinhas.
 >
 > O que mudou na 1.8: removidos os traços brancos atrás das fotos dos aparelhos (o fundo branco da foto aparecia como faixas acima e abaixo de cada aparelho no celular, print do Fernando); a foto agora fica direto no cartão escuro, sem fundo branco.
 >
@@ -70,7 +72,7 @@ Para usar suas próprias fotos:
 1. Coloque as imagens na pasta `img/`, ex.: `img/timao-1.jpg`
 2. Em `script.js`, troque a URL em `IMAGENS` pelo caminho local, ex.: `"img/timao-1.jpg"`
 
-As imagens atuais são de exemplo via `picsum.photos` (com `seed` fixo por tema).
+As imagens atuais são os banners da pasta "Banners" no Google Drive do Fernando, carregados direto do Drive (visualização liberada para quem tem o link). Para trocar um banner, substitua o arquivo no Drive ou troque o id em `IMAGENS`/`index.html`.
 
 ## ADM
 
@@ -81,7 +83,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 1.8 - 14/12/2026 19:01
+Fernando Sato - Versão 1.9 - 14/12/2026 22:23
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.

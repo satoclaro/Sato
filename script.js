@@ -1,44 +1,41 @@
 // Fernando Sato — site v1.5 — 14/12/2026 16:01
 // Carrosséis aleatórios: a ordem das imagens é embaralhada a cada carregamento.
-// Para usar suas próprias fotos, troque as URLs abaixo por "img/sua-foto.jpg"
-// e coloque os arquivos na pasta img/.
+// Banners hospedados no Google Drive (pasta "Banners").
 
 // ADM: a senha é conferida por hash (SHA-256), sem o valor escrito no código.
 const SENHA_ADM_HASH = "52ed8fba503e8a9d8e235041ef867cd3cdcd7426125a5e322859c1c3e826c876";
 
+// Banners das seções, hospedados na pasta "Banners" do Google Drive do Fernando
+// (visualização liberada para quem tem o link). Para trocar uma imagem, basta
+// substituir o arquivo no Drive mantendo o mesmo nome, ou trocar o id aqui.
+const BANNER = (id)=>"https://drive.google.com/thumbnail?id="+id+"&sz=w1600";
 const IMAGENS = {
   hero: [
-    "https://picsum.photos/seed/sato-hero-games/1000/600",
-    "https://picsum.photos/seed/sato-hero-timao/1000/600",
-    "https://picsum.photos/seed/sato-hero-arcade/1000/600",
-    "https://picsum.photos/seed/sato-hero-galeria/1000/600"
+    BANNER("1OwJ2R0JFXteyam9iphejm-DEzCY1G8QT"),
+    BANNER("1E64MCpM2x80tFP2xjggutRrtVjN-Z_1W"),
+    BANNER("1X5OYz-qsMYRwu5qjgGppLEVnvO_o947l"),
+    BANNER("1cYCeUGvMkXTLpmje_n7sveYAC9dYI-oX")
   ],
   games: [
-    "https://picsum.photos/seed/sato-arcade/900/500",
-    "https://picsum.photos/seed/sato-nintendo/900/500",
-    "https://picsum.photos/seed/sato-snes/900/500",
-    "https://picsum.photos/seed/sato-megadrive/900/500",
-    "https://picsum.photos/seed/sato-emulador/900/500",
-    "https://picsum.photos/seed/sato-roms/900/500"
+    BANNER("1OwJ2R0JFXteyam9iphejm-DEzCY1G8QT"),
+    BANNER("1X5OYz-qsMYRwu5qjgGppLEVnvO_o947l"),
+    BANNER("1y6RG6l0_7lKI4bqQRu9RNqZAu3WvSG4D"),
+    BANNER("1DSXisAhD5AeXmWCTepATsswngqw-2g7w"),
+    BANNER("1E_PZOmcnZQHOC18lpRATLkCfEQrPLKc7"),
+    BANNER("1h6N8Nvg3NXZVU79f9wQyo8ZaNDZaXH2Z")
   ],
   galeria: [
-    "https://picsum.photos/seed/sato-galeria-1/900/500",
-    "https://picsum.photos/seed/sato-galeria-2/900/500",
-    "https://picsum.photos/seed/sato-galeria-3/900/500",
-    "https://picsum.photos/seed/sato-galeria-4/900/500",
-    "https://picsum.photos/seed/sato-galeria-5/900/500"
+    BANNER("1cYCeUGvMkXTLpmje_n7sveYAC9dYI-oX"),
+    BANNER("1X5OYz-qsMYRwu5qjgGppLEVnvO_o947l"),
+    BANNER("1E64MCpM2x80tFP2xjggutRrtVjN-Z_1W"),
+    BANNER("1ZLMV9CxMcVQWJLJiYDvklOKttBifWE-s"),
+    BANNER("1IskyHomB5JLN70d1Ji-kOmrmd-4wJRaP")
   ],
   timao: [
-    "https://picsum.photos/seed/sato-timao-1/900/500",
-    "https://picsum.photos/seed/sato-timao-2/900/500",
-    "https://picsum.photos/seed/sato-timao-3/900/500",
-    "https://picsum.photos/seed/sato-timao-4/900/500"
+    BANNER("1E64MCpM2x80tFP2xjggutRrtVjN-Z_1W")
   ],
   trabalho: [
-    "https://picsum.photos/seed/sato-estoque-1/900/500",
-    "https://picsum.photos/seed/sato-estoque-2/900/500",
-    "https://picsum.photos/seed/sato-equipamentos/900/500",
-    "https://picsum.photos/seed/sato-tivit/900/500"
+    BANNER("1ZLMV9CxMcVQWJLJiYDvklOKttBifWE-s")
   ]
 };
 
@@ -77,6 +74,7 @@ function montarCarrossel(el){
   }
   function auto(){ clearInterval(timer); timer=setInterval(()=>mostrar(atual+1),4500); }
 
+  if(lista.length<2){ el.querySelectorAll(".seta,.dots").forEach(n=>n.style.display="none"); }
   el.querySelector(".prev").addEventListener("click",()=>{mostrar(atual-1);auto();});
   el.querySelector(".next").addEventListener("click",()=>{mostrar(atual+1);auto();});
   el.addEventListener("mouseenter",()=>clearInterval(timer));
