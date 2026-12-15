@@ -137,3 +137,9 @@ a{color:inherit}
 .secao-scan .secao-sub{color:#c9c2ea}
 .secao-scan .bloco{background:rgba(17,13,32,.86);border-color:rgba(255,159,252,.28);color:#f2efff;backdrop-filter:blur(3px)}
 .secao-scan .bloco p{color:#cfc8f2}
+
+/* Fundo Hyperspeed (inspirado no componente do React Bits) na seção ADM */
+.secao-estrada{position:relative;overflow:hidden;background:#000}
+.secao-estrada #hyperspeed{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.secao-estrada .container{position:relative;z-index:1}
+.secao-estrada .bloco{background:rgba(10,10,16,.82);backdrop-filter:blur(3px)}

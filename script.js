@@ -590,3 +590,102 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(2200);
 })();
+
+// Fundo "Hyperspeed" da seção ADM — rodovia noturna com rastros de luz
+// (rosa/roxo de um lado, ciano/azul do outro) e postes laterais; segurar o
+// dedo/mouse na seção acelera para o hiperespaço. Adaptado do componente
+// Hyperspeed do React Bits (reactbits.dev/backgrounds/hyperspeed, cores do
+// tema escuro original) para JavaScript puro, sem React. Só anima quando a
+// seção está na tela.
+(function(){
+  const secao = document.getElementById("adm");
+  const canvas = document.getElementById("hyperspeed");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,turbo=0,segurando=false,desloc=0,ultimo=0;
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  const esquerda = ["#d856bf","#6750a2","#c247ac"];
+  const direita = ["#03b3c3","#0e5ea5","#7fd4e0"];
+  const carros = [];
+  let semente = 246813579;
+  const rnd = ()=>{ semente=(semente*1103515245+12345)%2147483648; return semente/2147483648; };
+  for(let i=0;i<70;i++){
+    const lado = i%2===0 ? -1 : 1;
+    carros.push({lado, faixa:0.18+rnd()*0.72, z:rnd(), vel:0.55+rnd()*0.9,
+                 cor:(lado<0?esquerda:direita)[i%3], comp:0.10+rnd()*0.16});
+  }
+  function projetar(xLateral, z){
+    // z: 0 = longe (horizonte), 1 = perto (embaixo da tela)
+    const esc = Math.pow(z, 2.4);
+    const horizonte = H*0.40;
+    return {
+      x: W/2 + xLateral*(W*0.52)*esc + Math.sin(desloc*0.15)*10*(1-esc),
+      y: horizonte + (H-horizonte)*esc,
+      esc
+    };
+  }
+  function desenhar(agora){
+    const dt = Math.min(0.05,(agora-ultimo)/1000||0.016); ultimo = agora;
+    turbo += ((segurando?1:0)-turbo)*0.04;
+    const velocidade = 0.16 + turbo*0.85;
+    desloc += dt*velocidade;
+    ctx.clearRect(0,0,W,H);
+    ctx.globalCompositeOperation = "lighter";
+    // bordas da pista e faixas centrais
+    for(const xLat of [-1,-0.34,0,0.34,1]){
+      ctx.strokeStyle = xLat===0 ? "rgba(255,255,255,0.35)" : "rgba(255,255,255,0.20)";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      for(let i=0;i<=24;i++){
+        const p = projetar(xLat, i/24);
+        i===0 ? ctx.moveTo(p.x,p.y) : ctx.lineTo(p.x,p.y);
+      }
+      ctx.stroke();
+    }
+    // postes de luz laterais
+    for(let i=0;i<14;i++){
+      const z = ((i/14 + desloc*0.9) % 1);
+      for(const lado of [-1,1]){
+        const base = projetar(lado*1.12, z);
+        const alt = 8 + base.esc*90;
+        ctx.strokeStyle = "rgba(3,179,195,"+(0.15+base.esc*0.8)+")";
+        ctx.lineWidth = 1+base.esc*3;
+        ctx.beginPath(); ctx.moveTo(base.x,base.y); ctx.lineTo(base.x,base.y-alt); ctx.stroke();
+      }
+    }
+    // rastros dos carros
+    for(const carro of carros){
+      carro.z += dt*velocidade*carro.vel;
+      if(carro.z>1.05){ carro.z -= 1.05; carro.faixa = 0.18+rnd()*0.72; }
+      const xLat = carro.lado*carro.faixa;
+      const frente = projetar(xLat, Math.min(carro.z,1));
+      const tras = projetar(xLat, Math.max(carro.z-carro.comp*(1+turbo*1.6),0));
+      ctx.strokeStyle = carro.cor;
+      ctx.globalAlpha = 0.25 + frente.esc*0.75;
+      ctx.lineWidth = 1 + frente.esc*(3.5+turbo*3);
+      ctx.lineCap = "round";
+      ctx.beginPath(); ctx.moveTo(tras.x,tras.y); ctx.lineTo(frente.x,frente.y); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = "source-over";
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointerdown",()=>{ segurando=true; });
+  window.addEventListener("pointerup",()=>{ segurando=false; });
+  secao.addEventListener("pointerleave",()=>{ segurando=false; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; ultimo=performance.now(); raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(2400);
+})();
