@@ -101,7 +101,7 @@ a{color:inherit}
 .secao-neon .container{position:relative;z-index:1}
 .secao-neon .lista-links a{background:rgba(20,24,36,.78);backdrop-filter:blur(3px)}
 
-/* Fundo Pattern Waves (inspirado no componente do React Bits) na seção Galeria */
+/* Fundo Pattern Waves (inspirado no componente do React Bits) na seção Timão */
 .secao-ondas{position:relative;overflow:hidden;background:#05070c}
 .secao-ondas #patternWaves{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .secao-ondas .container{position:relative;z-index:1}
@@ -120,3 +120,12 @@ a{color:inherit}
 .secao-metal .secao-sub{color:#cfc6f5}
 .secao-metal form{background:rgba(16,10,38,.78);border:1px solid rgba(255,159,252,.30);border-radius:16px;padding:18px;backdrop-filter:blur(3px)}
 .secao-metal label{color:#e6e0ff}
+
+/* Fundo Grid Motion (inspirado no componente do React Bits) na seção Galeria */
+.secao-grade{position:relative;overflow:hidden;background:#0b0e14}
+.secao-grade #gridMotion{position:absolute;inset:-12% -6%;transform:rotate(-7deg);display:flex;flex-direction:column;gap:10px;justify-content:center;pointer-events:none;opacity:.55}
+.secao-grade .grade-fileira{display:flex;gap:10px;width:max-content;will-change:transform}
+.secao-grade .grade-tile{width:150px;height:84px;object-fit:cover;border-radius:10px;flex:0 0 auto;filter:brightness(.75) saturate(.9)}
+.secao-grade .container{position:relative;z-index:1}
+.secao-grade .bloco{background:rgba(15,19,29,.86);backdrop-filter:blur(3px)}
+@media (min-width:760px){.secao-grade .grade-tile{width:210px;height:118px}}

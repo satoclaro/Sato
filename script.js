@@ -227,12 +227,12 @@ if(formContato){
   if(reduzido) desenhar(1200);
 })();
 
-// Fundo "Pattern Waves" da seção Galeria — superfície de pontinhos (halftone)
+// Fundo "Pattern Waves" da seção Timão (instalado primeiro na Galeria; movido a pedido do Fernando) — superfície de pontinhos (halftone)
 // ondulando como seda, adaptado do componente PatternWaves do React Bits
 // (reactbits.dev/backgrounds/pattern-waves, preset "silk") para JavaScript
 // puro, sem React. Só anima quando a seção está na tela.
 (function(){
-  const secao = document.getElementById("galeria");
+  const secao = document.getElementById("timao");
   const canvas = document.getElementById("patternWaves");
   if(!secao || !canvas) return;
   const ctx = canvas.getContext("2d");
@@ -444,4 +444,69 @@ if(formContato){
     else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(1800);
+})();
+
+// Fundo "Grid Motion" da seção Galeria — parede inclinada de azulejos com os
+// banners do Fernando, fileiras derivando em sentidos alternados e deslizando
+// com o dedo/mouse, adaptado do componente GridMotion do React Bits
+// (reactbits.dev/backgrounds/grid-motion) para JavaScript puro, sem React.
+// Só anima quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("galeria");
+  const parede = document.getElementById("gridMotion");
+  if(!secao || !parede) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const banners = [
+    "1OwJ2R0JFXteyam9iphejm-DEzCY1G8QT","1X5OYz-qsMYRwu5qjgGppLEVnvO_o947l",
+    "1y6RG6l0_7lKI4bqQRu9RNqZAu3WvSG4D","1DSXisAhD5AeXmWCTepATsswngqw-2g7w",
+    "1E_PZOmcnZQHOC18lpRATLkCfEQrPLKc7","1h6N8Nvg3NXZVU79f9wQyo8ZaNDZaXH2Z",
+    "1cYCeUGvMkXTLpmje_n7sveYAC9dYI-oX","1E64MCpM2x80tFP2xjggutRrtVjN-Z_1W",
+    "1ZLMV9CxMcVQWJLJiYDvklOKttBifWE-s","1A1ueHJfCis-HJsKM0S-u7T914M-PK3uH",
+    "1IskyHomB5JLN70d1Ji-kOmrmd-4wJRaP","19Ev7H7jD_hrFtcQgobFJVydyIKoReYft",
+    "1QYJNmuT5yaZZQrV5s1Ro_TBOK3XCuInT","1Qf0jSV9DCj1ZJPKirfQnQjcnb5jXGofj",
+    "1AqwXEtarF9kx1gt-zCgEVDYTptL3SHbN","1jn5Uys7kErY9RkR-DLi15_V9bOE2uLr_",
+    "1hrsarXdTI-JUXBOyUbG6ywi-EDOZfArE","1gG0ge3bRa9DFDqXaUYIKlCIP7uIW8lC2",
+    "1hELLlQD3GeyD8Pbfj72T_TvzarI8Fhq5","1wKKkGBhfZjs7yh71epL1ZjOJc3yRvdza"
+  ];
+  const fileiras = [];
+  for(let f=0;f<7;f++){
+    const fileira = document.createElement("div");
+    fileira.className = "grade-fileira";
+    for(let rep=0;rep<2;rep++){
+      for(let i=0;i<10;i++){
+        const img = document.createElement("img");
+        img.className = "grade-tile";
+        img.loading = "lazy";
+        img.alt = "";
+        img.src = "https://drive.google.com/thumbnail?id=" + banners[(f*3+i)%banners.length] + "&sz=w400";
+        fileira.appendChild(img);
+      }
+    }
+    parede.appendChild(fileira);
+    fileiras.push(fileira);
+  }
+  let rodando=false, raf=0, alvoX=0, atualX=0;
+  function desenhar(agora){
+    const t = agora*0.001;
+    atualX += (alvoX-atualX)*0.045;
+    fileiras.forEach((fileira,f)=>{
+      const sentido = f%2===0 ? 1 : -1;
+      const largura = fileira.scrollWidth/2;
+      let x = (t*22*sentido + atualX*(30+f*9)*sentido) % largura;
+      if(x>0) x -= largura;
+      fileira.style.transform = "translateX(" + x + "px)";
+    });
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    alvoX = ((e.clientX-r.left)/r.width - 0.5) * 2;
+  });
+  secao.addEventListener("pointerleave",()=>{ alvoX = 0; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(2000);
 })();
