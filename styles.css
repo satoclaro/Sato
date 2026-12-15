@@ -106,3 +106,9 @@ a{color:inherit}
 .secao-ondas #patternWaves{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .secao-ondas .container{position:relative;z-index:1}
 .secao-ondas .bloco{background:rgba(20,24,36,.78);backdrop-filter:blur(3px)}
+
+/* Fundo Ghost Fibers (inspirado no componente do React Bits) na seção Download */
+.secao-fibras{position:relative;overflow:hidden;background:#070512}
+.secao-fibras #ghostFibers{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.secao-fibras .container{position:relative;z-index:1}
+.secao-fibras .bloco{background:rgba(18,16,40,.78);border-color:rgba(139,92,246,.35);backdrop-filter:blur(3px)}

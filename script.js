@@ -296,3 +296,76 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(1400);
 })();
+
+// Fundo "Ghost Fibers" da seção Download — fitas de fibras finas brilhantes
+// (pontinhos) torcendo e derivando em profundidade, adaptado do componente
+// GhostFibers do React Bits (reactbits.dev/backgrounds/ghost-fibers, brilho
+// violeta #8b5cf6, 3 camadas) para JavaScript puro, sem React. Só anima
+// quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("download");
+  const canvas = document.getElementById("ghostFibers");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:-9999,y:-9999};
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  const fibras = [];
+  let semente = 987654321;
+  const rnd = ()=>{ semente=(semente*1103515245+12345)%2147483648; return semente/2147483648; };
+  for(let camada=0;camada<3;camada++){
+    const n = camada===1 ? 34 : 26;
+    for(let i=0;i<n;i++){
+      fibras.push({camada, base:rnd(), fase:rnd()*6.283, amp:26+rnd()*70,
+                   freq:0.9+rnd()*1.6, vel:0.25+rnd()*0.5, brilho:0.45+rnd()*0.55});
+    }
+  }
+  function desenhar(agora){
+    const t = agora*0.001;
+    ctx.clearRect(0,0,W,H);
+    const inclinacao = Math.tan(18*Math.PI/180);
+    ctx.globalCompositeOperation = "lighter";
+    for(const f of fibras){
+      const prof = [0.45,0.75,1][f.camada];
+      const yBase = f.base*(H+240)-120 + Math.sin(t*0.07*f.vel+f.fase)*26;
+      for(let x=-30;x<=W+30;x+=9){
+        const u = x/W;
+        const dobra = Math.sin(u*6.283*f.freq + t*f.vel + f.fase)
+                    + 0.5*Math.sin(u*12.56*f.freq - t*f.vel*0.7 + f.fase*2);
+        const y = yBase + (x-W/2)*inclinacao*0.35 + dobra*f.amp*prof;
+        const foco = 0.55 + 0.45*Math.sin(u*6.283 + f.fase + t*0.18);
+        const dx=x-mouse.x, dy=y-mouse.y, dist=Math.sqrt(dx*dx+dy*dy);
+        const perto = dist<170 ? (1-dist/170)*0.9 : 0;
+        const intensidade = f.brilho*prof*foco*(0.35+0.65*Math.abs(dobra)/1.5) + perto;
+        const raio = (0.7 + prof*1.5) * (0.6+intensidade);
+        ctx.globalAlpha = Math.min(0.85, intensidade*0.75);
+        ctx.fillStyle = intensidade>0.85 ? "#e9e2ff" : (f.camada===2 ? "#a78bfa" : "#8b5cf6");
+        ctx.beginPath();
+        ctx.arc(x, y, raio, 0, 6.2832);
+        ctx.fill();
+      }
+    }
+    ctx.globalCompositeOperation = "source-over";
+    ctx.globalAlpha = 1;
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top;
+  });
+  secao.addEventListener("pointerleave",()=>{ mouse.x=-9999; mouse.y=-9999; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(1600);
+})();

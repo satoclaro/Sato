@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 2.3 — 14/12/2026 23:24
+Versão 2.4 — 14/12/2026 23:28
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **2.2 — 14/12/2026 23:20**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.3 — 14/12/2026 23:24**.
+> Histórico de versão: a versão anterior era **2.3 — 14/12/2026 23:24**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.4 — 14/12/2026 23:28**.
+>
+> O que mudou na 2.4: a seção Download ganhou o fundo animado Ghost Fibers (fitas de fibras brilhantes violeta torcendo em profundidade), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/ghost-fibers) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela e respeita "reduzir movimento" do aparelho.
 >
 > O que mudou na 2.3: a seção Galeria ganhou o fundo animado Pattern Waves (pontinhos halftone ondulando como seda, preset "silk"), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/pattern-waves) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela e respeita "reduzir movimento" do aparelho.
 >
@@ -91,7 +93,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 2.3 - 14/12/2026 23:24
+Fernando Sato - Versão 2.4 - 14/12/2026 23:28
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
