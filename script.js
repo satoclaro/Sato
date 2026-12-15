@@ -154,3 +154,75 @@ if(formContato){
     window.location.href = "mailto:?subject="+assunto+"&body="+corpo;
   });
 }
+
+// Fundo "Neon Glyphs" da seção Links — campo de letras neon em profundidade,
+// adaptado do componente NeonGlyphs do React Bits (reactbits.dev/backgrounds/neon-glyphs)
+// para JavaScript puro, sem React. Só anima quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("links");
+  const canvas = document.getElementById("neonGlyphs");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const CORES = ["#a6f3fa","#ea6fe0","#6fd6f7","#d351b6","#5aaef0"];
+  const CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*+=<>?!";
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:-9999,y:-9999};
+  function hash(a,b,c){ let n = Math.sin(a*127.1+b*311.7+c*74.7)*43758.5453; return n-Math.floor(n); }
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function desenhar(t){
+    ctx.clearRect(0,0,W,H);
+    const tempo = t*0.001;
+    const camadas = 7;
+    for(let camada=camadas-1; camada>=0; camada--){
+      const prof = camada/(camadas-1);            // 0 perto, 1 longe
+      const celula = 34 - prof*20;                 // 34px perto, 14px longe
+      const fonte = Math.round(celula*0.78);
+      const deriva = (tempo*(7-prof*4)) % celula;  // sobe devagar
+      const balanco = Math.sin(tempo*0.35+camada)*10*(1-prof);
+      const cols = Math.ceil(W/celula)+2, rows = Math.ceil(H/celula)+2;
+      ctx.font = "600 "+fonte+"px ui-monospace, Menlo, Consolas, monospace";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      for(let i=0;i<cols;i++){
+        for(let j=0;j<rows;j++){
+          const semente = hash(i,j,camada*17+3);
+          if(semente > 0.42) continue;             // densidade
+          const slot = Math.floor(tempo*(0.25+semente*0.5)+semente*20);
+          const troca = hash(i+slot*31,j,camada*7+1);
+          const ch = CHARS[Math.floor(troca*CHARS.length)%CHARS.length];
+          const x = i*celula + balanco + (hash(j,camada,i)-0.5)*6;
+          const y = j*celula - deriva;
+          let alfa = (0.16 + (1-prof)*0.55) * (0.55+0.45*Math.sin(tempo*1.4+semente*40));
+          const dx=x-mouse.x, dy=y-mouse.y, dist=Math.sqrt(dx*dx+dy*dy);
+          if(dist<130) alfa = Math.min(1, alfa + (1-dist/130)*0.7);
+          if(hash(i,j,Math.floor(tempo*3.5)+camada) > 0.985) alfa = 1; // flicker
+          ctx.globalAlpha = Math.max(0.04, Math.min(1,alfa));
+          ctx.fillStyle = CORES[Math.floor(hash(i,j,camada*3+9)*CORES.length)%CORES.length];
+          if(camada<2){ ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 9; }
+          else ctx.shadowBlur = 0;
+          ctx.fillText(ch,x,y);
+        }
+      }
+    }
+    ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top;
+  });
+  secao.addEventListener("pointerleave",()=>{ mouse.x=-9999; mouse.y=-9999; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(1200);
+})();
