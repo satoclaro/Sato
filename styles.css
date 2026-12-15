@@ -158,3 +158,8 @@ a{color:inherit}
 .topo-interno{position:relative;z-index:1}
 .hero{position:relative;overflow:hidden}
 .hero .container{position:relative;z-index:1}
+
+/* Efeito Pixel Card (inspirado no componente do React Bits) nos cartões do site */
+.bloco{position:relative;overflow:hidden}
+.bloco .pixel-card{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0}
+.bloco>*:not(.pixel-card){position:relative;z-index:1}

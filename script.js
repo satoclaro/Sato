@@ -868,3 +868,72 @@ document.querySelectorAll(".raios-luz").forEach((canvas)=>{
   },{threshold:0.02}).observe(area);
   if(reduzido) desenhar(2800);
 });
+
+// Efeito "Pixel Card" nos cartões (.bloco) do site — o cartão enche de
+// pixels cintilantes em onda a partir do dedo/mouse ao passar por cima,
+// adaptado do componente PixelCard do React Bits
+// (reactbits.dev/components/pixel-card) para JavaScript puro, sem React.
+// Só anima o cartão tocado/na mira do mouse.
+(function(){
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduzido) return;
+  const CORES = ["#f8fafc","#d9f99d","#22c55e","#facc15"];
+  document.querySelectorAll(".bloco").forEach((cartao)=>{
+    const canvas = document.createElement("canvas");
+    canvas.className = "pixel-card";
+    canvas.setAttribute("aria-hidden","true");
+    cartao.prepend(canvas);
+    const ctx = canvas.getContext("2d");
+    if(!ctx) return;
+    let W=0,H=0,raf=0,ativo=false,inicio=0,origem={x:0.5,y:0.5},pixels=[];
+    function dimensionar(){
+      W = cartao.clientWidth; H = cartao.clientHeight;
+      canvas.width = W; canvas.height = H;
+      pixels = [];
+      const passo = 7;
+      for(let y=passo/2;y<H;y+=passo){
+        for(let x=passo/2;x<W;x+=passo){
+          pixels.push({x,y,cor:CORES[Math.floor(Math.random()*CORES.length)],
+                       fase:Math.random()*6.283, tam:1.6+Math.random()*2.4});
+        }
+      }
+    }
+    function desenhar(agora){
+      const t = (agora-inicio)*0.001;
+      ctx.clearRect(0,0,W,H);
+      const ox = origem.x*W, oy = origem.y*H;
+      const alcance = Math.max(W,H)*0.75;
+      for(const px of pixels){
+        const dist = Math.sqrt((px.x-ox)**2 + (px.y-oy)**2);
+        const onda = Math.max(0, 1 - Math.abs(dist - t*260)/alcance);
+        const cintila = 0.5 + 0.5*Math.sin(agora*0.012 + px.fase);
+        const alfa = onda * (0.25 + cintila*0.65) * (ativo ? 1 : Math.max(0,1-t*1.6));
+        if(alfa<0.03) continue;
+        ctx.globalAlpha = alfa;
+        ctx.fillStyle = px.cor;
+        const tam = px.tam*(0.6+onda);
+        ctx.fillRect(px.x-tam/2, px.y-tam/2, tam, tam);
+      }
+      ctx.globalAlpha = 1;
+      if(ativo || t<0.8) raf = requestAnimationFrame(desenhar);
+      else ctx.clearRect(0,0,W,H);
+    }
+    function entrar(e){
+      dimensionar();
+      const r = cartao.getBoundingClientRect();
+      if(e && e.clientX!==undefined){
+        origem.x = (e.clientX-r.left)/r.width;
+        origem.y = (e.clientY-r.top)/r.height;
+      }
+      ativo = true; inicio = performance.now();
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(desenhar);
+    }
+    function sair(){
+      ativo = false; inicio = performance.now();
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(desenhar);
+    }
+    cartao.addEventListener("pointerenter",entrar);
+    cartao.addEventListener("pointerdown",entrar);
+    cartao.addEventListener("pointerleave",sair);
+  });
+})();
