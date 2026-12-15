@@ -701,7 +701,7 @@ if(formContato){
   const ctx = canvas.getContext("2d");
   if(!ctx) return;
   const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let W=0,H=0,rodando=false,raf=0,mouse={x:0.5,y:0.5},flash=0,proximoRaio=0,raio=null;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:0.5,y:0.5},flash=0,proximoRaio=0,raio=null,ambiente=null,quadro=0;
   function dimensionar(){
     const dpr = Math.min(window.devicePixelRatio||1, 1.5);
     W = secao.clientWidth; H = secao.clientHeight;
@@ -742,9 +742,22 @@ if(formContato){
   }
   function desenhar(agora){
     ctx.clearRect(0,0,W,H);
+    // céu de tempestade + raio ambiente permanente estalando
+    const ceu = ctx.createLinearGradient(0,0,0,H);
+    ceu.addColorStop(0,"rgba(38,52,120,0.35)");
+    ceu.addColorStop(1,"rgba(5,7,15,0)");
+    ctx.fillStyle = ceu; ctx.fillRect(0,0,W,H);
+    quadro++;
+    if(!ambiente || quadro%4===0){
+      ambiente = caminho(W*(0.3+mouse.x*0.4),-10, W*mouse.x, H*0.92, W*0.20, 6);
+    }
+    tracar(ambiente,7,"#4d6bff",0.20+Math.random()*0.15);
+    tracar(ambiente,2.2,"#a9c2ff",0.45+Math.random()*0.3);
+    tracar(ambiente,1,"#ffffff",0.55+Math.random()*0.35);
+    ctx.globalAlpha = 1;
     if(flash>0.01){
-      ctx.fillStyle = "rgba(120,150,255,"+(flash*0.16)+")";
-      ctx.fillRect(0,0,W,H); flash *= 0.82;
+      ctx.fillStyle = "rgba(120,150,255,"+(flash*0.22)+")";
+      ctx.fillRect(0,0,W,H); flash *= 0.85;
     }
     if(!raio && agora>proximoRaio){
       raio = gerarRaio(W*mouse.x, H*(0.55+Math.random()*0.45));
@@ -761,8 +774,8 @@ if(formContato){
       tracar(raio.principal,4.5,"#8fb0ff",alfa*0.75);
       tracar(raio.principal,1.8,"#ffffff",alfa);
       ctx.globalAlpha = 1;
-      raio.vida -= 0.055;
-      if(raio.vida<=0){ raio=null; proximoRaio = agora + 900 + Math.random()*2600; }
+      raio.vida -= 0.028;
+      if(raio.vida<=0){ raio=null; proximoRaio = agora + 250 + Math.random()*1100; }
     }
     if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
   }
