@@ -272,7 +272,7 @@ if(formContato){
         const raio = espaco*0.46*Math.pow(Math.min(tom,1),1.35);
         if(raio < 0.35) continue;
         ctx.globalAlpha = (0.10 + Math.min(tom,1)*0.75) * fade;
-        ctx.fillStyle = tom > 0.92 ? "#ffffff" : "#cfe9dc";
+        ctx.fillStyle = tom > 0.92 ? "#ffffff" : "#e9d5ff";
         ctx.beginPath();
         ctx.arc(x, y + h*2.2, raio, 0, 6.2832);
         ctx.fill();
@@ -824,8 +824,8 @@ document.querySelectorAll(".raios-luz").forEach((canvas)=>{
     // brilho da fonte
     const brilho = ctx.createRadialGradient(ox,0,0,ox,0,W*0.55);
     brilho.addColorStop(0,"rgba(255,244,214,0.55)");
-    brilho.addColorStop(0.35,"rgba(190,255,214,0.20)");
-    brilho.addColorStop(1,"rgba(190,255,214,0)");
+    brilho.addColorStop(0.35,"rgba(216,180,254,0.20)");
+    brilho.addColorStop(1,"rgba(216,180,254,0)");
     ctx.fillStyle = brilho; ctx.fillRect(0,0,W,H);
     // feixes
     const feixes = 14;
@@ -841,8 +841,8 @@ document.querySelectorAll(".raios-luz").forEach((canvas)=>{
       const y2 = oy + Math.sin(angulo)*comprimento;
       const grad = ctx.createLinearGradient(ox,oy,x2,y2);
       grad.addColorStop(0,"rgba(255,248,224,"+(0.34*pulso)+")");
-      grad.addColorStop(0.55,"rgba(190,255,214,"+(0.13*pulso)+")");
-      grad.addColorStop(1,"rgba(190,255,214,0)");
+      grad.addColorStop(0.55,"rgba(216,180,254,"+(0.13*pulso)+")");
+      grad.addColorStop(1,"rgba(216,180,254,0)");
       ctx.fillStyle = grad;
       ctx.beginPath();
       ctx.moveTo(x1-largura*0.12, oy);
@@ -877,7 +877,7 @@ document.querySelectorAll(".raios-luz").forEach((canvas)=>{
 (function(){
   const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if(reduzido) return;
-  const CORES = ["#f8fafc","#d9f99d","#22c55e","#facc15"];
+  const CORES = ["#f8fafc","#e9d5ff","#a855f7","#facc15"];
   document.querySelectorAll(".bloco").forEach((cartao)=>{
     const canvas = document.createElement("canvas");
     canvas.className = "pixel-card";
