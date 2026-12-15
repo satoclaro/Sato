@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 2.1 — 14/12/2026 23:10
+Versão 2.2 — 14/12/2026 23:20
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **2.0 — 14/12/2026 22:54**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.1 — 14/12/2026 23:10**.
+> Histórico de versão: a versão anterior era **2.1 — 14/12/2026 23:10**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.2 — 14/12/2026 23:20**.
+>
+> O que mudou na 2.2: os cartões da seção Games ganharam os banners novos que o Fernando mandou (Arcade, NES, Super NES, Mega Drive, Emuladores & ROMs, Games no cartão ROMs e um cartão novo Games Online), subidos para a pasta "Banners" do Drive. As imagens do carrossel não mudaram, a pedido dele.
 >
 > O que mudou na 2.1: a seção Links ganhou o fundo animado Neon Glyphs (letras neon em profundidade), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/neon-glyphs) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela e respeita "reduzir movimento" do aparelho.
 >
@@ -87,7 +89,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 2.1 - 14/12/2026 23:10
+Fernando Sato - Versão 2.2 - 14/12/2026 23:20
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
