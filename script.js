@@ -510,3 +510,83 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(2000);
 })();
+
+// Fundo "Grid Scan" da seção Games — sala de grade 3D varrida por uma luz de
+// escaneamento rosa que segue a vista (dedo/mouse), adaptado do componente
+// GridScan do React Bits (reactbits.dev/backgrounds/grid-scan, linhas
+// #2F293A e escaneamento #FF9FFC) para JavaScript puro, sem React. Só anima
+// quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("games");
+  const canvas = document.getElementById("gridScan");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,alvo={x:0.5,y:0.42},vista={x:0.5,y:0.42};
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function desenhar(agora){
+    const t = agora*0.001;
+    vista.x += (alvo.x-vista.x)*0.05;
+    vista.y += (alvo.y-vista.y)*0.05;
+    ctx.clearRect(0,0,W,H);
+    const cx = W*(0.5+(vista.x-0.5)*0.35), cy = H*(0.42+(vista.y-0.42)*0.30);
+    const scan = (t*0.14)%1; // profundidade da faixa de escaneamento
+    function linha(x1,y1,x2,y2,prof){
+      const dist = Math.abs(prof-scan);
+      const luz = Math.max(0, 1-dist*4.5);
+      ctx.strokeStyle = luz>0.03
+        ? "rgba(255,159,252,"+(0.25+luz*0.75)+")"
+        : "rgba(96,84,140,0.55)";
+      ctx.lineWidth = luz>0.03 ? 1+luz*1.8 : 1;
+      ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+    }
+    // anéis da sala (retângulos cada vez menores rumo ao fundo)
+    const aneis = 16;
+    for(let i=0;i<=aneis;i++){
+      const prof = i/aneis;
+      const esc = Math.pow(1-prof, 2.1);
+      const hw = (W*0.62)*esc+8, hh = (H*0.62)*esc+8;
+      const x1=cx-hw, x2=cx+hw, y1=cy-hh, y2=cy+hh;
+      linha(x1,y1,x2,y1,prof); linha(x2,y1,x2,y2,prof);
+      linha(x2,y2,x1,y2,prof); linha(x1,y2,x1,y1,prof);
+    }
+    // linhas longitudinais (chão, teto e paredes) convergindo
+    const divisoes = 12;
+    for(let i=0;i<=divisoes;i++){
+      const f = i/divisoes;
+      const xBorda = (f-0.5)*2;
+      linha(cx+xBorda*W*0.62, cy-H*0.62, cx+xBorda*8, cy-8, 0.5);
+      linha(cx+xBorda*W*0.62, cy+H*0.62, cx+xBorda*8, cy+8, 0.5);
+      const yBorda = (f-0.5)*2;
+      linha(cx-W*0.62, cy+yBorda*H*0.62, cx-8, cy+yBorda*8, 0.5);
+      linha(cx+W*0.62, cy+yBorda*H*0.62, cx+8, cy+yBorda*8, 0.5);
+    }
+    // brilho central da faixa
+    const escScan = Math.pow(1-scan,2.1);
+    const grad = ctx.createRadialGradient(cx,cy,0,cx,cy,Math.max(W,H)*0.55*escScan+40);
+    grad.addColorStop(0,"rgba(255,159,252,0.20)");
+    grad.addColorStop(1,"rgba(255,159,252,0)");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0,0,W,H);
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    alvo.x = (e.clientX-r.left)/r.width; alvo.y = (e.clientY-r.top)/r.height;
+  });
+  secao.addEventListener("pointerleave",()=>{ alvo.x=0.5; alvo.y=0.42; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(2200);
+})();

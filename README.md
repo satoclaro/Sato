@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 2.6 — 14/12/2026 23:35
+Versão 2.7 — 14/12/2026 23:37
 
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **2.5 — 14/12/2026 23:31**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.6 — 14/12/2026 23:35**.
+> Histórico de versão: a versão anterior era **2.6 — 14/12/2026 23:35**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **2.7 — 14/12/2026 23:37**.
+>
+> O que mudou na 2.7: a seção Games ganhou o fundo animado Grid Scan (sala de grade 3D varrida por luz rosa de escaneamento que segue o dedo/mouse), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/grid-scan) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela. A seção ficou escura para o efeito aparecer.
 >
 > O que mudou na 2.6: o fundo Pattern Waves saiu da Galeria e foi para a seção Timão; no lugar dele, a Galeria ganhou o fundo Grid Motion (parede inclinada de azulejos com os banners do Drive, fileiras derivando em sentidos alternados e deslizando com o dedo/mouse), adaptado do componente do React Bits (https://reactbits.dev/backgrounds/grid-motion) para JavaScript puro em `script.js`, sem React; anima só quando a seção está na tela.
 >
@@ -97,7 +99,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 2.6 - 14/12/2026 23:35
+Fernando Sato - Versão 2.7 - 14/12/2026 23:37
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
