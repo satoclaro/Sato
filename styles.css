@@ -166,3 +166,7 @@ a{color:inherit}
 
 /* Cabeçalho Guizzi em grafite (imagem enviada pelo Fernando) */
 .cabecalho-guizzi{display:block;width:min(760px,100%);height:auto;margin:0 auto 26px;filter:drop-shadow(0 10px 26px rgba(168,85,247,.45))}
+
+/* Cabeçalho só com o banner Guizzi e o carrossel, sem textos (v3.7) */
+.hero{padding-top:26px}
+.hero-so-carrossel{max-width:800px}

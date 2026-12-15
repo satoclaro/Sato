@@ -1,7 +1,9 @@
 # Fernando Sato — Site pessoal
 
-Versão 3.6 — 15/12/2026 12:03
+Versão 3.7 — 15/12/2026 12:08
 
+> O que mudou na 3.7: removidos todos os textos abaixo do banner Guizzi no cabeçalho (tag de versão, título, subtítulo e botões) e a legenda "Carrossel aleatório" abaixo do carrossel, a pedido do Fernando a partir de print do celular. O cabeçalho ficou só com o banner Guizzi e o carrossel centralizado.
+>
 > O que mudou na 3.6: a imagem Guizzi em grafite colorido 3D que o Fernando mandou virou o cabeçalho do site, no topo da página inicial (fundo branco removido, embutida na página em WebP porque o Drive estava em limite de taxa). A publicação grande de Séries/Filmes/Corinthians que estava planejada como v3.6 passa a ser a próxima versão.
 >
 Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Filmes, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
@@ -121,7 +123,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 3.6 - 15/12/2026 12:03
+Fernando Sato - Versão 3.7 - 15/12/2026 12:08
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
