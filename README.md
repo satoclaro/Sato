@@ -1,10 +1,12 @@
 # Fernando Sato — Site pessoal
 
-Versão 3.3 — 15/12/2026 00:04
+Versão 3.4 — 15/12/2026 02:24
 
-Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
+Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Filmes, Download, Links, ADM e Contato. Seções em blocos, carrosséis aleatórios e rodapé fixo com versão.
 
-> Histórico de versão: a versão anterior era **3.2 — 15/12/2026 00:02**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **3.3 — 15/12/2026 00:04**.
+> Histórico de versão: a versão anterior era **3.3 — 15/12/2026 00:04**. A cada atualização feita aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada. Esta é a **3.4 — 15/12/2026 02:24**.
+>
+> O que mudou na 3.4: entraram duas páginas novas, a pedido do Fernando — **Séries/Animes/Animações** (`series.html` v1.1: Arquivo X, Breaking Bad, The Walking Dead, Fear the Walking Dead, Os Simpsons, Futurama, Rick and Morty, Billy e Mandy, South Park, The Boys, Dragon Ball e One Piece, com pôsteres, temporadas/sagas, elenco/dubladores, curiosidades, ranking, sorteador e quiz de 24 perguntas) e **Filmes** (`filmes.html` v1.1: 20 filmes — Seven, Clube da Luta, O Sexto Sentido, Obsessão, A Hora do Mal, Exterminador do Futuro 1 e 2, O Bom, o Mau e o Feio, Blade Runner, O Enigma de Outro Mundo, Mad Max 1, 2 e Estrada da Fúria, John Wick 1–4, Jogos Mortais, Premonição e Invocação do Mal — com pôsteres embutidos, ficha completa, curiosidades, finais explicados com aviso de spoiler, ranking, maratonas e quiz de 20 perguntas). As duas entraram no menu (Séries e Filmes), numa seção nova Séries & Filmes na página principal e na seção Links (31 links), no visual roxo/amarelo do site, com botão de voltar ao site.
 >
 > O que mudou na 3.3: as cores verdes do site viraram roxo a pedido do Fernando — cor principal (--accent #a855f7: logo, menu, botões e destaques), fundo do cabeçalho, raios de luz, pixels dos cartões e pontinhos do Timão. O amarelo e as cores das imagens/banners não mudaram; a página de aparelhos continua vermelha (Claro).
 >
@@ -54,6 +56,8 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Li
 |---|---|
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
+| `series.html` | Séries/Animes/Animações v1.1: 12 obras com temporadas, elenco, curiosidades e quiz |
+| `filmes.html` | Filmes v1.1: 20 filmes com ficha completa, curiosidades, finais explicados e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
@@ -66,6 +70,8 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Download, Li
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
+- **Séries** (`series.html`) — Séries/Animes/Animações: 12 obras com guias completos e quiz
+- **Filmes** (`filmes.html`) — 20 filmes com guias completos, maratonas e quiz
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
 - **ADM** — área restrita por senha
@@ -111,7 +117,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 3.3 - 15/12/2026 00:04
+Fernando Sato - Versão 3.4 - 15/12/2026 02:24
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
