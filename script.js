@@ -689,3 +689,98 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(2400);
 })();
+
+// Fundo "Lightning" da seção Trabalho — raio azul ramificado estalando,
+// inclinando para o dedo/mouse e caindo onde tocar, adaptado do componente
+// Lightning do React Bits (reactbits.dev/backgrounds/lightning, cor #4d6bff)
+// para JavaScript puro, sem React. Só anima quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("trabalho");
+  const canvas = document.getElementById("lightning");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:0.5,y:0.5},flash=0,proximoRaio=0,raio=null;
+  function dimensionar(){
+    const dpr = Math.min(window.devicePixelRatio||1, 1.5);
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function caminho(x0,y0,x1,y1,desvio,prof){
+    let pontos = [{x:x0,y:y0},{x:x1,y:y1}];
+    for(let nivel=0;nivel<prof;nivel++){
+      const novos = [pontos[0]];
+      for(let i=1;i<pontos.length;i++){
+        const a = pontos[i-1], b = pontos[i];
+        novos.push({x:(a.x+b.x)/2 + (Math.random()-0.5)*desvio,
+                    y:(a.y+b.y)/2 + (Math.random()-0.5)*desvio*0.35});
+        novos.push(b);
+      }
+      pontos = novos; desvio *= 0.55;
+    }
+    return pontos;
+  }
+  function gerarRaio(alvoX, alvoY){
+    const inicioX = W*(0.25+Math.random()*0.5);
+    const principal = caminho(inicioX,-10, alvoX, alvoY, W*0.22, 6);
+    const galhos = [];
+    for(let i=0;i<5;i++){
+      const base = principal[Math.floor(principal.length*(0.25+Math.random()*0.6))];
+      galhos.push(caminho(base.x,base.y,
+        base.x+(Math.random()-0.5)*W*0.55, base.y+H*(0.12+Math.random()*0.25), W*0.10, 4));
+    }
+    return {principal, galhos, vida:1};
+  }
+  function tracar(pontos,largura,cor,alfa){
+    ctx.strokeStyle = cor; ctx.globalAlpha = alfa;
+    ctx.lineWidth = largura; ctx.lineJoin = "round"; ctx.lineCap = "round";
+    ctx.beginPath();
+    pontos.forEach((p,i)=> i===0 ? ctx.moveTo(p.x,p.y) : ctx.lineTo(p.x,p.y));
+    ctx.stroke();
+  }
+  function desenhar(agora){
+    ctx.clearRect(0,0,W,H);
+    if(flash>0.01){
+      ctx.fillStyle = "rgba(120,150,255,"+(flash*0.16)+")";
+      ctx.fillRect(0,0,W,H); flash *= 0.82;
+    }
+    if(!raio && agora>proximoRaio){
+      raio = gerarRaio(W*mouse.x, H*(0.55+Math.random()*0.45));
+      flash = Math.max(flash,0.7);
+    }
+    if(raio){
+      const tremor = 0.55 + Math.random()*0.45;
+      const alfa = raio.vida*tremor;
+      for(const galho of raio.galhos){
+        tracar(galho,4,"#4d6bff",alfa*0.35);
+        tracar(galho,1.4,"#cfe0ff",alfa*0.8);
+      }
+      tracar(raio.principal,11,"#4d6bff",alfa*0.28);
+      tracar(raio.principal,4.5,"#8fb0ff",alfa*0.75);
+      tracar(raio.principal,1.8,"#ffffff",alfa);
+      ctx.globalAlpha = 1;
+      raio.vida -= 0.055;
+      if(raio.vida<=0){ raio=null; proximoRaio = agora + 900 + Math.random()*2600; }
+    }
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    mouse.x = (e.clientX-r.left)/r.width; mouse.y = (e.clientY-r.top)/r.height;
+  });
+  secao.addEventListener("pointerdown",(e)=>{
+    const r = secao.getBoundingClientRect();
+    raio = gerarRaio(e.clientX-r.left, e.clientY-r.top);
+    flash = 1;
+  });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido){ raio = gerarRaio(W*0.5,H*0.85); desenhar(2600); }
+})();

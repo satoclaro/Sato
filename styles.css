@@ -143,3 +143,11 @@ a{color:inherit}
 .secao-estrada #hyperspeed{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .secao-estrada .container{position:relative;z-index:1}
 .secao-estrada .bloco{background:rgba(10,10,16,.82);backdrop-filter:blur(3px)}
+
+/* Fundo Lightning (inspirado no componente do React Bits) na seção Trabalho */
+.secao-raio{position:relative;overflow:hidden;background:#05070f;color:#eef1ff}
+.secao-raio #lightning{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.secao-raio .container{position:relative;z-index:1}
+.secao-raio .secao-sub{color:#b9c2e8}
+.secao-raio .bloco{background:rgba(12,16,32,.84);border-color:rgba(77,107,255,.35);color:#eef1ff;backdrop-filter:blur(3px)}
+.secao-raio .bloco p{color:#c3cbF0}
