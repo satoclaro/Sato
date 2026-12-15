@@ -112,3 +112,11 @@ a{color:inherit}
 .secao-fibras #ghostFibers{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .secao-fibras .container{position:relative;z-index:1}
 .secao-fibras .bloco{background:rgba(18,16,40,.78);border-color:rgba(139,92,246,.35);backdrop-filter:blur(3px)}
+
+/* Fundo Molten Metal (inspirado no componente do React Bits) na seção Contato */
+.secao-metal{position:relative;overflow:hidden;background:#0a0618;color:#f2efff}
+.secao-metal #moltenMetal{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;image-rendering:auto}
+.secao-metal .container{position:relative;z-index:1}
+.secao-metal .secao-sub{color:#cfc6f5}
+.secao-metal form{background:rgba(16,10,38,.78);border:1px solid rgba(255,159,252,.30);border-radius:16px;padding:18px;backdrop-filter:blur(3px)}
+.secao-metal label{color:#e6e0ff}

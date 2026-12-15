@@ -369,3 +369,79 @@ if(formContato){
   },{threshold:0.02}).observe(secao);
   if(reduzido) desenhar(1600);
 })();
+
+// Fundo "Molten Metal" da seção Contato — filamentos de plasma em redemoinho
+// com núcleo branco quente, adaptado do componente MoltenMetal do React Bits
+// (reactbits.dev/backgrounds/molten-metal, cores #5227FF / #FF9FFC / branco)
+// para JavaScript puro, sem React. Renderiza em resolução reduzida e amplia,
+// para ficar leve no celular; só anima quando a seção está na tela.
+(function(){
+  const secao = document.getElementById("contato");
+  const canvas = document.getElementById("moltenMetal");
+  if(!secao || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  const reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W=0,H=0,rodando=false,raf=0,mouse={x:-9,y:-9,calor:0},clarão=0;
+  const buffer = document.createElement("canvas");
+  const bctx = buffer.getContext("2d");
+  function dimensionar(){
+    W = secao.clientWidth; H = secao.clientHeight;
+    canvas.width = W; canvas.height = H;
+    buffer.width = Math.max(90, Math.round(W/4));
+    buffer.height = Math.max(70, Math.round(H/4));
+  }
+  function desenhar(agora){
+    const t = agora*0.001*0.55;
+    const bw = buffer.width, bh = buffer.height;
+    const img = bctx.createImageData(bw,bh);
+    const dados = img.data;
+    const aspecto = bw/bh;
+    for(let j=0;j<bh;j++){
+      for(let i=0;i<bw;i++){
+        let x = (i/bw-0.5)*aspecto*3.2, y = (j/bh-0.5)*3.2;
+        // redemoinho: gira o ponto conforme a distância do centro
+        const r = Math.sqrt(x*x+y*y);
+        const giro = 0.85/(0.45+r) + t*0.12;
+        const cg = Math.cos(giro), sg = Math.sin(giro);
+        const xr = x*cg-y*sg, yr = x*sg+y*cg;
+        // filamentos cáusticos por deformação de senos
+        let v = Math.sin(xr*2.6 + t + Math.sin(yr*3.1 - t*0.8)*1.7)
+              + Math.sin(yr*2.9 - t*0.9 + Math.sin(xr*2.2 + t*0.6)*1.7)
+              + Math.sin((xr+yr)*1.9 + t*0.5);
+        v /= 3;
+        let filamento = Math.pow(1-Math.abs(v), 7);
+        // calor perto do dedo/mouse + clarão ao tocar
+        const mx = (i/bw)-mouse.x, my = (j/bh)-mouse.y;
+        const calor = Math.max(0, 1-Math.sqrt(mx*mx+my*my)*3.2) * mouse.calor;
+        filamento = Math.min(1.6, filamento*(1+calor*1.6+clarão));
+        const brilho = Math.pow(filamento, 2.2);
+        const idx = (j*bw+i)*4;
+        // paleta do original: violeta -> rosa -> núcleo branco
+        dados[idx]   = Math.min(255, 14 + filamento*150 + brilho*255);
+        dados[idx+1] = Math.min(255, 8  + filamento*70  + brilho*245);
+        dados[idx+2] = Math.min(255, 42 + filamento*205 + brilho*255);
+        dados[idx+3] = 255;
+      }
+    }
+    bctx.putImageData(img,0,0);
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(buffer,0,0,W,H);
+    mouse.calor *= 0.97; clarão *= 0.94;
+    if(rodando && !reduzido) raf = requestAnimationFrame(desenhar);
+  }
+  dimensionar();
+  new ResizeObserver(()=>{ dimensionar(); if(!rodando) desenhar(performance.now()); }).observe(secao);
+  secao.addEventListener("pointermove",(e)=>{
+    const r = secao.getBoundingClientRect();
+    mouse.x = (e.clientX-r.left)/r.width; mouse.y = (e.clientY-r.top)/r.height; mouse.calor = 1;
+  });
+  secao.addEventListener("pointerdown",()=>{ clarão = 1; });
+  secao.addEventListener("pointerleave",()=>{ mouse.x=-9; mouse.y=-9; });
+  new IntersectionObserver((entradas)=>{
+    const visivel = entradas[0].isIntersecting;
+    if(visivel && !rodando){ rodando=true; raf=requestAnimationFrame(desenhar); }
+    else if(!visivel && rodando){ rodando=false; cancelAnimationFrame(raf); }
+  },{threshold:0.02}).observe(secao);
+  if(reduzido) desenhar(1800);
+})();
