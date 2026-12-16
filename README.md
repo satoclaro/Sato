@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.1 — 16/12/2026 07:48
+Versão 4.2 — 16/12/2026 13:00
+
+> O que mudou na 4.2: nova **Seção Zumbi** v1.1 (`zumbi.html`) no menu, cartão na página principal e link na seção Links — 26 filmes/séries, 21 jogos com GIF animado de gameplay, página especial do George Romero (17 títulos), aba Universo Zumbi com 73 itens, todos os personagens com foto, quiz de 20 perguntas. As 671 fotos/GIFs carregam de `site/assets/zumbi` no Google Drive (subpastas filmes, jogos, romero, universo, geral e personagens), com retentativa automática se o Drive limitar.
 
 > O que mudou na 4.1: jogo "Aventura em Família" v1.4 publicado em `jogo/` (seleção Massao/Saori/Isa, 5 fases, vitória com fogos), com cartão na seção Games.
 >
@@ -73,6 +75,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `series.html` | Séries/Animes/Animações v1.5: 15 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
 | `filmes.html` | Filmes v1.5: 55 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
+| `zumbi.html` | Seção Zumbi v1.1: filmes, jogos, George Romero e Universo Zumbi, personagens com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
