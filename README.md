@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.8 — 16/12/2026 17:28
+Versão 4.9 — 16/12/2026 17:49
+
+> O que mudou na 4.9: Filmes v1.8 com 4 filmes novos (144 no total, sem repetir título — Warriors: Selvagens da Noite e Hellraiser 1, 2 e 3), personagens principais com foto, GIFs, galerias e quiz de 144 perguntas; 52 assets novos em `site/assets/filmes/v18-*` no Google Drive.
 
 > O que mudou na 4.8: **Seção Zumbi v1.2** (`zumbi.html`) — as 9 categorias do Universo Zumbi viraram seções próprias e visíveis dentro da Seção Zumbi: Séries de Zumbi (13), Animes e Mangás (8), Quadrinhos/HQs (7), Livros (9), Música (7), Jogos de Tabuleiro e RPG (6), Zumbi no Brasil (8), Cultura Pop e Eventos (8) e Ciência e Origem (7), cada uma com título, apresentação, contagem, banner e grade aberta; menu com o grupo “Universo Zumbi — seções”, cartões das 9 seções na home da seção e visão geral com os 73 itens e filtros mantida. Nenhum item novo, removido ou repetido; os mesmos 671 assets de `site/assets/zumbi` no Google Drive, sem reenviar nada.
 
@@ -83,7 +85,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
 | `series.html` | Séries/Animes/Animações/Tokusatsu/Super Sentai v1.7: 30 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
-| `filmes.html` | Filmes v1.7: 140 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
+| `filmes.html` | Filmes v1.8: 144 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
@@ -99,7 +101,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
 - **Séries** (`series.html`) — Séries/Animes/Animações: 30 obras com guias completos (inclui Tokusatsu: Jaspion, Spectreman, Jiraya, Ultraman, Ultraseven; Super Sentai: Changeman, Maskman) e quiz
-- **Filmes** (`filmes.html`) — 140 filmes com guias completos, maratonas e quiz
+- **Filmes** (`filmes.html`) — 144 filmes com guias completos, maratonas e quiz
 - **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
