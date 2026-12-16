@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.2 — 16/12/2026 13:00
+Versão 4.3 — 16/12/2026 13:24
+
+> O que mudou na 4.3: Filmes v1.6 com 56 filmes novos (111 no total, sem repetir título), personagens principais com foto em todos; assets novos em `site/assets/filmes` no Google Drive.
 
 > O que mudou na 4.2: nova **Seção Zumbi** v1.1 (`zumbi.html`) no menu, cartão na página principal e link na seção Links — 26 filmes/séries, 21 jogos com GIF animado de gameplay, página especial do George Romero (17 títulos), aba Universo Zumbi com 73 itens, todos os personagens com foto, quiz de 20 perguntas. As 671 fotos/GIFs carregam de `site/assets/zumbi` no Google Drive (subpastas filmes, jogos, romero, universo, geral e personagens), com retentativa automática se o Drive limitar.
 
@@ -8,7 +10,7 @@ Versão 4.2 — 16/12/2026 13:00
 >
 > O que mudou na 4.0: fotos/GIFs do Drive nas páginas Séries, Filmes e Corinthians tentam carregar de novo sozinhos (espera crescente, até 8 vezes) se o Drive limitar temporariamente — sem foto quebrada na lista.
 
-> O que mudou na 3.9: Séries v1.5 (15 obras, guia de temporada clicável com nome, sinopse, duração, data e foto de cada episódio; personagens principais com foto), Filmes v1.5 (55 filmes, personagens principais com foto em todos) e Corinthians v1.1 entraram no menu; fotos/GIFs carregam de `site/assets` no Google Drive (5456 arquivos únicos). Cabeçalho Guizzi e seções sem título da 3.8 preservados.
+> O que mudou na 3.9: Séries v1.5 (15 obras, guia de temporada clicável com nome, sinopse, duração, data e foto de cada episódio; personagens principais com foto), Filmes v1.6 (111 filmes, personagens principais com foto em todos) e Corinthians v1.1 entraram no menu; fotos/GIFs carregam de `site/assets` no Google Drive (5456 arquivos únicos). Cabeçalho Guizzi e seções sem título da 3.8 preservados.
 
 > O que mudou na 3.8: removidos o título e a legenda de todas as seções da página inicial (Games, Galeria, Timão, Trabalho, Séries & Filmes, Download, Links, ADM e Contato), a pedido do Fernando a partir de print da seção Trabalho. As seções começam direto no banner/carrossel e nos cartões.
 >
@@ -73,7 +75,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
 | `series.html` | Séries/Animes/Animações v1.5: 15 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
-| `filmes.html` | Filmes v1.5: 55 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
+| `filmes.html` | Filmes v1.6: 111 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `zumbi.html` | Seção Zumbi v1.1: filmes, jogos, George Romero e Universo Zumbi, personagens com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
@@ -89,7 +91,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
 - **Séries** (`series.html`) — Séries/Animes/Animações: 15 obras com guias completos e quiz
-- **Filmes** (`filmes.html`) — 55 filmes com guias completos, maratonas e quiz
+- **Filmes** (`filmes.html`) — 111 filmes com guias completos, maratonas e quiz
 - **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
