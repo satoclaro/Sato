@@ -1,0 +1,303 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><link rel="icon" href="data:,"><title>Corinthians — Vai Corinthians!</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0a0c;color:#f5f5f7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input{min-height:40px;font:inherit}img{max-width:100%}
+.stripes{height:14px;background:repeating-linear-gradient(90deg,#fff 0 34px,#111 34px 68px)}
+.hero{position:relative;overflow:hidden;text-align:center;padding:28px 16px 22px;background:radial-gradient(700px 320px at 50% -60px,rgba(168,85,247,.45),transparent),linear-gradient(#15151b,#0a0a0c)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3;filter:grayscale(1) contrast(1.1)} .hero .escudo{width:min(300px,80vw);border-radius:18px;border:3px solid #facc15;box-shadow:0 10px 34px rgba(0,0,0,.6)} .hero .herogif{width:min(340px,86vw);border-radius:16px;border:2px solid #a855f7;margin-top:14px}
+.hero>*{position:relative}.ball{font-size:54px;display:inline-block;animation:bounce 1.6s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(25deg)}}
+h1{margin:4px 0;font-size:clamp(34px,9vw,64px);letter-spacing:.5px;text-transform:uppercase}h1 span{color:#facc15}
+.sub{color:#d6d6e0;max-width:720px;margin:6px auto}.vai{font-size:clamp(20px,5vw,30px);font-weight:900;color:#a855f7;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.05);color:#facc15}}
+.counters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.counter{background:rgba(20,20,28,.92);border:2px solid #a855f7;border-radius:16px;padding:10px 14px;min-width:118px}.counter b{display:block;font-size:28px;color:#facc15}.counter small{color:#cfcfe0}
+nav{position:sticky;top:0;z-index:40;background:rgba(10,10,12,.97);border-bottom:2px solid #a855f7;padding:8px 10px}
+#menuBtn{background:#facc15;color:#111;border:0;border-radius:12px;padding:9px 16px;font-weight:900;cursor:pointer}
+#menuAtual{color:#cfcfe0;font-weight:700;margin-left:10px;font-size:15px}
+#menuList{display:none;position:absolute;top:100%;left:0;right:0;background:#121218;border-bottom:3px solid #facc15;padding:10px;grid-template-columns:1fr 1fr;gap:8px;max-height:78vh;overflow:auto;box-shadow:0 18px 34px rgba(0,0,0,.65)}
+nav.open #menuList{display:grid}
+#menuList a{color:#fff;text-decoration:none;border:1.5px solid #3a3a4a;background:#1b1b25;border-radius:12px;padding:11px 12px;font-weight:700;font-size:15px}
+#menuList a:active,#menuList a:hover{border-color:#facc15;color:#facc15}
+@media(max-width:420px){#menuList{grid-template-columns:1fr 1fr}#menuList a{font-size:14px;padding:10px}}
+section,#sorteio{scroll-margin-top:66px}
+main{max-width:1100px;margin:auto;padding:14px}
+.search{width:100%;border-radius:14px;border:2px solid #a855f7;background:#17171f;color:#fff;padding:12px 14px;font-size:17px}
+section{background:#14141b;border:1.5px solid #2c2c38;border-radius:20px;margin:16px 0;overflow:hidden}
+.sec-head{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;background:linear-gradient(90deg,#1d1d28,#14141b);color:#fff;border:0;padding:16px;text-align:left;cursor:pointer}
+.sec-head h2{margin:0;font-size:clamp(20px,5vw,28px)}.sec-head .arr{font-size:22px;color:#facc15}
+.sec-body{padding:6px 16px 18px}.closed .sec-body{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.grid .card h3{font-size:15px}}
+.card{background:#1b1b25;border:1.5px solid #333344;border-radius:16px;overflow:hidden;transition:transform .18s,border-color .18s}
+.card:active{transform:scale(.98)}.card:hover{border-color:#a855f7}
+.card img.ph{width:100%;height:auto;display:block;cursor:zoom-in;background:#000}
+.card .in{padding:12px}.card h3{margin:2px 0 6px}.tag{display:inline-block;background:#a855f7;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800}
+.tag.y{background:#facc15;color:#111}.muted{color:#b9b9ca;font-size:14px;line-height:1.45}
+.more{display:none;border-top:1px dashed #444;margin-top:10px;padding-top:10px;line-height:1.55;font-size:15px}
+.card.open .more{display:block}.btn{background:#a855f7;color:#fff;border:0;border-radius:12px;padding:10px 14px;font-weight:800;cursor:pointer;margin-top:8px}
+.btn.y{background:#facc15;color:#111}.btn.ghost{background:#262633;border:1.5px solid #555}
+.timeline{display:flex;flex-direction:column;gap:10px}
+.era{border-left:5px solid #facc15;background:#1b1b25;border-radius:0 14px 14px 0;padding:12px 14px;cursor:pointer}
+.era h3{margin:0}.era .more{border:0}
+.galSel{width:100%;max-width:420px;background:#262633;color:#fff;border:2px solid #a855f7;border-radius:12px;padding:11px 12px;font-weight:800;font-size:16px;margin:6px 0 12px}
+.years{display:flex;flex-wrap:wrap;gap:7px}.year{background:#fff;color:#111;font-weight:900;border-radius:10px;padding:7px 10px;cursor:pointer;border:2px solid #111}.year:nth-child(even){background:#111;color:#fff;border-color:#666}
+table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #333;text-align:left}th{color:#facc15}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox img{max-height:78vh;max-width:100%;object-fit:contain;border-radius:12px}#lbCap{margin:12px;text-align:center}
+.lbBtns{display:flex;gap:10px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.conf{position:absolute;width:10px;height:16px;top:-20px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.quizOpt{display:block;width:100%;text-align:left;margin:8px 0;background:#262633;color:#fff;border:2px solid #555;border-radius:12px;padding:12px;cursor:pointer;font-weight:700}
+.quizOpt.right{background:#3b1470;border-color:#facc15}.quizOpt.wrong{background:#5a1020;border-color:#f43f5e}
+.progress{height:12px;background:#262633;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#a855f7,#facc15);transition:width .3s}
+.mini{background:#1d1429;border:1.5px dashed #a855f7;border-radius:14px;padding:12px;margin-top:14px}
+.reveal{transition:.55s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+#topBtn{position:fixed;right:14px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;width:52px;height:52px;border-radius:50%;background:#facc15;color:#111;border:0;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+footer{text-align:center;color:#aaa;padding:26px 12px 40px}
+.gifrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.gifrow figure{margin:0}.gifrow img{width:100%;border-radius:14px;display:block}.gifrow figcaption{color:#cfcfe0;font-size:14px;margin-top:6px;text-align:center}
+</style></head><body>
+<div class="stripes"></div>
+<nav id="nav"><button id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menuList">☰ Menu</button><span id="menuAtual">⚫⚪ Seções do Timão</span><div id="menuList" role="menu"></div></nav>
+<header class="hero"><img class="bg" src="https://drive.google.com/thumbnail?id=1QI3agE5RNH3jXpROfa7JD-ZRcLdrpfHx&sz=w900" alt="Neo Química Arena lotada pela Fiel">
+<div class="ball">⚽</div><br><img class="escudo" src="https://drive.google.com/thumbnail?id=1miSiXtloISf1ZO0Mpi5NzZjW0tH98DgM&sz=w900" alt="Escudo e bandeiras do Corinthians"><h1>Corin<span>thians</span></h1>
+<div class="vai">🏴 VAI CORINTHIANS! 🏳️</div>
+<p class="sub">Sport Club Corinthians Paulista — o <b>Time do Povo</b>, o Timão, o Coringão. História, títulos, ídolos, jogos eternos, torcida, galeria e quiz: tudo do maior campeão paulista, desde <b>1º de setembro de 1910</b>.</p>
+<div class="counters">
+<div class="counter"><b data-count="116">0</b><small>anos de história (1910–2026)</small></div>
+<div class="counter"><b data-count="31">0</b><small>Paulistas — recorde 🏆</small></div>
+<div class="counter"><b data-count="7">0</b><small>Brasileiros</small></div>
+<div class="counter"><b data-count="2">0</b><small>Mundiais FIFA 🌍</small></div>
+<div class="counter"><b data-count="35">0</b><small>milhões de torcedores*</small></div>
+</div><p class="muted">*Estimativas de pesquisas de torcida colocam a Fiel entre as maiores do Brasil, na casa das dezenas de milhões.</p>
+<br><img class="herogif" src="https://drive.google.com/thumbnail?id=12pKakVPTrVNcHYWj8HH31ngqOKx-TPMq&sz=w480" alt="GIF animado da Fiel torcida em festa"><br><button class="btn y" onclick="confete();document.getElementById('sorteio').scrollIntoView({behavior:'smooth'})">🎲 Sortear ídolo / jogo do dia</button>
+</header>
+<main>
+<input class="search" id="busca" type="search" placeholder="🔎 Buscar ídolo, título, jogo, ano... (ex.: Sócrates, 2012, Derby)">
+<div id="sorteio" class="mini" style="margin-top:14px"><h3 style="margin-top:0">🎲 Sorteador da Fiel</h3><p id="sorteioTxt" class="muted">Toque e descubra um ídolo e um jogo marcante para rever hoje.</p><button class="btn" onclick="sortear()">Sortear agora</button></div>
+<div id="secs"></div>
+<footer><div class="stripes" style="margin-bottom:14px"></div>
+<p>🏴🏳️ Aqui é Corinthians! Dados conferidos em dezembro de 2026 (Paulista 2025, Copa do Brasil 2025 e Supercopa 2026 incluídos). Fotos: acervo público da web, com legendas.</p>
+<p><b>Fernando Sato - Versão 1.1 - 15/12/2026</b> <span id="hora"></span></p></footer>
+</main>
+<div id="lightbox" role="dialog" aria-label="Foto ampliada"><img id="lbImg" alt=""><div id="lbCap"></div><div class="lbBtns"><button class="btn ghost" onclick="lbNav(-1)">◀ Anterior</button><button class="btn y" onclick="lbClose()">Fechar ✕</button><button class="btn ghost" onclick="lbNav(1)">Próxima ▶</button></div></div>
+<div id="confetti"></div><button id="topBtn" aria-label="Voltar ao topo" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+const IMGS={'arena.jpg':'https://drive.google.com/thumbnail?id=1QI3agE5RNH3jXpROfa7JD-ZRcLdrpfHx&sz=w900','basilio.jpg':'https://drive.google.com/thumbnail?id=1LY0Afoblve9nu05xqR8TbpMdHyhh4coE&sz=w900','br1990.jpg':'https://drive.google.com/thumbnail?id=1VWHrJaaCIaT5DQ_NTsHwRyDCWQz0YcMu&sz=w900','br2015.jpg':'https://drive.google.com/thumbnail?id=1WCJ-84l3Z85sjynEAgqUzq8bqpytScVg&sz=w900','casagrande.jpg':'https://drive.google.com/thumbnail?id=1MyCUnUAUNdrUwuF_85EqNGKhILz20fEp&sz=w900','cassio.jpg':'https://drive.google.com/thumbnail?id=16xYtbweBtbL4kIHUZMTdwadXsXbS4MQX&sz=w900','chicao.jpg':'https://drive.google.com/thumbnail?id=1uZ0MneTiLXXCFsfTVtNlp8_bEXMvAdB9&sz=w900','copa2009.jpg':'https://drive.google.com/thumbnail?id=1P5URolEMh0A41lK_0adXt0gfiW2tE1Mo&sz=w900','democracia.jpg':'https://drive.google.com/thumbnail?id=1VxYC-GEjqtFaGVu5B8N0kKOcC5p2c9lG&sz=w900','derby.jpg':'https://drive.google.com/thumbnail?id=1rRto6FIl1P0gNrKIl07-puuRamwwErB0&sz=w900','dinei.jpg':'https://drive.google.com/thumbnail?id=1cfPVkVxVafJAlsoairVWE2RUZze3YtAM&sz=w900','edilson.jpg':'https://drive.google.com/thumbnail?id=1xwgJP7y35sEefOw1Dc4VMAZq4DuhQRdO&sz=w900','escudo.webp':'https://drive.google.com/thumbnail?id=1miSiXtloISf1ZO0Mpi5NzZjW0tH98DgM&sz=w900','fagner.jpg':'https://drive.google.com/thumbnail?id=1fg5CGBq8btTL57gKl_G4YfMvqmtOorQF&sz=w900','feminino.jpg':'https://drive.google.com/thumbnail?id=1-SHnLZ20Wprssn0TqC2LHAWmxKbEGGwK&sz=w900','fiel.jpg':'https://drive.google.com/thumbnail?id=1K-zwqprodzBXCSOIT3IY9OhCSAuZZue5&sz=w900','gabi.webp':'https://drive.google.com/thumbnail?id=1owLdIwRdMvyJtwds49OoyHtrvwGSjw7S&sz=w900','garro.jpg':'https://drive.google.com/thumbnail?id=1SEp1Ey8h9VWIHyCJE0tIzujulwiXrr8v&sz=w900','gavioes.jpg':'https://drive.google.com/thumbnail?id=11KNQ8VPdFzYTkKt9DdqBmvHnOIXtH-P4&sz=w900','gif-arena.gif':'https://drive.google.com/thumbnail?id=1bS0K7iT_N7kkoZluPKu3i2gwpnzrMVIU&sz=w480','gif-liberta.gif':'https://drive.google.com/thumbnail?id=1UEgl6kin9PKnggV_ekel22sigYaH4EEi&sz=w480','gif-mundial.gif':'https://drive.google.com/thumbnail?id=1rfIyqJi5hRV0-mXLRVpVtcsjABAml3UR&sz=w480','gif-torcida.gif':'https://drive.google.com/thumbnail?id=12pKakVPTrVNcHYWj8HH31ngqOKx-TPMq&sz=w480','gil.jpg':'https://drive.google.com/thumbnail?id=1ds2dyP4PYO4g70a-ldqVh3xg31lAQNKV&sz=w900','guerrero.webp':'https://drive.google.com/thumbnail?id=1EC4DvrZ4Yn8LEEMsBUx713mQ_GGk7xIt&sz=w900','hugo.webp':'https://drive.google.com/thumbnail?id=1wpE6AzSVPdaXbX2eYSA6TjoOvAvLAcgf&sz=w900','invasao.jpg':'https://drive.google.com/thumbnail?id=1co2pZk_kgGB3kFzSmT87CHljjT5NQKIq&sz=w900','japao.jpg':'https://drive.google.com/thumbnail?id=1jmHLGzv628cgm2H84zBuRlQjw6DStC7l&sz=w900','jo.jpg':'https://drive.google.com/thumbnail?id=1-9JbBF-l_trllDdShq3xendg-l3TfBVe&sz=w900','libertadores.jpg':'https://drive.google.com/thumbnail?id=1LKKVy-4w7Zu9GWjn9I6Kv0UXigtBLeia&sz=w900','luizao.jpg':'https://drive.google.com/thumbnail?id=1sAQ_XGtTaLnqewhDQeT6pI-L7FGeOUPy&sz=w900','marcelinho.webp':'https://drive.google.com/thumbnail?id=1SWDCx_KlNhCAeULhwtEGD9IFMiUKnMP0&sz=w900','memphis.webp':'https://drive.google.com/thumbnail?id=1GQ9DZViNFyzcb19JxmZNoidVBZi_6OG3&sz=w900','mosqueteiro.jpg':'https://drive.google.com/thumbnail?id=1_hHfHTS8i5un26VzX6Cjwd1QsxFQa8Tx&sz=w900','mundial2000.jpg':'https://drive.google.com/thumbnail?id=1OBFZTbwSTM5t_xi-aETuXmaxht_fO60a&sz=w900','mundial2012.jpg':'https://drive.google.com/thumbnail?id=1_pBXBat67LwlVRnr8OZymQmi2lY-hN4Y&sz=w900','neto.jpg':'https://drive.google.com/thumbnail?id=18v8A_MW1j3Yx7UcmuJ4N9DHUyD7cu0sl&sz=w900','pacaembu.jpg':'https://drive.google.com/thumbnail?id=1EXfF5csgRjOnYmtbtSIJAn18GYw5x6mL&sz=w900','parque.jpg':'https://drive.google.com/thumbnail?id=1lAorGz4IAS0JhAHyT5bw34MwZRIfO7Nu&sz=w900','paulinho.jpg':'https://drive.google.com/thumbnail?id=1OBgsI3pin2Dq8R2OI7i72Q-H2piSIZoU&sz=w900','paulista1977.jpg':'https://drive.google.com/thumbnail?id=1v9jYwprtZJ7X884x7RaQVdSYo-BhfnOp&sz=w900','renato.jpg':'https://drive.google.com/thumbnail?id=1utSStrvADJvzko4l5DmmXNP6xTj1Y71L&sz=w900','rivelino.jpg':'https://drive.google.com/thumbnail?id=1wCUMJlCnC5GPX8rCaGtfFy9Sf1danhv3&sz=w900','ronaldo.jpg':'https://drive.google.com/thumbnail?id=16QMk-yhB3CMXpJ79lh131i1NCE7wNfdy&sz=w900','sheik.webp':'https://drive.google.com/thumbnail?id=163Qi61rnMRIJirPrSTIHoQP5CBmQwb5p&sz=w900','socrates.jpg':'https://drive.google.com/thumbnail?id=16u2CRMgPAXIWF0sCfswxHTivzAWXK08G&sz=w900','tamires.jpg':'https://drive.google.com/thumbnail?id=1zBR55z2dIIL2gv_JAvMDRUBVnpHX_70D&sz=w900','tele.jpg':'https://drive.google.com/thumbnail?id=1sf7ewHgFPqNTKxh9ySQUWocqU2KvtP_F&sz=w900','tite.webp':'https://drive.google.com/thumbnail?id=1NpDWExJPUm54LjifqUX_ygytLohvWfL_&sz=w900','uniforme.webp':'https://drive.google.com/thumbnail?id=1lMB-g1SFzYgFrYOPUENU_WWyoCy3-5dy&sz=w900','vampeta.jpg':'https://drive.google.com/thumbnail?id=1cgbi2RSwaji6MaAa0rGHyVd6fBufjKKB&sz=w900','vicente.jpg':'https://drive.google.com/thumbnail?id=16J6_M67xbl-5fYzLG5pAFuvDTeo1PthP&sz=w900','wladimir.jpg':'https://drive.google.com/thumbnail?id=1irxA_98y0iDxjA8MXfIg6YRlmiv22mpU&sz=w900','yuri.jpg':'https://drive.google.com/thumbnail?id=1wEavhOio1wsOYgQzLo8XIdQRbjWA_TnS&sz=w900','zemaria.webp':'https://drive.google.com/thumbnail?id=1iBWjqQ4Qf1iNiPMP7qDXZAGGUcFAPH2b&sz=w900'};
+const A=n=>IMGS[n]||n;
+const $=s=>document.querySelector(s);
+/* ---------- DADOS ---------- */
+const ERAS=[
+["1910–1916 · Fundação no Bom Retiro","escudo.webp","Em 1º de setembro de 1910, operários do Bom Retiro fundaram o clube inspirados no Corinthian FC inglês. O nome veio do time londrino; as cores, preto e branco, viraram identidade do povo. Em 1914, com 10 vitórias em 10 jogos, veio o 1º Paulista; em 1916, o 2º."],
+["1922–1954 · Primeiras eras de ouro","paulista1977.jpg","Tricampeonatos paulistas em 1922-24, 1928-30 e 1937-39. Nos anos 50, com Baltazar (o Cabecinha de Ouro) e o goleiro Gilmar, bicampeão paulista 1951-52, Torneios Rio-São Paulo e o Paulista do IV Centenário de São Paulo, em 1954, sobre o Palmeiras."],
+["1955–1976 · O jejum de 23 anos","invasao.jpg","Quase 23 anos sem título paulista — e a torcida só cresceu. Em 1976, a Invasão Corinthiana levou dezenas de milhares ao Maracanã na semifinal do Brasileiro contra o Fluminense: o maior deslocamento de torcida já visto no país."],
+["1977 · O fim da seca","basilio.jpg","13 de outubro de 1977, Morumbi: Basílio faz o gol do 1 a 0 sobre a Ponte Preta no terceiro jogo da final e encerra o jejum. Uma geração inteira chorou. É, para muitos, o título mais emocionante da história do clube."],
+["1982–1983 · Democracia Corinthiana","democracia.jpg","Sócrates, Casagrande, Wladimir e Zenon lideraram um movimento em que jogadores votavam em tudo — do treino à concentração — em plena ditadura militar. Bicampeão paulista 1982-83 sobre o São Paulo, com a frase na camisa: 'Democracia Corinthiana'."],
+["1990–2002 · Era dos títulos nacionais","br1990.jpg","1990: 1º Brasileiro, com Neto decidindo contra o São Paulo. 1995: Copa do Brasil e Paulista. 1998-99: bicampeão brasileiro com Marcelinho, Edílson e Vampeta. 2000: campeão do 1º Mundial de Clubes da FIFA, nos pênaltis contra o Vasco, no Maracanã. 2002: Copa do Brasil e Rio-São Paulo."],
+["2005–2008 · Queda e volta por cima","fiel.jpg","Campeão brasileiro em 2005 (com Tévez), mas rebaixado em 2007. A Fiel não abandonou: em 2008, o Timão voltou como campeão da Série B, com estádios lotados em todo o país — a prova viva do 'nunca vou te abandonar'."],
+["2009–2012 · Ronaldo, Libertadores e o mundo","libertadores.jpg","2009: Ronaldo Fenômeno chega e conquista Paulista invicto e Copa do Brasil. 2011: Brasileiro com Tite. 2012: Libertadores INVICTA, final sobre o Boca Juniors, e Mundial no Japão: 1 a 0 no Chelsea, gol de Guerrero, com Cássio gigante. O ano perfeito."],
+["2013–2019 · Arena e hegemonia estadual","arena.jpg","Recopa 2013 sobre o São Paulo, inauguração da Arena Corinthians em Itaquera (2014, palco da abertura da Copa), Brasileiros de 2015 (campanha histórica de Tite) e 2017, e o tricampeonato paulista 2017-19 com Fábio Carille."],
+["2020–2026 · Reconstrução e novos troféus","memphis.webp","Anos de crise financeira e reconstrução, com a chegada de Memphis Depay em 2024. Em 2025, o Timão voltou a erguer taças: Paulista sobre o Palmeiras (31º, com Hugo Souza defendendo pênalti na final) e Copa do Brasil no Maracanã sobre o Vasco (tetra). Em 2026, Supercopa Rei sobre o Flamengo. A Fiel segue empurrando."]];
+const TITULOS=[
+["🌍 Mundial de Clubes FIFA","2000","mundial2000.jpg","Final no Maracanã: 0 a 0 com o Vasco e vitória nos pênaltis (4 a 3). Dida pegou pênalti de Gilberto e Edmundo isolou o decisivo. O Corinthians é o primeiro campeão mundial de clubes da FIFA."],
+["🌍 Mundial de Clubes FIFA","2012","mundial2012.jpg","Yokohama, Japão: 1 a 0 no Chelsea, gol de cabeça de Paolo Guerrero aos 24 do 2º tempo. Cássio fez defesas milagrosas e foi o melhor do torneio. Dezenas de milhares de corintianos invadiram o Japão."],
+["🏆 Copa Libertadores","2012 · INVICTO","libertadores.jpg","14 jogos, 8 vitórias, 6 empates, só 4 gols sofridos. Final: 1 a 1 na Bombonera (gol de Romarinho) e 2 a 0 no Pacaembu (dois de Emerson Sheik). A América, enfim, alvinegra."],
+["🏆 Recopa Sul-Americana","2013","sheik.webp","Sobre o São Paulo: 2 a 1 no Morumbi e 2 a 0 no Pacaembu. Fechou a tríplice coroa internacional (Libertadores + Mundial + Recopa)."],
+["🇧🇷 Campeonato Brasileiro","1990","neto.jpg","O primeiro! Final contra o São Paulo: 1 a 0 na ida (gol de Wilson Mano) e 1 a 0 na volta (gol de Tupãzinho), com Neto como craque do time de Nelsinho Baptista."],
+["🇧🇷 Campeonato Brasileiro","1998","marcelinho.webp","Time de Marcelinho Carioca, Edílson e Vampeta, de Vanderlei Luxemburgo. Final contra o Cruzeiro: título no Morumbi lotado."],
+["🇧🇷 Campeonato Brasileiro","1999","vampeta.jpg","Bicampeão seguido, de Oswaldo de Oliveira, em final eletrizante contra o Atlético-MG. Dinei, Luizão e Marcelinho comandaram o ataque."],
+["🇧🇷 Campeonato Brasileiro","2005","fiel.jpg","O título da era Tévez, com Carlos Alberto e Nilmar. Campanha marcada pela anulação de jogos do escândalo da arbitragem, mas a taça ficou no Parque São Jorge."],
+["🇧🇷 Campeonato Brasileiro","2011","paulinho.jpg","O Brasileiro da regularidade de Tite: Liédson, Paulinho e Willian. Título confirmado na última rodada, 0 a 0 com o Palmeiras no Pacaembu em festa."],
+["🇧🇷 Campeonato Brasileiro","2015","br2015.jpg","Talvez o melhor time brasileiro da década: 81 pontos, recorde então, com Jadson, Renato Augusto, Elias e Vagner Love. Título com rodadas de antecedência."],
+["🇧🇷 Campeonato Brasileiro","2017","jo.jpg","O time desacreditado de Fábio Carille: Jô artilheiro, Rodriguinho e a defesa sólida. Heptacampeão brasileiro vencendo o Fluminense na Arena."],
+["🥇 Copa do Brasil","1995","marcelinho.webp","Primeira Copa do Brasil: final contra o Grêmio, 2 a 1 no Olímpico e 1 a 0 no Pacaembu, gol de Marcelinho. Dobradinha com o Paulista no mesmo ano."],
+["🥇 Copa do Brasil","2002","luizao.jpg","Final contra o Brasiliense: 2 a 1 no Morumbi e 1 a 1 em Brasília. Luizão, Deivid e Gil no ataque do time de Carlos Alberto Parreira."],
+["🥇 Copa do Brasil","2009","copa2009.jpg","A Copa do Fenômeno: Ronaldo, Cristian e Jorge Henrique. Final contra o Internacional: 2 a 0 no Pacaembu e 2 a 2 no Beira-Rio."],
+["🥇 Copa do Brasil","2025 · TETRA","yuri.jpg","21/12/2025, Maracanã: 2 a 1 no Vasco (Yuri Alberto e Memphis Depay), depois do 0 a 0 na ida. No caminho, eliminou o Palmeiras nas oitavas. Quarta Copa do Brasil da história!"],
+["👑 Supercopa do Brasil / Rei","1991 e 2026","hugo.webp","1991: sobre o Flamengo, no Morumbi. 2026: 2 a 0 no Flamengo no Mané Garrincha (gols de Gabriel Paulista e Yuri Alberto), em 1º de fevereiro de 2026."],
+["⭐ Torneio Rio-São Paulo","1950, 1953, 1954, 1966, 2002","tele.jpg","Cinco conquistas do clássico torneio interestadual; a última em 2002, sobre o São Paulo, com gol de Ricardinho."],
+["⬆️ Campeonato Brasileiro Série B","2008","gavioes.jpg","A volta por cima: campeão da Série B com média de público de Série A. A Fiel transformou a queda em festa em cada estádio do país."]];
+const PAULISTAS=[1914,1916,1922,1923,1924,1928,1929,1930,1937,1938,1939,1941,1951,1952,1954,1977,1979,1982,1983,1988,1995,1997,1999,2001,2003,2009,2013,2017,2018,2019,2025];
+const JOGOS=[
+["Corinthians 1×0 Ponte Preta","13/10/1977 · Final do Paulista · Morumbi","basilio.jpg","O gol de Basílio que acabou com 23 anos de jejum. Terceiro jogo da final, Morumbi explodindo. Se você só pode conhecer um jogo, é este."],
+["Invasão Corinthiana: Fluminense 1×1 Corinthians","05/12/1976 · Semifinal do Brasileiro · Maracanã","invasao.jpg","Dezenas de milhares de corintianos tomaram o Rio. Nos pênaltis, o Timão foi à final. Nasceu ali a lenda da torcida que invade."],
+["Corinthians 2×1 São Paulo (Brasileiro 1990)","16/12/1990 · Final · Morumbi","br1990.jpg","Gol de Tupãzinho e o primeiro título brasileiro da história. Neto, o xodó, comandou o time campeão."],
+["Corinthians 0×0 Vasco (4×3 pênaltis)","14/01/2000 · Final do Mundial FIFA · Maracanã","mundial2000.jpg","Dida herói, Edmundo isolando o pênalti decisivo: o Corinthians, primeiro campeão mundial de clubes da FIFA."],
+["Corinthians 3×2 Santos — o jogo do Sócrates","1984 · Paulista","socrates.jpg","Era da Democracia: Sócrates, o Doutor, de calcanhar e categoria, comandava um dos times mais politizados e talentosos do país."],
+["Corinthians 2×0 Boca Juniors","04/07/2012 · Final da Libertadores · Pacaembu","libertadores.jpg","Dois gols de Emerson Sheik e a Libertadores invicta. O Pacaembu virou um caldeirão preto e branco."],
+["Chelsea 0×1 Corinthians","16/12/2012 · Final do Mundial · Yokohama","mundial2012.jpg","Guerrero de cabeça, Cássio milagroso, e o Japão tomado pela Fiel. Bicampeão mundial!"],
+["Corinthians 0×0 Palmeiras — festa do Brasileiro","04/12/2011 · Última rodada · Pacaembu","derby.jpg","O empate que confirmou o título brasileiro de 2011 diante do maior rival, com o Pacaembu em festa alvinegra."],
+["Corinthians 2×1 Internacional / 2×2 no Beira-Rio","2009 · Final da Copa do Brasil","copa2009.jpg","A final do Ronaldo Fenômeno: título nacional com o craque decidindo e a Fiel em êxtase."],
+["Corinthians 0×0 Palmeiras — 31º Paulista","27/03/2025 · Final do Paulista · Neo Química Arena","hugo.webp","Depois do 1 a 0 na ida (Yuri Alberto), Hugo Souza defendeu pênalti de Raphael Veiga e garantiu o 31º Paulista, encerrando quase seis anos sem taça."],
+["Vasco 1×2 Corinthians — tetra da Copa do Brasil","21/12/2025 · Final · Maracanã","memphis.webp","Yuri Alberto e Memphis Depay marcaram no Maracanã lotado de corintianos. Quarta Copa do Brasil da história!"],
+["Corinthians 2×0 Flamengo — Supercopa Rei","01/02/2026 · Mané Garrincha, Brasília","yuri.jpg","Gols de Gabriel Paulista e Yuri Alberto sobre o campeão brasileiro. Mais uma taça para a sala de troféus."]];
+const IDOLOS=[
+["Sócrates","Meia · 1978–1984","socrates.jpg","O Doutor. 297 jogos, 172 gols. Líder da Democracia Corinthiana, craque de calcanhar e consciência política. Ídolo eterno."],
+["Rivelino","Meia · 1965–1974","rivelino.jpg","O Reizinho do Parque. 474 jogos, 144 gols. Dono do elástico e de um chute de canhota temido no mundo todo; campeão do mundo em 1970."],
+["Basílio","Meia · 1975–1981","basilio.jpg","O Pé de Anjo: autor do gol mais importante da história, o do título de 1977 que acabou com o jejum. 253 jogos."],
+["Wladimir","Lateral-esquerdo · 1972–1985","wladimir.jpg","Quem mais vestiu a camisa: 806 jogos! Símbolo da Democracia e da raça alvinegra."],
+["Zé Maria","Lateral-direito · 1970–1983","zemaria.webp","O Super Zé: 598 jogos de entrega total. Jogou uma final com a perna machucada e virou sinônimo de corintianismo."],
+["Marcelinho Carioca","Meia · 1994–2001 e 2006","marcelinho.webp","O Pé de Anjo dos anos 90: 433 jogos, 206 gols (2º maior artilheiro). Rei das faltas e dos títulos de 98/99."],
+["Neto","Meia · 1989–1993","neto.jpg","O Xodó da Fiel: craque do Brasileiro de 1990, 228 jogos e 80 gols de pura identificação com a torcida."],
+["Ronaldo Fenômeno","Atacante · 2009–2011","ronaldo.jpg","O Fenômeno parou o Brasil ao assinar. 69 jogos, 35 gols, Paulista invicto e Copa do Brasil em 2009."],
+["Cássio","Goleiro · 2012–2024","cassio.jpg","O Gigante: 712 jogos, herói da Libertadores e do Mundial de 2012, maior campeão da história do clube em títulos."],
+["Guerrero","Atacante · 2012–2015","guerrero.webp","O peruano do gol do Mundial contra o Chelsea e do título brasileiro de 2015. 130 jogos, 54 gols."],
+["Paulinho","Volante · 2010–2013 e 2022–2024","paulinho.jpg","Motor do time campeão da América e do mundo; gol histórico contra o Vasco na Libertadores 2012."],
+["Emerson Sheik","Atacante · 2011–2014","sheik.webp","Dois gols na final da Libertadores contra o Boca. Provocador, decisivo, inesquecível."],
+["Chicão","Zagueiro · 2008–2013","chicao.jpg","Xerife da defesa campeã de tudo, dono de uma bomba nas faltas. Da Série B ao Mundial."],
+["Gil","Zagueiro · 2013–2015 e 2019–2023","gil.jpg","Zagueiro de seleção, campeão brasileiro de 2015 e referência de liderança em duas passagens."],
+["Fagner","Lateral-direito · 2014–2024","fagner.jpg","Mais de 550 jogos, capitão e símbolo de raça na era da Arena."],
+["Renato Augusto","Meia · 2013–2015 e 2021–2023","renato.jpg","O cérebro do time de 2015, eleito craque do Brasileirão daquele ano."],
+["Jô","Atacante · 2003–2005, 2017–2020, 2022","jo.jpg","Artilheiro do hepta brasileiro de 2017 e cria da base alvinegra."],
+["Tite","Técnico · 2004, 2010–2013, 2015–2016","tite.webp","O maior técnico da história: Brasileiro 2011 e 2015, Libertadores e Mundial 2012, Recopa e Paulista."],
+["Vicente Matheus","Presidente · 1959–1991 (vários mandatos)","vicente.jpg","O presidente folclórico das frases eternas ('haja o que hajar'), comandou o clube por décadas, incluindo 1977."],
+["Casagrande","Atacante · 1982–1986","casagrande.jpg","Centroavante da Democracia Corinthiana, parceiro de Sócrates e voz ativa do movimento."],
+["Luizão","Atacante · 1999–2002","luizao.jpg","Artilheiro nato: Mundial 2000, Copa do Brasil e Rio-São Paulo 2002."],
+["Edílson","Atacante · 1997–2000","edilson.jpg","O Capetinha: embaixadinhas na final do Paulista 1999 e craque do Mundial 2000."],
+["Vampeta","Volante · 1998–2000 e 2002–2003","vampeta.jpg","O Velho Vamp: bicampeão brasileiro, mundial em 2000 e as cambalhotas na rampa do Planalto."],
+["Dinei","Atacante · 1990–1995 e 1998–2002","dinei.jpg","Raça pura: campeão brasileiro 1990, Copa do Brasil 1995 e Mundial 2000."],
+["Telê Santana","Técnico · 1990 e 1996","tele.jpg","Mestre Telê comandou o Timão no início dos anos 90, com sua obsessão por futebol bem jogado."],
+["Tamires","Lateral/meia · Corinthians Feminino","tamires.jpg","Capitã e lenda das Brabas: multicampeã brasileira e da Libertadores pelo Timão."],
+["Gabi Zanotti","Meia · Corinthians Feminino","gabi.webp","Craque e artilheira histórica das Brabas, símbolo da era de ouro do futebol feminino alvinegro."]];
+const GALERIA=[
+["arena.jpg","Neo Química Arena lotada pela Fiel","estadio"],["fiel.jpg","A Fiel torcida em festa","torcida"],["libertadores.jpg","Taça da Libertadores 2012 erguida","titulos"],["mundial2012.jpg","Guerrero comemora o gol do Mundial 2012","titulos"],["mundial2000.jpg","Mundial de Clubes da FIFA 2000","titulos"],["escudo.webp","Escudo e bandeiras do Timão","escudo"],["uniforme.webp","Camisa alvinegra, manto sagrado","uniforme"],["gavioes.jpg","Gaviões da Fiel, maior torcida organizada","torcida"],["parque.jpg","Parque São Jorge, a casa histórica","estadio"],["pacaembu.jpg","Pacaembu, palco de tantas conquistas","estadio"],["invasao.jpg","Invasão Corinthiana de 1976","torcida"],["japao.jpg","A Fiel invadiu o Japão em 2012","torcida"],["mosqueteiro.jpg","Mosqueteiro, o mascote do Timão","escudo"],["derby.jpg","Derby Paulista: Corinthians x Palmeiras","classicos"],["democracia.jpg","Democracia Corinthiana","historia"],["paulista1977.jpg","O título de 1977, fim do jejum","titulos"],["br2015.jpg","Campeão brasileiro de 2015","titulos"],["br1990.jpg","Primeiro Brasileiro, 1990","titulos"],["copa2009.jpg","Copa do Brasil 2009, era Ronaldo","titulos"],["feminino.jpg","Brabas campeãs da Libertadores","feminino"],["socrates.jpg","Sócrates, o Doutor","idolos"],["ronaldo.jpg","Ronaldo Fenômeno com o manto","idolos"],["cassio.jpg","Cássio, o Gigante","idolos"],["marcelinho.webp","Marcelinho Carioca, Pé de Anjo","idolos"],["memphis.webp","Memphis Depay, estrela atual","atual"],["yuri.jpg","Yuri Alberto, artilheiro atual","atual"],["hugo.webp","Hugo Souza, herói do Paulista 2025","atual"],["garro.jpg","Rodrigo Garro, maestro argentino","atual"]];
+const QUIZ=[
+["Em que ano foi fundado o Corinthians?",["1910","1914","1920","1908"],0],["Em qual bairro de São Paulo nasceu o clube?",["Mooca","Bom Retiro","Itaquera","Tatuapé"],1],
+["Qual time inglês inspirou o nome?",["Arsenal","Liverpool","Corinthian FC","Chelsea"],2],["Quem fez o gol do título paulista de 1977?",["Sócrates","Rivelino","Basílio","Wladimir"],2],
+["Quantos anos durou o jejum encerrado em 1977?",["10","23","15","30"],1],["Quem liderou a Democracia Corinthiana?",["Neto","Sócrates","Marcelinho","Casagrande"],1],
+["Quantos Paulistas tem o Corinthians (até 2025)?",["27","29","31","25"],2],["Em que ano veio o 1º Brasileiro?",["1990","1998","1988","1995"],0],
+["Quem foi o craque do Brasileiro de 1990?",["Tupãzinho","Neto","Viola","Dinei"],1],["Contra quem foi a final do Mundial de 2000?",["Real Madrid","Vasco","Boca Juniors","Manchester United"],1],
+["Quem era o goleiro herói de 2000?",["Cássio","Dida","Ronaldo Giovanelli","Felipe"],1],["Em que ano o Corinthians caiu para a Série B?",["2005","2007","2009","2004"],1],
+["Qual craque mundial chegou em 2009?",["Ronaldinho","Ronaldo Fenômeno","Kaká","Adriano"],1],["A Libertadores de 2012 foi conquistada como?",["Com 1 derrota","Invicta","Nos pênaltis na final","Com gol fora de casa"],1],
+["Quem fez os 2 gols da final da Libertadores 2012?",["Guerrero","Romarinho","Emerson Sheik","Paulinho"],2],["Quem fez o gol do Mundial de 2012?",["Guerrero","Sheik","Danilo","Jorge Henrique"],0],
+["Qual foi o adversário do Mundial de 2012?",["Bayern","Chelsea","Barcelona","Al-Ahly"],1],["Quem é o jogador com mais jogos pelo clube?",["Cássio","Wladimir","Zé Maria","Fagner"],1],
+["Quem é o maior artilheiro da história?",["Marcelinho","Cláudio","Sócrates","Baltazar"],1],["Qual é o mascote do Timão?",["Gavião","Mosqueteiro","Águia","Lobo"],1],
+["Como se chama a maior torcida organizada?",["Mancha Verde","Gaviões da Fiel","Torcida Jovem","Independente"],1],["Qual é o nome do estádio em Itaquera?",["Arena Corinthians / Neo Química Arena","Morumbi","Allianz Parque","Pacaembu"],0],
+["Quantos Brasileiros tem o Timão?",["5","6","7","8"],2],["Quantas Copas do Brasil (até 2025)?",["3","4","5","2"],1],
+["Contra quem foi a final da Copa do Brasil 2025?",["Flamengo","Vasco","Cruzeiro","Palmeiras"],1],["Quem defendeu pênalti na final do Paulista 2025?",["Cássio","Hugo Souza","Felipe Longo","Donelli"],1],
+["Qual rival é o do Derby Paulista?",["São Paulo","Santos","Palmeiras","Portuguesa"],2],["O clássico contra o São Paulo se chama?",["Majestoso","Derby","San-São","Choque-Rei"],0],
+["Quem foi o técnico do Mundial de 2012?",["Carille","Tite","Mano Menezes","Luxemburgo"],1],["Qual apelido NÃO é do Corinthians?",["Timão","Coringão","Time do Povo","Verdão"],3],
+["Em que ano foi inaugurada a Arena em Itaquera?",["2012","2014","2016","2010"],1],["A Supercopa Rei de 2026 foi vencida contra quem?",["Palmeiras","Flamengo","Botafogo","Atlético-MG"],1]];
+const MINIS={
+historia:["O Corinthians foi fundado por quem?",["Operários do Bom Retiro","Estudantes ingleses","Comerciantes"],0],
+titulos:["Qual título veio invicto em 2012?",["Brasileiro","Libertadores","Paulista"],1],
+jogos:["Onde foi a final do Mundial 2012?",["Yokohama, Japão","Maracanã","Londres"],0],
+idolos:["Quem tem mais jogos pelo Timão?",["Wladimir","Cássio","Zé Maria"],0],
+galeria:["Qual é o mascote do Corinthians?",["Mosqueteiro","Gavião","Águia"],0],
+classicos:["Derby Paulista é contra qual rival?",["Palmeiras","Santos","São Paulo"],0],
+torcida:["Como a torcida é chamada?",["A Fiel","A Massa","A Nação"],0],
+estadios:["Em qual bairro fica a Arena?",["Itaquera","Tatuapé","Mooca"],0],
+recordes:["Maior artilheiro da história?",["Cláudio","Marcelinho","Sócrates"],0],
+feminino:["Como são chamadas as jogadoras?",["Brabas","Guerreiras","Feras"],0],
+elenco:["Quem é o camisa 10 atual?",["Memphis Depay","Yuri Alberto","Garro"],0]};
+/* ---------- RENDER ---------- */
+const secsEl=$('#secs'),navEl=$('#nav'),menuList=$('#menuList'),menuBtn=$('#menuBtn');
+function fecharMenu(){navEl.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰ Menu'}
+menuBtn.onclick=e=>{e.stopPropagation();const aberto=navEl.classList.toggle('open');menuBtn.setAttribute('aria-expanded',aberto);menuBtn.textContent=aberto?'✕ Fechar':'☰ Menu'};
+document.addEventListener('click',e=>{if(!navEl.contains(e.target))fecharMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fecharMenu()});
+function section(id,icon,title,inner,open){
+ const s=document.createElement('section');s.id=id;s.className='reveal'+(open?'':' closed');
+ s.innerHTML=`<button class="sec-head" aria-expanded="${!!open}"><h2>${icon} ${title}</h2><span class="arr">${open?'▲':'▼'}</span></button><div class="sec-body">${inner}${MINIS[id]?miniHtml(id):''}</div>`;
+ s.querySelector('.sec-head').onclick=e=>{s.classList.toggle('closed');const c=s.classList.contains('closed');s.querySelector('.arr').textContent=c?'▼':'▲';e.currentTarget.setAttribute('aria-expanded',!c)};
+ secsEl.appendChild(s);
+ const a=document.createElement('a');a.href='#'+id;a.setAttribute('role','menuitem');a.textContent=icon+' '+title.split('—')[0].trim();
+ a.onclick=e=>{e.preventDefault();s.classList.remove('closed');s.querySelector('.arr').textContent='▲';s.querySelector('.sec-head').setAttribute('aria-expanded','true');$('#menuAtual').textContent=icon+' '+title.split('—')[0].trim();fecharMenu();s.scrollIntoView({behavior:'smooth',block:'start'})};
+ menuList.appendChild(a);
+ return s;}
+function miniHtml(id){const q=MINIS[id];return `<div class="mini"><b>❓ Mini-quiz:</b> ${q[0]}${q[1].map((o,i)=>`<button class="quizOpt" onclick="miniAns(this,${i===q[2]})">${o}</button>`).join('')}<div class="muted"></div></div>`}
+window.miniAns=(b,ok)=>{b.classList.add(ok?'right':'wrong');b.parentElement.querySelector('.muted').textContent=ok?'✅ Acertou, Fiel! Vai Corinthians!':'❌ Não foi dessa vez — tenta de novo!';if(ok)confete(24)};
+function card(img,tag,title,sub,more){return `<article class="card searchable"><img class="ph" loading="lazy" src="${A(img)}" alt="${title}" onclick="lbOpen(this)"><div class="in"><span class="tag">${tag}</span><h3>${title}</h3><div class="muted">${sub}</div><button class="btn ghost" onclick="this.closest('.card').classList.toggle('open');this.textContent=this.closest('.card').classList.contains('open')?'Fechar ▲':'Abrir ▼'">Abrir ▼</button><div class="more">${more}</div></div></article>`}
+section('historia','📜','História — linha do tempo',`<p class="muted">Toque em cada era para abrir a história completa, do Bom Retiro ao topo do mundo (duas vezes!).</p><div class="timeline">${ERAS.map(e=>`<div class="era searchable" onclick="this.classList.toggle('open')"><h3>${e[0]}</h3><div class="more"><img class="ph" loading="lazy" src="${A(e[1])}" alt="${e[0]}" style="width:100%;border-radius:12px;cursor:zoom-in" onclick="event.stopPropagation();lbOpen(this)"><p>${e[2]}</p></div></div>`).join('')}</div>
+<div class="gifrow" style="margin-top:14px"><figure><img loading="lazy" src="${A('gif-torcida.gif')}" alt="GIF animado da Fiel torcida"><figcaption>🎞️ GIF: a Fiel em festa</figcaption></figure><figure><img loading="lazy" src="${A('gif-arena.gif')}" alt="GIF animado da Neo Química Arena"><figcaption>🎞️ GIF: Neo Química Arena</figcaption></figure></div>`,true);
+section('titulos','🏆','Sala de Troféus — títulos',`<div class="counters" style="justify-content:flex-start">
+<div class="counter"><b>2</b><small>Mundiais FIFA</small></div><div class="counter"><b>1</b><small>Libertadores</small></div><div class="counter"><b>7</b><small>Brasileiros</small></div><div class="counter"><b>4</b><small>Copas do Brasil</small></div><div class="counter"><b>31</b><small>Paulistas</small></div><div class="counter"><b>2</b><small>Supercopas</small></div></div>
+<p class="muted">Toque num troféu para ver a campanha e a final. Abaixo, os <b>31 anos de Paulista</b> — toque num ano!</p>
+<div class="grid">${TITULOS.map(t=>card(t[2],t[1],t[0],'Toque em Abrir para a história da conquista',t[3])).join('')}</div>
+<h3>🏅 Os 31 Paulistas (maior campeão do estado)</h3><div class="years">${PAULISTAS.map((y,i)=>`<button class="year" onclick="alertPaulista(${y},${i+1})">${y}</button>`).join('')}</div><p id="paulistaTxt" class="muted">Toque num ano para saber mais.</p>
+<div class="gifrow"><figure><img loading="lazy" src="${A('gif-liberta.gif')}" alt="GIF animado da Libertadores 2012"><figcaption>🎞️ GIF: Libertadores 2012</figcaption></figure><figure><img loading="lazy" src="${A('gif-mundial.gif')}" alt="GIF animado do Mundial 2012"><figcaption>🎞️ GIF: Mundial 2012</figcaption></figure></div>`);
+window.alertPaulista=(y,n)=>{$('#paulistaTxt').innerHTML=`🏆 <b>${y}</b> — o <b>${n}º</b> título paulista do Timão.${y===1977?' O mais emocionante: fim do jejum de 23 anos, gol de Basílio!':y===2025?' O mais recente: sobre o Palmeiras, com Hugo Souza defendendo pênalti na final!':y===1914?' O primeiro, com 10 vitórias em 10 jogos!':''}`;confete(18)};
+section('jogos','⚽','Jogos Marcantes',`<p class="muted">Os jogos que fizeram a Fiel chorar, gritar e invadir o mundo. Toque para abrir a história de cada um.</p><div class="grid">${JOGOS.map(j=>card(j[2],j[1],j[0],'Toque em Abrir',j[3])).join('')}</div>`);
+section('idolos','⭐','Ídolos Eternos',`<p class="muted">${IDOLOS.length} ídolos com foto, posição, anos de clube e história. Toque em Abrir em cada um.</p><div class="grid">${IDOLOS.map(i=>card(i[2],i[1],i[0],'Toque em Abrir',i[3])).join('')}</div>`);
+section('galeria','🖼️','Galeria da Fiel',`<label class="muted" for="galSel"><b>Filtrar fotos:</b></label><br><select class="galSel" id="galSel" aria-label="Filtrar fotos da galeria"></select><div class="grid" id="galGrid"></div><p class="muted">Toque numa foto para ampliar e navegar com Anterior/Próxima.</p>`);
+const galTemas=[['todos','Todas'],['titulos','🏆 Títulos'],['torcida','🏴 Torcida'],['estadio','🏟️ Estádios'],['idolos','⭐ Ídolos'],['escudo','🛡️ Escudo/Mascote'],['uniforme','👕 Uniforme'],['classicos','⚔️ Clássicos'],['historia','📜 História'],['feminino','💪 Feminino'],['atual','🔥 Atual']];
+$('#galSel').innerHTML=galTemas.map(t=>`<option value="${t[0]}">${t[1]}</option>`).join('');
+window.galFilter=tema=>{$('#galGrid').innerHTML=GALERIA.filter(g=>tema==='todos'||g[2]===tema).map(g=>`<article class="card searchable"><img class="ph" loading="lazy" src="${A(g[0])}" alt="${g[1]}" onclick="lbOpen(this)"><div class="in"><div class="muted">${g[1]}</div></div></article>`).join('')};
+$('#galSel').addEventListener('change',e=>galFilter(e.target.value));
+galFilter('todos');
+section('classicos','⚔️','Clássicos e Rivais',`<div class="grid">
+${card('derby.jpg','Derby Paulista','Corinthians × Palmeiras','O maior clássico do país','Rivalidade centenária, decidida em finais de Paulista (1995, 1999, 2025 — todas do Timão!), Brasileiro e Copa do Brasil. Em 2025, o Corinthians eliminou o rival na Copa do Brasil e venceu o Paulista sobre ele. Provocação saudável: aqui é Corinthians!')}
+${card('pacaembu.jpg','Majestoso','Corinthians × São Paulo','O clássico das multidões','Finais históricas: Brasileiro 1990 (Timão), Paulistas da Democracia 1982-83 (Timão) e Recopa 2013 (Timão). O Pacaembu e o Morumbi já viram de tudo nesse duelo.')}
+${card('socrates.jpg','Clássico Alvinegro','Corinthians × Santos','Duelo de Sócrates e Pelé','Nos anos 80, Sócrates comandava o Timão contra o Santos de Serginho Chulapa. Em 2009, Ronaldo fez gol de placa na final do Paulista contra o Peixe, na Vila.')}
+</div><p class="muted">Retrospectos mudam a cada jogo — o que não muda: em clássico, a Fiel empurra e o Timão cresce. 🏴🏳️</p>`);
+section('torcida','🏴','Torcida e Cultura',`<div class="grid">
+${card('fiel.jpg','A Fiel','A torcida que nunca abandona','Dezenas de milhões de apaixonados','Na queda de 2007, a Fiel lotou estádios na Série B. No Japão em 2012, invadiu outro continente. O lema: "Eu nunca vou te abandonar, porque eu te amo".')}
+${card('gavioes.jpg','Gaviões da Fiel','Maior torcida organizada','Fundada em 1969','Os Gaviões nasceram para fiscalizar a diretoria e defender o clube, e viraram escola de samba campeã do Carnaval paulistano.')}
+${card('mosqueteiro.jpg','Mascote','O Mosqueteiro','Um por todos, todos por um','Criado nos anos 1930, o Mosqueteiro representa a bravura e a união da torcida — inspirado nos Três Mosqueteiros de Alexandre Dumas.')}
+${card('escudo.webp','Apelidos','Timão, Coringão, Time do Povo','Identidade popular','Nascido operário no Bom Retiro, o Corinthians sempre foi o time das massas. O escudo traz a âncora e os remos, dos esportes náuticos do clube.')}
+</div><h3>🎵 Hino (trecho)</h3><p style="line-height:1.7"><i>"Salve o Corinthians, o campeão dos campeões, eternamente dentro dos nossos corações..."</i> — composto por Lauro D'Ávila. E na arquibancada ecoa: <b>"Vai, Corinthians!"</b>, <b>"Aqui tem um bando de loucos"</b> e <b>"Eu nunca vou te abandonar"</b>.</p>
+<h3>✈️ As grandes invasões</h3><ul style="line-height:1.8"><li><b>1976</b> — Maracanã tomado contra o Fluminense.</li><li><b>2012</b> — Japão alvinegro no Mundial contra o Chelsea.</li><li><b>2025</b> — Maracanã lotado de corintianos na final da Copa do Brasil contra o Vasco.</li></ul>`);
+section('estadios','🏟️','Estádios — nossas casas',`<div class="grid">
+${card('parque.jpg','Desde 1928','Parque São Jorge','Tatuapé · sede histórica','Casa do clube, com o estádio Alfredo Schürig (Fazendinha), ginásio, piscinas e o Memorial. Foi o palco dos primeiros grandes títulos.')}
+${card('pacaembu.jpg','Palco eterno','Pacaembu','Praça Charles Miller','Onde o Timão conquistou a Libertadores 2012 e tantos Paulistas. A Fiel transformava o Tobogã em festa.')}
+${card('arena.jpg','Desde 2014','Neo Química Arena','Itaquera · ~49 mil lugares','Inaugurada para a Copa de 2014 (abertura Brasil × Croácia), é a casa atual: caldeirão alvinegro na Zona Leste, com a maior tela de LED de estádio do mundo em sua fachada.')}
+</div>`);
+section('recordes','📊','Recordes e Curiosidades',`<table>
+<tr><th>Recorde</th><th>Quem / quanto</th></tr>
+<tr><td>Mais jogos</td><td><b>Wladimir</b> — 806 partidas</td></tr>
+<tr><td>Maior artilheiro</td><td><b>Cláudio</b> — 306 gols</td></tr>
+<tr><td>2º artilheiro</td><td>Marcelinho Carioca — 206 gols</td></tr>
+<tr><td>Maior campeão (títulos)</td><td>Cássio, com 9 taças</td></tr>
+<tr><td>Libertadores</td><td>Campeão <b>invicto</b> em 2012, só 4 gols sofridos</td></tr>
+<tr><td>Maior campeão paulista</td><td>31 títulos (recorde do estado)</td></tr>
+<tr><td>Primeiro campeão mundial FIFA</td><td>2000, no Maracanã</td></tr>
+<tr><td>Curiosidade</td><td>O nome veio do Corinthian FC, time amador inglês que excursionou pelo Brasil em 1910</td></tr>
+<tr><td>Curiosidade</td><td>Sócrates era médico formado e liderou a Democracia Corinthiana</td></tr>
+<tr><td>Curiosidade</td><td>Em 2012, a torcida no Japão foi tão grande que o Chelsea parecia visitante</td></tr></table>`);
+section('feminino','💪','Corinthians Feminino — as Brabas',`<p>As <b>Brabas</b> são a maior potência do futebol feminino brasileiro: multicampeãs do Brasileirão Feminino e da Libertadores Feminina, com craques como Tamires e Gabi Zanotti e públicos recordes na Neo Química Arena.</p><div class="grid">
+${card('feminino.jpg','Libertadores Feminina','Brabas campeãs da América','Orgulho alvinegro','Títulos continentais e nacionais em sequência fizeram do Timão a referência do futebol feminino no Brasil.')}
+${card('tamires.jpg','Capitã','Tamires','Lenda das Brabas','Capitã, multicampeã e símbolo da era de ouro do futebol feminino corintiano.')}
+${card('gabi.webp','Craque','Gabi Zanotti','Artilheira histórica','Meia decisiva e uma das maiores artilheiras da história das Brabas.')}
+</div>`);
+section('elenco','🔥','Elenco Atual (dezembro de 2026)',`<p class="muted">Base do elenco no fim da temporada 2026 (conferido em 15/12/2026): o Timão fechou o ano com a Supercopa Rei e vaga na Sul-Americana 2027. Hugo Souza foi o jogador mais utilizado de 2026.</p><div class="grid">
+${card('hugo.webp','Goleiro · camisa 1','Hugo Souza','Herói do Paulista 2025','Defendeu pênalti na final do Paulista 2025 e foi o mais utilizado do elenco em 2026 (57 jogos).')}
+${card('memphis.webp','Atacante · camisa 10','Memphis Depay','Estrela holandesa','Chegou em 2024, fez gol na final da Copa do Brasil 2025 e virou ídolo da Fiel.')}
+${card('yuri.jpg','Centroavante · camisa 9','Yuri Alberto','Artilheiro','Gols nas finais do Paulista e da Copa do Brasil 2025 e da Supercopa 2026.')}
+${card('garro.jpg','Meia · camisa 8','Rodrigo Garro','Maestro argentino','Cérebro do meio-campo alvinegro desde 2024.')}
+</div><table><tr><th>Posição</th><th>Nomes do elenco 2026</th></tr>
+<tr><td>Goleiros</td><td>Hugo Souza, Felipe Longo, Kauê</td></tr>
+<tr><td>Defensores</td><td>Matheuzinho, Gabriel Paulista, Gustavo Henrique, André Ramalho, Matheus Bidu, Angileri, João Pedro Tchoca</td></tr>
+<tr><td>Meio-campo</td><td>Raniele, Breno Bidon, André Carrillo, Rodrigo Garro, Alex Santana, Allan, Jesse Lingard</td></tr>
+<tr><td>Ataque</td><td>Memphis Depay, Yuri Alberto, Vitinho, Kaio César, Pedro Raul, Gui Negão</td></tr></table>`);
+section('quiz','❓','Quiz do Timão — 32 perguntas',`<div class="progress"><i id="qBar" style="width:0%"></i></div><p id="qInfo" class="muted"></p><h3 id="qTxt"></h3><div id="qOpts"></div><p id="qFeed" style="font-weight:800"></p><button class="btn y" id="qNext" style="display:none" onclick="qNext()">Próxima ▶</button> <button class="btn ghost" onclick="qStart()">🔄 Reiniciar quiz</button>`,true);
+/* ---------- QUIZ ---------- */
+let qi=0,qScore=0,qOrder=[];
+window.qStart=()=>{qi=0;qScore=0;qOrder=QUIZ.map((_,i)=>i).sort(()=>Math.random()-.5);qShow()};
+function qShow(){const q=QUIZ[qOrder[qi]];$('#qBar').style.width=(qi/QUIZ.length*100)+'%';$('#qInfo').textContent=`Pergunta ${qi+1} de ${QUIZ.length} · Pontos: ${qScore}`;$('#qTxt').textContent=q[0];$('#qFeed').textContent='';$('#qNext').style.display='none';
+ $('#qOpts').innerHTML=q[1].map((o,i)=>`<button class="quizOpt" onclick="qAns(this,${i})">${'ABCD'[i]}) ${o}</button>`).join('')}
+window.qAns=(b,i)=>{const q=QUIZ[qOrder[qi]];document.querySelectorAll('#qOpts .quizOpt').forEach((el,j)=>{el.disabled=true;if(j===q[2])el.classList.add('right')});
+ if(i===q[2]){qScore++;$('#qFeed').textContent='✅ Acertou! Vai Corinthians!';confete(16)}else{b.classList.add('wrong');$('#qFeed').textContent='❌ Errou — a certa está destacada.'}
+ $('#qNext').style.display='inline-block';$('#qNext').textContent=qi===QUIZ.length-1?'Ver resultado 🏆':'Próxima ▶'};
+window.qNext=()=>{qi++;if(qi>=QUIZ.length){$('#qBar').style.width='100%';$('#qTxt').textContent=`🏆 Fim do quiz: ${qScore} de ${QUIZ.length} acertos!`;$('#qOpts').innerHTML='';$('#qInfo').textContent=qScore>=28?'Você é Fiel de carteirinha, lenda! 🏴🏳️':qScore>=20?'Muito bem, corintiano de verdade!':qScore>=12?'Bom começo — a Fiel te ensina o resto!':'Calma: quem é Corinthians nunca desiste. Tenta de novo!';$('#qFeed').textContent='';$('#qNext').style.display='none';confete(90)}else qShow()};
+qStart();
+/* ---------- EXTRAS ---------- */
+window.sortear=()=>{const i=IDOLOS[Math.floor(Math.random()*IDOLOS.length)],j=JOGOS[Math.floor(Math.random()*JOGOS.length)];
+ $('#sorteioTxt').innerHTML=`⭐ <b>Ídolo do dia:</b> ${i[0]} (${i[1]}) — ${i[3]}<br><br>⚽ <b>Jogo para rever:</b> ${j[0]} · ${j[1]} — ${j[3]}`;confete(30)};
+window.confete=n=>{const c=$('#confetti'),cores=['#fff','#111','#a855f7','#facc15'];for(let i=0;i<(n||50);i++){const d=document.createElement('div');d.className='conf';d.style.left=Math.random()*100+'vw';d.style.background=cores[i%4];d.style.animationDuration=(1.6+Math.random()*1.8)+'s';d.style.border='1px solid #888';c.appendChild(d);setTimeout(()=>d.remove(),3800)}};
+let lbList=[],lbIdx=0;
+window.lbOpen=img=>{lbList=[...document.querySelectorAll('img.ph')];lbIdx=lbList.indexOf(img);lbShow();$('#lightbox').style.display='flex'};
+function lbShow(){const im=lbList[lbIdx];$('#lbImg').src=im.src;$('#lbImg').alt=im.alt;$('#lbCap').textContent=im.alt+`  (${lbIdx+1}/${lbList.length})`}
+window.lbNav=d=>{lbIdx=(lbIdx+d+lbList.length)%lbList.length;lbShow()};
+window.lbClose=()=>$('#lightbox').style.display='none';
+document.addEventListener('keydown',e=>{if($('#lightbox').style.display==='flex'){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbNav(1);if(e.key==='ArrowLeft')lbNav(-1)}});
+$('#busca').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();
+ document.querySelectorAll('.searchable').forEach(el=>{el.style.display=!q||el.textContent.toLowerCase().includes(q)?'':'none'});
+ if(q)document.querySelectorAll('section.closed').forEach(s=>{s.classList.remove('closed');s.querySelector('.arr').textContent='▲'})});
+document.querySelectorAll('[data-count]').forEach(el=>{const alvo=+el.dataset.count;let v=0;const passo=Math.max(1,Math.round(alvo/40));const t=setInterval(()=>{v+=passo;if(v>=alvo){v=alvo;clearInterval(t)}el.textContent=v},35)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+$('#hora').textContent='· '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+</script><a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
+</body></html>
