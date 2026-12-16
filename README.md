@@ -1,7 +1,9 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.0 — 16/12/2026 07:07
+Versão 4.1 — 16/12/2026 07:48
 
+> O que mudou na 4.1: jogo "Aventura em Família" v1.4 publicado em `jogo/` (seleção Massao/Saori/Isa, 5 fases, vitória com fogos), com cartão na seção Games.
+>
 > O que mudou na 4.0: fotos/GIFs do Drive nas páginas Séries, Filmes e Corinthians tentam carregar de novo sozinhos (espera crescente, até 8 vezes) se o Drive limitar temporariamente — sem foto quebrada na lista.
 
 > O que mudou na 3.9: Séries v1.5 (15 obras, guia de temporada clicável com nome, sinopse, duração, data e foto de cada episódio; personagens principais com foto), Filmes v1.5 (55 filmes, personagens principais com foto em todos) e Corinthians v1.1 entraram no menu; fotos/GIFs carregam de `site/assets` no Google Drive (5456 arquivos únicos). Cabeçalho Guizzi e seções sem título da 3.8 preservados.
