@@ -300,4 +300,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.targe
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 $('#hora').textContent='· '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
 </script><a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
+<script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
+document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var s=t.getAttribute('src')||'';if(s.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=s.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
+</script>
 </body></html>
