@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.6 — 16/12/2026 15:27
+Versão 4.7 — 16/12/2026 17:12
+
+> O que mudou na 4.7: Séries v1.7 com 8 obras novas (30 no total, sem repetir título — Shin-chan, Ranma ½, Doraemon, Cavaleiros do Zodíaco, Turma da Mônica, Ultraman, Ultraseven e Defensores da Luz Maskman) e categoria nova Super Sentai (Changeman movido do Tokusatsu sem duplicar + linha do tempo das 49 séries); 8.291 episódios no guia, personagens principais com foto em todos; 862 assets novos em `site/assets/series/v17-*` no Google Drive.
 
 > O que mudou na 4.6: Filmes v1.7 com 29 filmes novos (140 no total, sem repetir título — Central do Brasil, Bicho de Sete Cabeças, Um Morto Muito Louco, Todo Mundo em Pânico 1–5, RoboCop 1–2, comédias clássicas, Fome Animal, trilogia A Noite dos Mortos-Vivos do Romero, Transformers, Batman vs Superman, Liga da Justiça de Zack Snyder) e Séries v1.6 com 7 obras novas (22 no total: Todo Mundo Odeia o Chris, Chaves, Chapolin Colorado e a categoria nova Tokusatsu com Jaspion, Changeman, Spectreman e Jiraya), personagens principais com foto em todos; 562 assets novos em `site/assets/filmes/v17-*` e `site/assets/series/v16-*` no Google Drive.
 
@@ -78,7 +80,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 |---|---|
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
-| `series.html` | Séries/Animes/Animações/Tokusatsu v1.6: 22 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
+| `series.html` | Séries/Animes/Animações/Tokusatsu/Super Sentai v1.7: 30 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
 | `filmes.html` | Filmes v1.7: 140 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `zumbi.html` | Seção Zumbi v1.1: filmes, jogos, George Romero e Universo Zumbi, personagens com foto, GIFs e quiz |
@@ -94,7 +96,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
-- **Séries** (`series.html`) — Séries/Animes/Animações: 22 obras com guias completos (inclui Tokusatsu: Jaspion, Changeman, Spectreman, Jiraya) e quiz
+- **Séries** (`series.html`) — Séries/Animes/Animações: 30 obras com guias completos (inclui Tokusatsu: Jaspion, Spectreman, Jiraya, Ultraman, Ultraseven; Super Sentai: Changeman, Maskman) e quiz
 - **Filmes** (`filmes.html`) — 140 filmes com guias completos, maratonas e quiz
 - **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
