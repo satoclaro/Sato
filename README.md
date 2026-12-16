@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.5 — 16/12/2026 14:32
+Versão 4.6 — 16/12/2026 15:27
+
+> O que mudou na 4.6: Filmes v1.7 com 29 filmes novos (140 no total, sem repetir título — Central do Brasil, Bicho de Sete Cabeças, Um Morto Muito Louco, Todo Mundo em Pânico 1–5, RoboCop 1–2, comédias clássicas, Fome Animal, trilogia A Noite dos Mortos-Vivos do Romero, Transformers, Batman vs Superman, Liga da Justiça de Zack Snyder) e Séries v1.6 com 7 obras novas (22 no total: Todo Mundo Odeia o Chris, Chaves, Chapolin Colorado e a categoria nova Tokusatsu com Jaspion, Changeman, Spectreman e Jiraya), personagens principais com foto em todos; 562 assets novos em `site/assets/filmes/v17-*` e `site/assets/series/v16-*` no Google Drive.
 
 > O que mudou na 4.5: jogo Aventura em Família atualizado para a v1.7 (16/12/2026 14:26) em `jogo/` — correção do teste no moto g04s: Massao e Saori regravados sem Draco (GLB comum, como a Isa) em partes JS novas `modelo-massao-v17-*.js`/`modelo-saori-v17-*.js` contra cache velho, sem `assets/draco`, e lançador Nerf bem menor; modelos em partes carregados sob demanda, sem perda de geometria/textura.
 
@@ -76,8 +78,8 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 |---|---|
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
-| `series.html` | Séries/Animes/Animações v1.5: 15 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
-| `filmes.html` | Filmes v1.6: 111 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
+| `series.html` | Séries/Animes/Animações/Tokusatsu v1.6: 22 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
+| `filmes.html` | Filmes v1.7: 140 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `zumbi.html` | Seção Zumbi v1.1: filmes, jogos, George Romero e Universo Zumbi, personagens com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
@@ -92,8 +94,8 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
-- **Séries** (`series.html`) — Séries/Animes/Animações: 15 obras com guias completos e quiz
-- **Filmes** (`filmes.html`) — 111 filmes com guias completos, maratonas e quiz
+- **Séries** (`series.html`) — Séries/Animes/Animações: 22 obras com guias completos (inclui Tokusatsu: Jaspion, Changeman, Spectreman, Jiraya) e quiz
+- **Filmes** (`filmes.html`) — 140 filmes com guias completos, maratonas e quiz
 - **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
