@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.7 — 16/12/2026 17:12
+Versão 4.8 — 16/12/2026 17:28
+
+> O que mudou na 4.8: **Seção Zumbi v1.2** (`zumbi.html`) — as 9 categorias do Universo Zumbi viraram seções próprias e visíveis dentro da Seção Zumbi: Séries de Zumbi (13), Animes e Mangás (8), Quadrinhos/HQs (7), Livros (9), Música (7), Jogos de Tabuleiro e RPG (6), Zumbi no Brasil (8), Cultura Pop e Eventos (8) e Ciência e Origem (7), cada uma com título, apresentação, contagem, banner e grade aberta; menu com o grupo “Universo Zumbi — seções”, cartões das 9 seções na home da seção e visão geral com os 73 itens e filtros mantida. Nenhum item novo, removido ou repetido; os mesmos 671 assets de `site/assets/zumbi` no Google Drive, sem reenviar nada.
 
 > O que mudou na 4.7: Séries v1.7 com 8 obras novas (30 no total, sem repetir título — Shin-chan, Ranma ½, Doraemon, Cavaleiros do Zodíaco, Turma da Mônica, Ultraman, Ultraseven e Defensores da Luz Maskman) e categoria nova Super Sentai (Changeman movido do Tokusatsu sem duplicar + linha do tempo das 49 séries); 8.291 episódios no guia, personagens principais com foto em todos; 862 assets novos em `site/assets/series/v17-*` no Google Drive.
 
@@ -83,7 +85,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `series.html` | Séries/Animes/Animações/Tokusatsu/Super Sentai v1.7: 30 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
 | `filmes.html` | Filmes v1.7: 140 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
-| `zumbi.html` | Seção Zumbi v1.1: filmes, jogos, George Romero e Universo Zumbi, personagens com foto, GIFs e quiz |
+| `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
