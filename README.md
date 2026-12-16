@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 3.9 — 16/12/2026 04:48
+Versão 4.0 — 16/12/2026 07:07
+
+> O que mudou na 4.0: fotos/GIFs do Drive nas páginas Séries, Filmes e Corinthians tentam carregar de novo sozinhos (espera crescente, até 8 vezes) se o Drive limitar temporariamente — sem foto quebrada na lista.
 
 > O que mudou na 3.9: Séries v1.5 (15 obras, guia de temporada clicável com nome, sinopse, duração, data e foto de cada episódio; personagens principais com foto), Filmes v1.5 (55 filmes, personagens principais com foto em todos) e Corinthians v1.1 entraram no menu; fotos/GIFs carregam de `site/assets` no Google Drive (5456 arquivos únicos). Cabeçalho Guizzi e seções sem título da 3.8 preservados.
 
@@ -129,7 +131,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 3.9 - 16/12/2026 04:48
+Fernando Sato - Versão 4.0 - 16/12/2026 07:07
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
