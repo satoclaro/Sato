@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.4 — 16/12/2026 13:46
+Versão 4.5 — 16/12/2026 14:32
+
+> O que mudou na 4.5: jogo Aventura em Família atualizado para a v1.7 (16/12/2026 14:26) em `jogo/` — correção do teste no moto g04s: Massao e Saori regravados sem Draco (GLB comum, como a Isa) em partes JS novas `modelo-massao-v17-*.js`/`modelo-saori-v17-*.js` contra cache velho, sem `assets/draco`, e lançador Nerf bem menor; modelos em partes carregados sob demanda, sem perda de geometria/textura.
 
 > O que mudou na 4.4: jogo Aventura em Família atualizado para a v1.6 (16/12/2026 13:34) em `jogo/` — pacote completo com moedas, trampolins, plataformas móveis, power-ups, checkpoint, recordes, cenário vivo, música, inimigos fofinhos, lançador Nerf com botão ATIRAR e chefão no Castelo Final; abertura leve na seleção e modelos em partes JS carregados sob demanda, sem perda de geometria/textura.
 

@@ -346,7 +346,7 @@
   </div>
 </div>
 
-<footer>Versão 1.6 - 16/12/2026 13:34</footer>
+<footer>Versão 1.7 - 16/12/2026 14:26</footer>
 
 <script>
 'use strict';
@@ -363,10 +363,16 @@ document.getElementById('btnJogar').addEventListener('click', ()=>{
 });
 function iniciarPagina(){
 const GLTFLoader = THREE.GLTFLoader;
-const DRACOLoader = THREE.DRACOLoader;
 
 /* ================================================================
-   Aventura em Família v1.6
+   Aventura em Família v1.7
+   - Massao e Saori sem Draco: os modelos foram decodificados e
+     regravados em GLB comum (igual à Isa, que carregava no
+     moto g04s), com nomes novos p/ fugir de cache velho. Sem
+     worker/WASM do decoder — era ele que travava sem dar erro.
+     Carga com progresso, timeout por travamento e 1 nova
+     tentativa automática. Nerf bem menor, proporção de
+     brinquedo na mão.
    - Abertura leve p/ celular modesto (moto g04s): tela de seleção
      pinta antes do three.js, resolução inicial menor no celular
      (sobe sozinha se sobrar fôlego, desce se apertar), sem blur
@@ -407,9 +413,9 @@ const DRACOLoader = THREE.DRACOLoader;
    ================================================================ */
 
 const PERSONAGENS = {
-  Massao: { arquivo:'', partes:4, artigo:'o', nota:659, escalaPalco:1.50 },
-  Saori:  { arquivo:'', partes:5,  artigo:'a', nota:784, escalaPalco:1.42 },
-  Isa:    { arquivo:'', partes:6,    artigo:'a', nota:880, escalaPalco:1.34 },
+  Massao: { arquivo:'', partes:7, basePartes:'modelo-massao-v17', artigo:'o', nota:659, escalaPalco:1.50 },
+  Saori: { arquivo:'', partes:10, basePartes:'modelo-saori-v17',  artigo:'a', nota:784, escalaPalco:1.42 },
+  Isa: { arquivo:'', partes:6, basePartes:'modelo-isa',    artigo:'a', nota:880, escalaPalco:1.34 },
 };
 let selecionado = 'Massao';        // card destacado na seleção
 let personagemAtual = null;        // quem está em cena jogando
@@ -1737,11 +1743,9 @@ let modelo = null, mixer = null, acoes = {}, acaoAtual = null, nomeAcaoAtual = '
 const cache = {};                           // nome -> {modelo, mixer, acoes, clips}
 let erroModelo = '', ultimoCarregamentoMs = null;
 
-const dracoLoader = new DRACOLoader();
-dracoLoader.setDecoderPath('assets/draco/');
-if (dracoLoader.setWorkerLimit) dracoLoader.setWorkerLimit(1);
+/* Sem Draco (v1.7): os três GLB são comuns, como o da Isa.
+   Nada de worker/WASM de decoder travando no celular. */
 const gltfLoader = new GLTFLoader();
-gltfLoader.setDRACOLoader(dracoLoader);
 
 function tocarAcao(nome, instantaneo=false){
   if (!mixer || nome === nomeAcaoAtual) return;
@@ -1885,8 +1889,8 @@ const nerf = new THREE.Group();
   const disco = peca(new THREE.CylinderGeometry(0.17, 0.17, 0.08, 16), 0xffd94d, 0.13, 0.02, -0.08);
   disco.rotation.z = Math.PI/2;
   nerf.add(corpoNerf, tanque, cano, boca, cabo, gatilho, mira, disco);
-  nerf.position.set(0.46, 0.88, 0.34);
-  nerf.scale.setScalar(0.92);
+  nerf.position.set(0.36, 0.81, 0.20);
+  nerf.scale.setScalar(0.42);   /* brinquedo na mão, sem cobrir o corpo */
   nerf.rotation.y = 0.06;
   nerf.visible = false;
   nerf.traverse(o=>{ o.frustumCulled = false; });
@@ -2096,7 +2100,7 @@ function atirar(){
   }
   const dirX = Math.cos(anguloJogador), dirZ = -Math.sin(anguloJogador);
   const origem = new THREE.Vector3(
-    pos.x + dirX*0.58 + frenteX*0.72, pos.y + 1.14, pos.z + dirZ*0.58 + frenteZ*0.72);
+    pos.x + dirX*0.52 + frenteX*0.74, pos.y + 1.12, pos.z + dirZ*0.52 + frenteZ*0.74);
   let direcao;
   if (alvo){
     const destino = new THREE.Vector3(alvo.grupo.position.x, alvo.centroY, alvo.grupo.position.z);
@@ -2843,21 +2847,21 @@ function mostrarTela(nome){
 /* Carga sob demanda com deduplicação: palco e Jogar compartilham
    o mesmo download; quem já carregou fica em cache. */
 const carregamentos = {};   // nome -> {promessa, ouvintes[]}
-
 /* Publicação no site: modelos em partes JS (modelo-<nome>-N.js),
-   carregados sob demanda só do personagem escolhido. */
+   carregados sob demanda só do personagem escolhido. Massao/Saori
+   v1.7 sem Draco em arquivos novos (-v17) contra cache velho. */
 const partesCarregadas = {};
 function carregarPartesModelo(nome, aoProgresso){
   if (partesCarregadas[nome]) return partesCarregadas[nome];
   const total = PERSONAGENS[nome].partes;
-  const slug = nome.toLowerCase();
+  const basePartes = PERSONAGENS[nome].basePartes;
   partesCarregadas[nome] = (async ()=>{
     for (let i=1;i<=total;i++){
       await new Promise((resolve,reject)=>{
         const sc=document.createElement('script');
-        sc.src='modelo-'+slug+'-'+i+'.js';
+        sc.src=basePartes+'-'+i+'.js';
         sc.onload=resolve;
-        sc.onerror=()=>reject(new Error('Falha ao carregar modelo-'+slug+'-'+i+'.js'));
+        sc.onerror=()=>reject(new Error('Falha ao carregar '+basePartes+'-'+i+'.js'));
         document.body.appendChild(sc);
       });
       if (aoProgresso) aoProgresso(Math.round(i/total*90));
@@ -2878,22 +2882,42 @@ function carregarPersonagem(nome, aoProgresso){
   entrada = { ouvintes: aoProgresso ? [aoProgresso] : [], promessa: null };
   carregamentos[nome] = entrada;
   const t0 = performance.now();
-  entrada.promessa = new Promise((resolve, reject)=>{
-    carregarPartesModelo(nome, p=>{ for (const f of entrada.ouvintes) f(p); })
-    .then(()=> gltfLoader.load(PERSONAGENS[nome].arquivo,
+  const tentar = tentativa => carregarPartesModelo(nome, p=>{ for (const f of entrada.ouvintes) f(p); }).then(()=> new Promise((resolve, reject)=>{
+    let encerrada = false, ultimoSinal = performance.now();
+    /* Se a rede travar sem progresso por 30 s, desiste desta
+       tentativa em vez de ficar em "Carregando…" para sempre. */
+    const vigia = setInterval(()=>{
+      if (performance.now() - ultimoSinal > 30000){
+        clearInterval(vigia);
+        if (!encerrada){ encerrada = true; reject(new Error('tempo esgotado')); }
+      }
+    }, 1000);
+    const url = PERSONAGENS[nome].arquivo; // data URI das partes JS (sem query)
+    gltfLoader.load(url,
       gltf=>{
-        ultimoCarregamentoMs = Math.round(performance.now() - t0);
-        cache[nome] = prepararModelo(gltf);
-        delete carregamentos[nome];
-        resolve(cache[nome]);
+        clearInterval(vigia);
+        if (!cache[nome]) cache[nome] = prepararModelo(gltf);
+        if (!encerrada){ encerrada = true; resolve(cache[nome]); }
       },
       ev=>{
+        ultimoSinal = performance.now();
         const p = ev.total > 0 ? Math.min(100, Math.round(ev.loaded/ev.total*100)) : null;
         for (const f of entrada.ouvintes) f(p);
       },
-      err=>{ delete carregamentos[nome]; reject(err); }))
-    .catch(err=>{ delete carregamentos[nome]; reject(err); });
-  });
+      err=>{
+        clearInterval(vigia);
+        if (!encerrada){ encerrada = true; reject(err); }
+      });
+  }));
+  entrada.promessa = (async ()=>{
+    try{
+      const pronto = await tentar(1).catch(()=>tentar(2));   // 1 nova tentativa automática
+      ultimoCarregamentoMs = Math.round(performance.now() - t0);
+      return pronto;
+    } finally {
+      delete carregamentos[nome];
+    }
+  })();
   return entrada.promessa;
 }
 
@@ -3173,7 +3197,10 @@ async function mostrarNoPalco(nome){
   status.classList.remove('oculto');
   txt.textContent = `Carregando ${info.artigo} ${nome}…`;
   try{
-    await carregarPersonagem(nome);
+    await carregarPersonagem(nome, p=>{
+      if (meu === palcoSeq && selecionado === nome && tela === 'selecao')
+        txt.textContent = `Carregando ${info.artigo} ${nome}…` + (p === null ? '' : ' ' + p + '%');
+    });
   }catch(e){
     erroModelo = String((e && e.message) || e);
     console.error(`Erro ao carregar ${info.arquivo}:`, e);
@@ -3264,8 +3291,8 @@ function passo(dt){
     if (comboTimer <= 0 && combo > 0) quebrarCombo();
   }
   recuoNerf = Math.max(0, recuoNerf - dt*7);
-  nerf.position.z = 0.34 - recuoNerf*0.13;
-  nerf.rotation.x = -recuoNerf*0.20;
+  nerf.position.z = 0.20 - recuoNerf*0.07;
+  nerf.rotation.x = -recuoNerf*0.14;
   bolhaEscudo.visible = escudo && emJogo;
   if (bolhaEscudo.visible)
     bolhaEscudo.scale.setScalar(1 + Math.sin(tempoGlobal*4.5)*0.05);
