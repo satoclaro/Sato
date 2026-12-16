@@ -1,8 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.3 — 16/12/2026 13:24
+Versão 4.4 — 16/12/2026 13:46
 
-> O que mudou na 4.3: Filmes v1.6 com 56 filmes novos (111 no total, sem repetir título), personagens principais com foto em todos; assets novos em `site/assets/filmes` no Google Drive.
+> O que mudou na 4.4: jogo Aventura em Família atualizado para a v1.6 (16/12/2026 13:34) em `jogo/` — pacote completo com moedas, trampolins, plataformas móveis, power-ups, checkpoint, recordes, cenário vivo, música, inimigos fofinhos, lançador Nerf com botão ATIRAR e chefão no Castelo Final; abertura leve na seleção e modelos em partes JS carregados sob demanda, sem perda de geometria/textura.
 
 > O que mudou na 4.2: nova **Seção Zumbi** v1.1 (`zumbi.html`) no menu, cartão na página principal e link na seção Links — 26 filmes/séries, 21 jogos com GIF animado de gameplay, página especial do George Romero (17 títulos), aba Universo Zumbi com 73 itens, todos os personagens com foto, quiz de 20 perguntas. As 671 fotos/GIFs carregam de `site/assets/zumbi` no Google Drive (subpastas filmes, jogos, romero, universo, geral e personagens), com retentativa automática se o Drive limitar.
 
