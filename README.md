@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 3.8 — 15/12/2026 12:11
+Versão 3.9 — 16/12/2026 04:48
+
+> O que mudou na 3.9: Séries v1.5 (15 obras, guia de temporada clicável com nome, sinopse, duração, data e foto de cada episódio; personagens principais com foto), Filmes v1.5 (55 filmes, personagens principais com foto em todos) e Corinthians v1.1 entraram no menu; fotos/GIFs carregam de `site/assets` no Google Drive (5456 arquivos únicos). Cabeçalho Guizzi e seções sem título da 3.8 preservados.
 
 > O que mudou na 3.8: removidos o título e a legenda de todas as seções da página inicial (Games, Galeria, Timão, Trabalho, Séries & Filmes, Download, Links, ADM e Contato), a pedido do Fernando a partir de print da seção Trabalho. As seções começam direto no banner/carrossel e nos cartões.
 >
@@ -64,8 +66,9 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 |---|---|
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
-| `series.html` | Séries/Animes/Animações v1.2: 14 obras com temporadas, elenco, curiosidades e quiz |
-| `filmes.html` | Filmes v1.2: 21 filmes com ficha completa, curiosidades, finais explicados e quiz |
+| `series.html` | Séries/Animes/Animações v1.5: 15 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
+| `filmes.html` | Filmes v1.5: 55 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
+| `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
@@ -78,8 +81,9 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
-- **Séries** (`series.html`) — Séries/Animes/Animações: 14 obras com guias completos e quiz
-- **Filmes** (`filmes.html`) — 21 filmes com guias completos, maratonas e quiz
+- **Séries** (`series.html`) — Séries/Animes/Animações: 15 obras com guias completos e quiz
+- **Filmes** (`filmes.html`) — 55 filmes com guias completos, maratonas e quiz
+- **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
 - **ADM** — área restrita por senha
@@ -125,7 +129,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 3.8 - 15/12/2026 12:11
+Fernando Sato - Versão 3.9 - 16/12/2026 04:48
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
