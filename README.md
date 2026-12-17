@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 5.2 — 16/12/2026 21:47
+Versão 5.3 — 16/12/2026 22:08
+
+> O que mudou na 5.3: **Seção Música** elevada para a v1.2 (`musica.html`) — os 38 artistas (banda, grupo ou solo) no padrão de excelência máximo: história em 5 eras clicáveis, 95 fichas de integrante clicáveis com foto que amplia, nome real, data de nascimento e quebrada/origem, 268 álbuns com contexto por álbum (265 com capa oficial) e faixas completas, 174 sucessos com ficha própria, galeria com GIF animado em 37 de 38 artistas (GIF novo do Shy FX; só o DJ Marky sem GIF confiável) e quiz ampliado para 147 perguntas. Os 564 assets carregam de `site/assets/musica` no Google Drive (subpasta por artista, com `capas/`), com retentativa automática se o Drive limitar. Cartão da Música na página principal corrigido para 265 de 268 álbuns com capa.
 
 > O que mudou na 5.2: Filmes v1.9 com 5 filmes novos (149 no total, sem repetir título — Sonic 1, 2 e 3, Terror em Silent Hill e Resident Evil: O Hóspede Maldito), personagens principais com foto, GIFs, galerias e quiz de 149 perguntas; 65 assets novos em `site/assets/filmes/v19-*` no Google Drive.
 
@@ -94,7 +96,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `filmes.html` | Filmes v1.9: 149 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.2 (seção especial): 54 títulos com ficha de campanha, 24 jogos marcantes, 41 ídolos, 13 camisas marcantes, evolução do escudo, base, Brabas e quiz de 62 |
 | `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
-| `musica.html` | Seção Música v1.1: 38 artistas em 10 categorias, discografia com capa e faixas, integrantes com foto, GIFs e quiz |
+| `musica.html` | Seção Música v1.2: 38 artistas em 10 categorias, história em eras, 95 integrantes clicáveis com nome real/nascimento/quebrada, discografia com capa, faixas e contexto, 174 sucessos com ficha, GIFs e quiz de 147 |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
