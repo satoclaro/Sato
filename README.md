@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 5.0 — 16/12/2026 21:18
+Versão 5.1 — 16/12/2026 21:43
+
+> O que mudou na 5.1: **Seção Especial do Corinthians** v1.2 (`corinthians.html`) no padrão das seções especiais — 17 categorias visíveis, 54 títulos com ficha de campanha clicável (time titular, jogos, estatísticas, fotos e depoimentos quando há fonte confiável), 24 jogos marcantes, 41 ídolos com foto, 13 camisas marcantes com foto, evolução do escudo em 8 versões, base/Filhos do Terrão com os títulos Sub-17 de 2026, Brabas, ranking, comparador, linha do tempo, mini-jogo de pênaltis e quiz de 62 perguntas. Os 77 assets carregam de `site/assets/corinthians` no Google Drive (55 reaproveitados da v1.1 e 22 novos em `idolos/`, `camisas/` e `historia/`), com retentativa automática se o Drive limitar.
 
 > O que mudou na 5.0: nova **Seção Música** v1.1 (`musica.html`) no menu, cartão na página principal e link na seção Links — 38 artistas em 10 categorias (Metal, Punk Rock, Rock Nacional, Rock Clássico e Alternativo, Eletrônica/EDM, Drum and Bass/Jungle, Reggae e Dub, Rap Nacional, Hip Hop Internacional e R&B e Pop), ficha em 7 abas por artista, integrantes com foto, 268 álbuns (265 com capa oficial) e 3.674 faixas catalogadas, 36 GIFs animados e quiz de 38 perguntas. Os 563 assets carregam de `site/assets/musica` no Google Drive (subpasta por artista, com `capas/`), com retentativa automática se o Drive limitar.
 
@@ -88,7 +90,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
 | `series.html` | Séries/Animes/Animações/Tokusatsu/Super Sentai v1.7: 30 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
 | `filmes.html` | Filmes v1.8: 144 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
-| `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
+| `corinthians.html` | Corinthians v1.2 (seção especial): 54 títulos com ficha de campanha, 24 jogos marcantes, 41 ídolos, 13 camisas marcantes, evolução do escudo, base, Brabas e quiz de 62 |
 | `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
 | `musica.html` | Seção Música v1.1: 38 artistas em 10 categorias, discografia com capa e faixas, integrantes com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
@@ -105,7 +107,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
 - **Séries** (`series.html`) — Séries/Animes/Animações: 30 obras com guias completos (inclui Tokusatsu: Jaspion, Spectreman, Jiraya, Ultraman, Ultraseven; Super Sentai: Changeman, Maskman) e quiz
 - **Filmes** (`filmes.html`) — 144 filmes com guias completos, maratonas e quiz
-- **Corinthians** (`corinthians.html`) — história, títulos, ídolos, galeria e quiz do Timão
+- **Corinthians** (`corinthians.html`) — seção especial v1.2: títulos com campanha, jogos marcantes, ídolos, camisas, escudos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
 - **Links** — todos os 11 links abaixo
 - **ADM** — área restrita por senha
