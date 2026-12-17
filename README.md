@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 5.1 — 16/12/2026 21:43
+Versão 5.2 — 16/12/2026 21:47
+
+> O que mudou na 5.2: Filmes v1.9 com 5 filmes novos (149 no total, sem repetir título — Sonic 1, 2 e 3, Terror em Silent Hill e Resident Evil: O Hóspede Maldito), personagens principais com foto, GIFs, galerias e quiz de 149 perguntas; 65 assets novos em `site/assets/filmes/v19-*` no Google Drive.
 
 > O que mudou na 5.1: **Seção Especial do Corinthians** v1.2 (`corinthians.html`) no padrão das seções especiais — 17 categorias visíveis, 54 títulos com ficha de campanha clicável (time titular, jogos, estatísticas, fotos e depoimentos quando há fonte confiável), 24 jogos marcantes, 41 ídolos com foto, 13 camisas marcantes com foto, evolução do escudo em 8 versões, base/Filhos do Terrão com os títulos Sub-17 de 2026, Brabas, ranking, comparador, linha do tempo, mini-jogo de pênaltis e quiz de 62 perguntas. Os 77 assets carregam de `site/assets/corinthians` no Google Drive (55 reaproveitados da v1.1 e 22 novos em `idolos/`, `camisas/` e `historia/`), com retentativa automática se o Drive limitar.
 
@@ -89,7 +91,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `index.html` | Página principal com todas as seções |
 | `aparelhos.html` | Configurar Aparelhos: TV (37), Internet Fixa (54) e Aplicativos na TV (18), com busca |
 | `series.html` | Séries/Animes/Animações/Tokusatsu/Super Sentai v1.7: 30 obras, guia de episódios clicável, personagens principais com foto, elenco, GIFs e quiz |
-| `filmes.html` | Filmes v1.8: 144 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
+| `filmes.html` | Filmes v1.9: 149 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.2 (seção especial): 54 títulos com ficha de campanha, 24 jogos marcantes, 41 ídolos, 13 camisas marcantes, evolução do escudo, base, Brabas e quiz de 62 |
 | `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
 | `musica.html` | Seção Música v1.1: 38 artistas em 10 categorias, discografia com capa e faixas, integrantes com foto, GIFs e quiz |

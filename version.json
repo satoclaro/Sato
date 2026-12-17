@@ -1,8 +1,8 @@
 {
   "autor": "Fernando Sato",
-  "data": "16/12/2026 21:43",
+  "data": "16/12/2026 21:47",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "5.1",
-  "versao_anterior": "5.0 — 16/12/2026 21:18",
+  "versao": "5.2",
+  "versao_anterior": "5.1 — 16/12/2026 21:43",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)"
 }
