@@ -1,6 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 4.9 — 16/12/2026 17:49
+Versão 5.0 — 16/12/2026 21:18
+
+> O que mudou na 5.0: nova **Seção Música** v1.1 (`musica.html`) no menu, cartão na página principal e link na seção Links — 38 artistas em 10 categorias (Metal, Punk Rock, Rock Nacional, Rock Clássico e Alternativo, Eletrônica/EDM, Drum and Bass/Jungle, Reggae e Dub, Rap Nacional, Hip Hop Internacional e R&B e Pop), ficha em 7 abas por artista, integrantes com foto, 268 álbuns (265 com capa oficial) e 3.674 faixas catalogadas, 36 GIFs animados e quiz de 38 perguntas. Os 563 assets carregam de `site/assets/musica` no Google Drive (subpasta por artista, com `capas/`), com retentativa automática se o Drive limitar.
 
 > O que mudou na 4.9: Filmes v1.8 com 4 filmes novos (144 no total, sem repetir título — Warriors: Selvagens da Noite e Hellraiser 1, 2 e 3), personagens principais com foto, GIFs, galerias e quiz de 144 perguntas; 52 assets novos em `site/assets/filmes/v18-*` no Google Drive.
 
@@ -88,6 +90,7 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 | `filmes.html` | Filmes v1.8: 144 filmes, personagens principais com foto, elenco, GIFs, galerias e quiz |
 | `corinthians.html` | Corinthians v1.1: história em eras, títulos, jogos marcantes, ídolos, galeria e quiz |
 | `zumbi.html` | Seção Zumbi v1.2: filmes, jogos, George Romero e as 9 seções do Universo Zumbi, personagens com foto, GIFs e quiz |
+| `musica.html` | Seção Música v1.1: 38 artistas em 10 categorias, discografia com capa e faixas, integrantes com foto, GIFs e quiz |
 | `styles.css` | Estilos (tema escuro, blocos, carrossel, responsivo) |
 | `script.js` | Carrosséis aleatórios, menu mobile, ADM e contato |
 | `img/` | Pasta para as suas fotos (vazia — coloque suas imagens aqui) |
