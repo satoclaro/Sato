@@ -1,5 +1,9 @@
 # Fernando Sato — Site pessoal
 
+Versão 5.4 — 19/12/2026 20:29
+
+> O que mudou na 5.4: formulário de Contato com e-mail de destino definido (satoclaro78@gmail.com) — ao enviar, o app de e-mail do visitante abre com a mensagem pronta endereçada ao Fernando. Painel ADM atualizado (sem pendência de e-mail).
+
 Versão 5.3 — 16/12/2026 22:08
 
 > O que mudou na 5.3: **Seção Música** elevada para a v1.2 (`musica.html`) — os 38 artistas (banda, grupo ou solo) no padrão de excelência máximo: história em 5 eras clicáveis, 95 fichas de integrante clicáveis com foto que amplia, nome real, data de nascimento e quebrada/origem, 268 álbuns com contexto por álbum (265 com capa oficial) e faixas completas, 174 sucessos com ficha própria, galeria com GIF animado em 37 de 38 artistas (GIF novo do Shy FX; só o DJ Marky sem GIF confiável) e quiz ampliado para 147 perguntas. Os 564 assets carregam de `site/assets/musica` no Google Drive (subpasta por artista, com `capas/`), com retentativa automática se o Drive limitar. Cartão da Música na página principal corrigido para 265 de 268 álbuns com capa.

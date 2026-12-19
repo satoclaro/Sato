@@ -151,7 +151,7 @@ if(formContato){
     const assunto = encodeURIComponent("Contato pelo site — " + dados.get("nome"));
     const corpo = encodeURIComponent("Nome: "+dados.get("nome")+"\nE-mail: "+dados.get("email")+"\n\n"+dados.get("mensagem"));
     document.getElementById("contatoOk").hidden = false;
-    window.location.href = "mailto:?subject="+assunto+"&body="+corpo;
+    window.location.href = "mailto:satoclaro78@gmail.com?subject="+assunto+"&body="+corpo;
   });
 }
 
