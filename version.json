@@ -1,8 +1,9 @@
 {
   "autor": "Fernando Sato",
-  "data": "20/12/2026 14:07",
+  "data": "20/12/2026 15:06",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "5.5",
-  "versao_anterior": "5.4 — 19/12/2026 20:29",
-  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)"
+  "versao": "5.6",
+  "versao_anterior": "5.5 — 20/12/2026 14:07",
+  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
+  "novidade": "Página Prompts Muse v1.0 (prompts.html) com menu e cartão na principal."
 }

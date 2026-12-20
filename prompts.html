@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts Muse — Fernando Sato</title>
+<meta name="description" content="Prompts prontos pra usar no Muse: finanças, o que assistir, dashboard de YouTube e Instagram, DM automática, presentes, exportar Space e biblioteca de ideias. Copie com um toque.">
+<meta property="og:title" content="Prompts Muse — Fernando Sato">
+<meta property="og:description" content="7 temas e 15 prompts completos pra copiar e colar num side chat novo do Muse.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1115'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='900' fill='%23a855f7' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--roxo:#a855f7;--roxo-escuro:#7e22ce;--amarelo:#facc15;--fundo:#0f1115;--cartao:#171a21;--borda:#2b2140;--texto:#f4f1fa;--muted:#c9c2d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.35),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.12),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:20;background:rgba(15,17,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.topo-interno{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}
+.logo span{color:var(--roxo)}
+.topo nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.topo nav a{color:var(--texto);text-decoration:none;padding:9px 13px;border:1px solid var(--borda);border-radius:999px;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+.topo nav a:hover,.topo nav a:focus-visible{border-color:var(--roxo);color:#fff}
+.container{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+.hero{padding:38px 0 8px;text-align:left}
+.hero .selo{display:inline-block;background:rgba(168,85,247,.18);border:1px solid var(--roxo);color:#e9d5ff;border-radius:999px;padding:5px 13px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;margin:14px 0 10px}
+.hero h1 .destaque{color:var(--roxo)}
+.hero h1 .amarelo{color:var(--amarelo)}
+.hero p{color:var(--muted);max-width:720px;font-size:1.05rem;margin:0 0 14px}
+.como-usar{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0 6px}
+.passo{background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:14px 16px}
+.passo strong{color:var(--amarelo);display:block;margin-bottom:4px}
+.passo span{color:var(--muted);font-size:.95rem}
+.ferramentas{position:sticky;top:65px;z-index:15;background:rgba(15,17,21,.94);backdrop-filter:blur(8px);padding:14px 0 10px;margin-top:18px}
+.busca{width:100%;min-height:50px;border-radius:14px;border:1px solid var(--borda);background:#12141b;color:var(--texto);padding:12px 16px;font-size:1rem}
+.busca:focus{outline:2px solid var(--roxo);outline-offset:1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid var(--borda);background:#12141b;color:var(--texto);font-size:.95rem;cursor:pointer;transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.chip:active{transform:scale(.97)}
+.chip.ativo{background:var(--roxo-escuro);border-color:var(--roxo);color:#fff;font-weight:700}
+.contagem{color:var(--muted);font-size:.92rem;margin:10px 2px 0}
+.grade{display:grid;grid-template-columns:1fr;gap:22px;margin-top:18px}
+@media(min-width:860px){.grade{grid-template-columns:1fr 1fr}.cartao-largo{grid-column:1/-1}}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:border-color .18s ease,transform .18s ease}
+.cartao:hover{border-color:var(--roxo)}
+.cartao-ilu svg{display:block;width:100%;height:auto}
+.cartao-corpo{padding:18px 18px 20px}
+.cartao-meta{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.numero{background:var(--amarelo);color:#422006;font-weight:900;border-radius:999px;padding:3px 12px;font-size:.85rem}
+.categoria{border:1px solid var(--roxo);color:#e9d5ff;border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700}
+.cartao h2{margin:2px 0 8px;font-size:1.45rem;line-height:1.2}
+.serve{color:var(--muted);margin:0 0 14px}
+.prompt-box{background:#0c0e13;border:1px solid #33265c;border-radius:14px;overflow:hidden;margin:12px 0}
+.prompt-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 14px;background:#1b1230;border-bottom:1px solid #33265c}
+.prompt-topo span{font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#d8b4fe}
+.btn-copiar{min-height:44px;padding:9px 16px;border:0;border-radius:10px;background:var(--roxo-escuro);color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn-copiar:active{transform:scale(.96)}
+.btn-copiar.copiado{background:var(--amarelo);color:#422006}
+.prompt-texto{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Consolas,monospace;font-size:.92rem;line-height:1.6;color:#f5f0ff}
+.ajustes{margin-top:16px;border-top:1px dashed var(--borda);padding-top:6px}
+.ajustes-titulo{color:var(--amarelo);font-size:1.05rem;margin:10px 0 4px}
+.ajuste h4{margin:16px 0 2px;font-size:1rem;color:#e9d5ff}
+.dica{background:rgba(250,204,21,.09);border:1px solid rgba(250,204,21,.45);border-radius:12px;padding:12px 14px;color:#fef9c3;margin:14px 0 2px}
+.dica strong{color:var(--amarelo)}
+.vazio{display:none;text-align:center;color:var(--muted);padding:36px 10px;border:1px dashed var(--borda);border-radius:16px;margin-top:18px}
+.credito{margin-top:34px;background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px}
+.credito h2{margin:0 0 8px;font-size:1.25rem}
+.credito p{color:var(--muted);margin:0 0 10px}
+.btn-link{display:inline-flex;align-items:center;min-height:48px;padding:11px 18px;border-radius:12px;background:var(--roxo-escuro);color:#fff;text-decoration:none;font-weight:800;margin:4px 8px 4px 0}
+.btn-link.secundario{background:transparent;border:1px solid var(--roxo);color:#e9d5ff}
+.rodape{border-top:1px solid var(--borda);padding:22px 16px 34px;text-align:center;color:var(--muted)}
+.rodape .versao{color:#fff;font-weight:700}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--amarelo);color:#422006;font-weight:900;border-radius:999px;padding:13px 22px;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .25s ease;z-index:50;pointer-events:none}
+.toast.mostrar{transform:translate(-50%,0)}
+:focus-visible{outline:2px solid var(--amarelo);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topo">
+<div class="topo-interno">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<nav aria-label="Voltar">
+<a href="index.html">← Página principal</a>
+<a href="https://pixeleducacao.notion.site/PROMPTS-MUSE-436a631a14ce80c0b8b7f3dd949bffdf" target="_blank" rel="noopener">Página original ↗</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<section class="hero">
+<span class="selo">✨ 7 temas • 15 prompts completos</span>
+<h1>Prompts <span class="destaque">Muse</span> <span class="amarelo">prontos pra usar</span></h1>
+<p>Prompts pra fazer o Muse trabalhar de verdade pra você: finanças, o que assistir, dashboard de YouTube e Instagram, DM automática, presentes pra família, levar um Space pra fora do Muse e uma biblioteca de ideias.</p>
+<div class="como-usar">
+<div class="passo"><strong>1. Copie</strong><span>Toque em “Copiar prompt” no cartão que você quer.</span></div>
+<div class="passo"><strong>2. Cole num side chat novo</strong><span>Cada prompt vai numa conversa lateral nova do seu Muse.</span></div>
+<div class="passo"><strong>3. Troque os [colchetes]</strong><span>Substitua o que estiver entre [colchetes] pelos seus dados.</span></div>
+</div>
+</section>
+
+<div class="ferramentas">
+<input class="busca" id="busca" type="search" placeholder="Buscar prompt… ex.: finanças, DM, presentes" aria-label="Buscar prompt">
+<div class="chips" role="group" aria-label="Filtrar por categoria">
+<button class="chip ativo" type="button" data-filtro="Todos">Todos</button>
+<button class="chip" type="button" data-filtro="Dinheiro">Dinheiro</button>
+<button class="chip" type="button" data-filtro="Lazer">Lazer</button>
+<button class="chip" type="button" data-filtro="Redes sociais">Redes sociais</button>
+<button class="chip" type="button" data-filtro="Família">Família</button>
+<button class="chip" type="button" data-filtro="Ferramentas">Ferramentas</button>
+</div>
+<p class="contagem" id="contagem" aria-live="polite"></p>
+</div>
+
+<section class="grade" id="grade">
+<article class="cartao" id="prompt-financas" data-cat="Dinheiro">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de painel de finanças com gráfico subindo e moeda de real" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="52" y="42" width="190" height="104" rx="16" fill="#241640" stroke="#a855f7" stroke-width="3"/>
+<rect x="52" y="42" width="190" height="30" rx="15" fill="#a855f7"/>
+<circle cx="76" cy="57" r="6" fill="#facc15"/><rect x="92" y="51" width="86" height="11" rx="5" fill="#fff" opacity=".85"/>
+<rect x="72" y="108" width="24" height="26" rx="4" fill="#facc15"/><rect x="108" y="96" width="24" height="38" rx="4" fill="#c084fc"/>
+<rect x="144" y="84" width="24" height="50" rx="4" fill="#facc15"/><rect x="180" y="74" width="24" height="60" rx="4" fill="#e9d5ff"/>
+<polyline points="72,104 120,90 156,78 204,62" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="312" cy="96" r="44" fill="#facc15"/><circle cx="312" cy="96" r="35" fill="none" stroke="#a16207" stroke-width="4"/>
+<text x="312" y="112" text-anchor="middle" font-family="Arial" font-size="42" font-weight="900" fill="#713f12">R$</text>
+<rect x="272" y="30" width="82" height="24" rx="12" fill="#fff"/><text x="313" y="47" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#581c87">extrato ↻</text></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">1</span><span class="categoria">Dinheiro</span></div>
+<h2>Sistema de finanças pessoais</h2>
+<p class="serve">Um painel só pras suas finanças: patrimônio, investimentos, movimentações, contas a pagar, orçamento e assinaturas, atualizado a partir do extrato que você mandar.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, quero montar um Space das minhas finanças pessoais, com uma aba para cada parte: patrimônio, investimentos, movimentações, contas a pagar, orçamento do mês e assinaturas.
+
+Coloca um botão &quot;Puxar atualização&quot;: quando eu te mandar o extrato do banco (PDF, CSV ou print), você lê as movimentações novas, categoriza cada uma, atualiza os saldos e me mostra o que mudou, sem duplicar lançamento que já existe.
+
+Na tela inicial, mostra meu saldo total, quanto entrou e saiu no mês, as próximas contas a vencer com alerta de vencimento e um gráfico simples de gastos por categoria. Se faltar algum dado, me pergunta em vez de inventar valor.</pre>
+</div>
+
+<p class="dica"><strong>Dica:</strong> O Muse não se conecta direto ao seu banco. Mande o extrato por aqui ou peça pro banco enviar um extrato toda semana, e use o botão de atualização.</p>
+</div>
+</article>
+<article class="cartao" id="prompt-assistir" data-cat="Lazer">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de TV com botão de play e pipoca" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="58" y="34" width="230" height="122" rx="14" fill="#0b0b14" stroke="#a855f7" stroke-width="4"/>
+<rect x="70" y="46" width="206" height="86" rx="8" fill="#2e1065"/>
+<polygon points="158,62 158,116 204,89" fill="#facc15"/>
+<rect x="82" y="140" width="56" height="8" rx="4" fill="#c084fc"/><rect x="146" y="140" width="34" height="8" rx="4" fill="#facc15"/>
+<rect x="150" y="156" width="46" height="8" rx="4" fill="#a855f7"/>
+<path d="M306 92 l10-34 h44 l10 34 z" fill="#fff"/><path d="M316 58 l6 34 M340 58 v34 M364 58 l-6 34" stroke="#e11d48" stroke-width="7"/>
+<circle cx="318" cy="52" r="13" fill="#fde68a"/><circle cx="342" cy="44" r="15" fill="#fef3c7"/><circle cx="366" cy="52" r="13" fill="#fde68a"/>
+<text x="338" y="128" text-anchor="middle" font-family="Arial" font-size="15" font-weight="900" fill="#facc15">TOP 10</text>
+<path d="M36 40 l4 10 10 4 -10 4 -4 10 -4-10 -10-4 10-4z" fill="#facc15"/></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">2</span><span class="categoria">Lazer</span></div>
+<h2>O que assistir hoje</h2>
+<p class="serve">Um painel pra decidir o filme ou a série da noite: o que está em alta nas plataformas que você assina, com filtros por lançamento, top 10 e o que o pessoal está comentando.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, monta um dashboard pra eu escolher o que assistir hoje, sem ficar rolando catálogo por meia hora.
+
+Mostra filmes e séries em alta na Netflix, HBO Max, Amazon Prime, Disney+ e Apple TV, com filtro por plataforma, por lançamento, top 10 e pelo que as pessoas estão falando na internet. Em cada título, coloca capa, nota, duração, gênero e em qual plataforma está disponível no Brasil — confere a disponibilidade de verdade, não inventa.
+
+Deixa eu filtrar também por tempo que tenho hoje ([ex.: até 1h30]) e pelo clima ([ex.: comédia leve pra ver com a família]), e guarda uma lista do que já assisti pra não repetir sugestão.</pre>
+</div>
+
+
+</div>
+</article>
+<article class="cartao cartao-largo" id="prompt-dashboard" data-cat="Redes sociais">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de dashboard com gráfico, celular, play e coração" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="48" y="28" width="204" height="128" rx="14" fill="#241640" stroke="#a855f7" stroke-width="3"/>
+<rect x="48" y="28" width="204" height="28" rx="14" fill="#a855f7"/>
+<circle cx="70" cy="42" r="6" fill="#facc15"/><rect x="86" y="37" width="104" height="10" rx="5" fill="#fff" opacity=".9"/>
+<polyline points="68,128 104,104 132,116 168,82 196,94 232,64" fill="none" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+<circle cx="168" cy="82" r="6" fill="#fff"/><circle cx="232" cy="64" r="6" fill="#fff"/>
+<rect x="68" y="136" width="44" height="9" rx="4" fill="#c084fc"/><rect x="122" y="136" width="44" height="9" rx="4" fill="#e9d5ff"/>
+<rect x="278" y="34" width="76" height="122" rx="16" fill="#0b0b14" stroke="#facc15" stroke-width="3"/>
+<polygon points="306,62 306,92 332,77" fill="#facc15"/>
+<path d="M316 128 c-14-12-24-4-24 6 0 12 14 16 24 26 10-10 24-14 24-26 0-10-10-18-24-6z" fill="#e11d48" transform="translate(0,-18) scale(.92)"/>
+<rect x="296" y="140" width="40" height="7" rx="3" fill="#c084fc"/></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">3</span><span class="categoria">Redes sociais</span></div>
+<h2>Dashboard de YouTube e Instagram, com comentários e DMs</h2>
+<p class="serve">Um painel central dos seus canais, com gestão de comentários e DMs do Instagram em rotinas. Comece pelo prompt principal e depois envie os ajustes, um por vez, na ordem.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, quero montar um dashboard do meu YouTube ([seu canal]) e do meu Instagram ([seu @]) num lugar só: inscritos/seguidores, visualizações, vídeos e posts recentes com desempenho, e o que está performando melhor.
+
+Junto disso, monta comigo um sistema de gestão de comentários e DMs do Instagram, com rotinas de triagem: separar o que é dúvida, elogio, pedido e spam, e me mostrar primeiro o que precisa de resposta.</pre>
+</div>
+<div class="ajustes"><h3 class="ajustes-titulo">Depois, um ajuste por vez (8 prompts)</h3><div class="ajuste"><h4>Ajuste 1 — Triagem duas vezes por dia</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Faz a triagem dos comentários e das DMs 2 vezes por dia, de manhã e no fim da tarde, e me entrega um resumo curto: quantas mensagens novas, quais são urgentes e quais dá pra responder com calma.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 2 — Analytics das mensagens</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Cria uma página de analytics pra medir as categorias de mensagem que mais chegam (dúvida, preço, elogio, reclamação...) e vai aprendendo e salvando o meu jeito de responder, pra sugerir respostas no meu tom.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 3 — Versão compacta e completa</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Coloca um botão pra ver o dashboard em versão compacta (só os números principais, pra olhar rápido no celular) e em versão completa (todos os detalhes).</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 4 — O que estão falando</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Mostra por cima, em destaque, o que as pessoas estão falando nos comentários e quais comentários podem virar ideia de conteúdo novo.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 5 — Criadores favoritos</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Coloca uma lista do que os meus criadores favoritos estão postando no YouTube: [nomes dos canais]. Me avisa quando sair vídeo novo deles.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 6 — Fila de mensagens</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Junta a fila de mensagens pendentes dentro do próprio dashboard, com botão pra abrir cada conversa e marcar como respondida.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 7 — Radar diário</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Faz um radar diário visual do meu nicho — temas em alta, vídeos bombando e oportunidades de conteúdo — bonito, mas sem ficar poluído.</pre>
+</div></div>
+<div class="ajuste"><h4>Ajuste 8 — Popular e testar</h4><div class="prompt-box">
+<div class="prompt-topo"><span>Prompt de ajuste</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Agora popula o dashboard com os dados desta semana, de segunda a sexta, e testa tudo: botões, filtros, fila de mensagens e a versão compacta no tamanho do celular. Me mostra o que funcionou e o que faltou.</pre>
+</div></div></div>
+<p class="dica"><strong>Dica:</strong> Envie o prompt principal primeiro. Depois, mande os ajustes um de cada vez, conferindo o resultado antes do próximo.</p>
+</div>
+</article>
+<article class="cartao" id="prompt-dm" data-cat="Redes sociais">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de balões de conversa e avião de papel de mensagem direta" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="46" y="36" width="168" height="76" rx="20" fill="#fff"/>
+<polygon points="86,112 86,142 122,112" fill="#fff"/>
+<rect x="68" y="56" width="112" height="12" rx="6" fill="#a855f7"/><rect x="68" y="78" width="78" height="12" rx="6" fill="#d8b4fe"/>
+<rect x="196" y="78" width="158" height="66" rx="20" fill="#a855f7"/>
+<polygon points="318,144 318,168 286,144" fill="#a855f7"/>
+<rect x="218" y="96" width="104" height="11" rx="5" fill="#fff"/><rect x="218" y="116" width="66" height="11" rx="5" fill="#facc15"/>
+<path d="M300 26 l52 20 -52 20 12-20z" fill="#facc15"/><path d="M312 46 l40 0" stroke="#a16207" stroke-width="3"/>
+<circle cx="70" cy="152" r="14" fill="#facc15"/><text x="70" y="158" text-anchor="middle" font-family="Arial" font-size="15" font-weight="900" fill="#713f12">@</text>
+<text x="94" y="158" font-family="Arial" font-size="15" font-weight="700" fill="#e9d5ff">comentou → DM</text></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">4</span><span class="categoria">Redes sociais</span></div>
+<h2>DM automática pra quem comenta</h2>
+<p class="serve">Quem comentar a palavra-chave no seu post recebe a DM com o link ou a informação, sem você precisar responder um por um.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, quero configurar DM automática no meu Instagram ([seu @]): quando alguém comentar [palavra-chave, ex.: EU QUERO] no meu post, a pessoa recebe uma DM minha com [o link / a informação que você quer enviar].
+
+Monta o fluxo completo comigo: a resposta pública curta no comentário, o texto da DM no meu tom de voz, e o que fazer se a pessoa responder com dúvida. Antes de ativar pra valer, testa comigo comentando do meu outro perfil, e me mostra como ficou dos dois lados.
+
+Regras: nada de spam, uma DM por pessoa por post, e respeitar as regras do Instagram pra não colocar minha conta em risco.</pre>
+</div>
+
+
+</div>
+</article>
+<article class="cartao" id="prompt-presentes" data-cat="Família">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de caixas de presente coloridas com laço amarelo" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="128" y="74" width="144" height="82" rx="8" fill="#a855f7"/>
+<rect x="116" y="54" width="168" height="30" rx="8" fill="#7e22ce"/>
+<rect x="188" y="54" width="24" height="102" fill="#facc15"/>
+<ellipse cx="172" cy="42" rx="30" ry="16" fill="none" stroke="#facc15" stroke-width="9" transform="rotate(-18 172 42)"/>
+<ellipse cx="228" cy="42" rx="30" ry="16" fill="none" stroke="#facc15" stroke-width="9" transform="rotate(18 228 42)"/>
+<rect x="44" y="104" width="66" height="52" rx="7" fill="#e11d48"/><rect x="38" y="90" width="78" height="20" rx="7" fill="#be123c"/><rect x="70" y="90" width="13" height="66" fill="#fff"/>
+<rect x="292" y="104" width="66" height="52" rx="7" fill="#facc15"/><rect x="286" y="90" width="78" height="20" rx="7" fill="#eab308"/><rect x="318" y="90" width="13" height="66" fill="#a855f7"/>
+<path d="M66 34 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3zM338 26 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3z" fill="#facc15"/></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">5</span><span class="categoria">Família</span></div>
+<h2>Presentes pra família toda</h2>
+<p class="serve">Organizar os presentes de todo mundo sem esquecer ninguém: ideia certa pra cada pessoa, dentro do orçamento e com prazo de entrega conferido.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, me ajuda a organizar os presentes da família toda pra [ocasião, ex.: Natal / aniversários do ano], sem esquecer de ninguém.
+
+Minha lista: [nome — idade — do que a pessoa gosta — faixa de preço que quero gastar], uma pessoa por linha.
+
+Pra cada pessoa, sugere 3 ideias de presente em faixas de preço diferentes, com link de loja confiável e preço conferido na hora (não inventa preço). Monta uma lista de compras com o total, marca o que já comprei, avisa o prazo de entrega pra chegar a tempo e não repete presente que já dei nos anos anteriores: [presentes já dados, se lembrar].</pre>
+</div>
+
+
+</div>
+</article>
+<article class="cartao" id="prompt-exportar" data-cat="Ferramentas">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de página HTML sendo exportada para fora do Muse" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<rect x="52" y="30" width="196" height="124" rx="14" fill="#0b0b14" stroke="#a855f7" stroke-width="3"/>
+<rect x="52" y="30" width="196" height="28" rx="14" fill="#241640"/>
+<circle cx="72" cy="44" r="6" fill="#e11d48"/><circle cx="92" cy="44" r="6" fill="#facc15"/><circle cx="112" cy="44" r="6" fill="#c084fc"/>
+<text x="76" y="104" font-family="Consolas,monospace" font-size="34" font-weight="700" fill="#facc15">&lt;/&gt;</text>
+<rect x="146" y="76" width="78" height="11" rx="5" fill="#c084fc"/><rect x="146" y="96" width="56" height="11" rx="5" fill="#e9d5ff"/><rect x="76" y="124" width="120" height="11" rx="5" fill="#7e22ce"/>
+<path d="M272 92 h58 M306 66 l28 26 -28 26" fill="none" stroke="#facc15" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="124" width="72" height="30" rx="8" fill="#a855f7"/><text x="336" y="145" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#fff">.html</text></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">6</span><span class="categoria">Ferramentas</span></div>
+<h2>Levar um Space pra fora do Muse</h2>
+<p class="serve">Baixar a página que o Muse criou pra abrir, guardar ou publicar fora dele, funcionando sozinha no celular e no computador.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, como eu levo este Space pra fora daqui? Quero baixar a página que você criou pra abrir no meu celular e no computador, guardar de backup e, se eu quiser, publicar no meu site.
+
+Gera a versão em HTML num arquivo único, com imagens, links e botões funcionando fora do Muse, sem depender de login. Confere se abre certo no tamanho do celular, me entrega o arquivo pronto pra baixar e explica em passos curtos como abrir e como publicar.</pre>
+</div>
+
+<p class="dica"><strong>Dica:</strong> É gerada uma versão em HTML da página: dá pra guardar o arquivo, abrir em qualquer navegador ou levar pra outra ferramenta de IA.</p>
+</div>
+</article>
+<article class="cartao" id="prompt-ideias" data-cat="Ferramentas">
+<div class="cartao-ilu"><svg viewBox="0 0 400 180" role="img" aria-label="Ilustração de grade de ideias com dinheiro, casa, lazer, família e trabalho" preserveAspectRatio="xMidYMid slice"><rect width="400" height="180" fill="#171126"/><circle cx="345" cy="28" r="46" fill="#a855f7" opacity=".28"/><circle cx="38" cy="158" r="34" fill="#facc15" opacity=".18"/>
+<g font-family="Arial" font-weight="900" text-anchor="middle">
+<rect x="44" y="34" width="92" height="58" rx="12" fill="#a855f7"/><text x="90" y="72" font-size="30" fill="#fff">R$</text>
+<rect x="152" y="34" width="92" height="58" rx="12" fill="#facc15"/><text x="198" y="74" font-size="30" fill="#713f12">⌂</text>
+<rect x="260" y="34" width="92" height="58" rx="12" fill="#e11d48"/><polygon points="296,50 296,76 320,63" fill="#fff"/>
+<rect x="44" y="106" width="92" height="44" rx="12" fill="#241640" stroke="#c084fc" stroke-width="3"/><text x="90" y="136" font-size="16" fill="#e9d5ff">família</text>
+<rect x="152" y="106" width="92" height="44" rx="12" fill="#241640" stroke="#facc15" stroke-width="3"/><text x="198" y="136" font-size="16" fill="#fde68a">lazer</text>
+<rect x="260" y="106" width="92" height="44" rx="12" fill="#241640" stroke="#e11d48" stroke-width="3"/><text x="306" y="136" font-size="16" fill="#fecdd3">trabalho</text>
+</g>
+<circle cx="198" cy="20" r="0" fill="none"/>
+<path d="M198 8 a10 10 0 1 1 -6 18 c2 2 3 4 3 7 h6 c0-3 1-5 3-7 a10 10 0 0 1 -6-18z" fill="#facc15" transform="translate(0,2)"/></svg></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">Bônus</span><span class="categoria">Ferramentas</span></div>
+<h2>Biblioteca de ideias do Muse</h2>
+<p class="serve">Uma galeria visual com 22 ideias de coisas pra criar com o Muse, agrupadas por temas da vida prática. Você escolhe uma e manda criar.</p>
+<div class="prompt-box">
+<div class="prompt-topo"><span>Prompt completo</span><button class="btn-copiar" type="button">Copiar prompt</button></div>
+<pre class="prompt-texto">Muse, monta uma biblioteca visual de ideias pra mim: uma galeria com 22 ideias de coisas úteis que você pode criar pra mim, agrupadas por temas da vida prática — dinheiro, casa e família, trabalho, lazer, saúde e organização.
+
+Cada ideia num cartão com imagem ou ícone próprio do tema, título curto e uma frase do que ela faz por mim. Nada de cartão genérico só com texto repetido.
+
+Quando eu tocar numa ideia e mandar criar, você começa a montar aquela ideia comigo, perguntando só o que faltar.</pre>
+</div>
+
+<p class="dica"><strong>Dica:</strong> Como usar, em 3 passos: 1) copie o prompt; 2) cole num side chat novo do seu Muse; 3) quando a galeria aparecer, escolha a ideia e mande criar.</p>
+</div>
+</article>
+</section>
+<p class="vazio" id="vazio">Nenhum prompt encontrado com essa busca. Limpa a busca ou toca em “Todos”.</p>
+
+<section class="credito">
+<h2>De onde veio esta página</h2>
+<p>Versão montada para o site do Fernando Sato a partir da página <strong>PROMPTS MUSE</strong>, da Pixel Educação, com crédito e link para a original. Lá também tem o minicurso que monta o seu Muse inteiro com você: personalidade, rotinas, segundo cérebro e painéis.</p>
+<a class="btn-link" href="https://muse.aipixel.com.br/" target="_blank" rel="noopener">Conhecer o minicurso ↗</a>
+<a class="btn-link secundario" href="https://pixeleducacao.notion.site/PROMPTS-MUSE-436a631a14ce80c0b8b7f3dd949bffdf" target="_blank" rel="noopener">Ver a página original ↗</a>
+</section>
+</main>
+
+<footer class="rodape">
+<p class="versao">Fernando Sato — Prompts Muse v1.0 — 20/12/2026 15:06</p>
+<p>Games • Galeria • Timão • Trabalho • Aparelhos • Séries • Filmes • Corinthians • Zumbi • Música • Prompts Muse • Download • Links • ADM • Contato</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Prompt copiado ✓</div>
+
+<script>
+(function(){
+  var busca=document.getElementById('busca');
+  var cartoes=Array.prototype.slice.call(document.querySelectorAll('.cartao'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var contagem=document.getElementById('contagem');
+  var vazio=document.getElementById('vazio');
+  var filtro='Todos';
+  function normalizar(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  cartoes.forEach(function(c){c.dataset.texto=normalizar(c.textContent);});
+  function aplicar(){
+    var termo=normalizar(busca.value.trim());
+    var visiveis=0;
+    cartoes.forEach(function(c){
+      var okCat=(filtro==='Todos'||c.dataset.cat===filtro);
+      var okBusca=(!termo||c.dataset.texto.indexOf(termo)>-1);
+      var mostrar=okCat&&okBusca;
+      c.style.display=mostrar?'':'none';
+      if(mostrar)visiveis++;
+    });
+    contagem.textContent=visiveis===cartoes.length
+      ? 'Mostrando os '+visiveis+' temas — '+15+' prompts no total, contando os ajustes.'
+      : 'Mostrando '+visiveis+' de '+cartoes.length+' temas.';
+    vazio.style.display=visiveis?'none':'block';
+  }
+  busca.addEventListener('input',aplicar);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('ativo');});
+      chip.classList.add('ativo');
+      filtro=chip.dataset.filtro;
+      aplicar();
+    });
+  });
+  aplicar();
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function avisar(){
+    toast.classList.add('mostrar');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('mostrar');},2200);
+  }
+  function copiarFallback(texto){
+    var ta=document.createElement('textarea');
+    ta.value=texto;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.btn-copiar').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var caixa=btn.closest('.prompt-box');
+      var texto=caixa.querySelector('.prompt-texto').innerText.trim();
+      function sucesso(){
+        var original=btn.textContent;
+        btn.textContent='Copiado ✓';btn.classList.add('copiado');
+        setTimeout(function(){btn.textContent=original;btn.classList.remove('copiado');},2200);
+        avisar();
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(texto).then(sucesso,function(){copiarFallback(texto);sucesso();});
+      }else{copiarFallback(texto);sucesso();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
