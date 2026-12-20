@@ -1,8 +1,8 @@
 # Fernando Sato — Site pessoal
 
-Versão 5.4 — 19/12/2026 20:29
+Versão 5.5 — 20/12/2026 14:07
 
-> O que mudou na 5.4: formulário de Contato com e-mail de destino definido (satoclaro78@gmail.com) — ao enviar, o app de e-mail do visitante abre com a mensagem pronta endereçada ao Fernando. Painel ADM atualizado (sem pendência de e-mail).
+> O que mudou na 5.5: upgrade visual e de interação da página principal (toque maior, carrossel arrastável com o dedo, animações suaves, SEO/ícone/prévia ao compartilhar), sem mudar conteúdo, links nem fotos.
 
 Versão 5.3 — 16/12/2026 22:08
 

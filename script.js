@@ -57,7 +57,9 @@ function montarCarrossel(el){
 
   lista.forEach((src,i)=>{
     const img = document.createElement("img");
-    img.src = src; img.alt = chave + " " + (i+1); img.loading = "lazy";
+    img.src = src; img.alt = chave + " " + (i+1);
+    img.loading = i===0 ? "eager" : "lazy"; img.decoding = "async";
+    if(i===0 && chave==="hero") img.fetchPriority = "high";
     if(i===0) img.classList.add("ativo");
     slidesEl.appendChild(img);
     const dot = document.createElement("button");
@@ -70,15 +72,35 @@ function montarCarrossel(el){
   function mostrar(i){
     atual = (i+lista.length)%lista.length;
     slidesEl.querySelectorAll("img").forEach((img,idx)=>img.classList.toggle("ativo",idx===atual));
-    dotsEl.querySelectorAll("button").forEach((d,idx)=>d.classList.toggle("ativo",idx===atual));
+    dotsEl.querySelectorAll("button").forEach((d,idx)=>{d.classList.toggle("ativo",idx===atual); if(idx===atual)d.setAttribute("aria-current","true"); else d.removeAttribute("aria-current");});
   }
-  function auto(){ clearInterval(timer); timer=setInterval(()=>mostrar(atual+1),4500); }
+  const semMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function auto(){ clearInterval(timer); if(!semMovimento && !document.hidden) timer=setInterval(()=>mostrar(atual+1),4500); }
+  document.addEventListener("visibilitychange",()=>{ if(document.hidden) clearInterval(timer); else auto(); });
 
   if(lista.length<2){ el.querySelectorAll(".seta,.dots").forEach(n=>n.style.display="none"); }
   el.querySelector(".prev").addEventListener("click",()=>{mostrar(atual-1);auto();});
   el.querySelector(".next").addEventListener("click",()=>{mostrar(atual+1);auto();});
   el.addEventListener("mouseenter",()=>clearInterval(timer));
   el.addEventListener("mouseleave",auto);
+  // Arrastar com o dedo: acompanha 1:1 com resistencia, solta e troca (gestures)
+  let toqueX = null;
+  el.addEventListener("touchstart",e=>{ toqueX = e.changedTouches[0].clientX; clearInterval(timer); el.classList.remove("voltando"); el.classList.add("arrastando"); },{passive:true});
+  el.addEventListener("touchmove",e=>{
+    if(toqueX===null) return;
+    const dx = e.changedTouches[0].clientX - toqueX;
+    el.style.transform = "translateX(" + (dx*0.35) + "px)";
+  },{passive:true});
+  function soltar(e){
+    if(toqueX===null) return;
+    const dx = e.changedTouches[0].clientX - toqueX; toqueX = null;
+    el.classList.remove("arrastando"); el.classList.add("voltando");
+    el.style.transform = "";
+    if(Math.abs(dx) > 40){ mostrar(atual + (dx<0 ? 1 : -1)); }
+    auto();
+  }
+  el.addEventListener("touchend",soltar,{passive:true});
+  el.addEventListener("touchcancel",soltar,{passive:true});
   auto();
 }
 
@@ -88,8 +110,14 @@ document.querySelectorAll(".carrossel").forEach(montarCarrossel);
 const btnMenu = document.getElementById("menuMobile");
 const menu = document.querySelector(".menu");
 if(btnMenu && menu){
-  btnMenu.addEventListener("click",()=>menu.classList.toggle("aberto"));
-  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>menu.classList.remove("aberto")));
+  function fecharMenu(){ menu.classList.remove("aberto"); btnMenu.setAttribute("aria-expanded","false"); btnMenu.setAttribute("aria-label","Abrir menu"); }
+  btnMenu.addEventListener("click",()=>{
+    const aberto = menu.classList.toggle("aberto");
+    btnMenu.setAttribute("aria-expanded", aberto ? "true" : "false");
+    btnMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+  });
+  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",fecharMenu));
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape" && menu.classList.contains("aberto")){ fecharMenu(); btnMenu.focus(); } });
 }
 
 // ADM
