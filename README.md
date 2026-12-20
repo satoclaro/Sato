@@ -1,3 +1,6 @@
+## v6.0 — 20/12/2026 20:57
+- Menu sem Aparelhos, Prompts e Assistir (pedido do Fernando com prints do menu): Aparelhos só no cartão da seção Trabalho, cartão Prompts Muse movido para a seção Trabalho, O que assistir hoje só no cartão da seção Séries & Filmes. Páginas continuam no ar pelos cartões e Links.
+
 ## v5.9 — 20/12/2026 18:25
 - Manual do Muse + 12 skills (manual-muse.html) na seção Prompts, a partir do PDF do canal Invente com IA: guia completo, 13 blocos de skill com copiar, busca/filtros, problemas comuns, ilustrações no Drive site/assets/manual-muse. Prompts Muse v1.1 com cartão do manual.
 
