@@ -1,3 +1,6 @@
+## v6.1 — 20/12/2026 20:59
+- Cartão Prompts Muse na seção Trabalho igual ao formato da foto (Tradutor/Aparelhos): título amarelo, chips, botão amarelo, ilustração própria. Assistir já estava nesse formato em Séries & Filmes.
+
 ## v6.0 — 20/12/2026 20:57
 - Menu sem Aparelhos, Prompts e Assistir (pedido do Fernando com prints do menu): Aparelhos só no cartão da seção Trabalho, cartão Prompts Muse movido para a seção Trabalho, O que assistir hoje só no cartão da seção Séries & Filmes. Páginas continuam no ar pelos cartões e Links.
 
