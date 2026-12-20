@@ -1,9 +1,9 @@
 {
   "autor": "Fernando Sato",
-  "data": "20/12/2026 16:32",
+  "data": "20/12/2026 17:36",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "5.7",
-  "versao_anterior": "5.6 — 20/12/2026 15:06",
+  "versao": "5.8",
+  "versao_anterior": "5.7 — 20/12/2026 16:32",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Página O que assistir hoje v1.0 (assistir.html) com menu Assistir e cartão na principal (78 títulos, 13 plataformas) + Tradutor técnico pro cliente v1.0 no site (tradutor.html) com cartão na seção Trabalho e 8 explicações com desenho + índice do Cofre de documentos da família na seção ADM, montado só depois da senha (estrutura pronta, 0 registros). + Aparelhos na seção Trabalho: cartão Configurar Aparelhos com ilustração própria (TV + modem + controle) logo depois do Tradutor, mantendo menu Aparelhos e entrada em Links. + Diário de soluções de campo v1.0 no site (diario.html) com cartão na seção Trabalho: 56 casos técnicos conferidos e sanitizados (sem conversa, nome, endereço, contrato ou senha de cliente; fotos do Diário privado não entraram na página pública). Capas reais dos 78 títulos do Assistir no Drive (site/assets/assistir, visualização por link)."
+  "novidade": "Diário de soluções de campo v1.1 no site (diario.html): 86 fotos técnicas conferidas uma a uma nos casos certos (Drive site/assets/diario, visualização por link; sem conversa, crachá, nome, endereço, contrato ou senha de cliente), foto inteira ampliando ao tocar. + Página O que assistir hoje v1.0 (assistir.html) com menu Assistir e cartão na principal (78 títulos, 13 plataformas) + Tradutor técnico pro cliente v1.0 no site (tradutor.html) com cartão na seção Trabalho e 8 explicações com desenho + índice do Cofre de documentos da família na seção ADM, montado só depois da senha (estrutura pronta, 0 registros). + Aparelhos na seção Trabalho: cartão Configurar Aparelhos com ilustração própria (TV + modem + controle) logo depois do Tradutor, mantendo menu Aparelhos e entrada em Links. + Diário de soluções de campo v1.0 no site (diario.html) com cartão na seção Trabalho: 56 casos técnicos conferidos e sanitizados (sem conversa, nome, endereço, contrato ou senha de cliente; fotos do Diário privado não entraram na página pública). Capas reais dos 78 títulos do Assistir no Drive (site/assets/assistir, visualização por link)."
 }
