@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradutor técnico pro cliente — Fernando Sato</title>
+<meta name="description" content="Explicações simples pra mostrar pro cliente na visita: fibra × coaxial, Wi-Fi no quarto, luzinhas do modem, 2ª via da fatura e como avaliar a visita.">
+<meta property="og:title" content="Tradutor técnico pro cliente — Fernando Sato">
+<meta property="og:description" content="8 explicações com desenho pra mostrar no celular durante a visita.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1115'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='900' fill='%23a855f7' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--roxo:#a855f7;--roxo-escuro:#7e22ce;--amarelo:#facc15;--fundo:#0f1115;--cartao:#171a21;--borda:#2b2140;--texto:#f4f1fa;--muted:#c9c2d9;--vermelho:#e30613}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.35),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.12),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:30;background:rgba(15,17,21,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.topo-interno{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}
+.logo span{color:var(--roxo)}
+.topo nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.topo nav a{color:var(--texto);text-decoration:none;padding:9px 13px;border:1px solid var(--borda);border-radius:999px;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+.topo nav a.ativo{background:var(--roxo-escuro);border-color:var(--roxo);color:#fff;font-weight:800}
+.container{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+.hero{padding:34px 0 4px}
+.hero .selo{display:inline-block;background:rgba(168,85,247,.18);border:1px solid var(--roxo);color:#e9d5ff;border-radius:999px;padding:5px 13px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.08;margin:14px 0 10px}
+.hero h1 .destaque{color:var(--roxo)}
+.hero h1 .amarelo{color:var(--amarelo)}
+.hero p{color:var(--muted);max-width:720px;font-size:1.05rem;margin:0 0 14px}
+.ferramentas{position:sticky;top:65px;z-index:20;background:rgba(15,17,21,.96);backdrop-filter:blur(8px);padding:14px 0 12px;margin-top:14px;border-bottom:1px solid var(--borda)}
+.busca{width:100%;min-height:52px;border-radius:14px;border:1px solid var(--borda);background:#12141b;color:var(--texto);padding:12px 16px;font-size:1rem}
+.busca:focus{outline:2px solid var(--roxo);outline-offset:1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{min-height:46px;padding:9px 16px;border-radius:999px;border:1px solid var(--borda);background:#12141b;color:var(--texto);font-size:.95rem;cursor:pointer}
+.chip.ativo{background:var(--amarelo);border-color:var(--amarelo);color:#241433;font-weight:900}
+.contagem{color:var(--muted);font-size:.95rem;margin:12px 2px 0}
+.grade{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+@media(min-width:700px){.grade{grid-template-columns:1fr 1fr}}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.cartao.avaliacao{border:2px solid var(--vermelho)}
+.desenho{background:linear-gradient(160deg,#241433,#171126);padding:10px}
+.desenho svg{display:block;width:100%;height:auto}
+.corpo{padding:16px 16px 18px}
+.corpo h2{margin:2px 0 6px;font-size:1.3rem;line-height:1.22}
+.resumo{color:var(--muted);margin:0 0 14px}
+.acoes{display:grid;grid-template-columns:1fr 1fr auto;gap:8px}
+.btn{min-height:50px;border-radius:12px;border:1px solid var(--roxo);background:transparent;color:#e9d5ff;font-size:.98rem;font-weight:800;cursor:pointer;padding:10px 12px}
+.btn:active{transform:scale(.98)}
+.btn-principal{background:var(--roxo-escuro);color:#fff}
+.btn-copiar{background:var(--amarelo);border-color:var(--amarelo);color:#241433}
+.btn-fav{min-width:52px;font-size:1.25rem;color:var(--muted)}
+.btn-fav.favorito{color:var(--amarelo);border-color:var(--amarelo)}
+.btn-excluir{width:100%;margin-top:8px;border-color:#7f1d3a;color:#fda4af}
+.vazio{display:none;text-align:center;color:var(--muted);padding:36px 14px;border:1px dashed var(--borda);border-radius:16px;margin-top:18px}
+.cadastro{margin-top:34px;background:var(--cartao);border:1px solid var(--borda);border-radius:20px;padding:20px}
+.cadastro h2{margin:0 0 6px;font-size:1.3rem}
+.cadastro p{color:var(--muted);margin:0 0 14px}
+.cadastro label{display:block;font-weight:800;margin:12px 0 6px}
+.cadastro input,.cadastro textarea{width:100%;border-radius:12px;border:1px solid var(--borda);background:#12141b;color:var(--texto);padding:12px 14px;font-size:1rem;font-family:inherit}
+.cadastro textarea{min-height:96px;resize:vertical}
+.cadastro .btn{width:100%;margin-top:16px}
+.tela-cheia{position:fixed;inset:0;z-index:60;background:var(--fundo);overflow-y:auto;display:none}
+.tela-cheia.aberta{display:block}
+.tela-interna{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+.tela-topo{display:flex;gap:8px;align-items:center;margin-bottom:14px}
+.tela-topo .btn{flex:0 0 auto}
+.tela-topo h2{flex:1;margin:0;font-size:1.45rem;line-height:1.2}
+.tela-desenho{border:1px solid var(--borda);border-radius:20px;overflow:hidden;margin-bottom:18px}
+.tela-desenho svg{display:block;width:100%;height:auto}
+.tela-texto{font-size:1.12rem;line-height:1.65}
+.tela-texto p{margin:0 0 14px}
+.tela-texto ul,.tela-texto ol{margin:0 0 16px;padding-left:24px}
+.tela-texto li{margin-bottom:8px}
+.tela-acoes{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:20px}
+.alternar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}
+.alternar .btn.ativo{background:var(--amarelo);border-color:var(--amarelo);color:#241433}
+.destaque-vermelho{background:var(--vermelho);color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 16px}
+.destaque-vermelho strong{font-size:1.25rem}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(5,3,10,.78);display:none;align-items:center;justify-content:center;padding:18px}
+.modal.aberto{display:flex}
+.modal-caixa{background:var(--cartao);border:1px solid var(--roxo);border-radius:20px;padding:22px;max-width:420px;width:100%}
+.modal-caixa h2{margin:0 0 8px;font-size:1.3rem}
+.modal-caixa p{color:var(--muted);margin:0 0 16px}
+.modal-caixa .btn{width:100%;margin-top:8px}
+.rodape{border-top:1px solid var(--borda);padding:22px 16px 34px;text-align:center;color:var(--muted)}
+.rodape .versao{color:#fff;font-weight:700}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);background:var(--amarelo);color:#241433;font-weight:900;border-radius:999px;padding:13px 22px;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .25s ease;z-index:80;pointer-events:none;max-width:calc(100vw - 24px);text-align:center}
+.toast.mostrar{transform:translate(-50%,0)}
+:focus-visible{outline:2px solid var(--amarelo);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topo">
+<div class="topo-interno">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<nav aria-label="Menu">
+<a href="index.html">← Principal</a>
+<a href="index.html#trabalho">Trabalho</a>
+<a href="tradutor.html" class="ativo" aria-current="page">Tradutor</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+<section class="hero">
+<span class="selo">🛠️ 8 explicações • pra mostrar no celular</span>
+<h1>Tradutor <span class="destaque">técnico</span> <span class="amarelo">pro cliente</span></h1>
+<p>As explicações que você mais repete na visita, em linguagem simples e com desenho. Toca no cartão pra abrir em tela cheia e mostrar pro cliente, ou copia a versão curta e manda no WhatsApp.</p>
+</section>
+
+<div class="ferramentas">
+<input class="busca" id="busca" type="search" placeholder="Buscar explicação… ex.: luzinha, fatura, quarto" aria-label="Buscar explicação">
+<div class="chips">
+<button class="chip ativo" type="button" id="chipTodas">Todas</button>
+<button class="chip" type="button" id="chipFavoritas">★ Favoritas</button>
+</div>
+<p class="contagem" id="contagem" aria-live="polite"></p>
+</div>
+
+<section class="grade" id="grade" aria-label="Explicações"></section>
+<div class="vazio" id="vazio"><p>Nenhuma explicação encontrada. Tenta outra palavra.</p></div>
+
+<section class="cadastro" aria-label="Cadastrar explicação própria">
+<h2>➕ Cadastrar explicação própria</h2>
+<p>Fica salva neste navegador (não sincroniza com a Biblioteca). Serve pra aquela explicação que você repete e ainda não está aqui.</p>
+<form id="formCadastro">
+<label for="novoTitulo">Título</label>
+<input id="novoTitulo" required maxlength="80" placeholder="Ex.: Por que a TV trava no horário de pico">
+<label for="novoTexto">Explicação em linguagem simples</label>
+<textarea id="novoTexto" required placeholder="Escreve do jeito que você fala pro cliente…"></textarea>
+<label for="novoWhats">Versão curta pro WhatsApp (opcional)</label>
+<textarea id="novoWhats" placeholder="Se deixar vazio, usa a explicação acima."></textarea>
+<button class="btn btn-principal" type="submit">Salvar explicação</button>
+</form>
+</section>
+</main>
+
+<footer class="rodape">
+<p class="versao">Fernando Sato — Tradutor técnico v1.0 no site — site v5.7 — 20/12/2026 16:32</p>
+<p>Games • Galeria • Timão • Trabalho • Aparelhos • Séries • Filmes • Corinthians • Zumbi • Música • Prompts Muse • O que assistir hoje • Tradutor técnico • Download • Links • ADM • Contato</p>
+</footer>
+
+<div class="tela-cheia" id="telaCheia" role="dialog" aria-modal="true" aria-label="Explicação em tela cheia">
+<div class="tela-interna">
+<div class="tela-topo">
+<button class="btn" type="button" id="fecharTela">← Voltar</button>
+<h2 id="telaTitulo"></h2>
+<button class="btn btn-fav" type="button" id="telaFav" aria-label="Favoritar">★</button>
+</div>
+<div class="alternar" id="alternarLuzinhas" hidden>
+<button class="btn" type="button" data-versao="fibra">Fibra (GPON)</button>
+<button class="btn" type="button" data-versao="coaxial">Coaxial (HFC)</button>
+</div>
+<div class="tela-desenho" id="telaDesenho"></div>
+<div class="tela-texto" id="telaTexto"></div>
+<div class="tela-acoes">
+<button class="btn btn-copiar" type="button" id="telaCopiar">📋 Copiar versão curta pro WhatsApp</button>
+<button class="btn" type="button" id="telaFechar2">Fechar</button>
+</div>
+</div>
+</div>
+
+<div class="modal" id="modalLuzinhas" role="dialog" aria-modal="true" aria-label="Escolher versão das luzinhas">
+<div class="modal-caixa">
+<h2>💡 Luzinhas: qual é o seu modem?</h2>
+<p>Escolhe o tipo da instalação pra copiar a explicação certa.</p>
+<button class="btn btn-principal" type="button" id="copiarFibra">Copiar Fibra (GPON)</button>
+<button class="btn btn-principal" type="button" id="copiarCoaxial">Copiar Coaxial (HFC)</button>
+<button class="btn" type="button" id="cancelarCopia">Cancelar</button>
+</div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+const SVG = {
+coaxialFibra:'<svg viewBox="0 0 400 200" role="img" aria-label="Cabo coaxial de cobre ao lado da fibra de vidro com luz"><rect width="400" height="200" fill="#171126"/><text x="100" y="34" fill="#c9c2d9" font-size="17" font-weight="700" text-anchor="middle">COAXIAL (cobre)</text><circle cx="100" cy="105" r="52" fill="#2b2140" stroke="#facc15" stroke-width="5"/><circle cx="100" cy="105" r="34" fill="#171126" stroke="#e9d5ff" stroke-width="3"/><circle cx="100" cy="105" r="9" fill="#facc15"/><text x="100" y="182" fill="#c9c2d9" font-size="14" text-anchor="middle">sinal elétrico</text><text x="300" y="34" fill="#c9c2d9" font-size="17" font-weight="700" text-anchor="middle">FIBRA (vidro)</text><circle cx="300" cy="105" r="52" fill="#2b2140" stroke="#a855f7" stroke-width="5"/><path d="M258 105 Q300 62 342 105 Q300 148 258 105" fill="none" stroke="#facc15" stroke-width="5"/><circle cx="300" cy="105" r="10" fill="#fff"/><path d="M300 66v-16M300 160v-16M261 105h-16M355 105h-16" stroke="#a855f7" stroke-width="5" stroke-linecap="round"/><text x="300" y="182" fill="#c9c2d9" font-size="14" text-anchor="middle">sinal de luz</text></svg>',
+fibraMelhor:'<svg viewBox="0 0 400 200" role="img" aria-label="Velocímetro no máximo com raio de luz da fibra"><rect width="400" height="200" fill="#171126"/><path d="M70 160 A140 140 0 0 1 330 160" fill="none" stroke="#2b2140" stroke-width="26"/><path d="M70 160 A140 140 0 0 1 322 118" fill="none" stroke="#a855f7" stroke-width="26"/><line x1="200" y1="160" x2="292" y2="82" stroke="#facc15" stroke-width="9" stroke-linecap="round"/><circle cx="200" cy="160" r="16" fill="#facc15"/><text x="200" y="52" fill="#fff" font-size="22" font-weight="900" text-anchor="middle">mais velocidade</text><text x="200" y="192" fill="#c9c2d9" font-size="15" text-anchor="middle">e menos queda de sinal</text></svg>',
+canais:'<svg viewBox="0 0 400 200" role="img" aria-label="Celular com aplicativo, site e loja da Claro"><rect width="400" height="200" fill="#171126"/><rect x="42" y="28" width="82" height="144" rx="14" fill="#12141b" stroke="#a855f7" stroke-width="4"/><rect x="58" y="52" width="50" height="50" rx="12" fill="#e30613"/><text x="83" y="86" fill="#fff" font-size="24" font-weight="900" text-anchor="middle">C</text><rect x="58" y="118" width="50" height="10" rx="5" fill="#2b2140"/><rect x="58" y="138" width="50" height="10" rx="5" fill="#2b2140"/><text x="83" y="192" fill="#c9c2d9" font-size="14" text-anchor="middle">app Minha Claro</text><rect x="158" y="42" width="110" height="82" rx="10" fill="#12141b" stroke="#facc15" stroke-width="4"/><circle cx="178" cy="60" r="6" fill="#facc15"/><rect x="192" y="54" width="58" height="10" rx="5" fill="#2b2140"/><rect x="174" y="84" width="78" height="10" rx="5" fill="#a855f7"/><rect x="174" y="102" width="52" height="10" rx="5" fill="#2b2140"/><text x="213" y="148" fill="#c9c2d9" font-size="14" text-anchor="middle">site da Claro</text><path d="M292 172V92l42-30 42 30v80" fill="none" stroke="#a855f7" stroke-width="5"/><rect x="314" y="118" width="40" height="54" fill="#2b2140" stroke="#facc15" stroke-width="3"/><text x="334" y="192" fill="#c9c2d9" font-size="14" text-anchor="middle">loja Claro</text></svg>',
+fatura:'<svg viewBox="0 0 400 200" role="img" aria-label="Fatura com código de barras saindo do celular"><rect width="400" height="200" fill="#171126"/><rect x="120" y="18" width="160" height="164" rx="10" fill="#f4f1fa"/><rect x="120" y="18" width="160" height="34" rx="10" fill="#e30613"/><text x="200" y="42" fill="#fff" font-size="17" font-weight="900" text-anchor="middle">FATURA</text><rect x="140" y="66" width="120" height="11" rx="5" fill="#c9c2d9"/><rect x="140" y="88" width="86" height="11" rx="5" fill="#c9c2d9"/><g fill="#171126"><rect x="142" y="122" width="5" height="42"/><rect x="153" y="122" width="9" height="42"/><rect x="168" y="122" width="4" height="42"/><rect x="178" y="122" width="11" height="42"/><rect x="195" y="122" width="5" height="42"/><rect x="206" y="122" width="8" height="42"/><rect x="220" y="122" width="4" height="42"/><rect x="230" y="122" width="10" height="42"/><rect x="246" y="122" width="5" height="42"/></g><circle cx="322" cy="142" r="34" fill="#facc15"/><path d="M322 120v34M306 140l16 16 16-16" fill="none" stroke="#241433" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="322" y="196" fill="#c9c2d9" font-size="14" text-anchor="middle">baixar 2ª via</text></svg>',
+wifiQuarto:'<svg viewBox="0 0 400 200" role="img" aria-label="Sinal de Wi-Fi enfraquecendo ao atravessar paredes até o quarto"><rect width="400" height="200" fill="#171126"/><rect x="28" y="36" width="344" height="132" fill="none" stroke="#c9c2d9" stroke-width="4"/><line x1="150" y1="36" x2="150" y2="168" stroke="#c9c2d9" stroke-width="7"/><line x1="262" y1="36" x2="262" y2="168" stroke="#c9c2d9" stroke-width="7"/><rect x="62" y="122" width="54" height="28" rx="7" fill="#a855f7"/><path d="M64 108a36 36 0 0 1 50 0M74 88a52 52 0 0 1 30 0" fill="none" stroke="#facc15" stroke-width="6" stroke-linecap="round"/><text x="89" y="190" fill="#c9c2d9" font-size="14" text-anchor="middle">roteador</text><path d="M182 112a30 30 0 0 1 42 0" fill="none" stroke="#facc15" stroke-width="6" stroke-linecap="round" opacity=".65"/><text x="206" y="190" fill="#c9c2d9" font-size="14" text-anchor="middle">parede</text><path d="M306 122a20 20 0 0 1 28 0" fill="none" stroke="#facc15" stroke-width="6" stroke-linecap="round" opacity=".3"/><rect x="306" y="140" width="30" height="20" rx="5" fill="#2b2140" stroke="#c9c2d9" stroke-width="3"/><text x="320" y="190" fill="#c9c2d9" font-size="14" text-anchor="middle">quarto</text></svg>',
+roteadorLugar:'<svg viewBox="0 0 400 200" role="img" aria-label="Roteador no centro e no alto da casa espalhando o sinal"><rect width="400" height="200" fill="#171126"/><path d="M52 168V84L200 26l148 58v84" fill="none" stroke="#c9c2d9" stroke-width="5"/><circle cx="200" cy="104" r="58" fill="none" stroke="#a855f7" stroke-width="4" opacity=".45"/><circle cx="200" cy="104" r="38" fill="none" stroke="#a855f7" stroke-width="4" opacity=".75"/><rect x="168" y="92" width="64" height="30" rx="8" fill="#a855f7"/><path d="M176 78a34 34 0 0 1 48 0M186 62a50 50 0 0 1 28 0" fill="none" stroke="#facc15" stroke-width="6" stroke-linecap="round"/><text x="200" y="192" fill="#fff" font-size="16" font-weight="800" text-anchor="middle">no centro e no alto rende mais</text></svg>',
+luzinhas:'<svg viewBox="0 0 400 200" role="img" aria-label="Modem com as luzinhas Power PON LOS Internet e Wi-Fi"><rect width="400" height="200" fill="#171126"/><rect x="52" y="52" width="296" height="96" rx="18" fill="#12141b" stroke="#a855f7" stroke-width="4"/><g font-size="14" font-weight="800" text-anchor="middle"><circle cx="96" cy="94" r="11" fill="#facc15"/><text x="96" y="132" fill="#fff">Power</text><circle cx="160" cy="94" r="11" fill="#facc15"/><text x="160" y="132" fill="#fff">PON</text><circle cx="224" cy="94" r="11" fill="#3a3f4d"/><text x="224" y="132" fill="#c9c2d9">LOS</text><circle cx="288" cy="94" r="11" fill="#facc15"/><text x="288" y="132" fill="#fff">Wi-Fi</text></g><text x="200" y="34" fill="#fff" font-size="17" font-weight="900" text-anchor="middle">luzinha acesa = funcionando</text><text x="200" y="182" fill="#c9c2d9" font-size="14" text-anchor="middle">LOS vermelha piscando = sem sinal da rua</text></svg>',
+avaliacao:'<svg viewBox="0 0 400 200" role="img" aria-label="Cinco estrelas douradas e nota dez em fundo vermelho Claro"><rect width="400" height="200" fill="#e30613"/><g fill="#facc15" stroke="#fff" stroke-width="2"><path d="M72 62l9 20 22 2-16 15 5 22-20-12-20 12 5-22-16-15 22-2z"/><path d="M136 62l9 20 22 2-16 15 5 22-20-12-20 12 5-22-16-15 22-2z"/><path d="M200 62l9 20 22 2-16 15 5 22-20-12-20 12 5-22-16-15 22-2z"/><path d="M264 62l9 20 22 2-16 15 5 22-20-12-20 12 5-22-16-15 22-2z"/><path d="M328 62l9 20 22 2-16 15 5 22-20-12-20 12 5-22-16-15 22-2z"/></g><text x="200" y="162" fill="#fff" font-size="34" font-weight="900" text-anchor="middle">nota 9 a 10</text></svg>',
+propria:'<svg viewBox="0 0 400 200" role="img" aria-label="Balão de conversa com explicação própria"><rect width="400" height="200" fill="#171126"/><path d="M84 42h232a24 24 0 0 1 24 24v62a24 24 0 0 1-24 24h-132l-52 34v-34H84a24 24 0 0 1-24-24V66a24 24 0 0 1 24-24z" fill="#2b2140" stroke="#a855f7" stroke-width="4"/><rect x="92" y="72" width="216" height="13" rx="6" fill="#facc15"/><rect x="92" y="98" width="160" height="13" rx="6" fill="#c9c2d9"/><rect x="92" y="124" width="190" height="13" rx="6" fill="#a855f7"/></svg>'
+};
+
+const CARTOES = [
+{id:"coaxial-fibra",titulo:"Coaxial × fibra: qual a diferença?",resumo:"Um leva o sinal por fio de cobre, o outro por luz dentro do vidro.",desenho:SVG.coaxialFibra,
+ texto:"<p>Pensa assim: o <strong>coaxial</strong> é um fio de cobre, parecido com o cabo da TV antiga. O sinal viaja por ele como eletricidade.</p><p>A <strong>fibra</strong> é um fiozinho de vidro bem fino. Dentro dele o sinal viaja como <strong>luz</strong>.</p><ul><li><strong>Coaxial (HFC):</strong> tecnologia mais antiga, funciona bem, mas o sinal perde força no caminho e sofre mais com interferência.</li><li><strong>Fibra (GPON):</strong> o sinal de luz chega mais longe, mais rápido e mais estável.</li></ul><p>Resumindo: os dois entregam internet, mas a fibra é a estrada nova, larga e sem buraco.</p>",
+ whatsapp:"Coaxial × fibra: o coaxial leva o sinal por fio de cobre (eletricidade) e a fibra leva por luz dentro de um fio de vidro. A fibra chega mais longe, mais rápida e mais estável. 📶"},
+{id:"fibra-melhor",titulo:"Por que a fibra é melhor?",resumo:"Mais velocidade, menos queda e o sinal não enfraquece no caminho.",desenho:SVG.fibraMelhor,
+ texto:"<p>A fibra é melhor por três motivos simples:</p><ol><li><strong>Mais velocidade:</strong> a luz carrega muito mais informação que o fio de cobre.</li><li><strong>Menos queda:</strong> o vidro não sofre interferência de motor, chuveiro elétrico ou fio desencapado na rua.</li><li><strong>Sinal forte até o fim:</strong> no cobre o sinal vai enfraquecendo; na fibra ele chega praticamente igual.</li></ol><p>Na prática: vídeo sem travar, jogo sem atraso e todo mundo conectado ao mesmo tempo.</p>",
+ whatsapp:"Por que a fibra é melhor? Porque o sinal viaja como luz: mais velocidade, menos queda e o sinal não enfraquece no caminho. Vídeo sem travar e todo mundo conectado ao mesmo tempo. 🚀"},
+{id:"canais-claro",titulo:"Canais de comunicação com a Claro",resumo:"App Minha Claro, site e loja: onde resolver cada coisa.",desenho:SVG.canais,
+ texto:"<p>Pra falar com a Claro sem sair de casa, o caminho mais rápido é o <strong>app Minha Claro</strong> no celular:</p><ul><li><strong>App Minha Claro:</strong> fatura, 2ª via, plano, visita técnica e avaliação do atendimento.</li><li><strong>Site da Claro:</strong> as mesmas coisas pelo computador, entrando com seu login.</li><li><strong>Loja Claro:</strong> pra trocar aparelho, plano e atendimento presencial.</li><li><strong>Central de atendimento:</strong> pelo número que aparece no app e na sua fatura.</li></ul><p>Dica: quase tudo se resolve no app, sem precisar ligar e esperar na fila.</p>",
+ whatsapp:"Canais da Claro: o app Minha Claro resolve fatura, 2ª via, plano e visita técnica sem sair de casa. Também dá pelo site da Claro e nas lojas. Quase tudo se resolve no app, sem fila. 📱"},
+{id:"segunda-via",titulo:"Como pegar a 2ª via da fatura",resumo:"No app Minha Claro, em menos de um minuto.",desenho:SVG.fatura,
+ texto:"<p>É rapidinho, direto no celular:</p><ol><li>Abra o <strong>app Minha Claro</strong> e entre com seu login.</li><li>Toque em <strong>Faturas</strong>.</li><li>Escolha o <strong>mês</strong> que você quer.</li><li>Toque em <strong>baixar</strong> ou <strong>compartilhar</strong> pra salvar o boleto e pagar no banco.</li></ol><p>Se preferir, no site da Claro o caminho é o mesmo: login, Faturas, mês, baixar.</p><p>Dica: ativando o <strong>débito automático</strong>, você nunca mais precisa caçar boleto.</p>",
+ whatsapp:"2ª via da fatura: abra o app Minha Claro → Faturas → escolha o mês → baixar ou compartilhar o boleto. Rapidinho, sem precisar ligar. 🧾"},
+{id:"wifi-quarto",titulo:"Wi-Fi não chega no quarto",resumo:"Parede, distância e espelho comem o sinal no caminho.",desenho:SVG.wifiQuarto,
+ texto:"<p>O Wi-Fi é como o som de uma caixa de som: perto dela é alto, longe e atrás da parede fica baixinho.</p><ul><li><strong>Parede grossa, laje e espelho</strong> seguram o sinal.</li><li><strong>Distância:</strong> quanto mais longe do roteador, mais fraco.</li><li><strong>Aquário, geladeira e micro-ondas</strong> também atrapalham.</li></ul><p>O que ajuda: deixar o roteador no alto e no centro da casa, longe do chão e de dentro do móvel fechado. Se a casa for grande, um <strong>ponto extra de Wi-Fi (mesh)</strong> no caminho resolve o quarto de vez.</p>",
+ whatsapp:"Wi-Fi fraco no quarto geralmente é parede e distância comendo o sinal. Deixar o roteador no alto e no centro da casa ajuda muito; casa grande pede um ponto extra de Wi-Fi (mesh). 📶"},
+{id:"roteador-lugar",titulo:"Onde o roteador rende mais",resumo:"No centro da casa, no alto e longe de metal.",desenho:SVG.roteadorLugar,
+ texto:"<p>O roteador espalha o sinal pra todos os lados, igual uma lâmpada espalha luz. Então o melhor lugar é:</p><ul><li><strong>No centro da casa</strong>, pra alcançar todos os cômodos.</li><li><strong>No alto</strong>: em cima de um móvel, nunca no chão.</li><li><strong>Fora de armário fechado</strong> e longe de espelho, aquário e metal.</li><li><strong>Longe do micro-ondas</strong> e de telefone sem fio antigo.</li></ul><p>Escondido atrás da TV ou no canto da sala, ele perde metade da força antes de começar.</p>",
+ whatsapp:"Onde o roteador rende mais: no centro da casa e no alto, fora de armário fechado e longe de espelho, metal e micro-ondas. Ele espalha o sinal igual lâmpada espalha luz. 💡"},
+{id:"luzinhas",titulo:"As luzinhas do modem",resumo:"O que cada luz quer dizer, na fibra e no coaxial.",desenho:SVG.luzinhas,versoes:{
+ fibra:{rotulo:"Fibra (GPON)",
+  texto:"<p>No modem de <strong>fibra</strong>, o normal é assim:</p><ul><li><strong>Power</strong> acesa: tem energia.</li><li><strong>PON</strong> acesa e firme: a fibra está conectada com a rua.</li><li><strong>LOS</strong> apagada: ótimo. Se ela <strong>piscar em vermelho</strong>, o sinal da fibra não está chegando.</li><li><strong>Internet/WAN</strong> acesa: conectado.</li><li><strong>Wi-Fi</strong> acesa ou piscando: a rede sem fio está no ar (piscar é uso, é normal).</li></ul><p>Se o LOS piscar vermelho, confere se o cabo fininho da fibra não dobrou ou soltou atrás do modem.</p>",
+  whatsapp:"Luzinhas do modem de fibra: Power = energia, PON firme = fibra conectada, LOS apagada = ótimo (piscando vermelho = sem sinal da rua), Wi-Fi acesa/piscando = rede no ar. 💡"},
+ coaxial:{rotulo:"Coaxial (HFC)",
+  texto:"<p>No modem <strong>coaxial</strong>, o normal é assim:</p><ul><li><strong>Power</strong> acesa: tem energia.</li><li><strong>DS</strong> acesa: achou o sinal que desce da rua.</li><li><strong>US</strong> acesa: achou o caminho de volta.</li><li><strong>Online</strong> acesa e firme: conectado e pronto pra usar.</li><li><strong>Wi-Fi</strong> acesa ou piscando: a rede sem fio está no ar.</li><li><strong>Tel</strong>: só acende se você tiver telefone fixo no plano.</li></ul><p>Se DS ou US ficarem piscando sem firmar, o sinal do cabo está fraco ou interrompido.</p>",
+  whatsapp:"Luzinhas do modem coaxial: Power = energia, DS e US firmes = sinal achado, Online firme = conectado, Wi-Fi acesa/piscando = rede no ar. DS/US piscando sem firmar = sinal do cabo fraco. 💡"}}},
+{id:"avaliar-visita",titulo:"Como avaliar a visita do técnico",resumo:"Nota de 9 a 10 em 5 passos no app Minha Claro.",desenho:SVG.avaliacao,vermelho:true,
+ texto:'<div class="destaque-vermelho"><strong>Se o atendimento do Sato te ajudou, sua nota faz a diferença! ⭐</strong><br>Nota de 9 a 10 mostra que o serviço ficou do seu agrado.</div><p>É rapidinho, no app <strong>Minha Claro</strong>:</p><ol><li>Abra o app <strong>Minha Claro</strong>.</li><li>Toque em <strong>Suporte</strong>.</li><li>Toque em <strong>Minhas Visitas</strong>.</li><li><strong>Selecione o atendimento</strong> de hoje.</li><li><strong>Registre sua avaliação</strong> com nota de <strong>9 a 10</strong>.</li></ol><p>Muito obrigado pela confiança! — Sato</p>',
+ whatsapp:"⭐ Avalie a visita do Sato: app Minha Claro → Suporte → Minhas Visitas → selecione o atendimento de hoje → registre sua avaliação com nota de 9 a 10. Muito obrigado! 🙏"}
+];
+
+const CHAVE_FAV = "tradutor-favoritos-v1";
+const CHAVE_CUSTOM = "tradutor-custom-v1";
+let favoritos = new Set();
+let proprias = [];
+try { favoritos = new Set(JSON.parse(localStorage.getItem(CHAVE_FAV) || "[]")); } catch(e){}
+try { proprias = JSON.parse(localStorage.getItem(CHAVE_CUSTOM) || "[]"); } catch(e){}
+const estado = { busca:"", soFavoritas:false };
+let abertoId = null, versaoAberta = "fibra";
+
+function salvar(){ try{ localStorage.setItem(CHAVE_FAV, JSON.stringify([...favoritos])); localStorage.setItem(CHAVE_CUSTOM, JSON.stringify(proprias)); }catch(e){} }
+function norm(s){ return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(); }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function todos(){ return CARTOES.concat(proprias.map(p => ({id:p.id,titulo:p.titulo,resumo:p.texto.slice(0,110),desenho:SVG.propria,texto:"<p>"+esc(p.texto).replace(/\n/g,"<br>")+"</p>",whatsapp:p.whatsapp||p.texto,propria:true}))); }
+function achar(id){ return todos().find(c => c.id === id); }
+
+let toastTimer = null;
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("mostrar");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("mostrar"), 3200);
+}
+async function copiar(texto){
+  try { await navigator.clipboard.writeText(texto); }
+  catch(e){
+    const ta = document.createElement("textarea");
+    ta.value = texto; document.body.appendChild(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+  }
+  toast("Copiado! É só colar no WhatsApp ✓");
+}
+function copiarCartao(id, origem){
+  const c = achar(id);
+  if (c.versoes && origem === "grade"){
+    document.getElementById("modalLuzinhas").classList.add("aberto");
+    return;
+  }
+  copiar(c.versoes ? c.versoes[versaoAberta].whatsapp : c.whatsapp);
+}
+
+function render(){
+  const lista = todos().filter(c => {
+    if (estado.soFavoritas && !favoritos.has(c.id)) return false;
+    if (estado.busca && !norm(c.titulo + " " + c.resumo).includes(norm(estado.busca))) return false;
+    return true;
+  });
+  document.getElementById("grade").innerHTML = lista.map(c =>
+    '<article class="cartao' + (c.vermelho ? " avaliacao" : "") + '" data-cartao="' + esc(c.id) + '">'
+    + '<div class="desenho">' + c.desenho + '</div>'
+    + '<div class="corpo"><h2>' + esc(c.titulo) + '</h2><p class="resumo">' + esc(c.resumo) + '</p>'
+    + '<div class="acoes">'
+    + '<button type="button" class="btn btn-principal" data-abrir="' + esc(c.id) + '">Abrir</button>'
+    + '<button type="button" class="btn btn-copiar" data-copiar="' + esc(c.id) + '">📋 Copiar</button>'
+    + '<button type="button" class="btn btn-fav' + (favoritos.has(c.id) ? " favorito" : "") + '" data-fav="' + esc(c.id) + '" aria-label="Favoritar ' + esc(c.titulo) + '">★</button>'
+    + '</div>'
+    + (c.propria ? '<button type="button" class="btn btn-excluir" data-excluir="' + esc(c.id) + '">Excluir explicação própria</button>' : "")
+    + '</div></article>').join("");
+  document.getElementById("contagem").textContent =
+    lista.length + (lista.length === 1 ? " explicação" : " explicações") +
+    (estado.soFavoritas ? " favoritas" : " pra mostrar pro cliente");
+  document.getElementById("vazio").style.display = lista.length ? "none" : "block";
+  document.getElementById("chipTodas").classList.toggle("ativo", !estado.soFavoritas);
+  document.getElementById("chipFavoritas").classList.toggle("ativo", estado.soFavoritas);
+  document.querySelectorAll("[data-abrir]").forEach(b => b.addEventListener("click", () => abrir(b.dataset.abrir)));
+  document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("click", () => copiarCartao(b.dataset.copiar, "grade")));
+  document.querySelectorAll("[data-fav]").forEach(b => b.addEventListener("click", () => alternarFav(b.dataset.fav)));
+  document.querySelectorAll("[data-excluir]").forEach(b => b.addEventListener("click", () => {
+    proprias = proprias.filter(p => p.id !== b.dataset.excluir);
+    favoritos.delete(b.dataset.excluir); salvar(); render(); toast("Explicação excluída.");
+  }));
+}
+function alternarFav(id){
+  if (favoritos.has(id)) favoritos.delete(id); else favoritos.add(id);
+  salvar(); render();
+  if (abertoId === id) document.getElementById("telaFav").classList.toggle("favorito", favoritos.has(id));
+}
+function abrir(id){
+  const c = achar(id); abertoId = id;
+  document.getElementById("telaTitulo").textContent = c.titulo;
+  document.getElementById("telaDesenho").innerHTML = c.desenho;
+  document.getElementById("telaFav").classList.toggle("favorito", favoritos.has(id));
+  const alt = document.getElementById("alternarLuzinhas");
+  alt.hidden = !c.versoes;
+  if (c.versoes) mostrarVersao(versaoAberta);
+  else document.getElementById("telaTexto").innerHTML = c.texto;
+  document.getElementById("telaCheia").classList.add("aberta");
+  document.getElementById("telaCheia").scrollTop = 0;
+  document.body.style.overflow = "hidden";
+}
+function mostrarVersao(v){
+  versaoAberta = v;
+  const c = achar(abertoId);
+  document.getElementById("telaTexto").innerHTML = c.versoes[v].texto;
+  document.querySelectorAll("#alternarLuzinhas .btn").forEach(b =>
+    b.classList.toggle("ativo", b.dataset.versao === v));
+}
+function fechar(){
+  abertoId = null;
+  document.getElementById("telaCheia").classList.remove("aberta");
+  document.body.style.overflow = "";
+}
+document.querySelectorAll("#alternarLuzinhas .btn").forEach(b =>
+  b.addEventListener("click", () => mostrarVersao(b.dataset.versao)));
+document.getElementById("fecharTela").addEventListener("click", fechar);
+document.getElementById("telaFechar2").addEventListener("click", fechar);
+document.getElementById("telaFav").addEventListener("click", () => { if (abertoId) alternarFav(abertoId); });
+document.getElementById("telaCopiar").addEventListener("click", () => { if (abertoId) copiarCartao(abertoId, "tela"); });
+document.getElementById("copiarFibra").addEventListener("click", () => {
+  document.getElementById("modalLuzinhas").classList.remove("aberto");
+  copiar(achar("luzinhas").versoes.fibra.whatsapp);
+});
+document.getElementById("copiarCoaxial").addEventListener("click", () => {
+  document.getElementById("modalLuzinhas").classList.remove("aberto");
+  copiar(achar("luzinhas").versoes.coaxial.whatsapp);
+});
+document.getElementById("cancelarCopia").addEventListener("click", () =>
+  document.getElementById("modalLuzinhas").classList.remove("aberto"));
+document.getElementById("busca").addEventListener("input", e => { estado.busca = e.target.value.trim(); render(); });
+document.getElementById("chipTodas").addEventListener("click", () => { estado.soFavoritas = false; render(); });
+document.getElementById("chipFavoritas").addEventListener("click", () => { estado.soFavoritas = true; render(); });
+document.getElementById("formCadastro").addEventListener("submit", e => {
+  e.preventDefault();
+  const titulo = document.getElementById("novoTitulo").value.trim();
+  const texto = document.getElementById("novoTexto").value.trim();
+  const whats = document.getElementById("novoWhats").value.trim();
+  if (!titulo || !texto) return;
+  proprias.push({ id:"propria-" + Date.now(), titulo, texto, whatsapp: whats });
+  salvar(); e.target.reset(); estado.soFavoritas = false; estado.busca = "";
+  document.getElementById("busca").value = ""; render();
+  toast("Explicação salva neste navegador ✓");
+});
+render();
+window.__tradutor = { CARTOES, render, abrir, fechar,
+  visiveis: () => document.querySelectorAll(".cartao").length,
+  favoritos: () => [...favoritos], proprias: () => proprias.length };
+</script>
+</body>
+</html>

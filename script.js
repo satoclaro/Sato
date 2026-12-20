@@ -149,6 +149,7 @@ function abrirAdm(){
   admPainel.hidden = false;
   sessionStorage.setItem("sato_adm","1");
   montarLinksSecretos();
+  montarAreaReservada2();
 }
 function fecharAdm(){
   admPainel.hidden = true;
@@ -965,3 +966,101 @@ document.querySelectorAll(".raios-luz").forEach((canvas)=>{
     cartao.addEventListener("pointerleave",sair);
   });
 })();
+
+
+// Área reservada 2 do ADM: índice codificado, decodificado e montado só após a senha.
+// Site estático não tem segredo de verdade: quem olhar o código com calma decodifica.
+const AREA_RESERVADA2_COD = "eyJ0aXR1bG8iOiAi8J+Xgu+4jyBDb2ZyZSBkZSBkb2N1bWVudG9zIGRhIGZhbcOtbGlhIiwgImNhdGVnb3JpYXMiOiBbIkRvY3VtZW50b3MiLCAiQ29udGFzIGRhIGNhc2EiXSwgInJlZ2lzdHJvcyI6IFtdfQ==";
+function montarAreaReservada2(){
+  const caixa = document.getElementById("areaReservada2");
+  if(!caixa || caixa.children.length) return;
+  let dados;
+  try{
+    dados = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(AREA_RESERVADA2_COD), c=>c.charCodeAt(0))));
+  }catch(e){ return; }
+  const registros = Array.isArray(dados.registros) ? dados.registros : [];
+  const categorias = Array.isArray(dados.categorias) ? dados.categorias : [];
+  const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+  const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function statusDe(r){
+    if(!r.vencimento) return ["sem", "Sem vencimento"];
+    const hoje = new Date(); hoje.setHours(0,0,0,0);
+    const v = new Date(r.vencimento + "T00:00:00");
+    const dias = Math.round((v - hoje) / 86400000);
+    if(dias < 0) return ["vencido", "Vencido há " + Math.abs(dias) + (Math.abs(dias)===1?" dia":" dias")];
+    if(dias <= 30) return ["vencendo", dias === 0 ? "Vence hoje" : "Vence em " + dias + (dias===1?" dia":" dias")];
+    return ["emdia", "Em dia"];
+  }
+  const estado = { busca:"", categoria:"Todas", situacao:"todas" };
+  caixa.innerHTML =
+    '<article class="bloco cof-caixa">'
+    + '<h3>' + esc(dados.titulo || "Documentos") + '</h3>'
+    + '<p class="cof-resumo" data-cof-resumo></p>'
+    + '<input class="cof-busca" type="search" placeholder="Buscar por nome ou pessoa…" aria-label="Buscar documento">'
+    + '<div class="cof-chips" data-cof-categorias></div>'
+    + '<div class="cof-chips" data-cof-situacoes></div>'
+    + '<div class="cof-lista" data-cof-lista></div>'
+    + '</article>';
+  const elResumo = caixa.querySelector("[data-cof-resumo]");
+  const elCats = caixa.querySelector("[data-cof-categorias]");
+  const elSits = caixa.querySelector("[data-cof-situacoes]");
+  const elLista = caixa.querySelector("[data-cof-lista]");
+  const cont = { vencido:0, vencendo:0, emdia:0, sem:0 };
+  registros.forEach(r => cont[statusDe(r)[0]]++);
+  elResumo.textContent = registros.length + (registros.length===1 ? " registro" : " registros")
+    + " • " + cont.vencido + " vencidos • " + cont.vencendo + " vencendo em 30 dias"
+    + " • " + cont.emdia + " em dia • " + cont.sem + " sem vencimento";
+  function chips(el, opcoes, atual, aoEscolher){
+    el.innerHTML = opcoes.map(([v,rot]) =>
+      '<button type="button" class="cof-chip' + (v===atual?" ativo":"") + '" data-v="' + esc(v) + '">' + esc(rot) + '</button>').join("");
+    el.querySelectorAll(".cof-chip").forEach(b => b.addEventListener("click", () => aoEscolher(b.dataset.v)));
+  }
+  function render(){
+    chips(elCats,
+      [["Todas","Todas (" + registros.length + ")"]].concat(
+        categorias.map(c => [c, c + " (" + registros.filter(r => r.categoria===c).length + ")"])),
+      estado.categoria, v => { estado.categoria = v; render(); });
+    chips(elSits,
+      [["todas","Todas situações"],["vencido","Vencidos ("+cont.vencido+")"],
+       ["vencendo","Vencendo em 30 dias ("+cont.vencendo+")"],["emdia","Em dia ("+cont.emdia+")"],
+       ["sem","Sem vencimento ("+cont.sem+")"]],
+      estado.situacao, v => { estado.situacao = v; render(); });
+    const lista = registros.filter(r => {
+      if(estado.categoria !== "Todas" && r.categoria !== estado.categoria) return false;
+      if(estado.situacao !== "todas" && statusDe(r)[0] !== estado.situacao) return false;
+      if(estado.busca && !norm((r.nome||"") + " " + (r.pessoa||"") + " " + (r.categoria||"")).includes(norm(estado.busca))) return false;
+      return true;
+    });
+    if(!registros.length){
+      elLista.innerHTML = '<p class="cof-vazio">Nenhum documento ainda. Quando um documento ou conta for cadastrado, ele aparece aqui com a foto.</p>';
+      return;
+    }
+    if(!lista.length){
+      elLista.innerHTML = '<p class="cof-vazio">Nenhum registro com essa busca/filtro.</p>';
+      return;
+    }
+    elLista.innerHTML = lista.map(r => {
+      const [classe, rotulo] = statusDe(r);
+      const venc = r.vencimento ? r.vencimento.split("-").reverse().join("/") : "sem vencimento";
+      return '<article class="cof-cartao">'
+        + '<div class="cof-meta"><span class="cof-selo cof-' + classe + '">' + esc(rotulo) + '</span>'
+        + '<span class="cof-cat">' + esc(r.categoria || "") + '</span></div>'
+        + '<h4>' + esc(r.nome || "") + '</h4>'
+        + (r.pessoa ? '<p><strong>' + esc(r.pessoa) + '</strong></p>' : "")
+        + '<p>Vencimento: ' + esc(venc) + '</p>'
+        + (r.observacao ? '<p>' + esc(r.observacao) + '</p>' : "")
+        + (r.linkFoto
+            ? '<div class="cof-acoes"><a class="btn btn-assistir" href="' + esc(r.linkFoto) + '" target="_blank" rel="noopener">Abrir foto</a>'
+              + '<button type="button" class="btn cof-copiar" data-link="' + esc(r.linkFoto) + '">Copiar link</button></div>'
+            : "")
+        + '</article>';
+    }).join("");
+    elLista.querySelectorAll(".cof-copiar").forEach(b => b.addEventListener("click", async () => {
+      try{ await navigator.clipboard.writeText(b.dataset.link); b.textContent = "Link copiado ✓"; }
+      catch(e){ b.textContent = "Não consegui copiar"; }
+    }));
+  }
+  caixa.querySelector(".cof-busca").addEventListener("input", e => { estado.busca = e.target.value.trim(); render(); });
+  render();
+}
+if(sessionStorage.getItem("sato_adm")==="1"){ montarAreaReservada2(); }
