@@ -1,3 +1,6 @@
+## v5.9 — 20/12/2026 18:25
+- Manual do Muse + 12 skills (manual-muse.html) na seção Prompts, a partir do PDF do canal Invente com IA: guia completo, 13 blocos de skill com copiar, busca/filtros, problemas comuns, ilustrações no Drive site/assets/manual-muse. Prompts Muse v1.1 com cartão do manual.
+
 # Fernando Sato — Site pessoal
 
 Versão 5.5 — 20/12/2026 14:07

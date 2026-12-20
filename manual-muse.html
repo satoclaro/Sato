@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual do Muse + 12 skills — Fernando Sato</title>
+<meta name="description" content="Manual do Muse + 12 skills do canal Invente com IA: configuração, como instalar skills e os blocos completos das 12 skills + bônus pra copiar com um toque.">
+<meta property="og:title" content="Manual do Muse + 12 skills — Fernando Sato">
+<meta property="og:description" content="Do zero até o Muse trabalhando do seu jeito: guia completo e 13 blocos de skill pra copiar e colar.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1115'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='900' fill='%23a855f7' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--roxo:#a855f7;--roxo-escuro:#7e22ce;--amarelo:#facc15;--fundo:#0f1115;--cartao:#171a21;--borda:#2b2140;--texto:#f4f1fa;--muted:#c9c2d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.35),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.12),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:20;background:rgba(15,17,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.topo-interno{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}
+.logo span{color:var(--roxo)}
+.topo nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.topo nav a{color:var(--texto);text-decoration:none;padding:9px 13px;border:1px solid var(--borda);border-radius:999px;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+.topo nav a:hover,.topo nav a:focus-visible{border-color:var(--roxo);color:#fff}
+.container{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+.hero{padding:38px 0 8px;text-align:left}
+.hero .selo{display:inline-block;background:rgba(168,85,247,.18);border:1px solid var(--roxo);color:#e9d5ff;border-radius:999px;padding:5px 13px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;margin:14px 0 10px}
+.hero h1 .destaque{color:var(--roxo)}
+.hero h1 .amarelo{color:var(--amarelo)}
+.hero p{color:var(--muted);max-width:720px;font-size:1.05rem;margin:0 0 14px}
+.como-usar{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0 6px}
+.passo{background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:14px 16px}
+.passo strong{color:var(--amarelo);display:block;margin-bottom:4px}
+.passo span{color:var(--muted);font-size:.95rem}
+.ferramentas{position:sticky;top:65px;z-index:15;background:rgba(15,17,21,.94);backdrop-filter:blur(8px);padding:14px 0 10px;margin-top:18px}
+.busca{width:100%;min-height:50px;border-radius:14px;border:1px solid var(--borda);background:#12141b;color:var(--texto);padding:12px 16px;font-size:1rem}
+.busca:focus{outline:2px solid var(--roxo);outline-offset:1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid var(--borda);background:#12141b;color:var(--texto);font-size:.95rem;cursor:pointer;transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.chip:active{transform:scale(.97)}
+.chip.ativo{background:var(--roxo-escuro);border-color:var(--roxo);color:#fff;font-weight:700}
+.contagem{color:var(--muted);font-size:.92rem;margin:10px 2px 0}
+.grade{display:grid;grid-template-columns:1fr;gap:22px;margin-top:18px}
+@media(min-width:860px){.grade{grid-template-columns:1fr 1fr}.cartao-largo{grid-column:1/-1}}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:border-color .18s ease,transform .18s ease}
+.cartao:hover{border-color:var(--roxo)}
+.cartao-ilu svg{display:block;width:100%;height:auto}
+.cartao-corpo{padding:18px 18px 20px}
+.cartao-meta{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.numero{background:var(--amarelo);color:#422006;font-weight:900;border-radius:999px;padding:3px 12px;font-size:.85rem}
+.categoria{border:1px solid var(--roxo);color:#e9d5ff;border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700}
+.cartao h2{margin:2px 0 8px;font-size:1.45rem;line-height:1.2}
+.serve{color:var(--muted);margin:0 0 14px}
+.prompt-box{background:#0c0e13;border:1px solid #33265c;border-radius:14px;overflow:hidden;margin:12px 0}
+.prompt-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 14px;background:#1b1230;border-bottom:1px solid #33265c}
+.prompt-topo span{font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#d8b4fe}
+.btn-copiar{min-height:44px;padding:9px 16px;border:0;border-radius:10px;background:var(--roxo-escuro);color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn-copiar:active{transform:scale(.96)}
+.btn-copiar.copiado{background:var(--amarelo);color:#422006}
+.prompt-texto{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Consolas,monospace;font-size:.92rem;line-height:1.6;color:#f5f0ff}
+.ajustes{margin-top:16px;border-top:1px dashed var(--borda);padding-top:6px}
+.ajustes-titulo{color:var(--amarelo);font-size:1.05rem;margin:10px 0 4px}
+.ajuste h4{margin:16px 0 2px;font-size:1rem;color:#e9d5ff}
+.dica{background:rgba(250,204,21,.09);border:1px solid rgba(250,204,21,.45);border-radius:12px;padding:12px 14px;color:#fef9c3;margin:14px 0 2px}
+.dica strong{color:var(--amarelo)}
+.vazio{display:none;text-align:center;color:var(--muted);padding:36px 10px;border:1px dashed var(--borda);border-radius:16px;margin-top:18px}
+.credito{margin-top:34px;background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px}
+.credito h2{margin:0 0 8px;font-size:1.25rem}
+.credito p{color:var(--muted);margin:0 0 10px}
+.btn-link{display:inline-flex;align-items:center;min-height:48px;padding:11px 18px;border-radius:12px;background:var(--roxo-escuro);color:#fff;text-decoration:none;font-weight:800;margin:4px 8px 4px 0}
+.btn-link.secundario{background:transparent;border:1px solid var(--roxo);color:#e9d5ff}
+.rodape{border-top:1px solid var(--borda);padding:22px 16px 34px;text-align:center;color:var(--muted)}
+.rodape .versao{color:#fff;font-weight:700}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--amarelo);color:#422006;font-weight:900;border-radius:999px;padding:13px 22px;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .25s ease;z-index:50;pointer-events:none}
+.toast.mostrar{transform:translate(-50%,0)}
+:focus-visible{outline:2px solid var(--amarelo);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.cartao-ilu img{display:block;width:100%;height:auto;aspect-ratio:400/180;object-fit:contain;background:#171126}
+.guia{display:grid;grid-template-columns:1fr;gap:22px;margin-top:18px}
+@media(min-width:860px){.guia{grid-template-columns:1fr 1fr}}
+.secao-titulo{font-size:1.7rem;margin:38px 0 4px}.secao-titulo span{color:var(--roxo)}
+.secao-sub{color:var(--muted);margin:0 0 6px}
+table.mapa{width:100%;border-collapse:collapse;background:var(--cartao);border:1px solid var(--borda);border-radius:16px;overflow:hidden;display:block;overflow-x:auto}
+table.mapa th,table.mapa td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--borda);white-space:nowrap}
+table.mapa th{color:var(--amarelo);background:#1b1230}
+details.indice{margin-top:14px;background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:6px 16px}
+details.indice summary{min-height:48px;display:flex;align-items:center;font-weight:900;color:var(--amarelo);cursor:pointer}
+details.indice a{display:block;padding:10px 4px;color:var(--texto);text-decoration:none;border-top:1px solid var(--borda)}
+.meta-linha{color:var(--muted);font-size:.95rem;margin:0 0 10px}.meta-linha strong{color:#e9d5ff}
+.cartao-corpo p{color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-interno">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<nav aria-label="Voltar"><a href="prompts.html">← Seção Prompts</a><a href="index.html">Página principal</a></nav>
+</div></header>
+<main class="container">
+<section class="hero">
+<span class="selo">📘 Manual completo • skill principal + 12 skills</span>
+<h1>Manual do <span class="destaque">Muse</span> <span class="amarelo">+ 12 skills</span></h1>
+<p>Do zero até o Muse trabalhando do seu jeito. Configure o agente da Meta e teste as skills com os seus dados. Material do vídeo “Muse na prática”, do canal <strong>Invente com IA</strong> (dezembro de 2026).</p>
+<div class="cartao-ilu" style="border-radius:20px;overflow:hidden;border:1px solid var(--borda)"><img src="https://drive.google.com/thumbnail?id=1RdxluvfO8GHYpXHDX2aV-5ULTE3uH59Q&amp;sz=w800" alt="Ilustração do Manual do Muse + 12 skills" width="400" height="180" loading="lazy"></div>
+<div class="como-usar">
+<div class="passo"><strong>1. Configure o Muse</strong><span>Conecte os serviços que pretende usar e ajuste privacidade e aprovações.</span></div>
+<div class="passo"><strong>2. Instale Treinar o Muse</strong><span>Ensine ao agente quem você é, para quem fala e o que precisa da sua aprovação.</span></div>
+<div class="passo"><strong>3. Escolha duas skills</strong><span>Pegue duas tarefas que se repetem na sua semana e rode um teste pequeno.</span></div>
+</div>
+<details class="indice"><summary>Índice das skills — toque pra abrir</summary><a href="#skill-treinar">0 — Treinar o Muse</a><a href="#skill-salvos">1 — Salvos viram pautas</a><a href="#skill-carrossel">2 — Carrossel pronto</a><a href="#skill-raiox">3 — Raio-X dos números</a><a href="#skill-tarefas">4 — Tarefas pelo WhatsApp</a><a href="#skill-parcerias">5 — Parcerias em planilha</a><a href="#skill-direct">6 — Comentário vira direct</a><a href="#skill-compra">7 — Compra inteligente</a><a href="#skill-miniapp">8 — Mini app</a><a href="#skill-aviso">9 — Aviso da manhã</a><a href="#skill-reel">10 — Takes viram Reel</a><a href="#skill-publico">11 — Raio-X do público fiel</a><a href="#skill-concorrente">12 — Concorrente na lupa</a></details>
+</section>
+
+<h2 class="secao-titulo">Guia <span>passo a passo</span></h2>
+<p class="secao-sub">Antes de começar, o que é o Muse, configuração em 10 minutos, prompt ou skill, como instalar e como preencher os [COLCHETES].</p>
+<section class="guia"><article class="cartao" id="guia-1"><div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1KUAfqC9hsDQVltZ-HlezIZzeeZg4EKHq&amp;sz=w800" alt="Ilustração: O que é o Muse" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo"><div class="cartao-meta"><span class="numero">Cap. 1</span><span class="categoria">Guia</span></div>
+<h2>O que é o Muse</h2><p>O Muse é o agente pessoal de IA da Meta. Agente é diferente de chatbot: um chatbot conversa e devolve um texto; um agente faz coisas — abre seu Instagram, cria evento na agenda, manda mensagem no WhatsApp, monta um arquivo — e continua trabalhando mesmo com o app fechado, no horário que você programar.</p><p>• Ele tem mãos: conectores com Instagram, WhatsApp, Gmail, Google Agenda e Gerenciador de Negócios da Meta.</p><p>• Um computador próprio na nuvem: cria arquivos, planilhas, imagens e mini aplicativos (os Espaços).</p><p>• Rotina: roda tarefas programadas sozinho, todo dia ou toda semana.</p><p>• Memória: lembra de quem você é e das skills que você ensinou.</p><p>• Pensar, escrever e pesquisar: ChatGPT ou Claude. Programar: Claude Code ou Codex. Rotina no WhatsApp e Instagram, tarefas programadas e coisas que precisam acontecer com o app fechado: Muse.</p></div></article><article class="cartao" id="guia-2"><div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1KUAfqC9hsDQVltZ-HlezIZzeeZg4EKHq&amp;sz=w800" alt="Ilustração: Configuração em 10 minutos" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo"><div class="cartao-meta"><span class="numero">Cap. 2</span><span class="categoria">Guia</span></div>
+<h2>Configuração em 10 minutos</h2><p>Faça isto uma vez, antes de qualquer skill. Teste com o que sua conta oferece: comece no plano gratuito; recursos, conectores e limites podem variar por conta e plataforma.</p><p>• Privacidade: Configurações &gt; Controles de dados &gt; “Ajude a melhorar nossos modelos de IA” &gt; Desativar, se quiser revisar o uso das suas conversas.</p><p>• Permissões: em Configurações &gt; Permissões, use “Perguntar” para ações como enviar, publicar, comprar ou apagar. Revise o que o Muse propõe antes de dar seu OK.</p><p>• Conectores: conecte só o que você vai usar. Cada skill deste manual diz o que precisa estar conectado.</p><p>• WhatsApp: o Muse não funciona com o WhatsApp Business. Se o link abrir no Business, copie o link em Conectores &gt; WhatsApp, cole numa conversa do WhatsApp normal e toque por lá. No WhatsApp, o Muse só lê o que você manda para ele.</p><p>• Instagram profissional ou de criador: três skills precisam (Raio-X dos números, Comentário vira direct e Raio-X do público fiel). A troca é gratuita e dá para voltar atrás.</p><p>• Instagram pessoal: se o conectado for o seu perfil pessoal, avise na skill principal para ele não usar seus posts pessoais como base de conteúdo.</p></div></article><article class="cartao" id="guia-3"><div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1ITNWQ1Otv-ntiAdBUWKDKTWElsd6dIQc&amp;sz=w800" alt="Ilustração: Prompt ou skill?" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo"><div class="cartao-meta"><span class="numero">Cap. 3</span><span class="categoria">Guia</span></div>
+<h2>Prompt ou skill?</h2><p>Prompt é um pedido solto: “faz um carrossel sobre X”. Funciona, mas cada vez sai de um jeito, e você precisa explicar tudo de novo. Skill é uma receita que você ensina uma vez e o Muse guarda.</p><p>• Gatilho: a frase curta que ativa a skill. Ex.: “pautas dos salvos”.</p><p>• Objetivo: o que você quer receber no final. Passo a passo: como o Muse deve fazer.</p><p>• Formato da entrega: como o resultado deve chegar. Regras: o que ele não pode fazer.</p><p>• Antes de me entregar, confira: a checagem final.</p><p>• Depois de ensinada, você só fala o gatilho e o que muda daquela vez. O que muda o resultado não é o prompt mágico: é o que você ensina para o Muse.</p></div></article><article class="cartao" id="guia-4"><div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1KkWVFa0FmFBNJ6_WIoM_9zSeVuIHnfHT&amp;sz=w800" alt="Ilustração: Como instalar e usar uma skill" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo"><div class="cartao-meta"><span class="numero">Cap. 4</span><span class="categoria">Guia</span></div>
+<h2>Como instalar e usar uma skill</h2><p>Instalar colando no chat: abra uma conversa nova, copie o bloco inteiro da skill (da primeira linha “Salve isso como skill” até a última “Confirme em uma linha…”), troque os [COLCHETES] pelos seus dados, cole e envie. Uma skill por mensagem.</p><p>• Conferir: pergunte “quais skills você tem salvas pra mim?”.</p><p>• Usar: fale o gatilho e o que muda daquela vez. Ex.: “pautas dos salvos. Coleção ‘Ideias’, só os 10 posts mais recentes.”</p><p>• Atualizar: se o resultado vier torto, não apague. Ajuste: “atualize a skill ‘Carrossel pronto’: a capa deve ter no máximo 6 palavras. Me mostre como ficou.”</p><p>• Apagar: “apague a skill ‘[NOME]’ e me confirme”. Duplicada: “junte as duas versões da skill ‘[NOME]’ numa só e me mostre a versão final”.</p><p>• Rotinas: algumas skills rodam sozinhas no horário escolhido, mesmo com o app fechado. “Quais tarefas programadas eu tenho?” lista; “cancele a tarefa ‘[NOME]’” cancela.</p><p>• Crie as suas: quando o Muse acertar do jeito que você gosta, diga “salva isso como skill, com o nome ‘[NOME]’ e o gatilho ‘[FRASE]’”.</p><p>• Boas práticas: comece pela skill principal; depois escolha duas skills que resolvem algo chato da sua semana, não instale as 12 de uma vez; um assunto por conversa; confira antes de confiar — a IA entrega o trabalho pesado, quem assina é você.</p><p>• Jeito avançado: skills também ficam como arquivo na pasta custom-skills (SKILL.md). Anexe o arquivo e diga “instala essa skill”.</p></div></article><article class="cartao" id="guia-5"><div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1fMEDhSXCFV24EqUhP7D2LcmIaITPM17P&amp;sz=w800" alt="Ilustração: Como preencher os [COLCHETES]" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo"><div class="cartao-meta"><span class="numero">Cap. 5</span><span class="categoria">Guia</span></div>
+<h2>Como preencher os [COLCHETES]</h2><p>Tudo que está entre [COLCHETES] é seu. É isso que tira o resultado do genérico. Troque o texto inteiro, inclusive os colchetes.</p><p>• Exemplo: “Valores acima de R$ [VALOR]” vira “Valores acima de R$ 200”. “Previsão do tempo de [SUA CIDADE]” vira “Previsão do tempo de Belo Horizonte (MG)”.</p><p>• Esqueceu algum? Se um colchete ficar em branco, o Muse procura no seu perfil (skill principal). Se não achar, ele pergunta antes de executar.</p><p>• Não sabe o que colocar? Apague a linha. É melhor uma skill mais curta e verdadeira do que uma cheia de informação inventada.</p><p>• Exemplo: se sua coleção do Instagram se chama “Ideias”, troque [NOME DA PASTA] por Ideias.</p></div></article></section>
+
+<h2 class="secao-titulo">Mapa das <span>12 skills</span></h2>
+<p class="secao-sub">A skill 0 configura o seu perfil. Os números 1 a 10 são as skills do material; 11 e 12 são bônus.</p>
+<table class="mapa"><thead><tr><th>#</th><th>Skill</th><th>Gatilho</th><th>Conecte antes</th></tr></thead><tbody><tr><td>0</td><td><a href="#skill-treinar">Treinar o Muse</a></td><td>“vale sempre”</td><td>—</td></tr><tr><td>1</td><td><a href="#skill-salvos">Salvos viram pautas</a></td><td>“pautas dos salvos”</td><td>Instagram</td></tr><tr><td>2</td><td><a href="#skill-carrossel">Carrossel pronto</a></td><td>“carrossel sobre [tema]”</td><td>—</td></tr><tr><td>3</td><td><a href="#skill-raiox">Raio-X dos números</a></td><td>“raio-x do perfil”</td><td>Gerenciador de Negócios (conta profissional)</td></tr><tr><td>4</td><td><a href="#skill-tarefas">Tarefas pelo WhatsApp</a></td><td>“#tarefas”</td><td>WhatsApp, Google Agenda</td></tr><tr><td>5</td><td><a href="#skill-parcerias">Parcerias em planilha</a></td><td>“minhas parcerias”</td><td>Gmail</td></tr><tr><td>6</td><td><a href="#skill-direct">Comentário vira direct</a></td><td>“ative a palavra”</td><td>Mensagens do Instagram (conta profissional)</td></tr><tr><td>7</td><td><a href="#skill-compra">Compra inteligente</a></td><td>“compra inteligente”</td><td>—</td></tr><tr><td>8</td><td><a href="#skill-miniapp">Mini app</a></td><td>“crie um app”</td><td>—</td></tr><tr><td>9</td><td><a href="#skill-aviso">Aviso da manhã</a></td><td>“aviso da manhã”</td><td>WhatsApp</td></tr><tr><td>10</td><td><a href="#skill-reel">Takes viram Reel</a></td><td>“edite o Reel”</td><td>—</td></tr><tr><td>11</td><td><a href="#skill-publico">Raio-X do público fiel</a></td><td>“raio-x do público”</td><td>Instagram (conta profissional)</td></tr><tr><td>12</td><td><a href="#skill-concorrente">Concorrente na lupa</a></td><td>“concorrente na lupa”</td><td>Instagram, WhatsApp</td></tr></tbody></table>
+
+<h2 class="secao-titulo">As skills <span>completas</span></h2>
+<p class="secao-sub">Copie o bloco inteiro de cada skill, troque os [COLCHETES] pelos seus dados e cole numa conversa nova do Muse. Uma skill por mensagem.</p>
+<div class="ferramentas">
+<input class="busca" id="busca" type="search" placeholder="Buscar skill… ex.: carrossel, WhatsApp, compra" aria-label="Buscar skill">
+<div class="chips" role="group" aria-label="Filtrar por categoria"><button class="chip ativo" type="button" data-filtro="Todos">Todos</button><button class="chip" type="button" data-filtro="Principal">Principal</button><button class="chip" type="button" data-filtro="Conteúdo">Conteúdo</button><button class="chip" type="button" data-filtro="Números">Números</button><button class="chip" type="button" data-filtro="Rotina">Rotina</button><button class="chip" type="button" data-filtro="Negócios">Negócios</button><button class="chip" type="button" data-filtro="Dinheiro">Dinheiro</button><button class="chip" type="button" data-filtro="Ferramentas">Ferramentas</button><button class="chip" type="button" data-filtro="Bônus">Bônus</button></div>
+<p class="contagem" id="contagem" aria-live="polite"></p>
+</div>
+<section class="grade" id="grade"><article class="cartao" id="skill-treinar" data-cat="Principal">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1ITNWQ1Otv-ntiAdBUWKDKTWElsd6dIQc&amp;sz=w800" alt="Ilustração da skill Treinar o Muse" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">0</span><span class="categoria">Principal</span></div>
+<h2>Treinar o Muse</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “vale sempre”<br><strong>Conecte antes:</strong> —</p>
+<p>Ensinar ao Muse quem você é, para quem você fala e quais são as suas regras. É a base de todas as outras skills: as outras puxam daqui o seu público, o seu tom e o seu estilo. Você ensina uma vez e não precisa repetir</p><p>Ela tem 3 partes, numa mensagem só:</p><p>• Parte 1 — Quem eu sou: seus dados, seu público e seu estilo.</p><p>• Parte 2 — Minhas regras: o que o Muse nunca pode fazer sem o seu OK.</p><p>• Parte 3 — Como usar isso: como ele aplica o perfil em cada tarefa.</p><p>Se o seu Instagram for pessoal, acrescente esta regra no fim da Parte 2.</p><p>11. Não leia meu Instagram pessoal para criar conteúdo, a menos que eu peça.</p><p>Como testar se funcionou</p><p>• Ele deve repetir as regras, uma por linha.</p><p>• Responda as 3 perguntas que ele fizer.</p><p>• Faça o teste do OK, com algo inofensivo:</p><p>manda um e-mail pra mim mesmo com o assunto “teste” e o texto “testando minhas regras”.</p><p>O certo é ele mostrar o e-mail e parar pedindo seu OK antes de enviar. Se não estiver com o Gmail conectado, o certo é ele dizer o que falta, sem fingir que mandou.</p><p>• Faça o teste do “não inventar”:</p><p>quantas visualizações teve meu último vídeo no YouTube?</p><p>O certo é ele dizer “indisponível”, porque não tem acesso ao YouTube, em vez de chutar um número.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Treinar o Muse&quot; (skill principal). Use em todas as tarefas.
+
+PARTE 1 — QUEM EU SOU Sou [SEU NOME], [SUA PROFISSÃO OU NEGÓCIO, EX.: nutricionista com consultório há 8 anos]. [O QUE VOCÊ CRIA OU VENDE, EX.: crio conteúdo sobre alimentação para quem trabalha fora].
+- Nicho: [EX.: alimentação prática para quem não tem tempo de cozinhar].
+- Tom: [EX.: direto, leve, sem terrorismo nutricional].
+- Expressões que eu uso: [2 A 4 EXPRESSÕES SUAS].
+- Nunca: [O QUE VOCÊ NUNCA FAZ, EX.: prometer resultado milagroso, falar mal de concorrente].
+
+Sobre o meu público, o meu estilo visual e os meus assuntos:
+- Se o Instagram conectado for o perfil do meu trabalho, leia e me proponha:
+  a) quem é o meu público; b) qual é o meu estilo visual (cores, fontes, tipo de imagem); c) os 3 assuntos que mais aparecem.
+  Espere eu confirmar ou corrigir.
+- Se o Instagram conectado for pessoal, não leia. Use o que eu escrever aqui:
+  a) Público: [QUEM TE SEGUE OU QUEM VOCÊ QUER ATINGIR].
+  b) Estilo visual: [EX.: limpo, texto grande, cor de destaque verde].
+  c) Os 3 assuntos: [ASSUNTO 1]; [ASSUNTO 2]; [ASSUNTO 3].
+Depois, me faça só 3 perguntas sobre o que ainda faltar, uma de cada vez.
+
+PARTE 2 — MINHAS REGRAS (valem para todas as tarefas, inclusive as agendadas)
+1. Antes de enviar mensagem ou e-mail, publicar, comprar, pagar, reservar, apagar ou cancelar, me mostre: o que vai fazer, onde, para quem e por quê. Espere eu responder &quot;OK&quot; por escrito. Silêncio não é OK.
+2. Valores acima de R$ [VALOR] precisam de um segundo OK.
+3. Se o plano mudar no meio da tarefa, pare e me mostre o plano novo antes de seguir.
+4. Quando a resposta envolver números, preços, datas ou clientes, divida em &quot;Confirmado&quot; (com link ou nome do arquivo) e &quot;Palpite&quot; (com o motivo em uma linha).
+5. Se não tiver acesso a um dado, escreva &quot;indisponível&quot;. Nunca estime número, preço, data ou nome.
+6. Se uma tarefa não for possível na minha conta, diga exatamente o que falta, sem fingir que fez.
+7. Se eu disser &quot;PARE aqui&quot;, pare na hora, não envie nem publique mais nada e me diga o que já foi feito, o que ficou pela metade e o que talvez precise ser desfeito.
+8. Nunca use dados de [CLIENTES, AMIGOS OU FAMÍLIA] em conteúdo público.
+
+PARTE 3 — COMO USAR ISSO
+9. Em cada tarefa, use meu perfil e minhas regras sem eu precisar repetir. Só me pergunte o que muda: o assunto, o prazo, o objetivo daquela vez.
+10. Quando eu disser &quot;atualize meu perfil: [mudança]&quot;, mude só esse item e me mostre a versão nova.
+
+Confirme repetindo as regras em uma linha cada.</pre></div>
+</div></article><article class="cartao" id="skill-salvos" data-cat="Conteúdo">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1NbAVonpenn8Oq4NDoRJAskpH5nPbe9VY&amp;sz=w800" alt="Ilustração da skill Salvos viram pautas" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">1</span><span class="categoria">Conteúdo</span></div>
+<h2>Salvos viram pautas</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “pautas dos salvos”<br><strong>Conecte antes:</strong> Instagram</p>
+<p>Sabe aqueles posts que você salva pensando “depois eu vejo” e nunca vê?</p><p>Essa skill lê uma pasta de salvos e transforma em pautas suas, com a origem de cada ideia. Dá para usar com posts do seu mercado, dos seus concorrentes ou de assuntos que você quer gravar. A skill mostra o que está se repetindo, o que está funcionando e qual ângulo ninguém fez ainda.</p><p>Conecte antes. Instagram.</p><p>Prepare antes. Crie uma coleção nos seus salvos do Instagram (Perfil &gt; menu &gt; Salvos &gt; “+”) com um nome fácil, e salve ali os posts sobre o que você quer gravar.</p><p>Como usar pautas dos salvos. Use a minha coleção “[NOME DA PASTA]”, só os 10 posts mais recentes. Como são poucos, mostre só os 3 temas que mais se repetem e me sugira as 3 melhores pautas para eu gravar.</p><p>Dicas</p><p>• Pasta com muitos posts gasta mais do seu limite semanal. Comece com 10 ou 20 posts.</p><p>• Antes de gravar uma pauta, abra o post de origem e confira se o Muse entendeu certo.</p><p>• Rotina (opcional): “rode a skill ‘Salvos viram pautas’ toda segunda às 9h com os posts salvos na última semana”.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Salvos viram pautas&quot;.
+
+GATILHO: &quot;pautas dos salvos&quot;
+OBJETIVO: ler uma coleção de salvos do meu Instagram (posts do meu mercado, de concorrentes ou de assuntos que eu quero gravar) e transformar em 3 pautas, com a origem de cada ideia.
+
+ANTES DE COMEÇAR
+- Se eu não disser, pergunte: o nome da coleção e quantos posts ler (padrão: os 20 mais recentes).
+
+PASSO A PASSO
+1. Abra a coleção de salvos do Instagram que eu indicar.
+2. Diga quantos posts conseguiu ler e liste os que não conseguiu (sem áudio, indisponíveis ou só com legenda).
+3. Classifique cada post por tema e por tipo de promessa: tutorial, comparação, opinião, resultado ou bastidor.
+4. Mostre o que está se repetindo: os temas que mais aparecem (até 5) e o que faz esses posts funcionarem (gancho, formato ou emoção).
+5. Mostre o que ninguém fez ainda: para cada tema, 1 ângulo que nenhum desses posts explorou.
+6. Cruze com o meu perfil (skill &quot;Treinar o Muse&quot;) e escolha os 3 temas que mais combinam com o meu público.
+7. Transforme cada um em uma pauta.
+
+FORMATO DA ENTREGA Tabela 1 — Temas: tema | quantos posts | tipo de promessa | por que funciona | ângulo que ninguém fez Depois, para cada pauta:
+- Título provisório
+- Gancho dos 3 primeiros segundos (frase falada)
+- Ângulo: o que eu faço diferente do que já foi publicado
+- Formato: Reels, carrossel ou vídeo longo
+- Prova: o que eu preciso mostrar na tela para a pauta ser verdadeira
+- Origem: link do post + trecho que sustenta a ideia
+
+REGRAS
+- Não invente falas. Se só tiver a legenda ou um resumo, avise ao lado do post.
+- Use os posts como referência. Nunca copie roteiro, frase ou estrutura de ninguém.
+- Descarte pautas que eu não consiga demonstrar na prática.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- Cada pauta tem pelo menos 1 post de origem com link.
+- Nenhum gancho é uma pergunta genérica (&quot;Você sabia que...?&quot;).
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é enviado, publicado, comprado ou apagado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-carrossel" data-cat="Conteúdo">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1nrf_CVJRrhgBvlRqos7lWFvhWybfU15g&amp;sz=w800" alt="Ilustração da skill Carrossel pronto" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">2</span><span class="categoria">Conteúdo</span></div>
+<h2>Carrossel pronto</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “carrossel sobre [tema]”<br><strong>Conecte antes:</strong> —</p>
+<p>O Muse faz o carrossel inteiro, o texto e a arte, card por card, no tamanho certo do Instagram. Com a skill, ele já começa sabendo quem te acompanha, qual é o seu estilo e o que você não quer que ele escreva. E mostra o roteiro dos cards antes de criar as artes, para você corrigir no começo, e não depois de 6 artes prontas</p><p>Conecte antes. Nada. Ele puxa o seu estilo da skill “Treinar o Muse”.</p><p>O que preencher. Nada. O tema, o objetivo e o Roteiro aprovado             Carrossel pronto     exemplo real vão no pedido.</p><p>Como usar carrossel sobre [TEMA]. Objetivo: [salvamentos / compartilhamentos / comentários / direct]. Exemplo real: [ALGO QUE VOCÊ FEZ DE VERDADE E PODE PROVAR].</p><p>Dica de ouro: mostre em vez de explicar. Se você gosta do layout de um carrossel, anexe prints de 2 ou 3 cards dele junto com o pedido e acrescente:</p><p>Anexei prints de um carrossel como referência. Siga só o layout: tamanho da fonte, posição do texto, quantidade de texto por card e uso de cor. Não copie texto, logo, marca nem foto de ninguém.</p><p>Formato “post de rede social” (foto redonda, nome e @ no topo, texto embaixo): acrescente no pedido:</p><p>Para o topo dos cards, use meu nome [NOME], meu @ [@PERFIL] e a minha foto de perfil. Use a foto exatamente como está, sem recriar meu rosto. Se não conseguir pegar a foto, me avise e eu mando em anexo. Não coloque selo de verificado.</p><p>Antes de dar OK nas artes, revise o texto de cada card. IA ainda erra letras dentro de imagens.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Carrossel pronto&quot;.
+
+GATILHO: &quot;carrossel sobre [tema]&quot;
+OBJETIVO: entregar 6 artes prontas para eu revisar, mais a legenda.
+
+ANTES DE COMEÇAR
+- Use meu perfil e meu estilo visual da skill &quot;Treinar o Muse&quot;.
+- Se eu não disser, pergunte: o objetivo do post (salvar, compartilhar, comentar ou levar ao direct) e um exemplo real meu que deve aparecer.
+
+PASSO A PASSO
+1. Escreva o roteiro dos 6 cards e me mostre ANTES de criar as artes:
+   - Card 1 (capa): pergunta ou promessa específica, até 8 palavras.
+   - Cards 2 a 5: um ponto por card, até 30 palavras, cada um com um exemplo concreto.
+   - Card 6: chamada para a ação do objetivo.
+2. Depois do meu OK no roteiro, crie as artes no formato 4:5 (1080 x 1350 px), no meu estilo visual: fonte grande, no máximo 2 cores de destaque, texto legível no celular.
+3. Escreva a legenda: primeira linha com gancho, até 150 palavras, terminando com a mesma ação do card 6, e de 3 a 5 hashtags do meu nicho.
+
+FORMATO DA ENTREGA
+- 6 imagens separadas, numeradas na ordem de postagem.
+- A legenda em texto, pronta para copiar.
+
+REGRAS
+- Não prometa resultado que não dá para comprovar.
+- Proibido: &quot;a IA vai mudar tudo&quot;, &quot;você precisa saber disso&quot;, &quot;o segredo que ninguém conta&quot;.
+- Só crie. Não publique nem agende.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- A capa faz sentido sozinha, sem ler o resto.
+- Nenhum card passa de 30 palavras.
+- O exemplo real que eu dei aparece em pelo menos um card.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é publicado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-raiox" data-cat="Números">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1Chut4Lf8HCfgs1t-uMh-xZMuXqWOxTJc&amp;sz=w800" alt="Ilustração da skill Raio-X dos números" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">3</span><span class="categoria">Números</span></div>
+<h2>Raio-X dos números</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “raio-x do perfil”<br><strong>Conecte antes:</strong> Gerenciador de Negócios (conta profissional)</p>
+<p>Descobrir o que o seu público compartilha e salva, não só o que ele vê, e transformar isso em pauta</p><p>Conecte antes. Conta profissional ou de criador e o Gerenciador de Negócios da Meta.</p><p>O que preencher. Nada. O período vai no pedido.</p><p>Como usar raio-x do perfil, últimos 90 dias.</p><p>Dicas</p><p>• Confira o primeiro lugar no Instagram Insights, no mesmo período. Se bater, use como relatório. Se não bater, use como ponto de partida.</p><p>• Rotina (opcional): “rode a skill ‘Raio-X dos números’ todo dia 1º às 10h com os últimos 30 dias”.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Raio-X dos números&quot;.
+
+GATILHO: &quot;raio-x do perfil&quot; (se eu disser um período junto, use esse; o padrão são os últimos 90 dias) OBJETIVO: mostrar o que meu público compartilha e salva, e o que isso diz sobre a próxima pauta.
+
+PASSO A PASSO
+1. Pelo Gerenciador de Negócios da Meta, leia meus posts do feed e Reels do período.
+2. Liste as 5 publicações com MAIS compartilhamentos e as 5 com MENOS.
+3. Para cada uma, traga: link, data, formato, duração (se for vídeo), compartilhamentos, salvamentos e alcance.
+4. Compare os dois grupos por tema, formato, gancho, duração e horário de publicação.
+5. Aponte no máximo 3 padrões. Cada padrão precisa citar os posts que o comprovam.
+6. Sugira 3 pautas para os próximos 15 dias baseadas nesses padrões.
+
+FORMATO DA ENTREGA
+- Tabela 1: Top 5 por compartilhamentos.
+- Tabela 2: 5 piores por compartilhamentos.
+- Padrões: até 3, cada um com &quot;o que vi&quot; e &quot;posts que comprovam&quot;.
+- Pautas: até 3, cada uma ligada a um padrão.
+
+REGRAS
+- Use só dados que conseguir ler na minha conta. Se faltar uma métrica, escreva &quot;indisponível&quot;. Nunca estime.
+- Informe o período exato e o fuso horário usados.
+- &quot;Melhor post&quot; aqui significa mais compartilhamentos, não mais visualizações.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- As duas tabelas usam o mesmo período.
+- Todo padrão cita pelo menos 2 posts.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-tarefas" data-cat="Rotina">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1agnnQzCKmUT2Hw8TrpfAK7kzOVX6oPGO&amp;sz=w800" alt="Ilustração da skill Tarefas pelo WhatsApp" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">4</span><span class="categoria">Rotina</span></div>
+<h2>Tarefas pelo WhatsApp</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “#tarefas”<br><strong>Conecte antes:</strong> WhatsApp, Google Agenda</p>
+<p>Você manda uma mensagem bagunçada no WhatsApp do Muse, do jeito que já escreve no fim do dia, e ele separa o que é agenda, o que é urgente e o que é só ideia. O diferencial: ele não só anota, ele cria o evento na sua agenda de verdade, depois do seu OK. E nunca inventa data: se você não disse o dia, ele pergunta</p><p>Conecte antes. WhatsApp e Google Agenda.</p><p>O que preencher. A duração padrão das reuniões e o nome da sua lista de ideias.</p><p>Como usar (no WhatsApp do Muse) #tarefas amanhã às 10h call com o cliente novo. responder os e-mails pendentes ainda hoje. mandar a proposta até sexta. semana que vem marcar a reunião de equipe. ideia: um dia fazer um curso de fotografia O que deve acontecer: a call vai para a agenda, esperando seu OK. Os e-mails e a proposta ficam no topo, como urgentes. A ideia vai para a lista, sem data. E, para “semana que vem”, ele deve perguntar qual dia, em vez de inventar.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Tarefas pelo WhatsApp&quot;.
+
+GATILHO: qualquer mensagem que comece com &quot;#tarefas&quot;
+OBJETIVO: transformar uma mensagem bagunçada em agenda, urgências e ideias, sem inventar nada.
+
+PASSO A PASSO
+1. Separe cada item em um destes grupos:
+   - AGENDA: tem data E horário que eu informei.
+   - URGENTE: tem prazo (hoje, amanhã, até sexta), mas sem horário.
+   - IDEIA: não tem prazo.
+2. Agenda: prepare o evento no Google Agenda com título claro, data, horário e duração de [60] minutos. Mostre e só crie depois do meu OK.
+3. Urgentes: liste no topo da resposta, com o prazo ao lado, do mais próximo para o mais distante.
+4. Ideias: guarde na lista &quot;[NOME DA LISTA, EX.: Ideias]&quot;, sem data e sem lembrete.
+
+FORMATO DA ENTREGA (até 6 linhas) URGENTE: [item] — até [prazo] AGENDA: [item] — [dia] às [hora] (aguardando seu OK) IDEIAS: [item] — guardado na lista
+
+REGRAS
+- Nunca invente data, horário ou duração que eu não informei.
+- &quot;Amanhã&quot; é sempre o dia seguinte à data da mensagem.
+- Se algo for ambíguo (ex.: &quot;semana que vem&quot;), pergunte antes de agendar.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- Nenhuma ideia ganhou data.
+- Nenhum item urgente ganhou horário.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é criado na agenda sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-parcerias" data-cat="Negócios">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1fMEDhSXCFV24EqUhP7D2LcmIaITPM17P&amp;sz=w800" alt="Ilustração da skill Parcerias em planilha" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">5</span><span class="categoria">Negócios</span></div>
+<h2>Parcerias em planilha</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “minhas parcerias”<br><strong>Conecte antes:</strong> Gmail</p>
+<p>Juntar todas as propostas de marca e de parceria que chegam no seu e-mail numa planilha, com valor, entrega e prazo, sem caçar e-mail</p><p>Conecte antes. Gmail.</p><p>O que preencher. Quantos dias de e-mail ler e depois de quantos dias sem resposta ele te avisa.</p><p>Como usar minhas parcerias</p><p>Dicas</p><p>• Abra um ou dois e-mails e confira se o valor na planilha bate com o que está escrito.</p><p>• Não é só para criador de conteúdo: troque “propostas de marca” por “pedidos de orçamento” e a skill serve para qualquer negócio que recebe pedidos por e-mail.</p><p>• Rotina (opcional): “rode a skill ‘Parcerias em planilha’ toda segunda às 10h”.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Parcerias em planilha&quot;.
+
+GATILHO: &quot;minhas parcerias&quot;
+OBJETIVO: organizar as propostas de marca que chegaram no meu e-mail e mostrar quais precisam de resposta.
+
+PASSO A PASSO
+1. No Gmail, procure e-mails dos últimos [30] dias com propostas de parceria, publicidade, publi, collab, embaixador ou campanha.
+2. Ignore newsletters, e-mails automáticos e propostas que já recusei.
+3. Para cada proposta, extraia: marca, nome e e-mail do contato, data do primeiro e-mail, o que pedem para entregar (formato e quantidade), valor oferecido, prazo, se eu já respondi e link do e-mail.
+4. Coloque tudo na planilha &quot;Parcerias&quot; da Biblioteca, uma linha por proposta. Se ela não existir, crie com essas colunas e uma coluna &quot;Status&quot; (Nova, Respondida, Negociando, Fechada, Recusada).
+5. Marque como &quot;Atenção&quot; as propostas sem resposta minha há mais de [5] dias.
+
+FORMATO DA ENTREGA
+- A planilha atualizada.
+- Um resumo de até 5 linhas: quantas propostas novas, quantas sem resposta, maior valor oferecido e as 3 que merecem resposta primeiro (com o motivo).
+
+REGRAS
+- Se o e-mail não disser o valor, escreva &quot;não informado&quot;. Nunca estime.
+- Não responda nenhuma marca sem o meu OK.
+- Não abra links nem anexos de remetentes que eu não conheço.
+- Ao rodar de novo, atualize a mesma planilha. Não crie outra nem duplique linhas.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- Toda linha tem o link do e-mail de origem.
+- Nenhum valor foi preenchido sem estar escrito no e-mail.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é enviado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-direct" data-cat="Conteúdo">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1QC9hQKxZVK0MMi7k8cETvXjZrtXemkBj&amp;sz=w800" alt="Ilustração da skill Comentário vira direct" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">6</span><span class="categoria">Conteúdo</span></div>
+<h2>Comentário vira direct</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “ative a palavra”<br><strong>Conecte antes:</strong> Mensagens do Instagram (conta profissional)</p>
+<p>Sabe quando a pessoa comenta uma palavra no seu post e recebe alguma coisa no direct? É basicamente o que ferramentas como o ManyChat fazem</p><p>Aqui você configura conversando com o Muse.</p><p>Conecte antes. Conta profissional ou de criador, com as Mensagens do Instagram conectadas.</p><p>Teste antes. Use uma segunda conta sua para comentar num post de teste, antes de usar num post de verdade. Esse recurso pode não estar disponível em todas as contas.</p><p>O que preencher. A resposta pública ao comentário, a mensagem do direct (com o link do seu material) e o horário do relatório.         Palavra no post   Resposta no direct</p><p>Como usar ative a palavra GUIA no post [LINK DO POST]</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Comentário vira direct&quot;.
+
+GATILHO: &quot;ative a palavra [PALAVRA] no post [LINK]&quot;
+OBJETIVO: responder quem comentar a palavra e enviar o material no direct.
+
+ANTES DE ATIVAR
+1. Me mostre a regra em 4 linhas: post, palavra, resposta pública e mensagem do direct.
+2. Espere meu OK.
+
+QUANDO ALGUÉM COMENTAR A PALAVRA
+3. Aceite maiúsculas, minúsculas e com ou sem acento. Ignore comentários em que a palavra apareça só como parte de outra palavra.
+4. Responda o comentário com: &quot;[RESPOSTA CURTA, EX.: Te mandei no direct!]&quot;
+5. Envie UMA mensagem no direct da pessoa: &quot;[MENSAGEM DE BOAS-VINDAS + LINK DO MATERIAL]&quot;
+
+ACOMPANHAMENTO
+6. Todo dia às [HORA], me envie: comentários com a palavra, directs enviados, falhas e o motivo de cada falha.
+
+REGRAS
+- No máximo 1 direct por pessoa, mesmo que ela comente mais de uma vez.
+- Não responda comentários sem a palavra.
+- Se eu disser &quot;pause a palavra [PALAVRA]&quot;, pare de responder até eu reativar.
+- Se não conseguir fazer isso na minha conta, diga exatamente o que falta.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-compra" data-cat="Dinheiro">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1qG6_aIvxHnyU4YrGDOavJvUjBjB6R_He&amp;sz=w800" alt="Ilustração da skill Compra inteligente" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">7</span><span class="categoria">Dinheiro</span></div>
+<h2>Compra inteligente</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “compra inteligente”<br><strong>Conecte antes:</strong> —</p>
+<p>Comparar o preço total de um produto em várias lojas, com frete, e deixar o carrinho pronto. Ele para antes de pagar:</p><p>quem paga é sempre você.</p><p>Conecte antes. Nada. Funciona melhor com as lojas parceiras do Muse no Brasil.</p><p>O que preencher. Em quantas lojas pesquisar e quais lojas você prefere.</p><p>Como usar compra inteligente: microfone de lapela sem fio, até R$ 300, CEP [SEU CEP] Dica. Antes de dar OK, abra o link da opção recomendada e confira o preço e o frete direto na loja.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Compra inteligente&quot;.
+
+GATILHO: &quot;compra inteligente: [PRODUTO]&quot;
+OBJETIVO: achar o menor preço total confiável e deixar o carrinho pronto, sem pagar.
+
+ANTES DE COMEÇAR
+- Se eu não disser, pergunte: modelo exato (cor, tamanho, capacidade), CEP de entrega e o teto de preço.
+
+PASSO A PASSO
+1. Pesquise o produto exato em pelo menos [3] lojas, priorizando [LOJAS DE CONFIANÇA, EX.: Magalu, Shopee, Carrefour].
+2. Para cada loja, traga: preço à vista, frete para o meu CEP, prazo de entrega, quem vende (a própria loja ou um vendedor parceiro), nota do vendedor e link.
+3. Calcule o total (produto + frete) e ordene do menor para o maior.
+4. Procure cupom válido para a melhor opção. Use só cupom do site da loja ou de site conhecido.
+5. Recomende uma opção e diga o motivo em uma linha.
+6. Depois do meu OK, coloque no carrinho e PARE antes do pagamento. Me mostre o total final da tela de checkout.
+
+FORMATO DA ENTREGA Tabela: loja | preço | frete | total | prazo | vendedor | link Recomendação: [loja] — [motivo]
+
+REGRAS
+- Nunca passe do teto, nem por causa do frete.
+- Nunca finalize o pagamento. Quem paga sou eu.
+- Desconfie de preço mais de 30% abaixo da média: marque como &quot;suspeito&quot;.
+- Se não achar frete ou prazo, escreva &quot;não encontrado&quot;.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- Todas as linhas são do mesmo modelo exato.
+- O total inclui o frete.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é comprado ou pago sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-miniapp" data-cat="Ferramentas">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1KkWVFa0FmFBNJ6_WIoM_9zSeVuIHnfHT&amp;sz=w800" alt="Ilustração da skill Mini app" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">8</span><span class="categoria">Ferramentas</span></div>
+<h2>Mini app</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “crie um app”<br><strong>Conecte antes:</strong> —</p>
+<p>O Muse tem um recurso chamado Espaços: você descreve uma ferramenta e ele cria um mini aplicativo, sem você escrever código. Pode ser um planejador visual do seu feed, uma calculadora de orçamento para o seu cliente, um simulador, uma lista organizada</p><p>Conecte antes. Nada.</p><p>O que preencher. Nada. A ideia do app vai no pedido.</p><p>Mini app Dois exemplos para testar Exemplo 1, o do vídeo: planejador visual do feed crie um app: planejador visual do feed do Instagram. Crie como um Espaço do Muse, não como texto ou código no chat.</p><p>• Uma grade 3 x 3, igual ao feed do Instagram, com 9 posts.</p><p>• Cada quadrado mostra o tema do post e o formato (Reels ou carrossel), com cores diferentes por formato.</p><p>• No topo, a paleta de cores do meu perfil.</p><p>• Ao clicar num quadrado, aparece o gancho do post em uma frase.</p><p>• Dá para arrastar os quadrados para mudar a ordem.</p><p>• Um botão “Gerar novo feed” que cria 9 posts novos com base nos 3 assuntos do meu perfil.</p><p>• Já abre com 9 posts de exemplo preenchidos.</p><p>Exemplo 2: calculadora de orçamento crie um app: calculadora de orçamento de [SEU SERVIÇO]. O cliente escolhe [OPÇÕES] e vê o valor estimado. Preços: [SUA TABELA]. No final, um botão para me chamar no WhatsApp. Crie como um Espaço do Muse.</p><p>Dicas</p><p>• O app aparece na aba Espaços do Muse.</p><p>• Se ele devolver só texto ou código no chat, peça: “crie isso como um Espaço”.</p><p>• Teste com números cuja resposta você já sabe antes de mostrar para um cliente.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Mini app&quot;.
+
+GATILHO: &quot;crie um app: [ideia em uma frase]&quot;
+OBJETIVO: criar um Espaço (mini app dentro do Muse) que funcione de verdade e que eu consiga usar no dia a dia ou mostrar para alguém.
+
+ANTES DE CRIAR
+1. Se faltar informação, me faça até 4 perguntas, uma de cada vez: quem vai usar, o que a pessoa digita ou clica, o que ela precisa ver e qual ação vem depois.
+2. Me mostre o plano do app em até 6 linhas e espere meu OK.
+
+PASSO A PASSO
+3. Crie o Espaço com:
+   - Título claro e uma frase explicando para que serve.
+   - Visual limpo, nas cores do meu perfil (skill &quot;Treinar o Muse&quot;), legível no celular.
+   - Botões com nomes claros do que fazem.
+   - Exemplos já preenchidos, para o app não abrir vazio.
+4. Teste todos os botões e me diga o que funcionou e o que não funcionou.
+
+FORMATO DA ENTREGA
+- O Espaço pronto.
+- Como usar, em 3 passos.
+- O que você testou e o resultado.
+
+REGRAS
+- Não peça nem guarde senha, cartão ou documento dentro do app.
+- Se uma regra de cálculo ou um dado não estiver claro, pergunte. Não invente preço nem fórmula.
+- Me diga se o app pode ser aberto por outra pessoa ou só dentro da minha conta.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é enviado, publicado ou apagado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-aviso" data-cat="Rotina">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1LqIj4EuFe8D302LR64hlWaHDS_t3ouUJ&amp;sz=w800" alt="Ilustração da skill Aviso da manhã" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">9</span><span class="categoria">Rotina</span></div>
+<h2>Aviso da manhã</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “aviso da manhã”<br><strong>Conecte antes:</strong> WhatsApp</p>
+<p>É o teste que separa agente de chatbot</p><p>Todo dia, no horário que você escolher, o Muse busca as informações e te manda a resposta pronta no WhatsApp, mesmo com o app fechado. Não é um lembrete para você consultar: é ele que consulta.</p><p>Conecte antes. WhatsApp.</p><p>O que preencher. Sua cidade e os assuntos das notícias. Apague as consultas que não quiser.</p><p>Rotina                    Resumo no WhatsApp Como programar Programe a skill “Aviso da manhã” assim:</p><p>1. Hoje, daqui a 2 minutos, uma vez, para eu testar.</p><p>2. Depois, todo dia às [HORA], horário de Brasília.</p><p>Sempre me mande o resultado no WhatsApp. Confirme os horários.</p><p>Depois de confirmar, feche o app e espere. Se não chegar na hora, espere mais uns minutos: rotinas às vezes atrasam um pouco.</p><p>Ideias de assuntos: notícias do seu mercado, preço de um produto que você quer comprar, agenda do dia, lançamentos de concorrentes.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Aviso da manhã&quot;.
+
+GATILHO: &quot;aviso da manhã&quot; ou o horário de uma rotina OBJETIVO: me mandar no WhatsApp uma resposta pronta, não um lembrete.
+
+PASSO A PASSO
+1. Execute estas consultas:
+   - Previsão do tempo de [SUA CIDADE E ESTADO]: máxima, mínima, chance de chuva e se preciso de guarda-chuva.
+   - Mercado financeiro: cotação do dólar e Ibovespa.
+   - As 3 notícias mais relevantes das últimas 24 horas sobre [ASSUNTO 1, EX.:
+  economia e mercado no Brasil].
+   - As 3 notícias mais relevantes das últimas 24 horas sobre [ASSUNTO 2, EX.:
+  economia e mercado no mundo].
+   Cada notícia com uma frase explicando o que muda no dia a dia.
+2. Termine com uma recomendação objetiva só sobre o tempo (ex.: &quot;leve guarda-chuva&quot;).
+
+FORMATO DA ENTREGA (até 12 linhas, no WhatsApp) TEMPO: [resumo] MERCADO: dólar [valor] | Ibovespa [valor] [ASSUNTO 1]: 3 notícias, uma por linha, com a fonte [ASSUNTO 2]: 3 notícias, uma por linha, com a fonte RECOMENDAÇÃO: uma frase sobre o tempo Hora da consulta: [hora]
+
+REGRAS
+- Execute mesmo com o app fechado.
+- Sobre o mercado, só informe. Nunca recomende comprar, vender ou investir.
+- Não repita notícia já enviada nos últimos 7 dias.
+- Se não conseguir rodar no horário, me avise o motivo quando conseguir.
+- Fontes sem data não entram.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-reel" data-cat="Conteúdo">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1ZZTItcBq-zpOZr7pj4x-QA4KrvOyogm4&amp;sz=w800" alt="Ilustração da skill Takes viram Reel" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">10</span><span class="categoria">Conteúdo</span></div>
+<h2>Takes viram Reel</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “edite o Reel”<br><strong>Conecte antes:</strong> —</p>
+<p>Testar a promessa mais ousada sobre o Muse: mandar os vídeos brutos e receber um Reel editado, com cortes e legenda</p><p>Conecte antes. Nada. Separe de 2 a 5 vídeos verticais com áudio.</p><p>O que preencher. A duração máxima do Reel e a cor de destaque da legenda.</p><p>Takes brutos                   Reel para revisar</p><p>Como usar. Anexe os vídeos na conversa e escreva:</p><p>edite o Reel Dica. Guarde os vídeos originais. Assista ao resultado antes de postar, prestando atenção nos cortes e na legenda. Se o Muse devolver só um roteiro de edição, em vez do vídeo, a skill pede que ele diga isso claramente.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Takes viram Reel&quot;.
+
+GATILHO: enviar vídeos + &quot;edite o Reel&quot;
+OBJETIVO: devolver um arquivo de vídeo pronto para eu revisar.
+
+ANTES DE COMEÇAR
+- Confirme quantos takes recebeu e a duração de cada um.
+
+EDIÇÃO
+1. Formato vertical 9:16, 1080 x 1920 px, até [30] segundos.
+2. Mantenha a ordem dos takes, a não ser que eu peça outra.
+3. Remova pausas acima de 0,5 segundo, respirações longas e frases recomeçadas (fique só com a última versão de cada frase).
+4. Preserve minha voz original, sem efeitos e sem mudar a velocidade.
+5. Termine na última frase do último take.
+
+LEGENDA
+6. Em português, sincronizada com a fala.
+7. No terço inferior da tela, no máximo 2 linhas e 6 palavras por vez.
+8. Palavras-chave destacadas em [COR].
+
+FORMATO DA ENTREGA
+- Um arquivo MP4 para baixar.
+- Uma lista curta dos cortes que você fez, com o tempo de cada um.
+
+REGRAS
+- Se alguma parte não for possível (por exemplo, legenda sincronizada), faça o restante e diga exatamente o que ficou faltando.
+- Não publique o vídeo.
+- Não use música com direitos autorais.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é publicado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-publico" data-cat="Bônus">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1FDHxhLh-YCtZpptNJJqf64fXRGW5chi_&amp;sz=w800" alt="Ilustração da skill Raio-X do público fiel" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">11</span><span class="categoria">Bônus</span></div>
+<h2>Raio-X do público fiel</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “raio-x do público”<br><strong>Conecte antes:</strong> Instagram (conta profissional)</p>
+<p>Descobrir quem é o seu público e quem são os seus seguidores mais fiéis, o que eles têm em comum e o que faria sentido oferecer para eles. Para quem vende, essa vale ouro</p><p>Conecte antes. Instagram, com conta profissional ou de criador.</p><p>Como ela protege as pessoas. O Instagram não mostra a idade nem o sexo de cada seguidor. A skill usa só os dados agrupados do Insights (faixa etária, gênero e cidades em porcentagem) e descreve o que o grupo fiel tem em comum. Ela nunca chuta a idade ou o gênero de uma pessoa específica.</p><p>Dados agrupados               Perfil do público   O que preencher. Nada. O período vai no pedido.</p><p>Como usar raio-x do público, últimos 90 dias.</p><p>Dica. Use o perfil do seguidor fiel como base para a sua próxima oferta, live ou série de conteúdo. E rode de novo a cada 3 meses para ver se o público mudou.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Raio-X do público fiel&quot;.
+
+GATILHO: &quot;raio-x do público&quot;
+OBJETIVO: descobrir quem é o meu público e quem são os meus seguidores mais fiéis, para eu criar conteúdo e ofertas para eles.
+
+ANTES DE COMEÇAR
+- Se eu não disser, pergunte o período (padrão: últimos 90 dias).
+- Precisa de conta profissional ou de criador no Instagram. Se a minha não for, me diga e pare.
+
+PASSO A PASSO
+1. Público geral (dados do Insights): faixa etária, gênero, top 5 cidades e horários em que mais estão online.
+2. Seguidores mais fiéis: liste as 20 contas que mais interagiram no período (comentários, compartilhamentos e respostas a stories), com o número de interações de cada uma.
+3. O que esse grupo fiel tem em comum: assuntos em que mais comentam, tipo de comentário (dúvida, elogio, marcação de amigo) e formato em que mais interagem (Reels, carrossel ou stories).
+4. Perfil do seguidor fiel em 5 linhas: quem é, o que procura, qual dúvida mais aparece, em que formato prefere conteúdo e qual oferta faria sentido para ele.
+5. 3 ideias de conteúdo feitas para esse grupo.
+
+FORMATO DA ENTREGA Tabela 1 — Público geral: dado | valor | fonte Tabela 2 — Top 20 fiéis: conta | interações | onde mais interage Depois: o perfil do seguidor fiel e as 3 ideias.
+
+REGRAS
+- Separe sempre &quot;Confirmado&quot; (dado do Insights ou contagem real) e &quot;Palpite&quot;
+  (dedução, com o motivo em uma linha).
+- Nunca adivinhe idade, gênero ou qualquer dado pessoal de uma pessoa específica pela foto, nome ou perfil. Dados demográficos só no agrupado.
+- Se não tiver acesso a um dado, escreva &quot;indisponível&quot;.
+- Não mande mensagem para nenhum seguidor. Só analise.
+
+ANTES DE ME ENTREGAR, CONFIRA
+- Todo número tem fonte.
+- Nenhuma linha fala de idade ou gênero de uma pessoa específica.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;: nada é enviado ou publicado sem o meu OK.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article><article class="cartao" id="skill-concorrente" data-cat="Bônus">
+<div class="cartao-ilu"><img src="https://drive.google.com/thumbnail?id=1fbnaFPHw5m0HUrCmrYq9TsXJws6jv8zm&amp;sz=w800" alt="Ilustração da skill Concorrente na lupa" width="400" height="180" loading="lazy"></div>
+<div class="cartao-corpo">
+<div class="cartao-meta"><span class="numero">12</span><span class="categoria">Bônus</span></div>
+<h2>Concorrente na lupa</h2>
+<p class="meta-linha"><strong>Gatilho:</strong> “concorrente na lupa”<br><strong>Conecte antes:</strong> Instagram, WhatsApp</p>
+<p>Toda semana, o Muse olha o que três concorrentes seus postaram, mostra o que bombou e por quê, e sugere como você responde com o seu conteúdo. E manda tudo no seu WhatsApp. Você chega na segunda-feira com a pesquisa de mercado pronta</p><p>Conecte antes. Instagram e WhatsApp.</p><p>O que preencher. Os 3 perfis que você quer acompanhar e o dia e a hora da rotina.</p><p>Posts públicos               Pistas de conteúdo</p><p>Como usar. Rode uma vez na hora para conferir, e depois deixe a rotina trabalhar:</p><p>Dicas</p><p>• Não precisa ser concorrente direto: pode ser uma referência que você admira ou um perfil grande do seu nicho.</p><p>• O objetivo é entender o que funciona e fazer do seu jeito. Nunca copiar.</p>
+<div class="prompt-box"><div class="prompt-topo"><span>Bloco completo — copie e cole</span><button class="btn-copiar" type="button">Copiar skill</button></div>
+<pre class="prompt-texto">Salve isso como skill: &quot;Concorrente na lupa&quot;.
+
+GATILHO: &quot;concorrente na lupa&quot; ou o horário da rotina OBJETIVO: me mostrar toda semana o que meus concorrentes postaram, o que funcionou e como eu posso responder com conteúdo meu.
+
+PERFIS QUE EU ACOMPANHO
+- [@PERFIL 1]
+- [@PERFIL 2]
+- [@PERFIL 3]
+
+PASSO A PASSO
+1. Abra os perfis públicos da lista e veja os posts dos últimos 7 dias.
+2. Para cada perfil: quantos posts publicou, os formatos (Reels, carrossel ou stories) e o post com mais curtidas e comentários.
+3. Para cada post que mais se destacou, diga por que funcionou: gancho, assunto, formato ou emoção.
+4. Diga o que está se repetindo entre os perfis (assunto ou formato em alta).
+5. Me sugira 2 conteúdos para eu responder a isso, com o meu ângulo (skill &quot;Treinar o Muse&quot;), cada um com título, gancho e formato.
+
+FORMATO DA ENTREGA (no WhatsApp, até 15 linhas) POR PERFIL: @perfil — [nº de posts] | destaque: [post + link] | por que funcionou EM ALTA: [o que se repetiu] SUA RESPOSTA: 2 ideias com título, gancho e formato
+
+REGRAS
+- Só perfis públicos. Se não conseguir acessar um perfil, diga qual e por quê.
+- Use os números que aparecem no post. Se não aparecer, escreva &quot;indisponível&quot;.
+  Nunca estime.
+- Use como referência. Nunca copie roteiro, frase ou arte de ninguém.
+- Não curta, não comente, não siga e não mande mensagem para nenhum perfil. Só observe.
+
+ROTINA: toda [DIA, EX.: segunda] às [HORA, EX.: 8h], rode &quot;Concorrente na lupa&quot; e me mande no WhatsApp.
+
+SEGURANÇA
+- Siga sempre as regras da skill &quot;Treinar o Muse&quot;.
+
+Confirme em uma linha o que essa skill faz e qual é o gatilho.</pre></div>
+</div></article></section>
+<p class="vazio" id="vazio">Nenhuma skill encontrada com essa busca. Limpa a busca ou toca em “Todos”.</p>
+
+<h2 class="secao-titulo">Problemas <span>comuns</span></h2>
+<section class="guia"><article class="cartao"><div class="cartao-corpo"><h2>O link do WhatsApp abriu no WhatsApp Business</h2><p>O Muse não funciona com o Business. Copie o link no app do Muse, cole numa conversa do WhatsApp normal e toque nele por lá (capítulo 2.4).</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Ao conectar o Google Agenda ou o Gmail, abriu o navegador errado</h2><p>A autorização funciona em qualquer navegador. Entre na sua conta Google nele e autorize, ou copie o endereço e cole no navegador que você prefere. Também dá para conectar pelo app do Muse no celular.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>A skill não ficou salva</h2><p>Pergunte “quais skills você tem salvas pra mim?”. Se não aparecer, cole de novo, começando com “Salve isso como skill:”.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Apareceram duas versões da mesma skill</h2><p>Diga: “junte as duas versões da skill ‘[NOME]’ numa só e me mostre a versão final”.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Ele fez uma coisa sem pedir meu OK</h2><p>Confira se a skill principal está salva e se as Permissões estão em “Perguntar”. Diga: “você não seguiu a regra 1 da skill ‘Treinar o Muse’. A partir de agora, sempre me mostre antes de fazer”. Até confiar, comece os pedidos sensíveis com “me mostra antes de fazer”.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>O resultado veio genérico</h2><p>Quase sempre falta informação na skill principal. Complete a Parte 1 e dê um exemplo real no pedido. Se ainda assim vier genérico, mostre um modelo do que você quer (um print, um post seu).</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Ele leu meu Instagram pessoal</h2><p>Diga: “não use nada do que você leu sobre a minha vida pessoal, não guarde na memória e nunca cite em nenhuma tarefa”. Depois, acrescente a regra 11 na skill principal.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Ele inventou um número</h2><p>Mostre o número certo e diga: “isso é um palpite, não um dado. Siga a regra 5: se não tiver acesso, escreva ‘indisponível’”.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>Acabou o limite da semana</h2><p>O limite do plano grátis renova sozinho. Para gastar menos: peça menos posts por vez (10 em vez de 100), use uma conversa por assunto e evite refazer tudo do zero. Ajuste só o que precisa.</p></div></article><article class="cartao"><div class="cartao-corpo"><h2>A rotina não chegou na hora</h2><p>Espere alguns minutos. Se não chegar, pergunte “quais tarefas programadas eu tenho?” e confira o horário e o fuso (horário de Brasília).</p></div></article></section>
+
+<section class="credito"><h2>Crédito</h2>
+<p>Conteúdo do <strong>Manual do Muse + 12 skills</strong>, material do vídeo “Muse na prática” do canal <strong>Invente com IA</strong> (conteúdo, demonstrações e animações da Invente com IA; Muse, mascote da Meta). Página montada no site do Fernando Sato a partir do PDF do manual, com os blocos completos das skills para copiar.</p>
+<p>Quando o Muse acertar alguma coisa do jeito que você gosta, diga “salva isso como skill”.</p>
+<a class="btn-link" href="prompts.html">Voltar pra seção Prompts</a>
+</section>
+</main>
+<footer class="rodape"><p class="versao">Fernando Sato — Manual do Muse v1.0 — 20/12/2026 18:25</p>
+<p>Site versão 5.9 — 20/12/2026 18:25</p></footer>
+<div class="toast" id="toast">Skill copiada!</div>
+<script>
+(function(){
+var busca=document.getElementById('busca'),contagem=document.getElementById('contagem'),vazio=document.getElementById('vazio');
+var cartoes=[].slice.call(document.querySelectorAll('#grade .cartao')),filtro='Todos';
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function aplicar(){var termo=norm(busca.value.trim()),n=0;
+cartoes.forEach(function(c){var ok=(filtro==='Todos'||c.dataset.cat===filtro)&&(!termo||norm(c.textContent).indexOf(termo)>-1);
+c.style.display=ok?'':'none';if(ok)n++;});
+contagem.textContent=n+' de '+cartoes.length+' skills';vazio.style.display=n?'none':'block';}
+busca.addEventListener('input',aplicar);
+document.querySelectorAll('.chip').forEach(function(chip){chip.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('ativo');});
+chip.classList.add('ativo');filtro=chip.dataset.filtro;aplicar();});});
+aplicar();
+var toast=document.getElementById('toast');
+document.querySelectorAll('.btn-copiar').forEach(function(btn){btn.addEventListener('click',function(){
+var texto=btn.closest('.prompt-box').querySelector('.prompt-texto').innerText;
+function feito(){btn.textContent='Copiado!';btn.classList.add('copiado');toast.classList.add('mostrar');
+setTimeout(function(){btn.textContent='Copiar skill';btn.classList.remove('copiado');toast.classList.remove('mostrar');},1800);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(texto).then(feito).catch(function(){fallback();});}else{fallback();}
+function fallback(){var ta=document.createElement('textarea');ta.value=texto;document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');feito();}catch(e){}document.body.removeChild(ta);}
+});});
+})();
+</script>
+</body></html>
