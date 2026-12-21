@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Anne Midori — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Anne Midori: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w900" alt="Anne Midori" data-lb="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w1200" data-cap="Retrato de estúdio com renda preta e cabelo curto com franja"><figcaption>Retrato de estúdio com renda preta e cabelo curto com franja · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Anne Midori</h1>
+<p class="sub">Brasileira, de ascendência japonesa (descendência oriental citada nas matérias e no perfil &#x27;japa&#x27; das redes…</p>
+<p>Anne Midori começou cedo: as matérias e a própria entrevista dela ao Pagodcast contam que virou modelo aos 13 anos, passando por rádio e concursos de beleza. Antes da fama adulta, morou cerca de dois anos no Japão trabalhando em fábrica — experiência que ela mesma relatou no podcast — e voltou ao Brasil, onde os shows em casas noturnas…</p>
+<div class="chips"><span class="chip">🌎 Brasileira, de ascendência japonesa</span><span class="chip">🎂 DIVERGENTE entre bases públicas — não cr</span><span class="chip">🎬 Modelo desde os 13 anos; filmes adultos </span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>18</b><span>trabalhos de destaque</span></div><div class="stat"><b>1</b><span>prêmios/indicações</span></div><div class="stat"><b>12</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>DIVERGENTE entre bases públicas — não cravar: IMDb diz 26 de julho de 1982, Salvador (BA); TMDB/bases derivadas dizem 11 de setembro de 1984, Salvador; Wikidata/agregadores dizem 9 de novembro de 1984, Bahia. Sem docu…</dd></div><div><dt>Local de nascimento</dt><dd>Salvador, Bahia (IMDb/TMDB); algumas bases citam só Bahia</dd></div><div><dt>Nacionalidade</dt><dd>Brasileira, de ascendência japonesa (descendência oriental citada nas matérias e no perfil &#x27;japa&#x27; das redes dela)</dd></div><div><dt>Altura</dt><dd>1,62–1,65 m conforme a ficha (IMDb 1,65 m; agregadores 1,62–1,63 m)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34B-23-34 (polegadas, ficha profissional de agregadores; cerca de 86-58-86 cm) — dado de ficha da época, não confirmado por ela</dd></div><div><dt>Anos de atividade</dt><dd>Modelo desde os 13 anos; filmes adultos Brasileirinhas a partir de 2006/2007 até cerca de 2012; retorno em 2021 após cerca de 10 anos afastada (Pagodcast #40, out/2021), com títulos Brasileirinhas de 2021</dd></div><div><dt>Estúdios e produtoras</dt><dd>Brasileirinhas (contrato de exclusividade citado nas matérias), Sexy Prive Brasileirinhas (TV paga, programa Calcinha Justa)</dd></div><div><dt>Créditos</dt><dd>IMDb lista 14 créditos (2007–2012); bases de 2021 somam ao menos 3 títulos do retorno. Total completo não localizado em base confiável (IAFD sem perfil na busca).</dd></div><div><dt>Também creditada como</dt><dd>Yumi Saito — crédito principal nos filmes Brasileirinhas, Yumi Sato — crédito em Revelações Anais 2, Sayuri Hamasaki — apelido listado no IMDb e em bases de performers</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos"></span>Modelo aos 13 e a temporada no Japão</summary><div class="corpo">Anne Midori começou cedo: as matérias e a própria entrevista dela ao Pagodcast contam que virou modelo aos 13 anos, passando por rádio e concursos de beleza. Antes da fama adulta, morou cerca de dois anos no Japão trabalhando em fábrica — experiência que ela mesma relatou no podcast — e voltou ao Brasil, onde os shows em casas noturnas abriram caminho para a TV e para o cinema adulto. A ficha do TMDB cita a boate Real Privê, em Goiânia, e uma passagem pelo programa Sem Controle (No Control), do SBT, já em São Paulo.</div></details><details class="era"><summary><span class="anos">2006–2009</span>Yumi Saito, a gueixa da Brasileirinhas</summary><div class="corpo">Foi na Brasileirinhas, a maior produtora do país, que ela virou estrela. Creditada como Yumi Saito, protagonizou Histórias de uma Gueixa (2006 nas matérias; 2008 no IMDb), com contrato de exclusividade, e emendou uma sequência de títulos que viraram clássicos da era do DVD: Sex Machine 2, Sádica, À Flor da Pele e Funk (2007), Confissões, Forum 25, Rio Sex Mar e Revelações Anais 2 (2008), Pecado Final, Funk 2 e Celebridades em Foco (2009). A Wikipédia da Brasileirinhas a lista entre os nomes mais famosos da casa, ao lado de Monica Mattos, Júlia Paes e Kid Bengala — com quem ela também contracenou. O Manual do Homem Moderno a chamou de &#x27;versão brasileira da Asa Akira&#x27;.</div></details><details class="era"><summary><span class="anos">2009–2012</span>TV paga, cinema convencional e o afastamento</summary><div class="corpo">Em 2009, depois de Pecado Final — capítulo final da trilogia de Leila Lopes —, Anne e Leila viraram amigas e apresentaram juntas o programa Calcinha Justa no canal pago Sexy Prive Brasileirinhas. O passo seguinte foi o cinema convencional: em Dois Coelhos (2012), de Afonso Poyart, ela é creditada como Stripper 4, ao lado das colegas Júlia Paes, Angela Sabrina e Carol Miranda. Depois disso, ela se afastou dos filmes por cerca de uma década.</div></details><details class="era"><summary><span class="anos">2021– </span>O retorno</summary><div class="corpo">Em outubro de 2021, Anne reapareceu no Pagodcast #40 celebrando o retorno após 10 anos, falando da nostalgia dos fãs que cresceram vendo os DVDs de 2006 e anunciando canal próprio. O retorno rendeu títulos novos na Brasileirinhas, como Fodinhas da Elisa e Vizinhas Gostosas 6 (2021) e Escritório da Sacanagem 3: Home Office, em que ela estampa a capa de macacão listrado. Nas redes, o perfil oficial se apresenta como &#x27;a japa mais quente do Brasil&#x27;, com shows e eventos temáticos Brasil–Japão.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>13 anos</b> — </button><div class="det"></div></div><div class="marco"><button><b>antes da fama</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012–2021</b> — </button><div class="det"></div></div><div class="marco"><button><b>2021</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (12 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w1200" data-cap="Retrato de estúdio com renda preta e cabelo curto com franja"><figcaption>Retrato de estúdio com renda preta e cabelo curto com franja</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1n03jBigdHWKekUDgXADXn5CUJSgW33un&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1n03jBigdHWKekUDgXADXn5CUJSgW33un&sz=w1200" data-cap="Close de estúdio com brincos grandes, fundo branco"><figcaption>Close de estúdio com brincos grandes, fundo branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1cbmL3Hp4YuahU2dreI516ZmHSBAfqPtK&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cbmL3Hp4YuahU2dreI516ZmHSBAfqPtK&sz=w1200" data-cap="Body branco de corpo inteiro em ensaio do Vírgula Girl"><figcaption>Body branco de corpo inteiro em ensaio do Vírgula Girl</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LIae89OCUwb6mBD0a4pZZpDleZ7eLNy0&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LIae89OCUwb6mBD0a4pZZpDleZ7eLNy0&sz=w1200" data-cap="Body branco puxando a alça, ensaio Vírgula Girl"><figcaption>Body branco puxando a alça, ensaio Vírgula Girl</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1OPXewzu2_UM4QCD2v0Qw1dHXEEGAeRIA&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1OPXewzu2_UM4QCD2v0Qw1dHXEEGAeRIA&sz=w1200" data-cap="Body branco de costas olhando para a câmera, ensaio Vírgula Girl"><figcaption>Body branco de costas olhando para a câmera, ensaio Vírgula Girl</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aP4xZlxlkrG7mYhq_T8AztDuMEyRuabE&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aP4xZlxlkrG7mYhq_T8AztDuMEyRuabE&sz=w1200" data-cap="Body branco em pose de estúdio, fundo roxo"><figcaption>Body branco em pose de estúdio, fundo roxo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ZpZOaSnb6u7D7EuA53o5v1A94kUwu7Kl&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ZpZOaSnb6u7D7EuA53o5v1A94kUwu7Kl&sz=w1200" data-cap="Body branco de perfil com brinco longo, fundo roxo"><figcaption>Body branco de perfil com brinco longo, fundo roxo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1UA9AtyC4-erLZMATmG8d3X3ZnnXUj2dC&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1UA9AtyC4-erLZMATmG8d3X3ZnnXUj2dC&sz=w1200" data-cap="Body preto agachada de salto, ensaio Vírgula Girl"><figcaption>Body preto agachada de salto, ensaio Vírgula Girl</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11ZhGnuCh3yqHt0Fcom1MrUJ6SWW0yUgs&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11ZhGnuCh3yqHt0Fcom1MrUJ6SWW0yUgs&sz=w1200" data-cap="Close com body preto e cabeça inclinada para trás"><figcaption>Close com body preto e cabeça inclinada para trás</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ARB4VZGQuA2xRoRMu7KQ5oJYOlgEwccv&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ARB4VZGQuA2xRoRMu7KQ5oJYOlgEwccv&sz=w1200" data-cap="Vestido preto sentada na cama em material promocional Brasileirinhas"><figcaption>Vestido preto sentada na cama em material promocional Brasileirinhas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17CcTSkRRCnhe9B5qAaLLw_R1Ivx59wlL&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17CcTSkRRCnhe9B5qAaLLw_R1Ivx59wlL&sz=w1200" data-cap="Foto noturna ao ar livre com vestido preto"><figcaption>Foto noturna ao ar livre com vestido preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1v9CJk-fw68F0tKlxdwxDWPFun-g4vBDQ&sz=w600" alt="Anne Midori" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1v9CJk-fw68F0tKlxdwxDWPFun-g4vBDQ&sz=w1200" data-cap="Capa de Escritório da Sacanagem 3: Home Office (Brasileirinhas), Anne em macacão listrado"><figcaption>Capa de Escritório da Sacanagem 3: Home Office (Brasileirinhas), Anne em macacão listrado</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo=""><div><b>Histórias de uma Gueixa</b></div><div class="meta"><span class="ano">2006 (matérias) / 2008 (IMDb)</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sex Machine 2</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sádica</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>À Flor da Pele</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Funk</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Confissões</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Forum 25</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Rio Sex Mar</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Revelações Anais 2</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas (como Yumi Sato)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Pecado Final</b></div><div class="meta"><span class="ano">2009</span><br>Brasileirinhas, com Leila Lopes</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Funk 2</b></div><div class="meta"><span class="ano">2009</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Celebridades em Foco</b></div><div class="meta"><span class="ano">2009</span><br>Brasileirinhas (como Yumi Saito)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Kid Bengala 7 / Yumi Saito</b></div><div class="meta"><span class="ano">2009</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Dois Coelhos (Two Rabbits)</b></div><div class="meta"><span class="ano">2012</span><br>Cinema convencional — Stripper 4</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The 300</b></div><div class="meta"><span class="ano">2012</span><br>Vídeo (como Yumi Saito, IMDb)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Fodinhas da Elisa</b></div><div class="meta"><span class="ano">2021</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Vizinhas Gostosas 6</b></div><div class="meta"><span class="ano">2021</span><br>Brasileirinhas</div></div><div class="filme" data-grupo=""><div><b>Escritório da Sacanagem 3: Home Office</b></div><div class="meta"><span class="ano">retorno (capa 4K Brasileirinhas)</span><br>Brasileirinhas</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b></b> — Nenhum prêmio AVN/XBIZ/IAFD localizado nas buscas de 21/12/2026 (carreira centrada no Brasil/Brasileirinhas). Não afirmar ausência absoluta. Reconhecimento de público: citada entre os nomes mais famosos da Brasileirinhas (Wikipédia) e em listas de melhores atrizes brasileiras do Manual do Homem Moderno.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Anne?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="abby-lee-brazil.html"><img src="https://drive.google.com/thumbnail?id=11xYiVJv6ixsRP8gQHP9_u9KTGzMIqOcC&sz=w600" alt="Abby Lee Brazil" loading="lazy"><b>Abby Lee Brazil ➜</b></a><a href="angel-lima.html"><img src="https://drive.google.com/thumbnail?id=1Wccudz7ei31AOSVHR6ZJUySfm3mbHyhy&sz=w600" alt="Angel Lima" loading="lazy"><b>Angel Lima ➜</b></a><a href="babalu.html"><img src="https://drive.google.com/thumbnail?id=10W6kc378T7Qdv5-t6wSFg27PnkEeuDD3&sz=w600" alt="Babalu" loading="lazy"><b>Babalu ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://www.imdb.com/name/nm3554580/ — <a href="https://www.imdb.com/name/nm3554580/" target="_blank" rel="noopener">https://www.imdb.com/name/nm3554580/</a></li><li>https://www.themoviedb.org/person/1160677-anne-midori — <a href="https://www.themoviedb.org/person/1160677-anne-midori" target="_blank" rel="noopener">https://www.themoviedb.org/person/1160677-anne-midori</a></li><li>https://en.wikipedia.org/wiki/Brasileirinhas — <a href="https://en.wikipedia.org/wiki/Brasileirinhas" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Brasileirinhas</a></li><li>https://manualdohomemmoderno.com.br/sexo/13-melhores-atrizes-pornos-brasileiras — <a href="https://manualdohomemmoderno.com.br/sexo/13-melhores-atrizes-pornos-brasileiras" target="_blank" rel="noopener">https://manualdohomemmoderno.com.br/sexo/13-melhores-atrizes-pornos-brasileiras</a></li><li>https://opoderosoblogger.blogspot.com/2009/06/apos-cena-de-sexo-com-mulher-leila.html — <a href="https://opoderosoblogger.blogspot.com/2009/06/apos-cena-de-sexo-com-mulher-leila.html" target="_blank" rel="noopener">https://opoderosoblogger.blogspot.com/2009/06/apos-cena-de-sexo-com-mulher-leila.html</a></li><li>https://podcasters.spotify.com/pod/show/pagodcastpdo/episodes/ANNE-MIDORI---PAGODCAST-40-e18ggpn — <a href="https://podcasters.spotify.com/pod/show/pagodcastpdo/episodes/ANNE-MIDORI---PAGODCAST-40-e18ggpn" target="_blank" rel="noopener">https://podcasters.spotify.com/pod/show/pagodcastpdo/episodes/ANNE-MIDORI---PAGODCAST-40-e18ggpn</a></li><li>https://videohighlight.com/v/ulX71xPyAXY — <a href="https://videohighlight.com/v/ulX71xPyAXY" target="_blank" rel="noopener">https://videohighlight.com/v/ulX71xPyAXY</a></li><li>https://www.moviefone.com/movie/two-rabbits/20076561/credits/ — <a href="https://www.moviefone.com/movie/two-rabbits/20076561/credits/" target="_blank" rel="noopener">https://www.moviefone.com/movie/two-rabbits/20076561/credits/</a></li><li>https://sirenindex.com/models/anne-midori — <a href="https://sirenindex.com/models/anne-midori" target="_blank" rel="noopener">https://sirenindex.com/models/anne-midori</a></li><li>https://starngage.com/plus/en-us/influencers/instagram/annemidorioriginal — <a href="https://starngage.com/plus/en-us/influencers/instagram/annemidorioriginal" target="_blank" rel="noopener">https://starngage.com/plus/en-us/influencers/instagram/annemidorioriginal</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Anne Midori v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Anne Midori"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Começou como modelo aos 13 anos, com passagens por rádio e concursos de beleza, segundo ela mesma no Pagodcast.", "fonte": "videohighlight.com"}, {"texto": "Morou cerca de dois anos no Japão trabalhando em fábrica antes de voltar ao Brasil e começar os shows.", "fonte": "videohighlight.com"}, {"texto": "Nos filmes ela era Yumi Saito; Anne Midori é o nome que pegou com o público e nas redes.", "fonte": "imdb.com"}, {"texto": "O Manual do Homem Moderno a chamou de 'versão brasileira da Asa Akira'.", "fonte": "manualdohomemmoderno.com.br"}, {"texto": "A Wikipédia da Brasileirinhas a lista entre os performers mais famosos da maior produtora do país.", "fonte": "en.wikipedia.org"}, {"texto": "Depois de Pecado Final (2009), virou amiga de Leila Lopes e as duas apresentaram o Calcinha Justa no canal pago Sexy Prive Brasileirinhas.", "fonte": "opoderosoblogger.blogspot.com"}, {"texto": "Em Dois Coelhos (2012) ela é a Stripper 4; as outras eram Júlia Paes, Angela Sabrina e Carol Miranda.", "fonte": "moviefone.com"}, {"texto": "Uma dissertação da UFPR sobre swing no Brasil cita Anne visitando um clube e se assustando com os 'aquários' espelhados: 'eu morreria de vergonha'.", "fonte": "acervodigital.ufpr.br"}, {"texto": "O retorno em 2021, após cerca de 10 anos, foi celebrado no Pagodcast #40 (8 out 2021), com ela falando da nostalgia dos fãs da era do DVD.", "fonte": "podcasters.spotify.com"}, {"texto": "O perfil oficial no Instagram se apresenta como 'a japa mais quente do Brasil' e divulga shows temáticos Brasil–Japão.", "fonte": "starngage.com"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Como Anne Midori era creditada na maioria dos filmes da Brasileirinhas?", "opcoes": ["Yumi Saito", "Asa Akira", "Maria Ozawa", "Sayuri Hamasaki"], "certa": 0}, {"pergunta": "Qual filme a consagrou na Brasileirinhas, com contrato de exclusividade?", "opcoes": ["Histórias de uma Gueixa", "Dois Coelhos", "Pecado Final", "Funk 2"], "certa": 0}, {"pergunta": "Com quantos anos ela começou como modelo?", "opcoes": ["13 anos", "16 anos", "18 anos", "21 anos"], "certa": 0}, {"pergunta": "Em qual país ela morou cerca de dois anos trabalhando em fábrica?", "opcoes": ["Japão", "Estados Unidos", "Portugal", "Coreia do Sul"], "certa": 0}, {"pergunta": "Qual programa ela apresentou com Leila Lopes no canal pago?", "opcoes": ["Calcinha Justa", "Sem Controle", "TV Fama", "Pagodcast"], "certa": 0}, {"pergunta": "Em Dois Coelhos (2012), qual foi o papel dela?", "opcoes": ["Stripper 4", "Stripper 1", "Protagonista", "Delegada"], "certa": 0}, {"pergunta": "Depois de quantos anos afastada ela voltou, em 2021?", "opcoes": ["Cerca de 10 anos", "2 anos", "5 anos", "20 anos"], "certa": 0}, {"pergunta": "Qual produtora foi a casa principal da carreira dela?", "opcoes": ["Brasileirinhas", "S1", "Brazzers", "Sexy Hot"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

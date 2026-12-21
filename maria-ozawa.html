@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maria Ozawa — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Maria Ozawa: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w900" alt="Maria Ozawa" data-lb="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w1200" data-cap="Capa da FHM Filipinas, junho de 2015, de lingerie branca"><figcaption>Capa da FHM Filipinas, junho de 2015, de lingerie branca · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Maria Ozawa</h1>
+<p class="sub">Japonesa, de ascendência japonesa (mãe) e franco-canadense (pai, missionário, segundo a Wikipédia) · Modelo…</p>
+<p>Maria Ozawa nasceu em 8 de janeiro de 1986 em Hokkaido, no norte do Japão, filha de mãe japonesa e pai franco-canadense. Estudou em escola internacional (Christian Academy in Japan) e já contou que lê e escreve inglês melhor do que japonês — um detalhe que depois faria diferença na carreira fora do Japão.</p>
+<div class="chips"><span class="chip">🌎 Japonesa, de ascendência japonesa</span><span class="chip">🎂 8 de janeiro de 1986</span><span class="chip">🎬 Modelo/comercial em 2002; AV japonês de </span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>12</b><span>trabalhos de destaque</span></div><div class="stat"><b>6</b><span>prêmios/indicações</span></div><div class="stat"><b>12</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>8 de janeiro de 1986 (público)</dd></div><div><dt>Local de nascimento</dt><dd>Hokkaido, Japão (cidade exata não confirmada em fonte confiável; algumas bases citam Sapporo sem lastro suficiente)</dd></div><div><dt>Nacionalidade</dt><dd>Japonesa, de ascendência japonesa (mãe) e franco-canadense (pai, missionário, segundo a Wikipédia)</dd></div><div><dt>Altura</dt><dd>1,62 m (ficha pública)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>Divergentes entre fichas promocionais: 88-58-86 cm (AsianWiki/versões antigas) e valores próximos em outras bases. Publicar como dado de ficha da época, não confirmado por ela.</dd></div><div><dt>Anos de atividade</dt><dd>Modelo/comercial em 2002; AV japonês de 2005 a 2010; depois cinema/TV mainstream na Ásia, negócios nas Filipinas e Japão, YouTube e TV filipina até pelo menos 2024</dd></div><div><dt>Estúdios e produtoras</dt><dd>S1 No. 1 Style, DAS (Dasdas), Attackers, Ran-maru, Moodyz / M&#x27;s Video Group (títulos em premiação), SOD, Cross, Maxima Pictures (Indonésia), Three Dots Entertainment (Taiwan), Viva Films (Filipinas), GMA Network (TV f…</dd></div><div><dt>Créditos</dt><dd>Não foi localizado total confiável e comparável de títulos AV em base profissional acessível (IAFD não retornou perfil na busca); não inventar número.</dd></div><div><dt>Também creditada como</dt><dd>Miyabi, Maria O / Maria Ondarra — listados em agregadores/Wikidata, sem confirmação em fonte primária consultada, Mari Hayama</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/maria.ozawa0108/" target="_blank" rel="noopener">Instagram</a><a class="btn btn-roxo" href="https://x.com/ozawamaria0108" target="_blank" rel="noopener">X (Twitter)</a><a class="btn btn-roxo" href="https://www.youtube.com/@mariaozawaofficial" target="_blank" rel="noopener">YouTube</a><a class="btn btn-roxo" href="https://www.facebook.com/ozawamariaaa" target="_blank" rel="noopener">Facebook</a><a class="btn btn-roxo" href="https://www.tiktok.com/@mariaozawa9822" target="_blank" rel="noopener">TikTok</a><a class="btn btn-roxo" href="https://ameblo.jp/ozawamariaa" target="_blank" rel="noopener">Blog (antigo)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1986–2005</span>Hokkaido, escola internacional e o comercial de chocolate</summary><div class="corpo">Maria Ozawa nasceu em 8 de janeiro de 1986 em Hokkaido, no norte do Japão, filha de mãe japonesa e pai franco-canadense. Estudou em escola internacional (Christian Academy in Japan) e já contou que lê e escreve inglês melhor do que japonês — um detalhe que depois faria diferença na carreira fora do Japão. Na escola jogava hóquei no gelo quase todo dia e cantava karaokê depois da aula. Antes da fama adulta, trabalhou em empregos comuns, como atendente de fast-food e professora de jardim de infância, segundo relatos publicados. A primeira aparição na TV foi cedo: em 2002, aos 16 anos, fez um comercial de 30 segundos do chocolate DARS ao lado da dupla pop KinKi Kids.</div></details><details class="era"><summary><span class="anos">2005–2007</span>Miyabi vira Maria Ozawa: a era S1</summary><div class="corpo">Diferente de muitas colegas, Maria não foi descoberta por um olheiro: ela mesma pesquisou agências depois de conhecer o AV por meio de uma amiga que já trabalhava na área. Começou em junho de 2005 como modelo com o nome Miyabi e, em 7 de outubro de 2005, estreou na S1 No. 1 Style já como Maria Ozawa, com New Face – Number One Style. Ela lembra que estava tão nervosa na estreia que não conseguia olhar o colega de cena no rosto. Na S1 lançou cerca de um título original por mês até fevereiro de 2007, virou um dos rostos da casa e participou do vídeo coletivo Hyper – Barely There Mosaic, vencedor do AV Open de 2006 ao lado de Sora Aoi, Yua Aida, Yuma Asami e Honoka. No fim de 2005 já tinha levado o prêmio de melhor estreante da S1 no evento de fim de ano da MOODYZ.</div></details><details class="era"><summary><span class="anos">2007–2010</span>Troca de estúdio, TV japonesa e fama na Ásia</summary><div class="corpo">Em 2007 Maria deixou a S1 e foi para a recém-criada DAS, junto com Rin Suzuka, Reina Matsushima e Rin Aoki; no fim do mesmo ano passou a trabalhar também com a Attackers e, em junho de 2008, com a pequena Ran-maru — todas do grupo Hokuto. Ao mesmo tempo aparecia fora do AV: fez a Anita no drama de TV Tokumei Kakarichō Tadano Hitoshi, vídeos gravure, photobook e os V-Cinema da série Kekkō Kamen. Em 2008 filmou seu primeiro longa mainstream, o terror taiwanês Invitation Only, falando inglês e japonês, e o papel cresceu durante as filmagens pelo profissionalismo dela. No AV GrandPrix de 2009, três estúdios inscreveram títulos com ela — sinal claro do tamanho do nome dela na época. Em março de 2010 recebeu o Livedoor Award no Sky PerfecTV! Adult Broadcasting Awards e naquele ano encerrou a carreira no AV, no auge, dizendo depois que queria sair enquanto ainda era popular e perseguir outros sonhos.</div></details><details class="era"><summary><span class="anos">2010–2015</span>Cinema no Sudeste Asiático e a virada filipina</summary><div class="corpo">Fora do AV, Maria virou celebridade asiática. Na Indonésia, Menculik Miyabi (2010) gerou tanta polêmica que a viagem dela para filmar foi cancelada e suas cenas foram gravadas em Tóquio; o filme saiu mesmo assim em maio de 2010, seguido de Hantu Tanah Kusir. Fez ainda os V-Cinema Erotibot (2011) e Tokyo Species (2012) e, em 2012, anunciou entrada no mercado de entretenimento da China. A virada definitiva veio nas Filipinas: em 2015 foi capa de junho da FHM Filipinas, ficou em 16º lugar na lista das 100 mais sexy da revista naquele ano e estrelou o filme de ação e terror Nilalang, do Metro Manila Film Festival, como Miyuki, ao lado de Cesar Montano — fazendo ela mesma as cenas de luta.</div></details><details class="era"><summary><span class="anos">2015–hoje</span>Empresária, YouTube e o retorno à TV</summary><div class="corpo">Maria se estabeleceu entre Japão e Filipinas como empresária: entrevistas da BusinessWorld (2023) e da FRIDAY contam lounges/bares em Manila (Makati e região portuária) e um bar no Japão, além de trabalho com grupo de cassino e o portal Maria&#x27;s Room, lançado em 2022 com a M88 Mansion. Desde 2020 mantém o canal MARIA OZAWA【Official】 no YouTube, com vlogs e perguntas e respostas em inglês e japonês. Em 2024 voltou à TV filipina em papel dramático: Haruka Tanaka, mãe de família de imigrantes japoneses, na série histórica Pulang Araw, da GMA Network — um retorno celebrado pelos fãs. Em dezembro de 2024 ainda apareceu de surpresa, de cosplay, em evento de Dota 2 em Bangkok. A trajetória dela virou referência de reinvenção: saiu no auge, sem renegar o passado, e construiu uma segunda carreira pública.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1986</b> — </button><div class="det"></div></div><div class="marco"><button><b>2002</b> — </button><div class="det"></div></div><div class="marco"><button><b>2005</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012</b> — </button><div class="det"></div></div><div class="marco"><button><b>2015</b> — </button><div class="det"></div></div><div class="marco"><button><b>2020</b> — </button><div class="det"></div></div><div class="marco"><button><b>2022–2024</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (12 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w1200" data-cap="Capa da FHM Filipinas, junho de 2015, de lingerie branca"><figcaption>Capa da FHM Filipinas, junho de 2015, de lingerie branca</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1EV7p-UC_j5x4KNyC5eaznIfU-ye9RpPc&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1EV7p-UC_j5x4KNyC5eaznIfU-ye9RpPc&sz=w1200" data-cap="Ensaio de biquíni colorido à beira da piscina"><figcaption>Ensaio de biquíni colorido à beira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Sjj33RdwEX4VQgMu8eiacbt8Nu3MuF2m&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Sjj33RdwEX4VQgMu8eiacbt8Nu3MuF2m&sz=w1200" data-cap="Ensaio de biquíni floral em estúdio"><figcaption>Ensaio de biquíni floral em estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ECYUD5GAK0D9qtD-mNhS16ta4y9b8ujq&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ECYUD5GAK0D9qtD-mNhS16ta4y9b8ujq&sz=w1200" data-cap="Ensaio de biquíni azul em piso de azulejos"><figcaption>Ensaio de biquíni azul em piso de azulejos</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1GyTm4fN0seVjesEmSgR7hkUAopSY6HH6&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1GyTm4fN0seVjesEmSgR7hkUAopSY6HH6&sz=w1200" data-cap="Vestido dourado no lançamento do Maria&#x27;s Room / M88 Mansion, Filipinas, 2022"><figcaption>Vestido dourado no lançamento do Maria&#x27;s Room / M88 Mansion, Filipinas, 2022</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1B1VPAUH4pxhElAgaxqnU-pDUVsIdwsFq&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1B1VPAUH4pxhElAgaxqnU-pDUVsIdwsFq&sz=w1200" data-cap="Vestido prateado em evento do Maria&#x27;s Room, Filipinas, 2022"><figcaption>Vestido prateado em evento do Maria&#x27;s Room, Filipinas, 2022</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1OJUwqc1I57EneyNHSyqWvAFIkHdFPGzC&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1OJUwqc1I57EneyNHSyqWvAFIkHdFPGzC&sz=w1200" data-cap="Ensaio FHM Filipinas 2015, lingerie branca em cama branca"><figcaption>Ensaio FHM Filipinas 2015, lingerie branca em cama branca</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Un59PTuXY317QuHE6e9U93OQ3yFonAJd&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Un59PTuXY317QuHE6e9U93OQ3yFonAJd&sz=w1200" data-cap="Blusa branca e saia preta em foto de rua"><figcaption>Blusa branca e saia preta em foto de rua</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1kyvXOMCCDFfwelDouelsGlIDk0Jp6-kq&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1kyvXOMCCDFfwelDouelsGlIDk0Jp6-kq&sz=w1200" data-cap="Vestido branco em retrato de estúdio com fundo vermelho"><figcaption>Vestido branco em retrato de estúdio com fundo vermelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1_uRlJGdWUMDnVAVRgCUhXoAvcatzVn0u&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1_uRlJGdWUMDnVAVRgCUhXoAvcatzVn0u&sz=w1200" data-cap="Quimono azul-claro florido, sorrindo para a câmera"><figcaption>Quimono azul-claro florido, sorrindo para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1b7A6224RILRBGCYxyrb72_Me5fu12tdl&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1b7A6224RILRBGCYxyrb72_Me5fu12tdl&sz=w1200" data-cap="Top de biquíni azul metálico em ensaio"><figcaption>Top de biquíni azul metálico em ensaio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1JFtQ9s0OBq71dqkW-LN6eZcjorBY6sJW&sz=w600" alt="Maria Ozawa" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1JFtQ9s0OBq71dqkW-LN6eZcjorBY6sJW&sz=w1200" data-cap="Quimono em material promocional Maria Ozawa Asia"><figcaption>Quimono em material promocional Maria Ozawa Asia</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>New Face – Number One Style (estreia no AV)</b></div><div class="meta"><span class="ano">2005</span><br>S1 No. 1 Style</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Hyper – Barely There Mosaic (coletivo, vencedor do AV Open 2006)</b></div><div class="meta"><span class="ano">2006</span><br>S1 No. 1 Style</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Kekkō Kamen Royale / Premium / Forever (V-Cinema)</b></div><div class="meta"><span class="ano">2007</span><br>V-Cinema (Japão)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Tokumei Kakarichō Tadano Hitoshi (TV, como Anita)</b></div><div class="meta"><span class="ano">2007</span><br>TV Asahi</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Invitation Only (primeiro longa mainstream, Taiwan)</b></div><div class="meta"><span class="ano">2008</span><br>Three Dots Entertainment</div></div><div class="filme" data-grupo="Anos 2000"><div><b>The Queen of DAS (compilação premiada no AV GrandPrix 2009)</b></div><div class="meta"><span class="ano">2009</span><br>DAS</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Menculik Miyabi (Kidnapping Miyabi)</b></div><div class="meta"><span class="ano">2010</span><br>Maxima Pictures (Indonésia)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Hantu Tanah Kusir</b></div><div class="meta"><span class="ano">2010</span><br>Maxima Pictures (Indonésia)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Erotibot</b></div><div class="meta"><span class="ano">2011</span><br>V-Cinema (Japão)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Tokyo Species</b></div><div class="meta"><span class="ano">2012</span><br>V-Cinema (Japão)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Nilalang (como Miyuki)</b></div><div class="meta"><span class="ano">2015</span><br>Viva Films (Filipinas)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Pulang Araw (TV, como Haruka Tanaka)</b></div><div class="meta"><span class="ano">2024</span><br>GMA Network (Filipinas)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b></b> — 2005 — Melhor estreante da S1 no evento de fim de ano da MOODYZ (segundo Wikipédia japonesa/fonte secundária)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — 2006 — Hyper – Barely There Mosaic, com ela no elenco, 1º lugar no AV Open (competição entre estúdios)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — 2009 — AV GrandPrix: The Queen of DAS venceu Best Violence Video; título da M&#x27;s Video Group com ela levou prêmio especial na categoria Featured Actress Video (três estúdios inscreveram títulos dela)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — 2010 — Livedoor Award no Sky PerfecTV! Adult Broadcasting Awards (24 de março de 2010)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — 2015 — 16º lugar na lista FHM Filipinas 100 Sexiest Women; capa de junho da FHM Filipinas</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — Sem registro localizado de prêmio/indicação AVN ou XBIZ, nem perfil IAFD na busca — carreira concentrada no AV japonês e depois no mainstream asiático (lacuna honesta, não ausência comprovada absoluta)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Maria?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a><a href="mia-khalifa.html"><img src="https://drive.google.com/thumbnail?id=1RRpwW9h6AF4ESUo7KtStyPJZbz8yPWMk&sz=w600" alt="Mia Khalifa" loading="lazy"><b>Mia Khalifa ➜</b></a><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="lexi-belle.html"><img src="https://drive.google.com/thumbnail?id=1WFx5rR0jFTCsqGwExKTa6UEVZMLp9oiS&sz=w600" alt="Lexi Belle" loading="lazy"><b>Lexi Belle ➜</b></a><a href="jada-stevens.html"><img src="https://drive.google.com/thumbnail?id=1HU61PkbGc8HTTYFqtAnIHzxo_uZFjeTm&sz=w600" alt="Jada Stevens" loading="lazy"><b>Jada Stevens ➜</b></a><a href="skin-diamond.html"><img src="https://drive.google.com/thumbnail?id=1kHdTfIKEne3JBBAWWZFCN2APVgaAyCT9&sz=w600" alt="Skin Diamond" loading="lazy"><b>Skin Diamond ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://en.wikipedia.org/wiki/Maria_Ozawa — <a href="https://en.wikipedia.org/wiki/Maria_Ozawa" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Maria_Ozawa</a></li><li>https://asianwiki.com/Maria_Ozawa — <a href="https://asianwiki.com/Maria_Ozawa" target="_blank" rel="noopener">https://asianwiki.com/Maria_Ozawa</a></li><li>https://www.esquiremag.ph/long-reads/features/maria-ozawa-a3708-20250514-lfrm — <a href="https://www.esquiremag.ph/long-reads/features/maria-ozawa-a3708-20250514-lfrm" target="_blank" rel="noopener">https://www.esquiremag.ph/long-reads/features/maria-ozawa-a3708-20250514-lfrm</a></li><li>https://bworldonline.com/arts-and-leisure/2023/01/17/498660/whatever-happened-to-maria-ozawa/ — <a href="https://bworldonline.com/arts-and-leisure/2023/01/17/498660/whatever-happened-to-maria-ozawa/" target="_blank" rel="noopener">https://bworldonline.com/arts-and-leisure/2023/01/17/498660/whatever-happened-to-maria-ozawa/</a></li><li>https://en.friday.news/article/14732?page=1 — <a href="https://en.friday.news/article/14732?page=1" target="_blank" rel="noopener">https://en.friday.news/article/14732?page=1</a></li><li>https://www.summitmedia.com.ph/news/maria-ozawa-photo-book — <a href="https://www.summitmedia.com.ph/news/maria-ozawa-photo-book" target="_blank" rel="noopener">https://www.summitmedia.com.ph/news/maria-ozawa-photo-book</a></li><li>https://en.wikipedia.org/wiki/Pulang_Araw — <a href="https://en.wikipedia.org/wiki/Pulang_Araw" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Pulang_Araw</a></li><li>https://www.themoviedb.org/person/232081-xiao-ze-maria — <a href="https://www.themoviedb.org/person/232081-xiao-ze-maria" target="_blank" rel="noopener">https://www.themoviedb.org/person/232081-xiao-ze-maria</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Maria Ozawa v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Maria Ozawa"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Aos 16 anos, antes de qualquer fama adulta, fez comercial do chocolate DARS com a dupla KinKi Kids.", "fonte": "Wikipédia (EN), citando Japan Sugoi"}, {"texto": "Na escola jogava hóquei no gelo diariamente e ia ao karaokê depois da aula.", "fonte": "Wikipédia (EN) / TMDB"}, {"texto": "Diz ler e escrever inglês melhor do que japonês, por ter estudado em escola internacional — e usou os dois idiomas em Invitation Only.", "fonte": "Wikipédia (EN)"}, {"texto": "Não foi descoberta por olheiro: pesquisou agências por conta própria e se candidatou.", "fonte": "Wikipédia (EN)"}, {"texto": "Na estreia no AV estava tão nervosa que não conseguia olhar o colega de cena no rosto.", "fonte": "Wikipédia (EN), entrevista citada"}, {"texto": "O nome Maria Ozawa foi dado pelo primeiro chefe/agência aos 18 anos; não é o nome de nascimento.", "fonte": "Esquire Filipinas, perfil/entrevista"}, {"texto": "Foi membro inicial do grupo Ebisu Muscats em 2008, mas saiu bem no começo.", "fonte": "Blog KSK Japan / registros do programa Please Muscat (TMDB)"}, {"texto": "Em Menculik Miyabi, protestos na Indonésia cancelaram a viagem dela e todas as suas cenas foram filmadas em Tóquio.", "fonte": "Wikipédia (EN)"}, {"texto": "Saiu do AV em 2010 no auge, de propósito: contou que queria parar enquanto ainda era popular e mudar de carreira.", "fonte": "FRIDAY Digital; BusinessWorld (2023); GMA News (2015)"}, {"texto": "Em dezembro de 2024 apareceu sem anúncio, de cosplay de personagem de Dota 2, no palco do ESL One em Bangkok.", "fonte": "Wikipédia (EN)"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Onde Maria Ozawa nasceu?", "opcoes": ["Tóquio, Japão", "Hokkaido, Japão", "Manila, Filipinas", "Toronto, Canadá"], "certa": 1}, {"pergunta": "Qual nome ela usou no começo da carreira, em 2005?", "opcoes": ["Miyuki", "Haruka", "Miyabi", "Anita"], "certa": 2}, {"pergunta": "Em qual estúdio japonês ela estreou como Maria Ozawa?", "opcoes": ["DAS", "Attackers", "Ran-maru", "S1 No. 1 Style"], "certa": 3}, {"pergunta": "Qual foi o primeiro longa mainstream dela, filmado em Taiwan?", "opcoes": ["Nilalang", "Invitation Only", "Tokyo Species", "Menculik Miyabi"], "certa": 1}, {"pergunta": "Em que ano ela encerrou a carreira no AV japonês?", "opcoes": ["2007", "2010", "2015", "2020"], "certa": 1}, {"pergunta": "Qual filme filipino de 2015 ela estrelou como Miyuki?", "opcoes": ["Pulang Araw", "Hantu Tanah Kusir", "Nilalang", "Erotibot"], "certa": 2}, {"pergunta": "Em Pulang Araw (2024), quem ela interpreta?", "opcoes": ["Anita", "Miyabi", "Haruka Tanaka", "Miyuki"], "certa": 2}, {"pergunta": "Que esporte ela jogava quase todo dia na escola?", "opcoes": ["Futebol", "Hóquei no gelo", "Beisebol", "Judô"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

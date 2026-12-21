@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lexi Belle — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Lexi Belle: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1WFx5rR0jFTCsqGwExKTa6UEVZMLp9oiS&sz=w900" alt="Lexi Belle" data-lb="https://drive.google.com/thumbnail?id=1WFx5rR0jFTCsqGwExKTa6UEVZMLp9oiS&sz=w1200" data-cap="Retrato no tapete do AVN Awards 2015, vestido branco de renda e batom vermelho"><figcaption>Retrato no tapete do AVN Awards 2015, vestido branco de renda e batom vermelho · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Lexi Belle</h1>
+<p class="sub">Estadunidense, de ascendência irlandesa publicada · Primeira cena em dezembro de 2005, aos 18 anos, ainda c…</p>
+<p>Lexi Belle nasceu em 5 de agosto de 1987 em Independence, uma cidadezinha da Louisiana, em família de ascendência irlandesa. A infância dela, contada publicamente pelo primo adotivo Jensen Karp em texto de 2014 citado pela Wikipédia italiana, foi difícil: a mãe morreu num acidente de carro quando Lexi tinha seis anos, ela passou um per…</p>
+<div class="chips"><span class="chip">🌎 Estadunidense, de ascendência irlandesa </span><span class="chip">🎂 5 de agosto de 1987</span><span class="chip">🎬 Primeira cena em dezembro de 2005, aos 1</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>15</b><span>trabalhos de destaque</span></div><div class="stat"><b>18</b><span>prêmios/indicações</span></div><div class="stat"><b>13</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>5 de agosto de 1987 (público; 39 anos em 21/12/2026)</dd></div><div><dt>Local de nascimento</dt><dd>Independence, Louisiana, Estados Unidos; também viveu em McComb, Mississippi, e depois em Los Angeles, Califórnia</dd></div><div><dt>Nacionalidade</dt><dd>Estadunidense, de ascendência irlandesa publicada</dd></div><div><dt>Cabelo e olhos</dt><dd>Loira (em fases, castanha/avermelhada), olhos cor de avelã (hazel)</dd></div><div><dt>Altura</dt><dd>1,60 m (5 ft 3 in) — consenso das fichas profissionais</dd></div><div><dt>Medidas (ficha pública)</dt><dd>32C-24-33 polegadas (81-61-84 cm) na ficha clássica ligada ao IAFD; agregadores trazem variantes (35-24-33, 36-25-37). Tratar como dado de ficha promocional.</dd></div><div><dt>Anos de atividade</dt><dd>Primeira cena em dezembro de 2005, aos 18 anos, ainda como Nollie; carreira creditada a partir de 2006. Wikipédia italiana/IAFD apontam aposentadoria em 2022; outras bases falam em fim dos trabalhos de estúdio em 2018…</dd></div><div><dt>Estúdios e produtoras</dt><dd>Oz Entertainment (início), Diabolic Video, Vivid Entertainment, Elegant Angel, Evil Angel, Girlfriends Films, Brazzers, Digital Playground, Naughty America, Wicked Pictures, Jules Jordan Video, Exquisite Films, Penthouse</dd></div><div><dt>Créditos</dt><dd>Wikipédia italiana, citando o IAFD, lista 1.021 filmes; outras bases falam em mais de 850 filmes/cenas. Os números medem coisas diferentes (filmes x cenas x compilações) e não devem ser somados.</dd></div><div><dt>Também creditada como</dt><dd>Nollie, Lexi Williams, Lexi Bell</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://x.com/OMGitsLexi" target="_blank" rel="noopener">X / Twitter</a><a class="btn btn-roxo" href="https://www.instagram.com/omgitslexi/" target="_blank" rel="noopener">Instagram</a><a class="btn btn-roxo" href="https://www.youtube.com/@theRealLexiBelle" target="_blank" rel="noopener">YouTube</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1987–2005</span>Louisiana, Mississippi e a &#x27;band geek&#x27;</summary><div class="corpo">Lexi Belle nasceu em 5 de agosto de 1987 em Independence, uma cidadezinha da Louisiana, em família de ascendência irlandesa. A infância dela, contada publicamente pelo primo adotivo Jensen Karp em texto de 2014 citado pela Wikipédia italiana, foi difícil: a mãe morreu num acidente de carro quando Lexi tinha seis anos, ela passou um período em acolhimento familiar, foi adotada e, aos doze, voltou à tutela do Estado quando a mãe adotiva adoeceu. Sem sensacionalismo: é o pano de fundo que as biografias profissionais registram. Ela também viveu em McComb, no Mississippi, onde se descrevia como uma &#x27;band geek&#x27; — tocava trombone na banda da escola — antes de se mudar com a família para Los Angeles.</div></details><details class="era"><summary><span class="anos">2005–2009</span>Da locadora e do MySpace à estreia</summary><div class="corpo">Em Los Angeles, Lexi trabalhava numa locadora de vídeo quando foi abordada por um olheiro que tinha visto o perfil dela no MySpace — história clássica da era pré-Instagram, repetida em todas as biografias e em entrevista dela ao XBIZ em 2013. Três meses depois ela visitou o primeiro set; a primeira cena foi em dezembro de 2005, aos 18 anos, ainda com o nome Nollie, pela Oz Entertainment. Assinou com a LA Direct Models, adotou o nome Lexi Belle e construiu a imagem que a consagraria: a loirinha petite, animada e &#x27;girl next door&#x27;, com energia de comédia. Em 2008 venceu o Adam Film World Guide de Teen Dream of the Year e em 2009 foi indicada ao AVN de Best New Starlet.</div></details><details class="era"><summary><span class="anos">2010–2014</span>O auge: paródias, AVN e Penthouse</summary><div class="corpo">A virada veio em 2010: dois AVN no mesmo ano (Best New Web Starlet e cena em Field of Schemes 5), XRCO Cream Dream e F.A.M.E. de Favorite Underrated Starlet. A habilidade de atuação empurrou Lexi para as paródias, o gênero em alta da época: ela foi a Batgirl de Batman XXX: A Porn Parody (2010, Vivid), papel que lhe rendeu o AVN de Melhor Atriz Coadjuvante em 2011, e depois a Buffy de Buffy the Vampire Slayer XXX (2012) e a Gabrielle de Xena XXX (2012). Em 2011 a CNBC a colocou entre as 12 estrelas mais populares do setor, destacando também o tráfego enorme do site dela. Vieram mais AVN em 2012 e três em 2013, o título de Penthouse Pet of the Month em maio de 2013 e o de Pet of the Year em 2014 — o topo da carreira de modelo glamour.</div></details><details class="era"><summary><span class="anos">2015–2019</span>Crossover, TV e Hall of Fame</summary><div class="corpo">Em 2015 Lexi fez a estreia no cinema convencional como Hera no thriller cult Samurai Cop 2: Deadly Vengeance, ao lado de Kayden Kross e do lendário Tommy Wiseau. Também apresentou o talk show 7 Minutes in Heaven with Lexi Belle (desde 2011) e, em 2016, foi uma das apresentadoras/mentoras do reality Sex Factor, com Asa Akira, Tori Black, Remy LaCroix e Keiran Lee. Fora dos sets, as fichas destacam o lado geek e ativista: fã de Star Wars e punk, frequentadora dos parques Six Flags, vegetariana estrita e defensora do bem-estar animal, voluntária em abrigos. Em 2019, ainda jovem, entrou para o Hall of Fame do AVN (Video Branch).</div></details><details class="era"><summary><span class="anos">2020–hoje</span>Fase final e legado</summary><div class="corpo">As bases divergem sobre o fim exato: trabalhos de estúdio mais raros no fim dos anos 2010, aposentadoria apontada em 2022 pela Wikipédia italiana/IAFD e, ainda assim, um AVN em 2022 por Vibes 3, além de presença em redes sociais como @OMGitsLexi. Em 2024 ela entrou também para o Hall of Fame do XRCO, fechando o ciclo de reconhecimento da indústria. O legado de fã é claro: uma das performers mais premiadas da geração dela, rainha das paródias, Pet of the Year e dona de uma persona cômica e geek que atravessou do MySpace à era das redes.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1987</b> — Nasce em 5 de agosto, em Independence, Louisiana (EUA)</button><div class="det">Nasce em 5 de agosto, em Independence, Louisiana (EUA)</div></div><div class="marco"><button><b>2005</b> — Primeira cena em dezembro, aos 18 anos, ainda como Nollie (Oz Entertainment)</button><div class="det">Primeira cena em dezembro, aos 18 anos, ainda como Nollie (Oz Entertainment)</div></div><div class="marco"><button><b>2006</b> — Assina com a LA Direct Models e adota o nome Lexi Belle; estreia creditada, ex.: Teens …</button><div class="det">Assina com a LA Direct Models e adota o nome Lexi Belle; estreia creditada, ex.: Teens With Tits 6 (Diabolic)</div></div><div class="marco"><button><b>2008</b> — Adam Film World Guide de Teen Dream of the Year; primeira indicação ao AVN</button><div class="det">Adam Film World Guide de Teen Dream of the Year; primeira indicação ao AVN</div></div><div class="marco"><button><b>2009</b> — Indicada ao AVN de Best New Starlet</button><div class="det">Indicada ao AVN de Best New Starlet</div></div><div class="marco"><button><b>2010</b> — Dois AVN (Best New Web Starlet e Field of Schemes 5), XRCO Cream Dream e F.A.M.E.; vive…</button><div class="det">Dois AVN (Best New Web Starlet e Field of Schemes 5), XRCO Cream Dream e F.A.M.E.; vive a Batgirl em Batman XXX</div></div><div class="marco"><button><b>2011</b> — AVN de Melhor Atriz Coadjuvante por Batman XXX; CNBC a lista entre as 12 mais populares</button><div class="det">AVN de Melhor Atriz Coadjuvante por Batman XXX; CNBC a lista entre as 12 mais populares</div></div><div class="marco"><button><b>2012</b> — AVN por The Bombshells 3; estrela LEXI, Buffy XXX e Xena XXX; NightMoves de melhor perf…</button><div class="det">AVN por The Bombshells 3; estrela LEXI, Buffy XXX e Xena XXX; NightMoves de melhor performer</div></div><div class="marco"><button><b>2013</b> — Três AVN no mesmo ano; Penthouse Pet of the Month (maio)</button><div class="det">Três AVN no mesmo ano; Penthouse Pet of the Month (maio)</div></div><div class="marco"><button><b>2014</b> — Penthouse Pet of the Year; AVN Social Media Star; NightMoves de melhor dançarina feature</button><div class="det">Penthouse Pet of the Year; AVN Social Media Star; NightMoves de melhor dançarina feature</div></div><div class="marco"><button><b>2015</b> — Estreia mainstream como Hera em Samurai Cop 2: Deadly Vengeance</button><div class="det">Estreia mainstream como Hera em Samurai Cop 2: Deadly Vengeance</div></div><div class="marco"><button><b>2016</b> — Apresentadora/mentora do reality Sex Factor</button><div class="det">Apresentadora/mentora do reality Sex Factor</div></div><div class="marco"><button><b>2019</b> — Entra para o Hall of Fame do AVN (Video Branch)</button><div class="det">Entra para o Hall of Fame do AVN (Video Branch)</div></div><div class="marco"><button><b>2022</b> — Vence o AVN por Vibes 3; aposentadoria apontada pelas bases nesse ano</button><div class="det">Vence o AVN por Vibes 3; aposentadoria apontada pelas bases nesse ano</div></div><div class="marco"><button><b>2024</b> — Entra para o Hall of Fame do XRCO</button><div class="det">Entra para o Hall of Fame do XRCO</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (13 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1WFx5rR0jFTCsqGwExKTa6UEVZMLp9oiS&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WFx5rR0jFTCsqGwExKTa6UEVZMLp9oiS&sz=w1200" data-cap="Retrato no tapete do AVN Awards 2015, vestido branco de renda e batom vermelho"><figcaption>Retrato no tapete do AVN Awards 2015, vestido branco de renda e batom vermelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1NeL7XhRhGi1FPS-xstnPjjGObQaRhbSt&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1NeL7XhRhGi1FPS-xstnPjjGObQaRhbSt&sz=w1200" data-cap="Vestido vermelho justo e salto vermelho, pose de perfil"><figcaption>Vestido vermelho justo e salto vermelho, pose de perfil</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1YQWv3SCAzrUPKIk2gRcBe-MLYe3WaXoH&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1YQWv3SCAzrUPKIk2gRcBe-MLYe3WaXoH&sz=w1200" data-cap="Corpo inteiro no tapete vermelho do AVN, vestido branco curto de renda"><figcaption>Corpo inteiro no tapete vermelho do AVN, vestido branco curto de renda</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1QSz63NpR9kN36Q2Zg_XfLCKLjQ3essnb&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1QSz63NpR9kN36Q2Zg_XfLCKLjQ3essnb&sz=w1200" data-cap="Vestido claro estampado no backdrop do AVN no Mandalay Bay"><figcaption>Vestido claro estampado no backdrop do AVN no Mandalay Bay</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1oHHoGNpMbtwVk08dJh__8pDPLdeAPB9f&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1oHHoGNpMbtwVk08dJh__8pDPLdeAPB9f&sz=w1200" data-cap="Vestido tomara que caia floral escuro, olhando por cima do ombro"><figcaption>Vestido tomara que caia floral escuro, olhando por cima do ombro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ntUjA3BdcQtMl63dXrmdtGc9MyKI99vz&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ntUjA3BdcQtMl63dXrmdtGc9MyKI99vz&sz=w1200" data-cap="Em convenção (Exxxotica New Jersey 2010), vestido preto e bege, sorrindo"><figcaption>Em convenção (Exxxotica New Jersey 2010), vestido preto e bege, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13X6IMhEZP89xVsZL8fJrJRo13JpbAjrF&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13X6IMhEZP89xVsZL8fJrJRo13JpbAjrF&sz=w1200" data-cap="Vestidinho floral claro sentada em sofá listrado"><figcaption>Vestidinho floral claro sentada em sofá listrado</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Cb8giAn4y3vt53R1HAtuOU7y_a1OJbO_&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Cb8giAn4y3vt53R1HAtuOU7y_a1OJbO_&sz=w1200" data-cap="Vestido azul turquesa sentada diante de lareira"><figcaption>Vestido azul turquesa sentada diante de lareira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1FudJBKXo03zkKxp3-e5qMNeBe4C2_UNo&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1FudJBKXo03zkKxp3-e5qMNeBe4C2_UNo&sz=w1200" data-cap="Vestidinho floral verde em jardim"><figcaption>Vestidinho floral verde em jardim</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LD_GtpUir_Zgf0Xm-Xn4CvWKkXyY4voc&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LD_GtpUir_Zgf0Xm-Xn4CvWKkXyY4voc&sz=w1200" data-cap="Espartilho preto reclinada em poltrona clara"><figcaption>Espartilho preto reclinada em poltrona clara</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1wlaXMB7-3_I7FJM8UMgFIBk2r5Kso_vq&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1wlaXMB7-3_I7FJM8UMgFIBk2r5Kso_vq&sz=w1200" data-cap="Lingerie rosa clara e botas de cowboy em fundo branco"><figcaption>Lingerie rosa clara e botas de cowboy em fundo branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1c2tQ2CPx-VrUtEvapK7IGvlG0jfVfum4&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1c2tQ2CPx-VrUtEvapK7IGvlG0jfVfum4&sz=w1200" data-cap="Espartilho preto com ligas, cabelo em duas maria-chiquinhas"><figcaption>Espartilho preto com ligas, cabelo em duas maria-chiquinhas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LAFbZqWbCDHc5uqM0hMVQXPe90_iQaUJ&sz=w600" alt="Lexi Belle" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LAFbZqWbCDHc5uqM0hMVQXPe90_iQaUJ&sz=w1200" data-cap="Body preto de renda com luvas longas pretas"><figcaption>Body preto de renda com luvas longas pretas</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Teens With Tits 6</b><div class="meta" style="text-align:left">crédito de estreia frequentemente citado</div></div><div class="meta"><span class="ano">2006</span><br>Diabolic Video</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Slutty and Sluttier 3</b><div class="meta" style="text-align:left">primeira indicação ao AVN (2008)</div></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Field of Schemes 5</b><div class="meta" style="text-align:left">AVN 2010 de melhor cena a dois só de garotas, com Tori Black</div></div><div class="meta"><span class="ano">2009</span><br>Girlfriends Films</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Batman XXX: A Porn Parody</b><div class="meta" style="text-align:left">Lexi como Batgirl; AVN 2011 de Melhor Atriz Coadjuvante</div></div><div class="meta"><span class="ano">2010</span><br>Vivid Entertainment</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cuties</b></div><div class="meta"><span class="ano">2010</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cuties 2</b></div><div class="meta"><span class="ano">2011</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Bombshells 3</b><div class="meta" style="text-align:left">AVN 2012 de melhor cena boy/girl, com Manuel Ferrara</div></div><div class="meta"><span class="ano">2011</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>LEXI</b><div class="meta" style="text-align:left">primeiro filme de destaque com o nome dela no título, com James Deen; AVN 2013 de melhor cena a três</div></div><div class="meta"><span class="ano">2012</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Buffy the Vampire Slayer XXX: A Parody</b><div class="meta" style="text-align:left">Lexi como Buffy</div></div><div class="meta"><span class="ano">2012</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Xena XXX: An Exquisite Films Parody</b><div class="meta" style="text-align:left">Lexi como Gabrielle</div></div><div class="meta"><span class="ano">2012</span><br>Exquisite Films</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Remy</b><div class="meta" style="text-align:left">AVN 2013 de Best Tease Performance, com Remy LaCroix</div></div><div class="meta"><span class="ano">2012</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Meant to Be</b><div class="meta" style="text-align:left">indicação ao AVN 2014 de Melhor Atriz</div></div><div class="meta"><span class="ano">2013</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Lexi Belle Loves Girls</b></div><div class="meta"><span class="ano">2014</span><br>Mile High / Sweetheart Video</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Samurai Cop 2: Deadly Vengeance</b><div class="meta" style="text-align:left">estreia mainstream como Hera, com Kayden Kross e Tommy Wiseau</div></div><div class="meta"><span class="ano">2015</span><br>cinema convencional (thriller cult)</div></div><div class="filme" data-grupo=""><div><b>Vibes 3</b><div class="meta" style="text-align:left">AVN 2022 de melhor cena boy/girl internacional, com Alberto Blanco</div></div><div class="meta"><span class="ano">2021/2022 (ano do prêmio: 2022)</span></div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b></b> — Adam Film World Guide 2008. Venceu Teen Dream of the Year</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2009. Indicada a Best New Starlet (e outras categorias de cena)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2010. Venceu Best New Web Starlet e Best All-Girl Couples Sex Scene (Field of Schemes 5, com Tori Black); indicada a Female Performer of the Year</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — XRCO Awards 2010. Venceu Cream Dream</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — F.A.M.E. Awards 2010. Venceu Favorite Underrated Starlet</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2011. Venceu Best Supporting Actress por Batman XXX: A Porn Parody; indicada a Female Performer of the Year e Best Porn Star Website (LexiBelle.com)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — CNBC 2011. Eleita uma das 12 estrelas mais populares do setor (&#x27;Dirty Dozen&#x27;), com destaque para prêmios AVN/XBIZ e tráfego do site</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2012. Venceu Best Boy/Girl Scene (The Bombshells 3, com Manuel Ferrara); indicada a Female Performer of the Year</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — NightMoves Awards 2012. Venceu Best Female Performer (Editor&#x27;s Choice)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2013. Venceu três: Best Oral Sex Scene (Massive Facials 4), Best Tease Performance (Remy, com Remy LaCroix) e Best Threeway Sex Scene (LEXI); indicada a Female Performer of the Year</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — NightMoves Awards 2013. Venceu Best Overall Body (Editor&#x27;s Choice)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — Penthouse 2013–2014. Pet of the Month em maio de 2013 e Pet of the Year em 2014</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2014. Venceu Social Media Star (prêmio dos fãs); indicada a Best Actress por Meant to Be</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — NightMoves Awards 2014. Venceu Best Feature Dancer (Fan&#x27;s Choice)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — XBIZ Awards (vários anos). Indicações repetidas, incluindo Female Performer of the Year (citadas pela CNBC e pelas biografias); nenhuma vitória XBIZ confirmada nas fontes primárias consultadas — agregadores que afirmam vitória XBIZ não foram corroborados</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Hall of Fame 2019. Induzida na Video Branch</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN Awards 2022. Venceu Best International Boy/Girl Sex Scene (Vibes 3, com Alberto Blanco)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — XRCO Hall of Fame 2024. Induzida ao Hall of Fame</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Lexi?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a><a href="maria-ozawa.html"><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w600" alt="Maria Ozawa" loading="lazy"><b>Maria Ozawa ➜</b></a><a href="mia-khalifa.html"><img src="https://drive.google.com/thumbnail?id=1RRpwW9h6AF4ESUo7KtStyPJZbz8yPWMk&sz=w600" alt="Mia Khalifa" loading="lazy"><b>Mia Khalifa ➜</b></a><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="jada-stevens.html"><img src="https://drive.google.com/thumbnail?id=1HU61PkbGc8HTTYFqtAnIHzxo_uZFjeTm&sz=w600" alt="Jada Stevens" loading="lazy"><b>Jada Stevens ➜</b></a><a href="skin-diamond.html"><img src="https://drive.google.com/thumbnail?id=1kHdTfIKEne3JBBAWWZFCN2APVgaAyCT9&sz=w600" alt="Skin Diamond" loading="lazy"><b>Skin Diamond ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia (IT) — Lexi Belle — <a href="https://it.wikipedia.org/wiki/Lexi_Belle" target="_blank" rel="noopener">https://it.wikipedia.org/wiki/Lexi_Belle</a></li><li>Wikipédia (EN) — Batman XXX — <a href="https://en.wikipedia.org/wiki/Batman_XXX" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Batman_XXX</a></li><li>Wikipédia (EN) — XRCO Awards — <a href="https://en.wikipedia.org/wiki/XRCO_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/XRCO_Awards</a></li><li>CNBC — The Dirty Dozen: Porn&#x27;s Most Popular Stars (2011) — <a href="https://www.cnbc.com/2011/01/06/The-Dirty-Dozen:-Porns-Most-Popular-Stars.html" target="_blank" rel="noopener">https://www.cnbc.com/2011/01/06/The-Dirty-Dozen:-Porns-Most-Popular-Stars.html</a></li><li>Celebrity Net Worth — Lexi Belle — <a href="https://www.celebritynetworth.com/richest-celebrities/models/lexi-belle-net-worth/" target="_blank" rel="noopener">https://www.celebritynetworth.com/richest-celebrities/models/lexi-belle-net-worth/</a></li><li>TMDB — Lexi Belle (traduções/biografia) — <a href="https://www.themoviedb.org/person/136331-lexi-belle/translations" target="_blank" rel="noopener">https://www.themoviedb.org/person/136331-lexi-belle/translations</a></li><li>CelebsFacts — Lexi Belle — <a href="https://www.celebsfacts.com/lexi-belle/" target="_blank" rel="noopener">https://www.celebsfacts.com/lexi-belle/</a></li><li>AllTheBabes — Lexi Belle — <a href="https://allthebabes.com/lexi-belle" target="_blank" rel="noopener">https://allthebabes.com/lexi-belle</a></li><li>BabeWiki — Lexi Belle — <a href="https://babewiki.com/performer/lexi-belle" target="_blank" rel="noopener">https://babewiki.com/performer/lexi-belle</a></li><li>House of Maximo — Lexi Belle Now — <a href="https://houseofmaximo.com/news/lexi-belle-now-philanthropy-avn-hall-of-fame/" target="_blank" rel="noopener">https://houseofmaximo.com/news/lexi-belle-now-philanthropy-avn-hall-of-fame/</a></li><li>Wikimedia Commons — Category:Lexi Belle — <a href="https://commons.wikimedia.org/wiki/Category:Lexi_Belle" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/Category:Lexi_Belle</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Lexi Belle v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Lexi Belle"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Foi descoberta pelo MySpace enquanto trabalhava numa locadora de vídeo em Los Angeles.", "fonte": "it.wikipedia.org"}, {"texto": "Na escola, tocava trombone e se descrevia como 'band geek'.", "fonte": "themoviedb.org"}, {"texto": "Começou com o nome Nollie, na Oz Entertainment, antes de virar Lexi Belle.", "fonte": "celebritynetworth.com"}, {"texto": "Foi a Batgirl de Batman XXX (2010) e venceu o AVN de Melhor Atriz Coadjuvante pelo papel.", "fonte": "en.wikipedia.org"}, {"texto": "Também interpretou a Buffy e a Gabrielle (de Xena) nas paródias dos respectivos seriados.", "fonte": "celebrity-biography.pages.dev"}, {"texto": "Em 2011, a CNBC a colocou entre as 12 estrelas mais populares do setor e destacou que o site dela era um dos maiores da indústria.", "fonte": "cnbc.com"}, {"texto": "Foi Penthouse Pet of the Month (maio/2013) e depois Pet of the Year (2014).", "fonte": "it.wikipedia.org"}, {"texto": "Estreou no cinema convencional como Hera em Samurai Cop 2: Deadly Vengeance (2015), com Tommy Wiseau.", "fonte": "it.wikipedia.org"}, {"texto": "É vegetariana estrita e ativista do bem-estar animal, voluntária em abrigos.", "fonte": "celebritynetworth.com"}, {"texto": "Fã declarada de Star Wars e de punk, frequentadora dos parques Six Flags e fã de boliche.", "fonte": "celebritynetworth.com"}, {"texto": "Apresentou o talk show 7 Minutes in Heaven with Lexi Belle e foi mentora/apresentadora do reality Sex Factor (2016).", "fonte": "it.wikipedia.org"}, {"texto": "Entrou para dois Halls da Fama: AVN em 2019 e XRCO em 2024.", "fonte": "it.wikipedia.org"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que estado americano Lexi Belle nasceu?", "opcoes": ["Texas", "Louisiana", "Califórnia", "Flórida"], "certa": 1}, {"pergunta": "Como ela foi descoberta para a indústria?", "opcoes": ["Num concurso de beleza", "Pelo perfil no MySpace, enquanto trabalhava numa locadora de vídeo", "Num programa de TV", "Por um anúncio de jornal"], "certa": 1}, {"pergunta": "Qual era o nome artístico inicial dela?", "opcoes": ["Nollie", "Lexi Love", "Belle Starr", "Jessica Rabbit"], "certa": 0}, {"pergunta": "Qual instrumento ela tocava na banda da escola?", "opcoes": ["Violino", "Bateria", "Trombone", "Flauta"], "certa": 2}, {"pergunta": "Qual personagem ela interpretou em Batman XXX: A Porn Parody (2010)?", "opcoes": ["Mulher-Gato", "Batgirl", "Hera Venenosa", "Arlequina"], "certa": 1}, {"pergunta": "Em que ano ela foi Penthouse Pet of the Year?", "opcoes": ["2010", "2012", "2014", "2016"], "certa": 2}, {"pergunta": "Qual foi a estreia dela no cinema convencional, em 2015?", "opcoes": ["Samurai Cop 2: Deadly Vengeance", "The Room", "Sharknado 3", "Birdemic"], "certa": 0}, {"pergunta": "Em quais Halls da Fama ela entrou?", "opcoes": ["Só no do AVN (2019)", "Só no do XRCO (2024)", "Nos dois: AVN em 2019 e XRCO em 2024", "Em nenhum"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Júlia Paes — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Júlia Paes: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w900" alt="Júlia Paes" data-lb="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w1200" data-cap="Júlia Paes jovem, de vestido estampado, em foto de divulgação (Vírgula)."><figcaption>Júlia Paes jovem, de vestido estampado, em foto de divulgação (Vírgula). · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Júlia Paes</h1>
+<p class="sub">brasileira</p>
+<p>Paulistana da Aclimação, Gislaine começou como modelo fotográfica aos 12 anos, representou São Paulo em concurso teen de Miss Brasil Ecologia e, aos 20, trabalhou como assistente de palco no programa Boa Noite Brasil. A Wikipédia em inglês acrescenta participação na abertura da novela Belíssima (2006), ainda com o nome Michelle Alves, …</p>
+<div class="chips"><span class="chip">🌎 brasileira</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>16</b><span>trabalhos de destaque</span></div><div class="stat"><b>10</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>22 de maio de 1986</dd></div><div><dt>Cidade nascimento</dt><dd>São Paulo, SP, Brasil (bairro da Aclimação, segundo a Wikipédia PT citando o Ego) — DIVERGÊNCIA: versões antigas e agregadores citam Americana, SP</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Ocupacoes</dt><dd>modelo fotográfica, ex-atriz de filmes adultos, cantora (pop/forró/funk), DJ (apresentações)</dd></div><div><dt>Anos ativa adulto</dt><dd>2007–2010 (anunciou a saída em 2010; agregadores estendem créditos até 2012 por relançamentos/compilações — não confirmado título a título)</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Sexxxy World, Voyeur Vídeo</dd></div><div><dt>Altura medidas</dt><dd>não confirmado em ficha profissional primária localizada — não publicar (agregadores divergem e sem fonte)</dd></div><div><dt>Iafd id</dt><dd>JuliaPaes (identificador registrado no Wikidata; página IAFD não localizada diretamente nas buscas)</dd></div><div><dt>Também creditada como</dt><dd>Michelle Alves, MC Juju Paes, MC Cristal, Julia Paez / Gi Souza / Laine Souza</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">até 2006</span>Modelo desde cedo</summary><div class="corpo">Paulistana da Aclimação, Gislaine começou como modelo fotográfica aos 12 anos, representou São Paulo em concurso teen de Miss Brasil Ecologia e, aos 20, trabalhou como assistente de palco no programa Boa Noite Brasil. A Wikipédia em inglês acrescenta participação na abertura da novela Belíssima (2006), ainda com o nome Michelle Alves, e na edição de verão do São Paulo Fashion Week (2007). Em 2006, ao aceitar posar para um site de ensaios sensuais, adotou o nome Júlia Paes — referência assumida à atriz Juliana Paes — para preservar a família.</div></details><details class="era"><summary><span class="anos">2007–2008</span>Explosão na mídia e cinema adulto</summary><div class="corpo">Em 2007, um ensaio ao lado de Thammy Miranda, então sua namorada, colocou Júlia Paes no centro da imprensa de celebridades e rendeu convites das produtoras Brasileirinhas e Sexxxy World. Em poucos meses ela virou um dos rostos mais conhecidos do DVD adulto brasileiro, com títulos como A Garota Web Sex, Deusa 300 e A Musa da Borracharia, e capa da Sexy Premium em dezembro de 2008. É a fase curta e intensa que fez o nome dela atravessar para fora do nicho.</div></details><details class="era"><summary><span class="anos">2009</span>Carnaval, título popular e Sexy Dolls</summary><div class="corpo">Em 2009 o nome Júlia Paes estava em todo lugar: coroada Rainha dos Taxistas pelo jornal A Folha do Motorista (coroação noticiada pelo Ego em 25/05/2009), desfilou pela escola de samba Praiana no Carnaval de Porto Alegre e formou o trio pop Sexy Dolls com Carol Miranda e Sabrina Boing Boing, inspirado no Pussycat Dolls. O grupo lançou clipes na internet, fez campanhas e foi capa da Sexy Especial de julho de 2009; no fim daquele ano, Júlia deixou o trio para seguir outros projetos. Também gravou participação no longa 2 Coelhos (lançado em 2012), creditada como Stripper 1 ao lado das colegas do grupo.</div></details><details class="era"><summary><span class="anos">2010–2011</span>Saída, fé e forró</summary><div class="corpo">Em 2010, Júlia anunciou oficialmente a saída da indústria adulta, converteu-se ao evangelho e casou-se em cerimônia religiosa. Reinventou-se como cantora de forró, lançando A Nova Musa do Forró Vol.1: Aprendi (2010) e A Musa do Forró Vol.2: Encantando o Brasil (2011), além de fazer apresentações como DJ. A virada foi pública e assumida em entrevistas da época, com visual loiro e discurso de recomeço.</div></details><details class="era"><summary><span class="anos">2013 em diante</span>Funk e revisão da própria história</summary><div class="corpo">Como MC Juju Paes, lançou clipes em 2013; em 2015, virou MC Cristal no funk, com Quem Pode Pode. Em 2017, no programa SuperPop (RedeTV!), apresentou-se como Laíne Souza e disse que Júlia Paes foi um personagem construído para a mídia, declarando arrependimento da fase adulta e que teria feito escolhas diferentes com mais paciência. Para o fã, é parte da história dela: uma carreira curta, muito visível, seguida de reinvenções sucessivas — modelo, atriz, cantora pop, forrozeira e funkeira.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1986</b> — </button><div class="det"></div></div><div class="marco"><button><b>~1998</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012</b> — </button><div class="det"></div></div><div class="marco"><button><b>2013</b> — </button><div class="det"></div></div><div class="marco"><button><b>2015</b> — </button><div class="det"></div></div><div class="marco"><button><b>2017</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (10 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w1200" data-cap="Júlia Paes jovem, de vestido estampado, em foto de divulgação (Vírgula)."><figcaption>Júlia Paes jovem, de vestido estampado, em foto de divulgação (Vírgula).</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=16Axw3nd5uva3gouLol_MwVNE3N1_-ie-&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=16Axw3nd5uva3gouLol_MwVNE3N1_-ie-&sz=w1200" data-cap="Retrato de Júlia Paes na fase de cabelo escuro, com brinco grande."><figcaption>Retrato de Júlia Paes na fase de cabelo escuro, com brinco grande.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1rgCJYHu-vgmLqcIcfRfsQdYAySbtfgB4&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1rgCJYHu-vgmLqcIcfRfsQdYAySbtfgB4&sz=w1200" data-cap="Retrato de perfil de Júlia Paes, cabelo preso, maquiagem de ensaio."><figcaption>Retrato de perfil de Júlia Paes, cabelo preso, maquiagem de ensaio.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1D1_EGMzr35zQmZSi9XBCM5qOAhiJwgGt&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1D1_EGMzr35zQmZSi9XBCM5qOAhiJwgGt&sz=w1200" data-cap="Júlia Paes loira, retrato da fase cantora de forró."><figcaption>Júlia Paes loira, retrato da fase cantora de forró.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1k0r7JMKQ5kc9w2Ec2UIwKWGDJwCsGt2N&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1k0r7JMKQ5kc9w2Ec2UIwKWGDJwCsGt2N&sz=w1200" data-cap="Selfie mais recente de Júlia Paes, cabelo longo ondulado."><figcaption>Selfie mais recente de Júlia Paes, cabelo longo ondulado.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ZYmj8kz_9HYH5jk_xBH0u01VMzyUrt8i&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ZYmj8kz_9HYH5jk_xBH0u01VMzyUrt8i&sz=w1200" data-cap="Ensaio sensual de lingerie preta, foto emoldurada inclinada na fonte."><figcaption>Ensaio sensual de lingerie preta, foto emoldurada inclinada na fonte.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Dr7gKHy4av_U9gk5l-rrY5BpEV2mJVhP&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Dr7gKHy4av_U9gk5l-rrY5BpEV2mJVhP&sz=w1200" data-cap="Capa da Sexy Especial (jul/2009): Sexy Dolls — Júlia Paes, Sabrina Boing Boing e Carol Miranda."><figcaption>Capa da Sexy Especial (jul/2009): Sexy Dolls — Júlia Paes, Sabrina Boing Boing e Carol Miranda.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1AWfHoL7nHt0lP8zHJo9UGhZADfOMvQ05&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AWfHoL7nHt0lP8zHJo9UGhZADfOMvQ05&sz=w1200" data-cap="Sexy Dolls em figurino preto de palco: Sabrina Boing Boing, Júlia Paes e Carol Miranda."><figcaption>Sexy Dolls em figurino preto de palco: Sabrina Boing Boing, Júlia Paes e Carol Miranda.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1HRT9dj14LauQnq_fgBBAjbmPOTMzW5f4&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1HRT9dj14LauQnq_fgBBAjbmPOTMzW5f4&sz=w1200" data-cap="Sexy Dolls em maiôs/biquíni em ensaio ao ar livre."><figcaption>Sexy Dolls em maiôs/biquíni em ensaio ao ar livre.</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18R8pDDcUbxEFwqqEqxdd5f9PewchRgsK&sz=w600" alt="Júlia Paes" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18R8pDDcUbxEFwqqEqxdd5f9PewchRgsK&sz=w1200" data-cap="Sexy Dolls em figurino preto, foto promocional do trio."><figcaption>Sexy Dolls em figurino preto, foto promocional do trio.</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>A Garota Web Sex</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Proibida do Sexo e a Gueixa do Funk</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sádicas</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Deusa 300</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sex Machine 2</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Musa da Borracharia</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>DVD Voyeur, A Stripper dos seus Sonhos</b></div><div class="meta"><span class="ano">2008</span><br>Voyeur Vídeo</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Julia Paes, Sexxxy Girl</b></div><div class="meta"><span class="ano">2008</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Julia Paes x Monica Mattos</b></div><div class="meta"><span class="ano">2008</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Thammy e Cia</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Histórias de uma Gueixa 2</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Forum Especial de Carnaval</b></div><div class="meta"><span class="ano">2009</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Encantos de uma Sereia</b></div><div class="meta"><span class="ano">2009</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Caroline Miranda vs. Julia Paes</b></div><div class="meta"><span class="ano">2009</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Espanholas Insaciáveis</b></div><div class="meta"><span class="ano">2010</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2010"><div><b>2 Coelhos (longa mainstream, participação como Stripper 1)</b></div><div class="meta"><span class="ano">2012</span><br>cinema brasileiro (dir. Afonso Poyart)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<p>Nenhum prêmio ou indicação confirmado nas fontes consultadas.</p></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Júlia?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="monica-santhiago.html"><img src="https://drive.google.com/thumbnail?id=1rJYGI49Jdl9dfy7plqPkXZInkFGxPbyn&sz=w600" alt="Mônica Santhiago" loading="lazy"><b>Mônica Santhiago ➜</b></a><a href="pamela-butt.html"><img src="https://drive.google.com/thumbnail?id=1w3f9w_5v_qK7Tbitd15KANLG9qmyktPL&sz=w600" alt="Pâmela Butt" loading="lazy"><b>Pâmela Butt ➜</b></a><a href="rita-cadillac.html"><img src="https://drive.google.com/thumbnail?id=15JwNE9sxOAq-bnfK9CkiSVeyd37r45Qf&sz=w600" alt="Rita Cadillac" loading="lazy"><b>Rita Cadillac ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia PT — Júlia Paes — <a href="https://pt.wikipedia.org/wiki/J%C3%BAlia_Paes" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/J%C3%BAlia_Paes</a></li><li>Wikipedia EN — Júlia Paes — <a href="https://en.wikipedia.org/wiki/J%C3%BAlia_Paes" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/J%C3%BAlia_Paes</a></li><li>Wikipédia PT — Sexy Dolls — <a href="https://pt.wikipedia.org/wiki/Sexy_Dolls" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Sexy_Dolls</a></li><li>Wikipédia PT — 2 Coelhos — <a href="https://pt.wikipedia.org/wiki/2_Coelhos" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/2_Coelhos</a></li><li>SirenIndex — Júlia Paes (redes oficiais) — <a href="https://sirenindex.com/models/julia-paes" target="_blank" rel="noopener">https://sirenindex.com/models/julia-paes</a></li><li>VerifiedHandles — Júlia Paes (redes oficiais) — <a href="https://verifiedhandles.org/62535011863" target="_blank" rel="noopener">https://verifiedhandles.org/62535011863</a></li><li>PornStarRanked PT (checagem de prêmios não confirmados) — <a href="https://pornstarranked.com/pt/atrizes-porno-famosas/" target="_blank" rel="noopener">https://pornstarranked.com/pt/atrizes-porno-famosas/</a></li><li>Manual do Homem Moderno (repete alegações de prêmio) — <a href="https://manualdohomemmoderno.com.br/sexo/13-melhores-atrizes-pornos-brasileiras" target="_blank" rel="noopener">https://manualdohomemmoderno.com.br/sexo/13-melhores-atrizes-pornos-brasileiras</a></li><li>SuperPop 2017 via Itinga TV/Varela Notícias (Laíne Souza) — <a href="https://itingatv.blogspot.com/2017/08/ex-modelo-afirma-que-foi-contratada.html" target="_blank" rel="noopener">https://itingatv.blogspot.com/2017/08/ex-modelo-afirma-que-foi-contratada.html</a></li><li>Wikidata P3869 (IAFD ID JuliaPaes) — <a href="https://www.wikidata.org/wiki/Property_talk:P3869" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Property_talk:P3869</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Júlia Paes v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Júlia Paes"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "O nome Júlia Paes é homenagem/referência à atriz Juliana Paes — e foi adotado para preservar a família ao posar para site de ensaios em 2006.", "fonte": "pt.wikipedia.org"}, {"texto": "Antes de Júlia, ela usou o pseudônimo Michelle Alves em TV e ensaio.", "fonte": "pt.wikipedia.org"}, {"texto": "Começou a modelar aos 12 anos e representou São Paulo em concurso teen de Miss Brasil Ecologia.", "fonte": "pt.wikipedia.org"}, {"texto": "Foi assistente de palco do programa Boa Noite Brasil aos 20 anos.", "fonte": "pt.wikipedia.org"}, {"texto": "Desfilou pela escola de samba Praiana no Carnaval de Porto Alegre.", "fonte": "en.wikipedia.org"}, {"texto": "O Sexy Dolls era inspirado no Pussycat Dolls e lançou clipes como Teu Beijo e Boneca Sexy em 2009.", "fonte": "pt.wikipedia.org"}, {"texto": "Participou do longa 2 Coelhos (2012) junto com as colegas do Sexy Dolls, Sabrina Boing Boing e Carol Miranda.", "fonte": "pt.wikipedia.org"}, {"texto": "Teve duas fases musicais solo com nomes diferentes: MC Juju Paes (2013) e MC Cristal (2015, Quem Pode Pode).", "fonte": "pt.wikipedia.org"}, {"texto": "Em 2017, disse no SuperPop que Júlia Paes foi um personagem criado para a mídia e que se arrependeu da fase adulta.", "fonte": "itingatv.blogspot.com"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "O nome artístico Júlia Paes foi inspirado em qual atriz?", "opcoes": ["Juliana Paes", "Dira Paes", "Paolla Oliveira", "Giovanna Antonelli"], "certa": 0}, {"pergunta": "Em que ano Júlia Paes estreou no cinema adulto?", "opcoes": ["2005", "2007", "2009", "2011"], "certa": 1}, {"pergunta": "Quais eram as duas principais produtoras dela?", "opcoes": ["Brasileirinhas e Sexxxy World", "Globo Filmes e Conspiração", "Playboy e Sexy", "Voyeur e Canal Brasil"], "certa": 0}, {"pergunta": "Quem formava o Sexy Dolls com Júlia Paes?", "opcoes": ["Carol Miranda e Sabrina Boing Boing", "Gretchen e Thammy Miranda", "Monica Mattos e Elisa Sanches", "Vivi Fernandez e Bruna Ferraz"], "certa": 0}, {"pergunta": "Qual título popular ela recebeu em São Paulo?", "opcoes": ["Rainha da Bateria", "Rainha dos Taxistas", "Musa do Carnaval", "Garota da Laje"], "certa": 1}, {"pergunta": "Depois de sair do cinema adulto, ela lançou álbuns de qual gênero?", "opcoes": ["Sertanejo", "Forró", "Rock", "MPB"], "certa": 1}, {"pergunta": "Qual nome ela usou no funk a partir de 2015?", "opcoes": ["MC Juju Paes", "MC Cristal", "MC Carol", "MC Sabrina"], "certa": 1}, {"pergunta": "Em qual longa de cinema brasileiro ela fez participação?", "opcoes": ["2 Coelhos", "Cidade de Deus", "Tropa de Elite", "O Auto da Compadecida"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

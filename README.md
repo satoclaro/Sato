@@ -1,3 +1,7 @@
+## v7.1 — 21/12/2026 03:20
+
+- Nova seção na área secreta do ADM, montada só após a senha (mesmo padrão dos links secretos), com páginas especiais e rankings. Nenhuma entrada pública no menu, na home ou na seção Links.
+
 ## v6.9 — 21/12/2026 01:07
 
 - Fundo único de verdade entre cabeçalho e Games (correção do print do Fernando): hero e Games dentro de uma camada só (.fundo-unico) com gradiente contínuo e os canvas Grid Scan + Light Rays cobrindo as duas partes; hero/Games transparentes, sem máscara nem corte na emenda. Sem mudar conteúdo, cartões ou links.

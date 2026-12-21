@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sarah Banks — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Sarah Banks: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1cBvnfsr5TR6KO88z4xxrjA44q8XrUzV9&sz=w900" alt="Sarah Banks" data-lb="https://drive.google.com/thumbnail?id=1cBvnfsr5TR6KO88z4xxrjA44q8XrUzV9&sz=w1200" data-cap="Retrato de rosto, ensaio Twistys (abril/2018)"><figcaption>Retrato de rosto, ensaio Twistys (abril/2018) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Sarah Banks</h1>
+<p class="sub">Americana (EUA) · Estreia em 2016, aos 19 anos. Fim da fase de estúdio divergente: 2019 (AllTheBabes) × 202…</p>
+<p>Sarah Banks nasceu em 23 de abril de 1997 em Calabasas, na Califórnia, cidade na borda oeste do condado de Los Angeles, colada no Vale de San Fernando — região que ela mesma chamou de &#x27;Porn Valley&#x27; na entrevista de estreia à AVN, dizendo que crescer ali era ver a indústria em todo lugar. Bases secundárias relatam que ela concluiu um as…</p>
+<div class="chips"><span class="chip">🌎 Americana</span><span class="chip">🎬 Estreia em 2016, aos 19 anos. Fim da fas</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>11</b><span>trabalhos de destaque</span></div><div class="stat"><b>9</b><span>prêmios/indicações</span></div><div class="stat"><b>12</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>23 de abril de 1997 (consenso das bases públicas: TMDB, Xbrunch e biografias secundárias; a AVN a apresentou com 19 anos em outubro/2016, compatível)</dd></div><div><dt>Local de nascimento</dt><dd>Calabasas, Califórnia, EUA (TMDB/Xbrunch; AVN Fresh Face, 27/10/2016, a descreve como &#x27;de Calabasas&#x27;)</dd></div><div><dt>Nacionalidade</dt><dd>Americana (EUA)</dd></div><div><dt>Altura</dt><dd>DIVERGE nas fichas: 1,52 m / 5&#x27;0&quot; (TrendingModels 2019, AllTheBabes, ThePornSpace citando ThePornDB) × 1,57 m / 5&#x27;2&quot; (TMDB, Xbrunch). Usar na página como &#x27;cerca de 1,52–1,57 m (fichas divergem)&#x27; ou escolher uma com re…</dd></div><div><dt>Medidas ficha profissional</dt><dd>DIVERGEM: 32DD-25-36 (Xbrunch/TrendingModels), 36-25-35 com sutiã 32D (AllTheBabes/BabeWiki), 32A-25-36 (TMDB, ficha antiga). Só usar com ressalva de divergência.</dd></div><div><dt>Cabelo e olhos</dt><dd>Cabelo preto, olhos castanhos (fichas públicas)</dd></div><div><dt>Anos de atividade</dt><dd>Estreia em 2016, aos 19 anos. Fim da fase de estúdio divergente: 2019 (AllTheBabes) × 2020 (Xbrunch e resumos recentes). Lançamentos/compilações posteriores (ex.: Round and Brown 54, 2021, no TMDB) não provam gravação…</dd></div><div><dt>Estúdios</dt><dd>NetVideoGirls e Dogfart (primeiras cenas, segundo a AVN), Mile High/Sweetheart Video, Wicked Pictures, Brazzers Network (Brazzers Exxtra), Reality Kings/RK Prime, Evil Angel, Naughty America, ArchAngel, Twistys, Barel…</dd></div><div><dt>Agente historico</dt><dd>Sandra McCarthy, OC Modeling (AVN Fresh Face, out/2016)</dd></div><div><dt>Identificadores publicos</dt><dd>IMDb nm8356835 (Sarah Banks VIII no IMDbPro); TMDB person 1758125. Sem página própria na Wikipédia em inglês (confirmado em busca). IAFD/AVN têm IDs citados via Wikidata, mas as páginas não abriram nesta pesquisa.</dd></div><div><dt>Também creditada como</dt><dd>Sarah Banxxx, thesarahbnkx / Lo, Sarah Mae Gaines</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1997–2016</span>Calabasas e o &#x27;Porn Valley&#x27;</summary><div class="corpo">Sarah Banks nasceu em 23 de abril de 1997 em Calabasas, na Califórnia, cidade na borda oeste do condado de Los Angeles, colada no Vale de San Fernando — região que ela mesma chamou de &#x27;Porn Valley&#x27; na entrevista de estreia à AVN, dizendo que crescer ali era ver a indústria em todo lugar. Bases secundárias relatam que ela concluiu um associate&#x27;s degree (curso superior de dois anos) aos 18 anos antes de escolher a carreira adulta; esse detalhe não foi confirmado em fonte primária acessível e deve entrar na página, se entrar, como relato de biografia secundária.</div></details><details class="era"><summary><span class="anos">2016</span>Estreia e Fresh Face da AVN</summary><div class="corpo">A estreia foi em 2016, aos 19 anos. A AVN a perfilou em 27 de outubro de 2016 na série Fresh Face (texto de Sharan Street), apresentando-a como talento de Calabasas representado por Sandra McCarthy, da OC Modeling, com primeira cena para o NetVideoGirls.com e a segunda para a Dogfart. Na entrevista, ela se descreveu como competitiva e determinada a não &#x27;sumir&#x27; como tantas estreantes, e brincou com o contraste entre o aparelho nos dentes, o jeito animado e a disposição para trabalhos mais ousados. No mesmo ano já aparecia em títulos como Lesbian Beauties 17: Black &amp; Asian (Sweetheart Video) e na série Round and Brown.</div></details><details class="era"><summary><span class="anos">2017–2018</span>Ascensão nos grandes estúdios</summary><div class="corpo">Em 2017 a Brazzers Network passou a escalá-la e a carreira ganhou escala: Reality Kings, Evil Angel, Naughty America e Wicked Pictures entraram na lista. O papel de Candi em Ethni-City (2017), longa de Brad Armstrong para a Wicked, colocou Sarah num elenco premiado — o filme venceu Feature Film of the Year e Best Black Release no Urban X Awards 2017. Com Ana Foxxx, ela fez parte de Lesbian Beauties 19: All Black Beauties (2017), apontado como vencedor de Best Girl/Girl Release no Urban X 2018. Em abril de 2018 foi modelo Twistys, com o ensaio de lingerie vermelha que virou sua imagem mais reproduzida, e estreou no primeiro longa só com elenco negro da ArchAngel, The Black ArchAngels (2018), creditada também como Sarah Banxxx.</div></details><details class="era"><summary><span class="anos">2018–2020</span>Reconhecimento, auge de popularidade e saída</summary><div class="corpo">O reconhecimento veio em indicações: Urban X 2017 (Nicest Booty) e 2019 (Best Anal Performer) constam nas listas oficiais divulgadas pela Galaxy Publicity; no 1º Pornhub Awards (2018) ela foi indicada a Top Big Tits Performer, categoria vencida por Lena Paul, e voltou a aparecer entre as indicadas da 2ª edição (2019). Indicações relatadas por sites secundários — AVN Fan Award 2017, Inked Awards 2018 e Spank Bank 2018 — não foram confirmadas nas listas oficiais acessíveis e devem ser tratadas com ressalva. Uma biografia secundária a coloca como 15ª performer mais vista do Pornhub em julho de 2019. A fase de estúdio se encerra em 2019/2020 (as bases divergem), deixando uma filmografia curta, de cerca de quatro anos, que continua circulando em catálogos e compilações.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>23/04/1997</b> — </button><div class="det"></div></div><div class="marco"><button><b>2015/2016</b> — </button><div class="det"></div></div><div class="marco"><button><b>2016</b> — </button><div class="det"></div></div><div class="marco"><button><b>27/10/2016</b> — </button><div class="det"></div></div><div class="marco"><button><b>2017</b> — </button><div class="det"></div></div><div class="marco"><button><b>2017</b> — </button><div class="det"></div></div><div class="marco"><button><b>04/2018</b> — </button><div class="det"></div></div><div class="marco"><button><b>2018</b> — </button><div class="det"></div></div><div class="marco"><button><b>06/09/2018</b> — </button><div class="det"></div></div><div class="marco"><button><b>2019</b> — </button><div class="det"></div></div><div class="marco"><button><b>2019/2020</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (12 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1cBvnfsr5TR6KO88z4xxrjA44q8XrUzV9&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cBvnfsr5TR6KO88z4xxrjA44q8XrUzV9&sz=w1200" data-cap="Retrato de rosto, ensaio Twistys (abril/2018)"><figcaption>Retrato de rosto, ensaio Twistys (abril/2018)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11UFCk4xKnyGOpjtTZXKYNi-2ckr7mPdQ&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11UFCk4xKnyGOpjtTZXKYNi-2ckr7mPdQ&sz=w1200" data-cap="Lingerie vermelha, corpo inteiro, ensaio Twistys"><figcaption>Lingerie vermelha, corpo inteiro, ensaio Twistys</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18ytoQezNqqYX1Kt3GBpn4d_qSKlx97bu&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18ytoQezNqqYX1Kt3GBpn4d_qSKlx97bu&sz=w1200" data-cap="Lingerie vermelha de frente, ensaio Twistys"><figcaption>Lingerie vermelha de frente, ensaio Twistys</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1V3XnXfSBHKueAOvVQd_y8xW17iDu7bAk&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1V3XnXfSBHKueAOvVQd_y8xW17iDu7bAk&sz=w1200" data-cap="Lingerie vermelha sentada, sorrindo"><figcaption>Lingerie vermelha sentada, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-bLzuCPuuDERgwuV8LDO1wobYPz4Lk6a&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-bLzuCPuuDERgwuV8LDO1wobYPz4Lk6a&sz=w1200" data-cap="Lingerie vermelha de costas, tatuagem visível"><figcaption>Lingerie vermelha de costas, tatuagem visível</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15YBA9htf1TwR2U9LLY639DWx-URw8SC_&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15YBA9htf1TwR2U9LLY639DWx-URw8SC_&sz=w1200" data-cap="Lingerie preta de renda, pose pin-up"><figcaption>Lingerie preta de renda, pose pin-up</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1lCA_H1TZ8AbltsnaDsXLoH7yWMy3kK68&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1lCA_H1TZ8AbltsnaDsXLoH7yWMy3kK68&sz=w1200" data-cap="Lingerie rosa claro sentada"><figcaption>Lingerie rosa claro sentada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1hx1-kMsmNBHYVkbCFT_NnHlKGvo44pTH&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1hx1-kMsmNBHYVkbCFT_NnHlKGvo44pTH&sz=w1200" data-cap="Top vermelho, retrato sorrindo"><figcaption>Top vermelho, retrato sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18EGipuzLJEwDs6Cgjqo2pC5zFVNPiJsa&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18EGipuzLJEwDs6Cgjqo2pC5zFVNPiJsa&sz=w1200" data-cap="Vestido floral curto ao lado da cama"><figcaption>Vestido floral curto ao lado da cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1mJkkvPj8tpIlK3MPF6oMzNsEBa_8SEhh&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1mJkkvPj8tpIlK3MPF6oMzNsEBa_8SEhh&sz=w1200" data-cap="Vestido rosa justo, olhando para trás"><figcaption>Vestido rosa justo, olhando para trás</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1MRgLOrkeKg4ae3iPo2HuHlBxv4IhKRUZ&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1MRgLOrkeKg4ae3iPo2HuHlBxv4IhKRUZ&sz=w1200" data-cap="Retrato com jaqueta jeans"><figcaption>Retrato com jaqueta jeans</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Py9Qsq-QxUN4imCIbWmKrt81ooLNjTft&sz=w600" alt="Sarah Banks" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Py9Qsq-QxUN4imCIbWmKrt81ooLNjTft&sz=w1200" data-cap="Vestido floral, plano mais fechado"><figcaption>Vestido floral, plano mais fechado</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Lesbian Beauties 17: Black &amp; Asian</b><div class="meta" style="text-align:left">Um dos primeiros títulos em DVD; direção de Dana Vespoli (TMDB).</div></div><div class="meta"><span class="ano">2016</span><br>Sweetheart Video (Mile High)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Round and Brown (série, episódios de 2016)</b><div class="meta" style="text-align:left">IMDbPro lista 5 episódios em 2016.</div></div><div class="meta"><span class="ano">2016</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Ethni-City</b><div class="meta" style="text-align:left">Personagem Candi; direção de Brad Armstrong. Venceu Feature Film of the Year e Best Black Release no Urban X 2017.</div></div><div class="meta"><span class="ano">2017</span><br>Wicked Pictures</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Lesbian Beauties 18: Black &amp; Blonde</b><div class="meta" style="text-align:left">Lançado em março/2017.</div></div><div class="meta"><span class="ano">2017</span><br>Sweetheart Video</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Lesbian Beauties 19: All Black Beauties</b><div class="meta" style="text-align:left">Com Ana Foxxx; apontado como Best Girl/Girl Release no Urban X 2018 (fonte secundária).</div></div><div class="meta"><span class="ano">2017</span><br>Sweetheart Video / Mile High Media</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Barely Legal 156</b><div class="meta" style="text-align:left">Consta no IMDbPro/TMDB.</div></div><div class="meta"><span class="ano">2017</span><br>Barely Legal (Hustler)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Straight Up Anal 5</b><div class="meta" style="text-align:left">Título citado entre os conhecidos no TMDB.</div></div><div class="meta"><span class="ano">2017</span><br>Não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Black ArchAngels</b><div class="meta" style="text-align:left">Primeira produção só com elenco negro do estúdio; direção de MimeFreak; crédito também como Sarah Banxxx. Indicado a Best Ethnic Movie no AVN 2019 segundo fonte secundária.</div></div><div class="meta"><span class="ano">2018</span><br>ArchAngel Video</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Brazzers Goes Black</b><div class="meta" style="text-align:left">Consta no TMDB/IMDbPro.</div></div><div class="meta"><span class="ano">2018</span><br>Brazzers</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Hot Girls with Nice Asses 2</b><div class="meta" style="text-align:left">Entre os &#x27;known for&#x27; do TMDB.</div></div><div class="meta"><span class="ano">2018</span><br>Não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Brazzers Goes Black 3</b><div class="meta" style="text-align:left">Um dos últimos créditos de estúdio listados (IMDbPro).</div></div><div class="meta"><span class="ano">2019</span><br>Brazzers</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Urban X Awards — Nicest Booty. Indicada (lista oficial de indicados, Galaxy Publicity)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Urban X Awards — Feature Film of the Year e Best Black Release — Ethni-City. Filme vencedor (ela integra o elenco como Candi)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — 1st Pornhub Awards — Top Big Tits Performer. Indicada; vencedora Lena Paul (Wikipédia)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Urban X Awards — Best Girl/Girl Release — Lesbian Beauties 19. Filme apontado como vencedor por fonte secundária; confirmar em lista oficial antes de afirmar na página</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Urban X Awards — Best Anal Performer. Indicada (lista oficial de voto dos fãs, Galaxy Publicity)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — 2nd Pornhub Awards — Categorias de popularidade (nome consta entre as indicadas). Indicada (Wikipédia); categoria exata a confirmar na página da cerimônia</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — AVN Awards (Fan Award: Most Epic Ass) — —. RELATADO por sites secundários; NÃO confirmado nas listas AVN acessíveis (checagem do VerifiedHer não localizou). Não afirmar como fato.</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Inked Awards (Best Anal Performer) e Spank Bank (Ebony Princess of the Year) — —. RELATADOS por sites secundários, com divergência indicada×vencedora no Spank Bank. Não afirmar sem lista oficial.</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — XBIZ — —. Nenhuma indicação XBIZ localizada nesta pesquisa.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Sarah?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="skin-diamond.html"><img src="https://drive.google.com/thumbnail?id=1kHdTfIKEne3JBBAWWZFCN2APVgaAyCT9&sz=w600" alt="Skin Diamond" loading="lazy"><b>Skin Diamond ➜</b></a><a href="cherokee-dass.html"><img src="https://drive.google.com/thumbnail?id=1Yh3fBOCBboM5PUFerSGzI_mL6448YKRB&sz=w600" alt="Cherokee D&#x27;Ass" loading="lazy"><b>Cherokee D&#x27;Ass ➜</b></a><a href="jada-fire.html"><img src="https://drive.google.com/thumbnail?id=1ewaSxMDSg77M9lig6yrjycxAzJVIQXQh&sz=w600" alt="Jada Fire" loading="lazy"><b>Jada Fire ➜</b></a><a href="kapri-styles.html"><img src="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w600" alt="Kapri Styles" loading="lazy"><b>Kapri Styles ➜</b></a><a href="lacey-duvalle.html"><img src="https://drive.google.com/thumbnail?id=1Rrl_YxS3YRefaoA-6SEeAoRmWN7DK5BM&sz=w600" alt="Lacey Duvalle" loading="lazy"><b>Lacey Duvalle ➜</b></a><a href="misty-stone.html"><img src="https://drive.google.com/thumbnail?id=1FEUT5Vwk-_qouPyh5L_p9sDD8qRkJpx-&sz=w600" alt="Misty Stone" loading="lazy"><b>Misty Stone ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Sarah Banks v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Sarah Banks"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Cresceu no 'Porn Valley': na entrevista Fresh Face da AVN (out/2016), contou que, morando na região, percebia locações e profissionais da indústria em todo lugar.", "fonte": "AVN via VerifiedHer e citações reproduzidas em telegra.ph/American-Porn-Show"}, {"texto": "Na estreia usava aparelho nos dentes e brincou com o contraste entre o jeito 'nice and bubbly' (boazinha e animada) e a disposição para cenas ousadas.", "fonte": "Citação da entrevista AVN reproduzida em telegra.ph"}, {"texto": "Disse à AVN ser muito competitiva e não querer ser 'a garota que some' depois de algumas cenas.", "fonte": "Citação da entrevista AVN reproduzida em telegra.ph"}, {"texto": "Foi modelo Twistys em abril de 2018; o ensaio de lingerie vermelha é a imagem dela mais reproduzida na web.", "fonte": "Título das fotos na busca de imagens (mytreats.club/twistys-model-Sarah-Banks) e ranking Twistys do Thronly"}, {"texto": "Tatuagens em escrita cursiva 'Beautiful' e 'Blessed' e um desenho de pena são descritos nas fichas e visíveis nas fotos do ensaio Twistys.", "fonte": "AllTheBabes e conferência visual das fotos foto-05/foto-06"}, {"texto": "Amante de animais: biografias relatam cachorros e répteis em casa, mas divergem no número (2 cachorros × 4 cachorros e um lagarto).", "fonte": "HighRatedGabru × AllTheBabes — usar com ressalva"}, {"texto": "Teria concluído um associate's degree aos 18 anos, antes da estreia.", "fonte": "AllTheBabes e biografias secundárias — sem confirmação primária"}, {"texto": "Uma biografia secundária a coloca como 15ª performer mais vista do Pornhub em julho de 2019.", "fonte": "CelebzBiography — sem confirmação primária"}, {"texto": "Apesar da popularidade, não tem página própria na Wikipédia em inglês; aparece só nas páginas das cerimônias do Pornhub Awards.", "fonte": "Busca em 21/12/2026 e VerifiedHer"}, {"texto": "A altura dela é um pequeno mistério das fichas: 1,52 m em bases mais antigas e 1,57 m em bases recentes.", "fonte": "TrendingModels/AllTheBabes × TMDB/Xbrunch"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que cidade da Califórnia Sarah Banks nasceu?", "opcoes": ["Calabasas", "San Diego", "Fresno", "Sacramento"], "certa": 0}, {"pergunta": "Em que ano ela estreou na indústria adulta?", "opcoes": ["2012", "2014", "2016", "2019"], "certa": 2}, {"pergunta": "Qual revista do setor a apresentou na série Fresh Face em outubro de 2016?", "opcoes": ["XBIZ", "AVN", "Hustler", "Penthouse"], "certa": 1}, {"pergunta": "Qual personagem ela interpretou no longa Ethni-City (2017)?", "opcoes": ["Tamara", "Candi", "Destiny", "Roxy"], "certa": 1}, {"pergunta": "Ethni-City foi produzido por qual estúdio?", "opcoes": ["Brazzers", "Evil Angel", "Wicked Pictures", "Naughty America"], "certa": 2}, {"pergunta": "Em abril de 2018, ela foi modelo de qual marca de ensaios sensuais?", "opcoes": ["Twistys", "Playboy", "Penthouse", "MetArt"], "certa": 0}, {"pergunta": "No 1º Pornhub Awards (2018), ela foi indicada em qual categoria?", "opcoes": ["Most Popular Female Performer", "Top Big Tits Performer", "Top BBW Performer", "Best Newcomer"], "certa": 1}, {"pergunta": "Como a região onde ela cresceu é apelidada na entrevista à AVN?", "opcoes": ["Silicon Valley", "Porn Valley", "Death Valley", "Napa Valley"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

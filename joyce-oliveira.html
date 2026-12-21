@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Joyce Oliveira — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Joyce Oliveira: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w900" alt="Joyce Oliveira" data-lb="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w1200" data-cap="Retrato de perfil, sorrindo"><figcaption>Retrato de perfil, sorrindo · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Joyce Oliveira</h1>
+<p class="sub">Brasileira · ativa de 2007 a 2011 · estreou por volta dos 35 anos</p>
+<p>Joyce Oliveira teve uma carreira curta e intensa: estreou por volta dos 35 anos, bem acima da média do setor, e entre 2007 e 2011 gravou para Evil Angel, Brazzers, Brasileirinhas e As Panteras, em produções voltadas ao mercado latino premiadas no AVN.</p>
+<div class="chips"><span class="chip">🇧🇷 Brasileira</span><span class="chip">🎂 10 de junho de 1972</span><span class="chip">🎬 2007–2011</span><span class="chip">🏆 Produção premiada no AVN 2011</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>14</b><span>trabalhos de destaque</span></div><div class="stat"><b>3</b><span>prêmios/indicações</span></div><div class="stat"><b>11</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>10 de junho de 1972</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Cidade natal</dt><dd>Salvador, BA (fonte principal; há conflito — ver lacunas)</dd></div><div><dt>Altura</dt><dd>1,63 m (5&#x27;4&quot;; outra base arredonda para 1,62 m)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34C-24-36 (bases profissionais)</dd></div><div><dt>Peso (ficha pública)</dt><dd>60 kg (132 lbs, AllTheBabes)</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelo preto, olhos castanhos</dd></div><div><dt>Marcas características</dt><dd>tatuagem da Betty Boop na lombar, tatuagem &#x27;Amore&#x27; no antebraço esquerdo e piercing no umbigo (AllTheBabes; piercing e &#x27;Amore&#x27; visíveis nas fotos aprovadas)</dd></div><div><dt>Anos de atividade</dt><dd>2007-2011 (aposentada)</dd></div><div><dt>Estreia</dt><dd>2007, por volta dos 35 anos</dd></div><div><dt>Estúdios</dt><dd>Evil Angel, Brazzers (BigWetButts), Elegant Angel, Brasileirinhas, As Panteras, Justin Slayer International, Third World Media, West Coast Productions, Evasive Angles, Red Light District, Explícita Video, Reality King…</dd></div><div><dt>Também creditada como</dt><dd>Graça Rios, Joyce de Souza, Joyce Desouza, Joyce de Oliveira, Nivea, Joyce</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2007</span>Estreia tardia e meteórica</summary><div class="corpo">Joyce entrou no cinema adulto em 2007, já por volta dos 35 anos — bem acima da idade típica de estreia no setor. Em vez de uma longa fase amadora, ela apareceu direto em produções de estúdios americanos voltados ao mercado latino, como Miss Big Ass Brazil 4 (Third World Media, novembro de 2007) e Big Booty Revenge 3, ao lado de nomes como Luana Alves e Hellen Matheus, sua parceira de cena mais frequente nos catálogos.</div></details><details class="era"><summary><span class="anos">2007-2008</span>Ponte Brasil–EUA</summary><div class="corpo">Nos dois primeiros anos, Joyce circulou entre produtoras brasileiras (As Panteras, Brasileirinhas, Explícita Video) e americanas (Evil Angel, Elegant Angel, West Coast, Evasive Angles, Red Light District). Essa dupla presença virou sua marca: para o público americano, era a brasileira &#x27;de verdade&#x27; filmada no Brasil; para o brasileiro, um nome que já trabalhava para fora. Acrobacia Sexual, distribuído pela Panteras, é citado como um de seus trabalhos iniciais.</div></details><details class="era"><summary><span class="anos">2009</span>O ano de ouro</summary><div class="corpo">2009 concentrou os trabalhos mais lembrados: a estreia na Brazzers em abril, com &#x27;I Am Wearing No Panties&#x27;; Made in Brazil 2 e 3, da Evil Angel; Big Wet Brazilian Asses! 5, da Elegant Angel, em que ela aparece na capa; e Carnaval 2009, superprodução da Brasileirinhas com Rita Cadillac e um elenco enorme de estrelas da época. Foi o ano em que Joyce virou rosto de capa e nome de busca fora do Brasil.</div></details><details class="era"><summary><span class="anos">2010-2011</span>Reconhecimento nas premiações</summary><div class="corpo">Na reta final da carreira, Joyce esteve em produções que chegaram às premiações americanas: Buttman&#x27;s Rio Extreme Girls (2010), da Evil Angel/John Stagliano, venceu o AVN Award 2011 de Melhor Lançamento Étnico Latino; Round Latin Asses (2010) foi indicado na mesma categoria, e Saturday Night Latinas 3 (2011) foi indicado ao XBIZ 2013 de Lançamento Latino do Ano, segundo a biografia de fã mais completa sobre ela. São prêmios das produções, não prêmios individuais — nenhum prêmio pessoal foi localizado.</div></details><details class="era"><summary><span class="anos">2011 em diante</span>Aposentadoria e legado</summary><div class="corpo">As bases registram o fim da atividade em 2011, após cerca de quatro anos e algo entre 9 cenas catalogadas com data e 23 filmes creditados, conforme a base. Créditos posteriores (como Fodinhas do Kid 4, listado como 2020) têm cara de compilação/reaproveitamento de material antigo, não de retorno. Sem redes oficiais localizadas, Joyce virou um nome de arquivo: muito buscado, pouco documentado, e frequentemente confundido com homônimas.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1972</b> — Nasce em 10 de junho (Salvador, BA, segundo a fonte principal)</button><div class="det">Nasce em 10 de junho (Salvador, BA, segundo a fonte principal)</div></div><div class="marco"><button><b>2007</b> — Estreia no cinema adulto, por volta dos 35 anos; Miss Big Ass Brazil 4 e Big Booty Reve…</button><div class="det">Estreia no cinema adulto, por volta dos 35 anos; Miss Big Ass Brazil 4 e Big Booty Revenge 3</div></div><div class="marco"><button><b>2008</b> — Ass Everywhere 3 e Horny Brazilian Mothers and Daughters; ano mais movimentado no catál…</button><div class="det">Ass Everywhere 3 e Horny Brazilian Mothers and Daughters; ano mais movimentado no catálogo datado</div></div><div class="marco"><button><b>2009</b> — Estreia na Brazzers (abril); Made in Brazil 2/3; capa de Big Wet Brazilian Asses!</button><div class="det">5; Carnaval 2009 na Brasileirinhas</div></div><div class="marco"><button><b>2010</b> — Buttman&#x27;s Rio Extreme Girls e Round Latin Asses</button><div class="det">Buttman&#x27;s Rio Extreme Girls e Round Latin Asses</div></div><div class="marco"><button><b>2011</b> — Saturday Night Latinas 3; fim da atividade registrada nas bases</button><div class="det">Saturday Night Latinas 3; fim da atividade registrada nas bases</div></div><div class="marco"><button><b>2011</b> — Buttman&#x27;s Rio Extreme Girls vence o AVN de Melhor Lançamento Étnico Latino</button><div class="det">Buttman&#x27;s Rio Extreme Girls vence o AVN de Melhor Lançamento Étnico Latino</div></div><div class="marco"><button><b>2013</b> — Saturday Night Latinas 3 indicado ao XBIZ de Lançamento Latino do Ano (fonte secundária)</button><div class="det">Saturday Night Latinas 3 indicado ao XBIZ de Lançamento Latino do Ano (fonte secundária)</div></div><div class="marco"><button><b>2020</b> — Crédito em Fodinhas do Kid 4 aparece nas bases — provável compilação de material antigo…</button><div class="det">Crédito em Fodinhas do Kid 4 aparece nas bases — provável compilação de material antigo, não retorno confirmado</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (11 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w1200" data-cap="Retrato de perfil, sorrindo"><figcaption>Retrato de perfil, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XercHjUzWrKiQjJw6OOk-c38Aow5O7b5&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XercHjUzWrKiQjJw6OOk-c38Aow5O7b5&sz=w1200" data-cap="Vestido dourado no jardim"><figcaption>Vestido dourado no jardim</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13X45rQSjTYekiZmgcjDGfVQwQ9CI1hwX&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13X45rQSjTYekiZmgcjDGfVQwQ9CI1hwX&sz=w1200" data-cap="Vestido dourado em pé no jardim"><figcaption>Vestido dourado em pé no jardim</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1MBgXYmxm6IkvrGNB1XQO6A6vXR9dBG69&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1MBgXYmxm6IkvrGNB1XQO6A6vXR9dBG69&sz=w1200" data-cap="Vestido dourado na espreguiçadeira"><figcaption>Vestido dourado na espreguiçadeira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1_26Mq6OHHEOJXubBOpBt5Ej3h9vnWc3J&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1_26Mq6OHHEOJXubBOpBt5Ej3h9vnWc3J&sz=w1200" data-cap="Vestido roxo listrado diante do espelho"><figcaption>Vestido roxo listrado diante do espelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1nwBPuQiBPjk0-6-ltCR6g7hcYVhMoxm5&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1nwBPuQiBPjk0-6-ltCR6g7hcYVhMoxm5&sz=w1200" data-cap="Vestido roxo listrado de costas no espelho"><figcaption>Vestido roxo listrado de costas no espelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1soA05fxaWiTIJm0VXPHLsMjzyETQ2GVG&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1soA05fxaWiTIJm0VXPHLsMjzyETQ2GVG&sz=w1200" data-cap="Vestido roxo listrado, pose agachada"><figcaption>Vestido roxo listrado, pose agachada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=146ptHpNG0IwNVar8SKBRBim10aTcc0uH&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=146ptHpNG0IwNVar8SKBRBim10aTcc0uH&sz=w1200" data-cap="Vestido roxo listrado em cena de restaurante"><figcaption>Vestido roxo listrado em cena de restaurante</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1IqbQApRMU4WptBCzvjhYZuuxEmx9a57q&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1IqbQApRMU4WptBCzvjhYZuuxEmx9a57q&sz=w1200" data-cap="Vestido dourado de costas no jardim"><figcaption>Vestido dourado de costas no jardim</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1L0WQYCnhwFha5XfHGgyFF0Ne-QA0Lpye&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1L0WQYCnhwFha5XfHGgyFF0Ne-QA0Lpye&sz=w1200" data-cap="Vestido dourado reclinada no jardim"><figcaption>Vestido dourado reclinada no jardim</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17rHBniLhlA_JeMC3_yO5zo1ePQdmXcdn&sz=w600" alt="Joyce Oliveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17rHBniLhlA_JeMC3_yO5zo1ePQdmXcdn&sz=w1200" data-cap="Vestido dourado na espreguiçadeira, corpo inteiro"><figcaption>Vestido dourado na espreguiçadeira, corpo inteiro</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Miss Big Ass Brazil 4</b><div class="meta" style="text-align:left">lançado em 12/11/2007; direção de Ed Hunter</div></div><div class="meta"><span class="ano">2007</span><br>Third World Media</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Booty Revenge 3</b><div class="meta" style="text-align:left">com Hellen Matheus</div></div><div class="meta"><span class="ano">2007</span><br>Justin Slayer International (catálogo)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Ass Everywhere 3</b></div><div class="meta"><span class="ano">2008</span><br>Justin Slayer International (catálogo)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Horny Brazilian Mothers and Daughters</b></div><div class="meta"><span class="ano">2008</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>I Am Wearing No Panties</b><div class="meta" style="text-align:left">estreia dela na Brazzers, abril de 2009, com Paulo Massa</div></div><div class="meta"><span class="ano">2009</span><br>Brazzers / BigWetButts</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Made in Brazil 2</b><div class="meta" style="text-align:left">também creditada no nº 3, do mesmo ano</div></div><div class="meta"><span class="ano">2009</span><br>Evil Angel</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Wet Brazilian Asses! 5</b><div class="meta" style="text-align:left">Joyce na capa; direção de Gil Bendazon; lançamento em junho de 2009</div></div><div class="meta"><span class="ano">2009</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Carnaval 2009</b><div class="meta" style="text-align:left">elenco com Rita Cadillac, Nikki Rio, Fabiane Thompson e outras; direção de M. Max</div></div><div class="meta"><span class="ano">2009</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Buttman&#x27;s Rio Extreme Girls</b><div class="meta" style="text-align:left">venceu o AVN 2011 de Melhor Lançamento Étnico Latino</div></div><div class="meta"><span class="ano">2010</span><br>Evil Angel / John Stagliano Productions</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Round Latin Asses</b><div class="meta" style="text-align:left">indicado ao AVN 2011 na categoria latina, segundo biografia secundária</div></div><div class="meta"><span class="ano">2010</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Saturday Night Latinas 3</b><div class="meta" style="text-align:left">indicado ao XBIZ 2013 de Lançamento Latino do Ano, segundo biografia secundária</div></div><div class="meta"><span class="ano">2011</span></div></div><div class="filme" data-grupo=""><div><b>Acrobacia Sexual</b><div class="meta" style="text-align:left">trabalho inicial citado pela Rankd; ano não confirmado</div></div><div class="meta"><span class="ano">ano não confirmado</span><br>As Panteras</div></div><div class="filme" data-grupo=""><div><b>1 in the Pink 1 in the Stink 10</b><div class="meta" style="text-align:left">elenco com Monica Santhiago, Fabiane Thompson e Pamela Butt; ano não confirmado nas fontes abertas</div></div><div class="meta"><span class="ano">ano não confirmado</span></div></div><div class="filme" data-grupo=""><div><b>Big Slippery Brazilian Asses 1</b><div class="meta" style="text-align:left">ano não confirmado</div></div><div class="meta"><span class="ano">ano não confirmado</span><br>direção de TT Boy</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b></b> — Buttman&#x27;s Rio Extreme Girls — AVN Award 2011, Best Ethnic-Themed Release – Latin (vencedor)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — Round Latin Asses — indicado ao AVN 2011, Best Ethnic Release: Latin</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — Saturday Night Latinas 3 — indicado ao XBIZ 2013, Latin-Themed Release of the Year</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Joyce?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="velicity-von.html"><img src="https://drive.google.com/thumbnail?id=17OYZc1UZy7V34hSNhOuxuZZ-_2emrzDw&sz=w600" alt="Velicity Von" loading="lazy"><b>Velicity Von ➜</b></a><a href="cameron-canada.html"><img src="https://drive.google.com/thumbnail?id=1Di7li5CqCZLywpW20oW1zxpRR7tvbOdY&sz=w600" alt="Cameron Canada" loading="lazy"><b>Cameron Canada ➜</b></a><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a><a href="maria-ozawa.html"><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w600" alt="Maria Ozawa" loading="lazy"><b>Maria Ozawa ➜</b></a><a href="mia-khalifa.html"><img src="https://drive.google.com/thumbnail?id=1RRpwW9h6AF4ESUo7KtStyPJZbz8yPWMk&sz=w600" alt="Mia Khalifa" loading="lazy"><b>Mia Khalifa ➜</b></a><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>xbrunch — <a href="https://xbrunch.com/star/389489/joyce-oliveira" target="_blank" rel="noopener">https://xbrunch.com/star/389489/joyce-oliveira</a></li><li>allthebabes — <a href="https://allthebabes.com/joyce-oliveira" target="_blank" rel="noopener">https://allthebabes.com/joyce-oliveira</a></li><li>rankd — <a href="https://therankd.com/person/1689283-joyce-oliveira" target="_blank" rel="noopener">https://therankd.com/person/1689283-joyce-oliveira</a></li><li>babepedia_copia — <a href="https://telegra.ph/Hot-Athletic-Brazilian-Milf-Amanda-09-24" target="_blank" rel="noopener">https://telegra.ph/Hot-Athletic-Brazilian-Milf-Amanda-09-24</a></li><li>avn2011 — <a href="https://en.wikipedia.org/wiki/28th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/28th_AVN_Awards</a></li><li>cgtrader — <a href="https://www.cgtrader.com/3d-print-models/art/sculpture/joyce-oliveira-latin-mulatto-pornstar-printable" target="_blank" rel="noopener">https://www.cgtrader.com/3d-print-models/art/sculpture/joyce-oliveira-latin-mulatto-pornstar-printable</a></li><li>carnaval — <a href="https://nuxt-movies.vercel.app/movie/851371" target="_blank" rel="noopener">https://nuxt-movies.vercel.app/movie/851371</a></li><li>missbigass — <a href="https://reelipse.com/movie/643119-miss-big-ass-brazil-4" target="_blank" rel="noopener">https://reelipse.com/movie/643119-miss-big-ass-brazil-4</a></li><li>bigwet5 — <a href="https://thecinova.com/movie/big-wet-brazilian-asses-5-419457" target="_blank" rel="noopener">https://thecinova.com/movie/big-wet-brazilian-asses-5-419457</a></li><li>homonima_atriz — <a href="https://pt.wikipedia.org/wiki/Joyce_de_Oliveira" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Joyce_de_Oliveira</a></li><li>homonima_atleta — <a href="https://en.wikipedia.org/wiki/Joyce_Oliveira" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Joyce_Oliveira</a></li><li>blog_brazzers — <a href="https://tuberhirismaulidha.blogspot.com/2012/11/joyce-oliveira.html" target="_blank" rel="noopener">https://tuberhirismaulidha.blogspot.com/2012/11/joyce-oliveira.html</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Joyce Oliveira v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Joyce Oliveira"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Estreou por volta dos 35 anos, cerca de 13 anos acima da mediana de estreia do catálogo Xbrunch (22 anos).", "fonte": "xbrunch.com"}, {"texto": "A parceira de cena mais frequente dela nos catálogos é Hellen Matheus.", "fonte": "xbrunch.com"}, {"texto": "Tem uma tatuagem da Betty Boop na lombar e a palavra 'Amore' tatuada no antebraço esquerdo, além de piercing no umbigo.", "fonte": "allthebabes.com"}, {"texto": "Foi capa de Big Wet Brazilian Asses! 5 (Elegant Angel, 2009).", "fonte": "telegra.ph"}, {"texto": "A estreia dela na Brazzers, em abril de 2009, foi anunciada pelo estúdio como 'Joyce from Brazil, first time on Brazzers'.", "fonte": "telegra.ph"}, {"texto": "Trabalhou dos dois lados do mercado: produtoras brasileiras (Panteras, Brasileirinhas, Explícita) e americanas (Evil Angel, Brazzers, Elegant Angel, Reality Kings).", "fonte": "cgtrader.com"}, {"texto": "Uma descrição de modelo 3D dela afirma que o marido à época exigia que ela só trabalhasse com ele, o que teria limitado o número de produções — relato de fonte fraca, tratar como boato documentado, não fato confirmado.", "fonte": "cgtrader.com"}, {"texto": "As contagens de carreira variam muito por base: 9 cenas datadas no Xbrunch contra 23 filmes creditados na Rankd.", "fonte": "therankd.com"}, {"texto": "Ela faz aniversário em 10 de junho, mesma data registrada para Jessica Kizaki e Ava Sinclaire no catálogo.", "fonte": "xbrunch.com"}, {"texto": "Não tem página própria na Wikipédia nem rede social oficial localizada; a busca pelo nome mistura a atriz clássica Joyce de Oliveira e a mesatenista paralímpica Joyce Oliveira.", "fonte": "en.wikipedia.org"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano Joyce Oliveira estreou no cinema adulto?", "opcoes": ["2003", "2007", "2011", "2015"], "certa": 1}, {"pergunta": "Por volta de quantos anos ela tinha na estreia?", "opcoes": ["19", "25", "35", "45"], "certa": 2}, {"pergunta": "Qual destes nomes também foi usado por ela?", "opcoes": ["Graça Rios", "Rita Cadillac", "Mônica Santhiago", "Fabiane Thompson"], "certa": 0}, {"pergunta": "Em que cidade ela nasceu, segundo a fonte principal?", "opcoes": ["Porto Alegre", "São Paulo", "Salvador", "Rio de Janeiro"], "certa": 2}, {"pergunta": "Qual produção com Joyce venceu o AVN 2011 de Melhor Lançamento Étnico Latino?", "opcoes": ["Carnaval 2009", "Buttman's Rio Extreme Girls", "Miss Big Ass Brazil 4", "Made in Brazil 2"], "certa": 1}, {"pergunta": "Em que ano foi a estreia dela na Brazzers?", "opcoes": ["2007", "2008", "2009", "2011"], "certa": 2}, {"pergunta": "Qual tatuagem ela tem na lombar?", "opcoes": ["Uma borboleta", "A Betty Boop", "Um dragão", "Uma estrela"], "certa": 1}, {"pergunta": "Até que ano as bases registram a atividade dela?", "opcoes": ["2009", "2011", "2016", "2020"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

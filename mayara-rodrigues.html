@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mayara Rodrigues — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Mayara Rodrigues: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1PCsjmDeSJT-tYcebSUvvyId8OJHfBvE6&sz=w900" alt="Mayara Rodrigues" data-lb="https://drive.google.com/thumbnail?id=1PCsjmDeSJT-tYcebSUvvyId8OJHfBvE6&sz=w1200" data-cap="Retrato de rosto, franja e brincos grandes prateados, alça amarela do biquíni"><figcaption>Retrato de rosto, franja e brincos grandes prateados, alça amarela do biquíni · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Mayara Rodrigues</h1>
+<p class="sub">brasileira · 1999-2010 (AllTheBabes, estreia aos 20 anos); divergência: Xbrunch registra 1998-2011 e há rel…</p>
+<p>Mayara Rodrigues entrou nos filmes adultos em 1999, por volta dos 20 anos, vinda de Campos dos Goytacazes e trabalhando a partir do Rio de Janeiro. Era a época de ouro do DVD no Brasil e das produções internacionais gravadas no Rio: logo em 2000 ela já aparece em títulos da série Buttman, como Buttman&#x27;s Divas e Peeping Tom 23: Brazilia…</p>
+<div class="chips"><span class="chip">🌎 brasileira</span><span class="chip">🎬 1999-2010</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>22</b><span>trabalhos de destaque</span></div><div class="stat"><b>3</b><span>prêmios/indicações</span></div><div class="stat"><b>10</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>24 de janeiro de 1979</dd></div><div><dt>Cidade nascimento</dt><dd>Campos dos Goytacazes, Rio de Janeiro, Brasil (TMDB/AllTheBabes; página de fã antiga diz apenas Rio de Janeiro)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Base profissional</dt><dd>Rio de Janeiro (TMDB)</dd></div><div><dt>Altura ficha profissional</dt><dd>1,70 m (5&#x27;7&quot;)</dd></div><div><dt>Medidas ficha profissional</dt><dd>32B-24-34 (polegadas)</dd></div><div><dt>Peso ficha profissional</dt><dd>61 kg (135 lbs)</dd></div><div><dt>Cabelo e olhos</dt><dd>castanhos / castanhos</dd></div><div><dt>Marcas profissionais</dt><dd>tatuagem de borboleta abaixo do umbigo e piercing no umbigo (fichas AllTheBabes/Xbrunch; visível o piercing nas fotos de biquíni)</dd></div><div><dt>Anos de atividade</dt><dd>1999-2010 (AllTheBabes, estreia aos 20 anos); divergência: Xbrunch registra 1998-2011 e há relançamentos/compilações datados de 2012-2013, que não provam gravação nova</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Evil Angel (série Buttman), As Panteras, Red Fire, Platinum Plus (capa Toda Sua 2)</dd></div><div><dt>Créditos</dt><dd>22 créditos no TMDB; lista de fãs fala em mais de 140 cenas (Kulture Vulturez) — contagens diferentes porque uma conta filmes e outra cenas/compilações</dd></div><div><dt>Também creditada como</dt><dd>Mayara, Mayara Rodriguez, Mayala Rodrigues, Miragi, Jane Mayara, Mariah</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1999-2000</span>Estreia no fim dos anos 1990</summary><div class="corpo">Mayara Rodrigues entrou nos filmes adultos em 1999, por volta dos 20 anos, vinda de Campos dos Goytacazes e trabalhando a partir do Rio de Janeiro. Era a época de ouro do DVD no Brasil e das produções internacionais gravadas no Rio: logo em 2000 ela já aparece em títulos da série Buttman, como Buttman&#x27;s Divas e Peeping Tom 23: Brazilian Bombshells, que levavam o nome das brasileiras para o mercado americano.</div></details><details class="era"><summary><span class="anos">2001-2002</span>Nome conhecido no Brasil e fora</summary><div class="corpo">Em 2001 vieram Buttman&#x27;s Bend Over Brazilian Babes 3, Buttman&#x27;s Rio Carnival Hardcore e Rio Carnival Orgy, produções da Evil Angel gravadas em clima de carnaval carioca. Em fevereiro de 2002, Mayara representou o Brasil nas chamadas Olimpíadas do Sexo, em Varsóvia, na Polônia, e ficou com o vice-campeonato, atrás apenas da anfitriã polonesa — episódio que a imprensa de fofoca da época repercutiu e que ela mesma contestou, reclamando de favorecimento à candidata da casa.</div></details><details class="era"><summary><span class="anos">2004-2007</span>Era Brasileirinhas</summary><div class="corpo">No meio dos anos 2000, Mayara virou um dos rostos do selo Brasileirinhas, citado pela Wikipédia entre os nomes mais famosos da maior produtora do país, ao lado de Monica Mattos, Júlia Paes e Pâmela Butt. É dessa fase a Seleção Brasileirinhas 2006 e títulos como A Campeã do Anal e As Gatas Mais Abusadas, além de trabalhos para As Panteras e Red Fire. Com franja, brincos grandes e biquíni verde-amarelo nas capas, ela virou uma imagem clássica da prateleira de DVD brasileira.</div></details><details class="era"><summary><span class="anos">2008-2010</span>Últimos anos e aposentadoria</summary><div class="corpo">Em 2008 e 2009 ela ainda estava em lançamentos de peso, como A Musa da Borracharia, Sem Limites, Vivi Ronaldinha Hardcore, Carnaval 2009 e Sexo no Salão 2009, e foi indicada ao Erótika Video Awards 2009, o principal prêmio do cinema adulto brasileiro na época. Depois de 2010, os créditos novos somem das bases: Mayara se aposentou sem virar figura de rede social, e até hoje os fãs perguntam por onde ela anda — sem nenhuma rede oficial verificada localizada nesta pesquisa.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1979</b> — </button><div class="det"></div></div><div class="marco"><button><b>1999</b> — </button><div class="det"></div></div><div class="marco"><button><b>2000</b> — </button><div class="det"></div></div><div class="marco"><button><b>2001</b> — </button><div class="det"></div></div><div class="marco"><button><b>2002</b> — </button><div class="det"></div></div><div class="marco"><button><b>2004</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (10 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1PCsjmDeSJT-tYcebSUvvyId8OJHfBvE6&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1PCsjmDeSJT-tYcebSUvvyId8OJHfBvE6&sz=w1200" data-cap="Retrato de rosto, franja e brincos grandes prateados, alça amarela do biquíni"><figcaption>Retrato de rosto, franja e brincos grandes prateados, alça amarela do biquíni</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15arLP3whV0W7v8gwaJ1SozZazUABpNa6&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15arLP3whV0W7v8gwaJ1SozZazUABpNa6&sz=w1200" data-cap="Corpo inteiro em biquíni amarelo e verde-amarelo, vista para cidade litorânea; marca pequena no canto inferior"><figcaption>Corpo inteiro em biquíni amarelo e verde-amarelo, vista para cidade litorânea; marca pequena no canto inferior</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ywa0eL-HzEh-5is6xCdJocYhn12q_AJ2&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ywa0eL-HzEh-5is6xCdJocYhn12q_AJ2&sz=w1200" data-cap="Biquíni amarelo à beira da piscina, sentada de perfil olhando para a câmera"><figcaption>Biquíni amarelo à beira da piscina, sentada de perfil olhando para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=19sCACZy8BafuD_UHK5BHtDqsyeKuXIbm&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=19sCACZy8BafuD_UHK5BHtDqsyeKuXIbm&sz=w1200" data-cap="Biquíni amarelo à beira da piscina, em pé de costas olhando para a câmera"><figcaption>Biquíni amarelo à beira da piscina, em pé de costas olhando para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iqNGDhfqPX8bVg_RSpVNqWWw8K6F4KUX&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iqNGDhfqPX8bVg_RSpVNqWWw8K6F4KUX&sz=w1200" data-cap="Biquíni amarelo ajoelhada na borda da piscina; marca pequena no canto inferior"><figcaption>Biquíni amarelo ajoelhada na borda da piscina; marca pequena no canto inferior</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1T3axQMHpkesTNPgMuB6axn-aMxnRNLKz&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1T3axQMHpkesTNPgMuB6axn-aMxnRNLKz&sz=w1200" data-cap="Biquíni amarelo no deck de madeira da piscina; marca pequena no canto inferior"><figcaption>Biquíni amarelo no deck de madeira da piscina; marca pequena no canto inferior</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1L-CPfPVJIAl8C7ntWmSeEXxnyHc9NFow&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1L-CPfPVJIAl8C7ntWmSeEXxnyHc9NFow&sz=w1200" data-cap="Biquíni amarelo na porta de vidro com piscina ao fundo, corpo inteiro de costas"><figcaption>Biquíni amarelo na porta de vidro com piscina ao fundo, corpo inteiro de costas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-By7Lf1XraAUgd9CzBHRSpN3tkOKi2bH&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-By7Lf1XraAUgd9CzBHRSpN3tkOKi2bH&sz=w1200" data-cap="Biquíni amarelo e verde-amarelo diante de cortina vermelha; marca vertical pequena na lateral"><figcaption>Biquíni amarelo e verde-amarelo diante de cortina vermelha; marca vertical pequena na lateral</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ro234yYVvYHVK9EWP_0M_JD49qw20UhS&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ro234yYVvYHVK9EWP_0M_JD49qw20UhS&sz=w1200" data-cap="Capa de DVD Toda Sua 2 (Platinum Plus) com Mayara Rodrigues creditada na capa, de biquíni à beira da piscina"><figcaption>Capa de DVD Toda Sua 2 (Platinum Plus) com Mayara Rodrigues creditada na capa, de biquíni à beira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iLt64xfffRWxmEpg46M4fRdPxbtYlw8n&sz=w600" alt="Mayara Rodrigues" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iLt64xfffRWxmEpg46M4fRdPxbtYlw8n&sz=w1200" data-cap="Biquíni amarelo e verde-amarelo ajoelhada sobre cama, olhando para a câmera; marca pequena na lateral"><figcaption>Biquíni amarelo e verde-amarelo ajoelhada sobre cama, olhando para a câmera; marca pequena na lateral</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Buttman&#x27;s Divas</b></div><div class="meta"><span class="ano">2000</span><br>Evil Angel (série Buttman)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Peeping Tom 23: Brazilian Bombshells</b></div><div class="meta"><span class="ano">2000</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Buttman&#x27;s Bend Over Brazilian Babes 3</b></div><div class="meta"><span class="ano">2001</span><br>Evil Angel (série Buttman)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Buttman&#x27;s Rio Carnival Hardcore</b></div><div class="meta"><span class="ano">2001</span><br>Evil Angel / John Stagliano Productions</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Rio Carnival Orgy</b></div><div class="meta"><span class="ano">2001</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Vampire&#x27;s Kiss</b></div><div class="meta"><span class="ano">2002</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Latina Fever 2</b></div><div class="meta"><span class="ano">2004</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Young Girls in Dark Territory 6</b></div><div class="meta"><span class="ano">2004</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Invasão de Privacidade</b></div><div class="meta"><span class="ano">2004</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>As Gatas Mais Abusadas</b></div><div class="meta"><span class="ano">2005</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Seleção Brasileirinhas 2006</b></div><div class="meta"><span class="ano">2006</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Campeã do Anal</b></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>About Face P.O.V. 6</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>As Bundas Perfeitas</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Musa da Borracharia</b></div><div class="meta"><span class="ano">2008</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sem Limites</b></div><div class="meta"><span class="ano">2008</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Vivi Ronaldinha Hardcore</b></div><div class="meta"><span class="ano">2008</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Carnaval 2009</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sexo no Salão 2009</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Kick Ass Chicks 69: Brazilians</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Mami Culo Grande 7</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>On the Road: Brazil</b></div><div class="meta"><span class="ano">2009</span></div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2002</b> — Olimpíadas do Sexo (Festival Erótico de Varsóvia, Polônia). Vice-campeã, atrás da anfitriã polonesa; ela reclamou de favorecimento à vencedora</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2009</b> — Erótika Video Awards (EVA). Indicada (cena com Rogê Ferro em Tomando no Cu 2, registrada na tabela de prêmios dele)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — AVN / XBIZ. Nenhuma indicação ou prêmio localizado nas buscas — não afirmar</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Mayara?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="abby-lee-brazil.html"><img src="https://drive.google.com/thumbnail?id=11xYiVJv6ixsRP8gQHP9_u9KTGzMIqOcC&sz=w600" alt="Abby Lee Brazil" loading="lazy"><b>Abby Lee Brazil ➜</b></a><a href="angel-lima.html"><img src="https://drive.google.com/thumbnail?id=1Wccudz7ei31AOSVHR6ZJUySfm3mbHyhy&sz=w600" alt="Angel Lima" loading="lazy"><b>Angel Lima ➜</b></a><a href="anne-midori.html"><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w600" alt="Anne Midori" loading="lazy"><b>Anne Midori ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>TMDB — Mayara Rodrigues (pessoa 1170653) — <a href="https://www.themoviedb.org/person/1170653-mayara-rodrigues?language=en-US" target="_blank" rel="noopener">https://www.themoviedb.org/person/1170653-mayara-rodrigues?language=en-US</a></li><li>Wikipédia (EN) — Brasileirinhas — <a href="https://en.wikipedia.org/wiki/Brasileirinhas" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Brasileirinhas</a></li><li>Wikipédia (PT) — Rogê da Fonseca — <a href="https://pt.wikipedia.org/wiki/Rog%C3%AA_da_Fonseca" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Rog%C3%AA_da_Fonseca</a></li><li>Tá Gostanu? — Conhecendo Mayara Rodrigues (2010, página de fã) — <a href="http://tagostanu.blogspot.com/2010/02/conhecendo-mayara-rodrigues.html" target="_blank" rel="noopener">http://tagostanu.blogspot.com/2010/02/conhecendo-mayara-rodrigues.html</a></li><li>AllTheBabes — Mayara Rodrigues — <a href="https://allthebabes.com/mayara-rodrigues" target="_blank" rel="noopener">https://allthebabes.com/mayara-rodrigues</a></li><li>Xbrunch — Mayara Rodrigues — <a href="https://xbrunch.com/star/933617/mayara-rodrigues" target="_blank" rel="noopener">https://xbrunch.com/star/933617/mayara-rodrigues</a></li><li>Kulture Vulturez — Top 15 Brazilian Adult Film Stars — <a href="https://www.kulturevulturez.com/top-15-brazilian-adult-film-stars/" target="_blank" rel="noopener">https://www.kulturevulturez.com/top-15-brazilian-adult-film-stars/</a></li><li>Observatório da TV — filmes de Alexandre Frota no SexPrivé — <a href="https://observatoriodatv.com.br/entrevista/filmes-pornos-do-deputado-federal-alexandre-frota-seguem-em-alta-no-canal-sexprive" target="_blank" rel="noopener">https://observatoriodatv.com.br/entrevista/filmes-pornos-do-deputado-federal-alexandre-frota-seguem-em-alta-no-canal-sexprive</a></li><li>Afectado (blog, 2006) — Campeã mundial do sexo — <a href="https://afectado.blogspot.com/2006/06/campe-mundial-do-sexo.html" target="_blank" rel="noopener">https://afectado.blogspot.com/2006/06/campe-mundial-do-sexo.html</a></li><li>Screenlist — Mayara Rodrigues — <a href="https://screenlist.io/person/1170653-mayara-rodrigues" target="_blank" rel="noopener">https://screenlist.io/person/1170653-mayara-rodrigues</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Mayara Rodrigues v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Mayara Rodrigues"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Ela foi citada pela Wikipédia entre os nomes mais famosos do selo Brasileirinhas, a maior produtora adulta do Brasil, ao lado de Monica Mattos e Júlia Paes.", "fonte": "Wikipédia EN — Brasileirinhas"}, {"texto": "Em 2002 ela foi vice-campeã das Olimpíadas do Sexo em Varsóvia e ainda reclamou que a anfitriã polonesa, vencedora, foi favorecida.", "fonte": "Tá Gostanu? (2010)"}, {"texto": "Nos créditos internacionais o nome dela vira Mayara Rodriguez, com Z, e ela também já foi creditada como Miragi, Jane Mayara, Mariah e Tess.", "fonte": "TMDB"}, {"texto": "A marca registrada visual dela nas capas é a franja, os brincos enormes prateados e o biquíni verde-amarelo — dá para reconhecer de longe na prateleira.", "fonte": "conferência visual das fotos desta pesquisa contra o retrato do TMDB"}, {"texto": "Ela tem uma tatuagem de borboleta abaixo do umbigo e piercing no umbigo, registrados nas fichas profissionais.", "fonte": "AllTheBabes/Xbrunch"}, {"texto": "Uma lista de fãs coloca Mayara entre as 15 maiores estrelas brasileiras de todos os tempos, com mais de 140 cenas.", "fonte": "Kulture Vulturez"}, {"texto": "Ela contracenou na fase em que Alexandre Frota fazia filmes para a Brasileirinhas, no elenco de Invasão de Privacidade.", "fonte": "Observatório da TV"}, {"texto": "Não confundir: a Mayara Rodrigues ilustradora de anime (@mayara_scarlet, milhões de inscritos) e a Mayanna Rodrigues/Black Rainbow são outras pessoas.", "fonte": "Famous Birthdays e Wikipédia PT — Mayanna Rodrigues"}, {"texto": "Depois de 2010 ela sumiu do radar: não há rede social oficial verificada dela, e comunidades de fãs seguem perguntando por onde ela anda.", "fonte": "buscas de redes oficiais em 21/12/2026, sem perfil verificável; post de fã DOCA no Facebook"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual cidade fluminense é Mayara Rodrigues, segundo o TMDB?", "opcoes": ["Campos dos Goytacazes", "Niterói", "Petrópolis", "Volta Redonda"], "certa": 0}, {"pergunta": "Em que ano ela estreou nos filmes adultos?", "opcoes": ["1995", "1999", "2004", "2008"], "certa": 1}, {"pergunta": "Qual selo brasileiro a Wikipédia cita entre os que tiveram Mayara como um dos nomes mais famosos?", "opcoes": ["Sexy Hot", "Brasileirinhas", "Playboy Brasil", "Canal Brasil"], "certa": 1}, {"pergunta": "Em 2002, ela foi vice-campeã de uma competição em qual cidade?", "opcoes": ["Las Vegas", "Berlim", "Varsóvia", "Amsterdã"], "certa": 2}, {"pergunta": "Como o nome dela costuma aparecer nos créditos internacionais?", "opcoes": ["Mayara Rodriguez", "Mayara Silva", "Mayara Santos", "Mayara Lima"], "certa": 0}, {"pergunta": "Qual destes é um alias já usado por ela?", "opcoes": ["Black Rainbow", "Miragi", "Mayara Scarlet", "Babalú"], "certa": 1}, {"pergunta": "Qual título de 2009 leva o carnaval no nome?", "opcoes": ["Sexo no Salão 2009", "Carnaval 2009", "A Musa da Borracharia", "Sem Limites"], "certa": 1}, {"pergunta": "A que prêmio brasileiro ela foi indicada em 2009?", "opcoes": ["Prêmio Sexy Hot", "AVN Awards", "Erótika Video Awards", "XBIZ Awards"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

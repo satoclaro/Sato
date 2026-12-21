@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ice La Fox — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Ice La Fox: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1aP8K2AoW8MA5IkkgucYqYs3T0o6sJ7ks&sz=w900" alt="Ice La Fox" data-lb="https://drive.google.com/thumbnail?id=1aP8K2AoW8MA5IkkgucYqYs3T0o6sJ7ks&sz=w1200" data-cap="Vestido azul justo, corpo inteiro em ambiente interno"><figcaption>Vestido azul justo, corpo inteiro em ambiente interno · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Ice La Fox</h1>
+<p class="sub">Americana (Estados Unidos), de origem latina/mista segundo fichas profissionais · Estreia por volta de 2001…</p>
+<p>Ice La Fox entrou no cinema adulto já conhecendo os bastidores: é filha de Angela D&#x27;Angelo, atriz e diretora conhecida do meio. No começo usou o nome Ice D&#x27;Angelo e depois firmou o nome próprio, Ice La Fox, para construir identidade separada da mãe.</p>
+<div class="chips"><span class="chip">🌎 Americana</span><span class="chip">🎂 28 de fevereiro de 1983</span><span class="chip">🎬 Estreia por volta de 2001; fase principa</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>8</b><span>trabalhos de destaque</span></div><div class="stat"><b>6</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>28 de fevereiro de 1983 (data pública em bases profissionais/Wikidata)</dd></div><div><dt>Local de nascimento</dt><dd>Miami, Flórida, EUA na maioria das bases atuais (TMDB/Wikidata); fontes antigas derivadas da Wikipédia dizem nascida/criada em Los Angeles — divergência registrada, sem resolução definitiva</dd></div><div><dt>Nacionalidade</dt><dd>Americana (Estados Unidos), de origem latina/mista segundo fichas profissionais</dd></div><div><dt>Altura</dt><dd>1,70 m (5&#x27;7&quot;)</dd></div><div><dt>Medidas ficha profissional</dt><dd>34DD-24-36 nas fichas pós-2008; fichas antigas trazem 34B-24-36 (antes do aumento anunciado em 2008)</dd></div><div><dt>Cabelo e olhos</dt><dd>Cabelo castanho (às vezes ruivo/preto nas fotos), olhos castanhos</dd></div><div><dt>Anos de atividade</dt><dd>Estreia por volta de 2001; fase principal 2001–2012/2013, com pausa e retorno em 2008 e volta especial em 2012. Bases divergem no fim (2010/2013/2017) porque compilações e relançamentos seguem creditando o nome — não …</dd></div><div><dt>Estúdios</dt><dd>Wicked Pictures, Hustler Video, Hush Hush Entertainment (Rack City XXX), BangBros (séries/compilações creditadas), Vivid e New Sensations (em catálogos de cenas), FTV Girls / Bootyfull Babes (catálogos)</dd></div><div><dt>Mae</dt><dd>Angela D&#x27;Angelo, atriz e diretora adulta — Ice é performer de segunda geração (fato público e central da biografia dela)</dd></div><div><dt>Também creditada como</dt><dd>Ice D&#x27;Angelo, Ice DeAngelo, Ice, Ice Ice Baby, Angelique, Paola / FTV Paola</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://twitter.com/therealicelafox" target="_blank" rel="noopener">X/Twitter (histórico, listado em bases e Wikidata)</a><a class="btn btn-roxo" href="http://www.icelafoxxx.net" target="_blank" rel="noopener">Site oficial da época (histórico)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">até 2002</span>Filha da indústria e estreia</summary><div class="corpo">Ice La Fox entrou no cinema adulto já conhecendo os bastidores: é filha de Angela D&#x27;Angelo, atriz e diretora conhecida do meio. No começo usou o nome Ice D&#x27;Angelo e depois firmou o nome próprio, Ice La Fox, para construir identidade separada da mãe. As bases colocam a estreia por volta de 2001, ainda na era do DVD, e logo em 2002 ela aparece em Snoop Dogg&#x27;s Hustlaz: Diary of a Pimp, o cruzamento de hip-hop e vídeo adulto da Hustler Video que virou fenômeno de vendas.</div></details><details class="era"><summary><span class="anos">2003–2006</span>Nome forte dos anos 2000 e o cinema mainstream</summary><div class="corpo">Nos anos seguintes Ice virou presença constante nos lançamentos da época, alternando produções de estúdio e séries populares, com imagem latina marcante e muitos créditos em poucos anos. Em 2004 fez a travessia que todo fã cita: apareceu na comédia de cinema Soul Plane, creditada como Vanessa Ordonez no papel de &#x27;Latin Stripper&#x27;. No mesmo período trabalhou em features da Wicked Pictures de Brad Armstrong, como Sweatshop (2004) e, em 2006, Curse Eternal e Fuck.</div></details><details class="era"><summary><span class="anos">2007</span>O prêmio AVN e a pausa</summary><div class="corpo">O reconhecimento oficial veio no 24th AVN Awards, em janeiro de 2007: Ice venceu o prêmio de Best Oral Sex Scene – Film por Fuck, ao lado de Eric Masterson, Tommy Gunn, Marcus London e Mario Rossi, num filme que levou cinco troféus na noite. Ela também foi indicada na mesma edição por Darker Side of Sin 3. Depois do auge, afastou-se por mais de um ano das produções.</div></details><details class="era"><summary><span class="anos">2008–2012</span>O retorno de 2008 e a segunda fase</summary><div class="corpo">Em julho de 2008 a imprensa do setor anunciou o retorno dela com visual novo — o comunicado da época destacou o aumento para DD e a estreia do novo visual no site oficial dela, IceLaFoxxx.net. A segunda fase manteve o nome em circulação até o começo dos anos 2010. Em 2012, Tyga a chamou de volta da aposentadoria, junto com Jada Fire e Havana Ginger, para Rack City XXX, filme ligado ao hit dele e distribuído pela Hush Hush Entertainment — que ainda rendeu indicação ao AVN 2013.</div></details><details class="era"><summary><span class="anos">2019 em diante</span>Legado e Hall da Fama</summary><div class="corpo">Com centenas de créditos somando originais, compilações e relançamentos, Ice La Fox ficou como um dos rostos latinos mais lembrados do cinema adulto dos anos 2000. Em 2019 entrou para o Hall da Fama do Urban X Awards, ao lado de nomes como Havana Ginger — o reconhecimento tardio de uma carreira que atravessou a era do DVD, o crossover com o hip-hop e uma aparição no cinema mainstream.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1983</b> — </button><div class="det"></div></div><div class="marco"><button><b>2001</b> — </button><div class="det"></div></div><div class="marco"><button><b>2002</b> — </button><div class="det"></div></div><div class="marco"><button><b>2004</b> — </button><div class="det"></div></div><div class="marco"><button><b>2005</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012</b> — </button><div class="det"></div></div><div class="marco"><button><b>2013</b> — </button><div class="det"></div></div><div class="marco"><button><b>2019</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1aP8K2AoW8MA5IkkgucYqYs3T0o6sJ7ks&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aP8K2AoW8MA5IkkgucYqYs3T0o6sJ7ks&sz=w1200" data-cap="Vestido azul justo, corpo inteiro em ambiente interno"><figcaption>Vestido azul justo, corpo inteiro em ambiente interno</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1jGAarzSoKoUDmV02cTbIWYuR5_Pxv9tH&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1jGAarzSoKoUDmV02cTbIWYuR5_Pxv9tH&sz=w1200" data-cap="Camisa estampada e jeans, retrato promocional"><figcaption>Camisa estampada e jeans, retrato promocional</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1cwcaRkx0810xV3iUkMUzEhTFSIsUFwgE&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cwcaRkx0810xV3iUkMUzEhTFSIsUFwgE&sz=w1200" data-cap="Conjunto vermelho de vinil, pose de frente"><figcaption>Conjunto vermelho de vinil, pose de frente</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1QXjVk3opkAsN3QHZmyF99EC5L883ipDV&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1QXjVk3opkAsN3QHZmyF99EC5L883ipDV&sz=w1200" data-cap="Camiseta preta e calça, sentada em poltrona"><figcaption>Camiseta preta e calça, sentada em poltrona</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aPKHGUOxqHMdnrDb3DUy9g33kZg1_iTV&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aPKHGUOxqHMdnrDb3DUy9g33kZg1_iTV&sz=w1200" data-cap="Roupa preta com cinto largo, sentada em sofá"><figcaption>Roupa preta com cinto largo, sentada em sofá</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1HBffpTRgVc1EvHEXGo_XCrkqKXyb80zX&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1HBffpTRgVc1EvHEXGo_XCrkqKXyb80zX&sz=w1200" data-cap="Vestido laranja decotado com cinto largo à beira da piscina"><figcaption>Vestido laranja decotado com cinto largo à beira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=174NViKYOH0_4c1Ax4x6ZB1p_wUeUGkes&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=174NViKYOH0_4c1Ax4x6ZB1p_wUeUGkes&sz=w1200" data-cap="Conjunto vermelho, pose de costas olhando para a câmera"><figcaption>Conjunto vermelho, pose de costas olhando para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Tsg8JjfV4Y9WkCsiYntX7pWIGDEnVe0F&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Tsg8JjfV4Y9WkCsiYntX7pWIGDEnVe0F&sz=w1200" data-cap="Fantasia preta e vermelha em cadeira de escritório"><figcaption>Fantasia preta e vermelha em cadeira de escritório</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1DRczgYuvzajvyz5Syn5BWqLYmDxC6WJR&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1DRczgYuvzajvyz5Syn5BWqLYmDxC6WJR&sz=w1200" data-cap="Camisa jeans curta e calça jeans baixa"><figcaption>Camisa jeans curta e calça jeans baixa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1573XsFQZFzPFA1AdKAojpoozsL4PQc9z&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1573XsFQZFzPFA1AdKAojpoozsL4PQc9z&sz=w1200" data-cap="Vestido curto claro no palco, ao lado do pole"><figcaption>Vestido curto claro no palco, ao lado do pole</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Eeu9arr273fqUzKNhZHzuVfZl-nqbOrS&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Eeu9arr273fqUzKNhZHzuVfZl-nqbOrS&sz=w1200" data-cap="Top de estampa animal, mãos no cabelo"><figcaption>Top de estampa animal, mãos no cabelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1AM6t7SgSP4uNYEDOcb-0tXtnsy0pEgsy&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AM6t7SgSP4uNYEDOcb-0tXtnsy0pEgsy&sz=w1200" data-cap="Selfie com blusa roxa decotada"><figcaption>Selfie com blusa roxa decotada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1sr-kV7tDxD3f0NN7Ulq4CI1P2ZGIOCr2&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1sr-kV7tDxD3f0NN7Ulq4CI1P2ZGIOCr2&sz=w1200" data-cap="Selfie com camisa clara decotada"><figcaption>Selfie com camisa clara decotada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1HtGj2JKrLMJCia3FBfxNCr1cAkqlloZn&sz=w600" alt="Ice La Fox" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1HtGj2JKrLMJCia3FBfxNCr1cAkqlloZn&sz=w1200" data-cap="Retrato sorrindo, cabelo cacheado longo"><figcaption>Retrato sorrindo, cabelo cacheado longo</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Bring&#x27;um Young 7</b><div class="meta" style="text-align:left">Um dos créditos mais antigos ligados ao nome dela (como Ice).</div></div><div class="meta"><span class="ano">2001</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Snoop Dogg&#x27;s Hustlaz: Diary of a Pimp</b><div class="meta" style="text-align:left">Crossover hip-hop/adulto de Snoop Dogg; o filme venceu o AVN 2004 de lançamento mais vendido do ano.</div></div><div class="meta"><span class="ano">2002</span><br>Hustler Video</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sweatshop</b><div class="meta" style="text-align:left">Feature de Brad Armstrong; Ice interpreta Kianna.</div></div><div class="meta"><span class="ano">2004</span><br>Wicked Pictures</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Soul Plane</b><div class="meta" style="text-align:left">Papel de &#x27;Latin Stripper&#x27;, creditada como Vanessa Ordonez.</div></div><div class="meta"><span class="ano">2004</span><br>cinema mainstream (comédia)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Curse Eternal</b><div class="meta" style="text-align:left">Feature de Brad Armstrong; papel Club Chick #3.</div></div><div class="meta"><span class="ano">2006</span><br>Wicked Pictures</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Fuck</b><div class="meta" style="text-align:left">Papel Kali; filme do prêmio AVN dela em 2007.</div></div><div class="meta"><span class="ano">2006</span><br>Wicked Pictures</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Darker Side of Sin 3</b><div class="meta" style="text-align:left">Rendeu indicação ao AVN 2007 (creditada como Ice D&#x27;Angelo em algumas bases).</div></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Rack City XXX (Rack City: The XXX Movie)</b><div class="meta" style="text-align:left">Volta especial após aposentadoria, a convite de Tyga; indicação ao AVN 2013.</div></div><div class="meta"><span class="ano">2012</span><br>Hush Hush Entertainment / Tyga</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2004</b> — AVN Awards. Filme premiado (não prêmio individual)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2004</b> — Cyberspace Adult Video Review (CAVR). Indicação</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2007</b> — AVN Awards (24ª edição). Venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2007</b> — AVN Awards (24ª edição). Indicação</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — AVN Awards (30ª edição). Indicação</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Urban X Awards. Hall da Fama</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Ice?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="esperanza-gomez.html"><img src="https://drive.google.com/thumbnail?id=1aFuU__cpc1VXw-eJnI_B5fBSEwLEP2Pf&sz=w600" alt="Esperanza Gómez" loading="lazy"><b>Esperanza Gómez ➜</b></a><a href="juelz-ventura.html"><img src="https://drive.google.com/thumbnail?id=1xih9Pbv8F9Ifln7TMvZB_tJG-dNruc51&sz=w600" alt="Juelz Ventura" loading="lazy"><b>Juelz Ventura ➜</b></a><a href="julia-paes.html"><img src="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w600" alt="Júlia Paes" loading="lazy"><b>Júlia Paes ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://en-academic.com/dic.nsf/enwiki/2060632/ — <a href="https://en-academic.com/dic.nsf/enwiki/2060632/" target="_blank" rel="noopener">https://en-academic.com/dic.nsf/enwiki/2060632/</a></li><li>https://commons.wikimedia.org/wiki/Ice_La_Fox — <a href="https://commons.wikimedia.org/wiki/Ice_La_Fox" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/Ice_La_Fox</a></li><li>https://en.wikipedia.org/wiki/24th_AVN_Awards — <a href="https://en.wikipedia.org/wiki/24th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/24th_AVN_Awards</a></li><li>https://en.wikipedia.org/wiki/30th_AVN_Awards — <a href="https://en.wikipedia.org/wiki/30th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/30th_AVN_Awards</a></li><li>https://en.wikipedia.org/wiki/Urban_X_Awards — <a href="https://en.wikipedia.org/wiki/Urban_X_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Urban_X_Awards</a></li><li>https://en.wikipedia.org/wiki/Snoop_Dogg%27s_Hustlaz:_Diary_of_a_Pimp — <a href="https://en.wikipedia.org/wiki/Snoop_Dogg%27s_Hustlaz:_Diary_of_a_Pimp" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Snoop_Dogg%27s_Hustlaz:_Diary_of_a_Pimp</a></li><li>https://ainews.xxx/2008/07/10/ice-la-fox-back-stacked/ — <a href="https://ainews.xxx/2008/07/10/ice-la-fox-back-stacked/" target="_blank" rel="noopener">https://ainews.xxx/2008/07/10/ice-la-fox-back-stacked/</a></li><li>https://respect-mag.com/2012/09/tyga-stars-and-directs-in-xxx-film-rack-city/ — <a href="https://respect-mag.com/2012/09/tyga-stars-and-directs-in-xxx-film-rack-city/" target="_blank" rel="noopener">https://respect-mag.com/2012/09/tyga-stars-and-directs-in-xxx-film-rack-city/</a></li><li>https://allhiphop.com/mobile/tyga-lands-three-avn-award-nominations-for-porno-flick-rack-city-xxx/ — <a href="https://allhiphop.com/mobile/tyga-lands-three-avn-award-nominations-for-porno-flick-rack-city-xxx/" target="_blank" rel="noopener">https://allhiphop.com/mobile/tyga-lands-three-avn-award-nominations-for-porno-flick-rack-city-xxx/</a></li><li>https://www.themoviedb.org/person/140957-ice-la-fox — <a href="https://www.themoviedb.org/person/140957-ice-la-fox" target="_blank" rel="noopener">https://www.themoviedb.org/person/140957-ice-la-fox</a></li><li>https://allthebabes.com/ice-la-fox — <a href="https://allthebabes.com/ice-la-fox" target="_blank" rel="noopener">https://allthebabes.com/ice-la-fox</a></li><li>https://www.famousfix.com/topic/ice-la-fox — <a href="https://www.famousfix.com/topic/ice-la-fox" target="_blank" rel="noopener">https://www.famousfix.com/topic/ice-la-fox</a></li><li>https://xbrunch.com/star/210086/ice-la-fox — <a href="https://xbrunch.com/star/210086/ice-la-fox" target="_blank" rel="noopener">https://xbrunch.com/star/210086/ice-la-fox</a></li><li>https://www.celebritynetworth.com/richest-celebrities/models/ice-la-fox-net-worth/ — <a href="https://www.celebritynetworth.com/richest-celebrities/models/ice-la-fox-net-worth/" target="_blank" rel="noopener">https://www.celebritynetworth.com/richest-celebrities/models/ice-la-fox-net-worth/</a></li><li>https://whodat.dream13.com/Soul_Plane_(2004) — <a href="https://whodat.dream13.com/Soul_Plane_(2004)" target="_blank" rel="noopener">https://whodat.dream13.com/Soul_Plane_(2004)</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Ice La Fox v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Ice La Fox"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "É performer de segunda geração: a mãe, Angela D'Angelo, também foi atriz e diretora adulta.", "fonte": "en-academic.com"}, {"texto": "Começou como Ice D'Angelo e trocou para Ice La Fox para ter identidade própria, separada da mãe.", "fonte": "allthebabes.com"}, {"texto": "Apareceu no cinema mainstream em Soul Plane (2004), creditada com outro nome: Vanessa Ordonez.", "fonte": "whodat.dream13.com"}, {"texto": "Esteve em dois cruzamentos famosos com o hip-hop: Hustlaz, do Snoop Dogg (2002), e Rack City XXX, do Tyga (2012), dez anos depois.", "fonte": "en.wikipedia.org"}, {"texto": "Tyga contou à AVN que tirou Ice La Fox e Jada Fire da aposentadoria para o filme dele, por querer nomes grandes que o público já conhecia.", "fonte": "respect-mag.com"}, {"texto": "O retorno de 2008 foi anunciado pela imprensa do setor com visual novo (DD) e estreia no site oficial dela da época, IceLaFoxxx.net.", "fonte": "ainews.xxx"}, {"texto": "A foto dela na AVN Adult Entertainment Expo de 2006 virou a imagem mais reproduzida da carreira e está no Wikimedia Commons.", "fonte": "commons.wikimedia.org"}, {"texto": "As grafias variam muito nas capas e bases: Ice LaFox, Ice La Foxxx e Ice LaFoxe são a mesma pessoa.", "fonte": "famousfix.com"}, {"texto": "Entrou para o Hall da Fama do Urban X em 2019 na mesma turma de Havana Ginger, sua parceira de indicação em Rack City XXX.", "fonte": "en.wikipedia.org"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Ice La Fox é filha de qual atriz e diretora do cinema adulto?", "opcoes": ["Angela D'Angelo", "Nina Hartley", "Veronica Hart", "Sekai"], "certa": 0}, {"pergunta": "Qual nome ela usou no começo da carreira?", "opcoes": ["Ice Ice Baby", "Ice D'Angelo", "Angelique", "Rebecca"], "certa": 1}, {"pergunta": "Em qual comédia de cinema mainstream ela apareceu em 2004?", "opcoes": ["Soul Plane", "Superbad", "Friday After Next", "Barbershop"], "certa": 0}, {"pergunta": "Com que nome ela foi creditada em Soul Plane?", "opcoes": ["Ice La Foxxx", "Paola", "Vanessa Ordonez", "Maria"], "certa": 2}, {"pergunta": "Por qual filme ela venceu o AVN em 2007?", "opcoes": ["Curse Eternal", "Sweatshop", "Fuck", "Rack City XXX"], "certa": 2}, {"pergunta": "Qual rapper a chamou de volta da aposentadoria em 2012?", "opcoes": ["Snoop Dogg", "Tyga", "Lil Jon", "Mack 10"], "certa": 1}, {"pergunta": "Em que ano ela voltou com visual novo após a pausa?", "opcoes": ["2006", "2008", "2010", "2012"], "certa": 1}, {"pergunta": "Para qual Hall da Fama ela foi induzida em 2019?", "opcoes": ["AVN Hall of Fame", "XRCO Hall of Fame", "Urban X Hall of Fame", "NightMoves Hall of Fame"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

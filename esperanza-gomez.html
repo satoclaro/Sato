@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Esperanza Gómez — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Esperanza Gómez: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1aFuU__cpc1VXw-eJnI_B5fBSEwLEP2Pf&sz=w900" alt="Esperanza Gómez" data-lb="https://drive.google.com/thumbnail?id=1aFuU__cpc1VXw-eJnI_B5fBSEwLEP2Pf&sz=w1200" data-cap="Vestido branco curto em ensaio de estúdio"><figcaption>Vestido branco curto em ensaio de estúdio · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Esperanza Gómez</h1>
+<p class="sub">colombiana · modelo desde a infância/adolescência; cinema adulto 2009–2016, pausa de créditos indexados 201…</p>
+<p>Esperanza Gómez Silva nasceu e cresceu em Belalcázar, município do departamento de Caldas, na Colômbia. Em entrevistas ela conta que sonhava ser modelo desde criança, mas tentou primeiro a universidade: começou agronomia, trocou para medicina veterinária e também não concluiu, porque não aceitava ter de sacrificar um animal ferido.</p>
+<div class="chips"><span class="chip">🌎 colombiana</span><span class="chip">🎬 modelo desde a infância/adolescência; ci</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>13</b><span>trabalhos de destaque</span></div><div class="stat"><b>4</b><span>prêmios/indicações</span></div><div class="stat"><b>13</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>18 de maio de 1980 (Wikipédia ES/IMDb/IAFD compilados; AFDB diverge com 13 de maio de 1983 — ver lacunas)</dd></div><div><dt>Local de nascimento</dt><dd>Belalcázar, Caldas, Colômbia</dd></div><div><dt>Nacionalidade</dt><dd>colombiana</dd></div><div><dt>Altura</dt><dd>1,70 m (ficha profissional)</dd></div><div><dt>Medidas ficha profissional</dt><dd>36D-23-36</dd></div><div><dt>Peso ficha</dt><dd>55 kg</dd></div><div><dt>Olhos cabelo</dt><dd>olhos castanhos, cabelo castanho (varia loiro/mel em ensaios)</dd></div><div><dt>Anos de atividade</dt><dd>modelo desde a infância/adolescência; cinema adulto 2009–2016, pausa de créditos indexados 2017–2021, retorno 2022–presente (134 créditos no IAFD segundo Wikipédia ES)</dd></div><div><dt>Estúdios</dt><dd>Justin Slayer International, BangBros, Naughty America, Brazzers, Evil Angel (citado em compilações)</dd></div><div><dt>Também creditada como</dt><dd>Esperanza Gomez, El Bombón de Colombia, Esperanza Gomes</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://esperanzagomez.co" target="_blank" rel="noopener">Site oficial</a><a class="btn btn-roxo" href="https://twitter.com/EsperanzaGomez" target="_blank" rel="noopener">X/Twitter</a><a class="btn btn-roxo" href="https://www.instagram.com/yoesperanzagomez" target="_blank" rel="noopener">Instagram/TikTok</a><a class="btn btn-roxo" href="https://onlyfans.com/esperanzagomez" target="_blank" rel="noopener">OnlyFans</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos"></span>Belalcázar e o sonho de modelo</summary><div class="corpo">Esperanza Gómez Silva nasceu e cresceu em Belalcázar, município do departamento de Caldas, na Colômbia. Em entrevistas ela conta que sonhava ser modelo desde criança, mas tentou primeiro a universidade: começou agronomia, trocou para medicina veterinária e também não concluiu, porque não aceitava ter de sacrificar um animal ferido. Formou-se depois em design de moda, já trabalhando em passarelas e campanhas. A carreira de modelo começou por volta dos 12 anos e, aos 16, ela já aparecia em campanhas de roupa íntima de marcas colombianas.</div></details><details class="era"><summary><span class="anos"></span>Miss Playboy TV e a fama na Colômbia</summary><div class="corpo">Nos anos 2000 ela foi uma das Chicas Águila, modelos promocionais da cerveja Águila, e venceu o Miss Playboy TV Colômbia — título datado de 2005 por IMDb e de 2006 pela imprensa em espanhol, divergência que a página deve mostrar com honestidade. Em novembro de 2005 representou a Colômbia na final internacional do concurso na Cidade do México. O título abriu portas na TV e nas revistas colombianas e fez dela um rosto conhecido antes mesmo do cinema adulto.</div></details><details class="era"><summary><span class="anos"></span>Estreia aos 29, com o próprio nome</summary><div class="corpo">Em 25 de agosto de 2009 estreou no cinema adulto com South Beach Cruisin&#x27; 3, de Josh Stone, pela Justin Slayer International, já aos 29 anos — estreia tardia para os padrões do setor. Ela fez questão de usar o próprio nome, sem pseudônimo, dizendo em entrevista ao El Tiempo que queria isso desde os 13 anos e que contou à família antes de filmar. No mesmo ano foi capa da edição de novembro da revista colombiana SoHo.</div></details><details class="era"><summary><span class="anos"></span>Anos de estúdio e capas internacionais</summary><div class="corpo">Na década seguinte trabalhou para os grandes estúdios americanos — Brazzers, Naughty America, BangBros e Justin Slayer — e virou um dos rostos latinos mais reconhecidos do setor, apelidada de El Bombón de Colombia. Foi indicada ao AVN de Unsung Starlet of the Year em 2013, apareceu no programa de Susana Giménez na Argentina, foi capa da Playboy México de setembro de 2014 (com sessão de autógrafos na Cidade do México) e, em 2015, atuou no clipe Dime que sí, do colombiano Cash. Depois de 2016 os créditos indexados param por alguns anos, período que ela dedicou a outros projetos e aos negócios próprios.</div></details><details class="era"><summary><span class="anos"></span>Retorno, plataformas e a vitória contra a Meta</summary><div class="corpo">Os créditos voltam a aparecer a partir de 2022, já na era das plataformas de assinatura, com site próprio e presença forte nas redes. Em 2021 o Instagram fechou a conta dela, com mais de 5 milhões de seguidores; ela entrou com uma tutela contra a Meta e, em 2025, a Corte Constitucional da Colômbia (Sentencia T-256) reconheceu violação à liberdade de expressão, à igualdade e ao devido processo, virando referência sobre moderação de conteúdo no país. É o capítulo que fez o nome dela sair do nicho adulto e entrar no debate público colombiano.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1980</b> — Nasce em Belalcázar, Caldas, Colômbia (18 de maio, data mais citada)</button><div class="det">Nasce em Belalcázar, Caldas, Colômbia (18 de maio, data mais citada)</div></div><div class="marco"><button><b>~1992</b> — Começa a modelar, por volta dos 12 anos</button><div class="det">Começa a modelar, por volta dos 12 anos</div></div><div class="marco"><button><b>~1996</b> — Campanhas de roupa íntima aos 16</button><div class="det">Campanhas de roupa íntima aos 16</div></div><div class="marco"><button><b>2000</b> — Chica Águila (Cerveza Águila)</button><div class="det">Chica Águila (Cerveza Águila)</div></div><div class="marco"><button><b>2005/2006</b> — Miss Playboy TV Colômbia; final internacional na Cidade do México (nov/2005)</button><div class="det">Miss Playboy TV Colômbia; final internacional na Cidade do México (nov/2005)</div></div><div class="marco"><button><b>2009</b> — Estreia adulta em South Beach Cruisin&#x27; 3 (25/08) e capa da SoHo (novembro)</button><div class="det">Estreia adulta em South Beach Cruisin&#x27; 3 (25/08) e capa da SoHo (novembro)</div></div><div class="marco"><button><b>2013</b> — Indicação ao AVN Unsung Starlet of the Year; TV argentina com Susana Giménez</button><div class="det">Indicação ao AVN Unsung Starlet of the Year; TV argentina com Susana Giménez</div></div><div class="marco"><button><b>2014</b> — Capa da Playboy México (setembro)</button><div class="det">Capa da Playboy México (setembro)</div></div><div class="marco"><button><b>2015</b> — Clipe Dime que sí, de Cash</button><div class="det">Clipe Dime que sí, de Cash</div></div><div class="marco"><button><b>2017–2021</b> — Pausa nos créditos indexados; foco em negócios/plataformas</button><div class="det">Pausa nos créditos indexados; foco em negócios/plataformas</div></div><div class="marco"><button><b>2021</b> — Instagram fecha a conta com +5 milhões de seguidores</button><div class="det">Instagram fecha a conta com +5 milhões de seguidores</div></div><div class="marco"><button><b>2022–2023</b> — Retorno com Brazzers (Esperanza&#x27;s Wet Return; Honey, Where Are My Handcuffs?)</button><div class="det">Retorno com Brazzers (Esperanza&#x27;s Wet Return; Honey, Where Are My Handcuffs?)</div></div><div class="marco"><button><b>2025</b> — Corte Constitucional decide a favor dela contra a Meta (T-256)</button><div class="det">Corte Constitucional decide a favor dela contra a Meta (T-256)</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (13 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1aFuU__cpc1VXw-eJnI_B5fBSEwLEP2Pf&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aFuU__cpc1VXw-eJnI_B5fBSEwLEP2Pf&sz=w1200" data-cap="Vestido branco curto em ensaio de estúdio"><figcaption>Vestido branco curto em ensaio de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1vddovdhXeBKQ7qTqpy2EeHZbPneGKFb9&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1vddovdhXeBKQ7qTqpy2EeHZbPneGKFb9&sz=w1200" data-cap="Vestido azul-petróleo brilhante, corpo inteiro"><figcaption>Vestido azul-petróleo brilhante, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1a69OMc8JNo-vJcg7q8-f0g1dJgaK0iD9&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1a69OMc8JNo-vJcg7q8-f0g1dJgaK0iD9&sz=w1200" data-cap="Retrato em bar com roupa preta (site oficial)"><figcaption>Retrato em bar com roupa preta (site oficial)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18LoggjvTu2Zb1LNC-MDvKnaUZjCkJmej&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18LoggjvTu2Zb1LNC-MDvKnaUZjCkJmej&sz=w1200" data-cap="Vestido branco de mangas bufantes"><figcaption>Vestido branco de mangas bufantes</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1W8WnTwuzoSAos4i_0HDEjn5HTKDsaTK6&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1W8WnTwuzoSAos4i_0HDEjn5HTKDsaTK6&sz=w1200" data-cap="Lingerie vermelha e salto vermelho em estúdio"><figcaption>Lingerie vermelha e salto vermelho em estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1wgL7FafgQdklDZaVzYHLxpKjQmm6fDmg&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1wgL7FafgQdklDZaVzYHLxpKjQmm6fDmg&sz=w1200" data-cap="Lingerie roxa rendada"><figcaption>Lingerie roxa rendada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1JSBmudXzZyZtVjL9WASB29Kv6SMQ-V-j&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1JSBmudXzZyZtVjL9WASB29Kv6SMQ-V-j&sz=w1200" data-cap="Lingerie branca junto a corrimão"><figcaption>Lingerie branca junto a corrimão</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15nd6fJDnk3jlzzXGxPKEyHitQUTmHaGb&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15nd6fJDnk3jlzzXGxPKEyHitQUTmHaGb&sz=w1200" data-cap="Segurando a Playboy México de setembro de 2014"><figcaption>Segurando a Playboy México de setembro de 2014</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1CgFIEJXE38GzdMwnE9yA97txgjyy90z7&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1CgFIEJXE38GzdMwnE9yA97txgjyy90z7&sz=w1200" data-cap="Vestido vermelho com revista em evento"><figcaption>Vestido vermelho com revista em evento</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1X2g3xdbKxlOLuqeVyFGMq__tutv1YWyC&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1X2g3xdbKxlOLuqeVyFGMq__tutv1YWyC&sz=w1200" data-cap="Biquíni/lingerie em sofá vermelho de evento"><figcaption>Biquíni/lingerie em sofá vermelho de evento</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12gnDpTZ6k5WruYq915M9hN-bxslCUpmd&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12gnDpTZ6k5WruYq915M9hN-bxslCUpmd&sz=w1200" data-cap="Biquíni em ensaio de estúdio"><figcaption>Biquíni em ensaio de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LwCmd4sioEkC8k1IYh1fZp4in2JiyVQR&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LwCmd4sioEkC8k1IYh1fZp4in2JiyVQR&sz=w1200" data-cap="Saia verde e camisa branca em terraço"><figcaption>Saia verde e camisa branca em terraço</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1QHYunALdPdRAvPD2g7e-k9FvPYrFpVC0&sz=w600" alt="Esperanza Gómez" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1QHYunALdPdRAvPD2g7e-k9FvPYrFpVC0&sz=w1200" data-cap="Top branco e short jeans em terraço"><figcaption>Top branco e short jeans em terraço</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>South Beach Cruisin&#x27; 3</b><div class="meta" style="text-align:left">estreia, dir. Josh Stone</div></div><div class="meta"><span class="ano">2009</span><br>Justin Slayer International</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Latin Adultery (série, vários volumes)</b><div class="meta" style="text-align:left">vol. 18 (2012) é o mais citado</div></div><div class="meta"><span class="ano">2009</span><br>Naughty America</div></div><div class="filme" data-grupo="Anos 2000"><div><b>My Wife&#x27;s Hot Friend (série)</b></div><div class="meta"><span class="ano">2009</span><br>Naughty America</div></div><div class="filme" data-grupo="Anos 2010"><div><b>South Beach Cruisin&#x27; 5</b></div><div class="meta"><span class="ano">2010</span><br>Justin Slayer International</div></div><div class="filme" data-grupo="Anos 2010"><div><b>American Daydreams</b><div class="meta" style="text-align:left">vol. 10 citado em compilações</div></div><div class="meta"><span class="ano">2011</span><br>Naughty America</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Latin Adultery 18</b></div><div class="meta"><span class="ano">2012</span><br>Naughty America</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Deep Tissue Orgasm / Story of a Call Girl</b><div class="meta" style="text-align:left">cenas de estúdio</div></div><div class="meta"><span class="ano">2012</span><br>Brazzers</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Wide Open House / Hola Neighbor</b></div><div class="meta"><span class="ano">2013</span><br>Brazzers</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Crossing / Once Upon a Time in Argentina</b></div><div class="meta"><span class="ano">2014</span><br>Brazzers</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Miami MILFs</b><div class="meta" style="text-align:left">citado como indicado a Best MILF Movie no AVN 2016; confirmar estúdio antes de publicar</div></div><div class="meta"><span class="ano">2015</span><br>— (compilações)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Turbo Sluts 2</b><div class="meta" style="text-align:left">citado como indicado a Best Anthology no AVN 2017; confirmar antes de publicar</div></div><div class="meta"><span class="ano">2016</span><br>— (compilações)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Esperanza&#x27;s Wet Return</b><div class="meta" style="text-align:left">retorno aos créditos indexados</div></div><div class="meta"><span class="ano">2022</span><br>Brazzers</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Honey, Where Are My Handcuffs?</b></div><div class="meta"><span class="ano">2023</span><br>Brazzers</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2005/2006 (divergência entre fontes)</b> — Miss Playboy TV Colômbia. vencedora (título de beleza, não prêmio da indústria)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — AVN — Unsung Starlet of the Year. indicada (vencedora: Brandy Aniston)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2012</b> — XBIZ — Foreign Female Performer of the Year. ALEGADO pela Fleshlight; bases IAFD/AFDB compiladas não registram vitória — publicar só como alegação ou omitir</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2014</b> — Playboy México — capa/Playmate de setembro. capa do mês, autógrafos na Cidade do México em 11/09/2014</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Esperanza?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="ice-la-fox.html"><img src="https://drive.google.com/thumbnail?id=1aP8K2AoW8MA5IkkgucYqYs3T0o6sJ7ks&sz=w600" alt="Ice La Fox" loading="lazy"><b>Ice La Fox ➜</b></a><a href="juelz-ventura.html"><img src="https://drive.google.com/thumbnail?id=1xih9Pbv8F9Ifln7TMvZB_tJG-dNruc51&sz=w600" alt="Juelz Ventura" loading="lazy"><b>Juelz Ventura ➜</b></a><a href="julia-paes.html"><img src="https://drive.google.com/thumbnail?id=1tgnXSFCnACyVLc_sI-2Cwx4z_FpezBlc&sz=w600" alt="Júlia Paes" loading="lazy"><b>Júlia Paes ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia (ES) — Esperanza Gómez — <a href="https://es.wikipedia.org/wiki/Esperanza_G%C3%B3mez" target="_blank" rel="noopener">https://es.wikipedia.org/wiki/Esperanza_G%C3%B3mez</a></li><li>Perfil biográfico independente (compila IAFD/IMDb/El País/Caracol) — <a href="https://esperanzagomezcom.com/" target="_blank" rel="noopener">https://esperanzagomezcom.com/</a></li><li>Biografia PT do perfil acima — <a href="https://esperanzagomezcom.com/pt/biografia/" target="_blank" rel="noopener">https://esperanzagomezcom.com/pt/biografia/</a></li><li>House of Maximo — caso Meta (cita Corte Constitucional, El Espectador, Vanguardia) — <a href="https://houseofmaximo.com/news/esperanza-gomez-instagram-meta-constitutional-court/" target="_blank" rel="noopener">https://houseofmaximo.com/news/esperanza-gomez-instagram-meta-constitutional-court/</a></li><li>Nieto Lawyers — Sentencia T-256 de 2025 — <a href="https://nietolawyers.com/opinion-analisis/sentencia-t-256-de-2025-esperanza-gomez-vs-meta-por-eliminacion-arbitraria-de-su-cuenta-de-instagram/" target="_blank" rel="noopener">https://nietolawyers.com/opinion-analisis/sentencia-t-256-de-2025-esperanza-gomez-vs-meta-por-eliminacion-arbitraria-de-su-cuenta-de-instagram/</a></li><li>Fleshlight (DE) — Dating Advice with Esperanza Gomez — <a href="https://www.fleshlight.de/blogs/fleshlife/dating-advice-with-esperanza-gomez" target="_blank" rel="noopener">https://www.fleshlight.de/blogs/fleshlife/dating-advice-with-esperanza-gomez</a></li><li>SoHo (CO) — Playboy México set/2014 — <a href="https://www.soho.co/amp/que-pasa/entretenimiento/articulo/esperanza-gomez-enfoco-sus-melones-y-cuanto-derroche-de-sensualidad/202320/" target="_blank" rel="noopener">https://www.soho.co/amp/que-pasa/entretenimiento/articulo/esperanza-gomez-enfoco-sus-melones-y-cuanto-derroche-de-sensualidad/202320/</a></li><li>TMDB — Esperanza Gomez — <a href="https://www.themoviedb.org/person/1849402-esperanza-gomez" target="_blank" rel="noopener">https://www.themoviedb.org/person/1849402-esperanza-gomez</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Esperanza Gómez v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Esperanza Gómez"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Usa o nome verdadeiro em cena, sem pseudônimo — decisão que ela mesma destaca em entrevistas.", "fonte": "El Tiempo via Wikipédia ES"}, {"texto": "Estreou no cinema adulto aos 29 anos, idade tardia para o setor.", "fonte": "Wikipédia ES / perfil biográfico"}, {"texto": "Quase foi veterinária: desistiu ao saber que teria de sacrificar animais feridos.", "fonte": "Vanguardia via House of Maximo"}, {"texto": "Formou-se em design de moda e hoje se apresenta também como empresária/designer, com loja e site próprios.", "fonte": "House of Maximo; esperanzagomez.co"}, {"texto": "Foi Chica Águila, modelo promocional da cerveja colombiana Águila, por volta de 2000.", "fonte": "perfil biográfico compilado"}, {"texto": "A frase dela em cena virou bordão na Colômbia; ela contou que só soube da fama da frase um ano depois, quando fãs passaram a pedi-la na rua.", "fonte": "SoHo / La Tele Letal"}, {"texto": "Em entrevista de 2014 disse que sempre preferiu filmar cinema adulto a fazer novela.", "fonte": "Wikipédia EN compilada"}, {"texto": "Venceu a Meta na Corte Constitucional da Colômbia em 2025 após o fechamento do Instagram com +5 milhões de seguidores (Sentencia T-256).", "fonte": "Corte Constitucional via Nieto Lawyers"}, {"texto": "Atuou em clipe musical: Dime que sí (2015), do colombiano Cash.", "fonte": "Wikipédia ES"}, {"texto": "Apelido no setor: El Bombón de Colombia (o bombom/doce da Colômbia).", "fonte": "TMDB/compilações"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual país é Esperanza Gómez?", "opcoes": ["Venezuela", "Colômbia", "México", "Argentina"], "certa": 1}, {"pergunta": "Em que cidade colombiana ela nasceu?", "opcoes": ["Bogotá", "Medellín", "Belalcázar (Caldas)", "Cali"], "certa": 2}, {"pergunta": "Qual título ela venceu antes do cinema adulto?", "opcoes": ["Miss Universo", "Miss Playboy TV Colômbia", "Miss Colômbia", "Rainha do Carnaval"], "certa": 1}, {"pergunta": "Qual foi o filme de estreia dela, em 2009?", "opcoes": ["Latin Adultery 18", "Miami MILFs", "South Beach Cruisin' 3", "American Daydreams"], "certa": 2}, {"pergunta": "O que ela fez de diferente da maioria das atrizes do setor?", "opcoes": ["Usar máscara", "Usar o nome verdadeiro, sem pseudônimo", "Nunca dar entrevistas", "Filmar só na Colômbia"], "certa": 1}, {"pergunta": "Qual curso ela abandonou por não querer sacrificar animais?", "opcoes": ["Medicina", "Direito", "Medicina veterinária", "Engenharia"], "certa": 2}, {"pergunta": "De qual revista ela foi capa em setembro de 2014?", "opcoes": ["Playboy México", "SoHo", "Maxim", "GQ"], "certa": 0}, {"pergunta": "Contra qual empresa ela venceu na Corte Constitucional da Colômbia em 2025?", "opcoes": ["Google", "Meta (Instagram)", "TikTok", "X"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

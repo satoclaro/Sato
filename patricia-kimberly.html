@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Patrícia Kimberly — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Patrícia Kimberly: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1w47FCff5jMvFitlvyeFwj7R2uA87WgN5&sz=w900" alt="Patrícia Kimberly" data-lb="https://drive.google.com/thumbnail?id=1w47FCff5jMvFitlvyeFwj7R2uA87WgN5&sz=w1200" data-cap="Retrato de estúdio, cabelo loiro ondulado e maquiagem marcante"><figcaption>Retrato de estúdio, cabelo loiro ondulado e maquiagem marcante · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Patrícia Kimberly</h1>
+<p class="sub">Brasileira · Filmes adultos desde 2005 até hoje (créditos listados até 2024/2025 no TMDB); antes, shows em …</p>
+<p>Antes da fama, Patrícia era professora de inglês e cursava faculdade de Tradução e Interpretação, enquanto fazia shows de strip-tease em casas noturnas de São Paulo a partir dos 18 anos. Em entrevistas ela conta que achou que seria uma fase temporária, mas gostou de se produzir, de ser olhada e de perseguir o sonho antigo de virar capa…</p>
+<div class="chips"><span class="chip">🌎 Brasileira</span><span class="chip">🎬 Filmes adultos desde 2005 até hoje</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>18</b><span>trabalhos de destaque</span></div><div class="stat"><b>13</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>DIVERGENTE nas bases: 6 de janeiro de 1984 (Wikipédia EN/Wikidata, citando IAFD) x 9 de janeiro de 1987 (TMDB e bases que copiam o TMDB). A reportagem da Marie Claire de fev/2018 a descreve com 33 anos, o que combina …</dd></div><div><dt>Cidade natal</dt><dd>São Paulo, SP, Brasil</dd></div><div><dt>Nacionalidade</dt><dd>Brasileira</dd></div><div><dt>Altura ficha profissional</dt><dd>1,67 m a 1,70 m conforme a base (167 cm em base que cita Wikidata/IAFD; 5&#x27;7&quot;/170 cm em outras fichas profissionais)</dd></div><div><dt>Medidas ficha profissional</dt><dd>32B-24-34 (ficha profissional repetida em bases internacionais; tratar como dado de catálogo, não medição conferida)</dd></div><div><dt>Cabelo e olhos</dt><dd>Loira na fase clássica (depois castanho claro em fotos recentes); olhos castanhos</dd></div><div><dt>Anos de atividade</dt><dd>Filmes adultos desde 2005 até hoje (créditos listados até 2024/2025 no TMDB); antes, shows em casas noturnas paulistanas a partir dos 18 anos</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Sexxxy World, X-Plastic, HardBrazil, Garotas da Van, Brad Montana, WestSex Brasil, MM Vídeo, Fetishboxxx, Explícita, Buttman, Hustler Video, 3rd Degree, Zero Tolerance, New Sensations, Platinum Plus, P…</dd></div><div><dt>Estudios nota</dt><dd>Lista principal do Filmow (nacionais e internacionais) somada às produtoras dos filmes premiados no Sexy Hot; não é lista exaustiva conferida título a título.</dd></div><div><dt>Também creditada como</dt><dd>Patty Kimberly, Paty Kimberly, Patricia Kimberlly, Patricia Kimberli, Patrícia Kimberlin, Patricia Limbrely</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.patriciakimberly.com/ensaios/patricia-kimberly-sensualissima/" target="_blank" rel="noopener">Rede oficial</a><a class="btn btn-roxo" href="https://www.instagram.com/p/DPOmmVtDpXp/" target="_blank" rel="noopener">Rede oficial</a><a class="btn btn-roxo" href="https://privacy.com.br/checkout/pattykimberly" target="_blank" rel="noopener">Rede oficial</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos"></span>Da sala de aula para os palcos paulistanos</summary><div class="corpo">Antes da fama, Patrícia era professora de inglês e cursava faculdade de Tradução e Interpretação, enquanto fazia shows de strip-tease em casas noturnas de São Paulo a partir dos 18 anos. Em entrevistas ela conta que achou que seria uma fase temporária, mas gostou de se produzir, de ser olhada e de perseguir o sonho antigo de virar capa de revista — e decidiu ficar. Essa origem fora do circuito tradicional virou sua marca registrada nas entrevistas: a estrela que veio dos livros e das línguas.</div></details><details class="era"><summary><span class="anos">2005 em diante</span>Estreia nos filmes e o nome que pegou</summary><div class="corpo">Em 2005 ela começou nos filmes adultos e rapidamente virou presença constante nas produtoras brasileiras e em selos internacionais que gravavam com brasileiras. O visual loiro cacheado, o sorriso fácil para a câmera e a desenvoltura em cena renderam centenas de créditos — o Filmow e matérias da época falam em mais de 270 filmes, número de divulgação que as bases internacionais, mais enxutas, não confirmam título a título. Também posou para revistas do ramo como Brazil, Private, Buttman e Sexo e Êxtase, apresentando ainda o programa Assinante Garanhão, do Canal Adulto, e participando do quadro Garotas da Van, fenômeno da internet brasileira.</div></details><details class="era"><summary><span class="anos"></span>A voz pública e a era das redes</summary><div class="corpo">Patrícia virou uma das vozes mais chamadas da indústria brasileira para falar em público: Jornal da Record, HBO, TV Folha, Band, SBT e RedeTV! a ouviram defendendo, sem rodeios, a profissão e o cinema adulto. Com as redes sociais, ela mesma passou a gerenciar a própria imagem e o contato com os fãs — em 2018 a Marie Claire a chamou de &#x27;influenciadora do sexo&#x27;, com centenas de milhares de seguidores, reconhecida até na rua e no mercado, como contou o jornal Extra. É a fase em que a estrela de estúdio vira também criadora dona do próprio canal.</div></details><details class="era"><summary><span class="anos">2015-2019</span>Rainha do Prêmio Sexy Hot</summary><div class="corpo">Se o Brasil tivesse um Oscar do pornô, Patrícia seria sua maior campeã: o Prêmio Sexy Hot, do canal Sexy Hot. Em 2015 levou o primeiro troféu; em 2016 fez história como a primeira a vencer quatro categorias de atuação numa só noite; em 2017 levou o prêmio máximo de Melhor Atriz Hétero por UberXXX da Paty e foi recebida no The Noite, de Danilo Gentili, com os outros vencedores; em 2018 somou mais três; e em 2019, de novo Melhor Atriz Homo Feminina. Onze vitórias em cinco edições seguidas — um reinado que nenhuma outra brasileira repetiu na premiação.</div></details><details class="era"><summary><span class="anos">2018-hoje</span>Musa do Carnaval e longevidade</summary><div class="corpo">Em 2018 ela trocou por uma noite o set pelo Sambódromo: foi musa de bateria da Acadêmicos do Tatuapé, justamente no ano em que a escola foi campeã do Carnaval de São Paulo. Seguiu gravando para selos como Brasileirinhas e HardBrazil, com créditos listados até 2024 e 2025, e mantém presença em plataformas de assinatura com o nome Patty Kimberly. Duas décadas depois da estreia, continua sendo referência de longevidade: começou na era do DVD, atravessou a internet, as redes e chegou à era dos criadores sem sair de cena.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>18 anos</b> — Começa shows em casas noturnas de São Paulo, ainda professora de inglês e universitária…</button><div class="det">Começa shows em casas noturnas de São Paulo, ainda professora de inglês e universitária de Tradução e Interpretação</div></div><div class="marco"><button><b>2005</b> — Estreia nos filmes adultos</button><div class="det">Estreia nos filmes adultos</div></div><div class="marco"><button><b>2006-2007</b> — Créditos internacionais e nacionais se acumulam (TMDB lista títulos como Carnaval 2006 …</button><div class="det">Créditos internacionais e nacionais se acumulam (TMDB lista títulos como Carnaval 2006 e Fio Terra)</div></div><div class="marco"><button><b>2009</b> — Indicada no Erótika Video Awards por Foda de Elite (Sexxxy World), segundo o Filmow</button><div class="det">Indicada no Erótika Video Awards por Foda de Elite (Sexxxy World), segundo o Filmow</div></div><div class="marco"><button><b>2011-2014</b> — Vira voz pública da indústria em TV aberta e a cabo (Record, HBO, Band, TV Folha)</button><div class="det">Vira voz pública da indústria em TV aberta e a cabo (Record, HBO, Band, TV Folha)</div></div><div class="marco"><button><b>2015</b> — Primeiro troféu do Prêmio Sexy Hot, por Pés do Prazer</button><div class="det">Primeiro troféu do Prêmio Sexy Hot, por Pés do Prazer</div></div><div class="marco"><button><b>2016</b> — Noite histórica: quatro vitórias no Sexy Hot, feito inédito na premiação</button><div class="det">Noite histórica: quatro vitórias no Sexy Hot, feito inédito na premiação</div></div><div class="marco"><button><b>2017</b> — Melhor Atriz Hétero por UberXXX da Paty; ida ao The Noite com os vencedores</button><div class="det">Melhor Atriz Hétero por UberXXX da Paty; ida ao The Noite com os vencedores</div></div><div class="marco"><button><b>2018</b> — Musa de bateria da Acadêmicos do Tatuapé campeã; Marie Claire a chama de influenciadora…</button><div class="det">Musa de bateria da Acadêmicos do Tatuapé campeã; Marie Claire a chama de influenciadora do sexo; mais três troféus no Sexy Hot</div></div><div class="marco"><button><b>2019</b> — Melhor Atriz Homo Feminina no Sexy Hot, por Amarradas e Dominadas</button><div class="det">Melhor Atriz Homo Feminina no Sexy Hot, por Amarradas e Dominadas</div></div><div class="marco"><button><b>2024-2025</b> — Créditos recentes listados no TMDB (A Casa das Brasileirinhas Vol</button><div class="det">97, Carnaval Brasileirinhas 2025) e presença em plataformas de assinatura</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1w47FCff5jMvFitlvyeFwj7R2uA87WgN5&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1w47FCff5jMvFitlvyeFwj7R2uA87WgN5&sz=w1200" data-cap="Retrato de estúdio, cabelo loiro ondulado e maquiagem marcante"><figcaption>Retrato de estúdio, cabelo loiro ondulado e maquiagem marcante</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1VAa9gUmhdwAMbpTNFvrztbfNW-KfOajH&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1VAa9gUmhdwAMbpTNFvrztbfNW-KfOajH&sz=w1200" data-cap="Ensaio de biquíni ao ar livre, fase loira cacheada"><figcaption>Ensaio de biquíni ao ar livre, fase loira cacheada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iCD16dyDc2HFNTltJCT4t5oiXHduYqoD&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iCD16dyDc2HFNTltJCT4t5oiXHduYqoD&sz=w1200" data-cap="Vestido preto de couro em evento/feira erótica (Erotika Fair, pelo ensaio de origem)"><figcaption>Vestido preto de couro em evento/feira erótica (Erotika Fair, pelo ensaio de origem)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1dshdeY6ZY66xNdNevHa-6eiKm7S1F-sg&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1dshdeY6ZY66xNdNevHa-6eiKm7S1F-sg&sz=w1200" data-cap="Body preto de renda em ensaio sensual caseiro"><figcaption>Body preto de renda em ensaio sensual caseiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1flQ0F0zflvyYV1LNbD7pezb_SHE_L5RQ&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1flQ0F0zflvyYV1LNbD7pezb_SHE_L5RQ&sz=w1200" data-cap="Ensaio de biquíni em preto e branco"><figcaption>Ensaio de biquíni em preto e branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15oTcxYvQekvrYlIRUCx7ozO31udqyI_O&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15oTcxYvQekvrYlIRUCx7ozO31udqyI_O&sz=w1200" data-cap="Lingerie vermelha em ensaio do site oficial"><figcaption>Lingerie vermelha em ensaio do site oficial</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12RCuBvMZA-9489QQ2UQOw1geGNpOw4uo&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12RCuBvMZA-9489QQ2UQOw1geGNpOw4uo&sz=w1200" data-cap="Vestido claro curto em foto noturna na cidade"><figcaption>Vestido claro curto em foto noturna na cidade</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1kB3H3oi0ChdwAvvkv1MJIQAWZj6LBLiB&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1kB3H3oi0ChdwAvvkv1MJIQAWZj6LBLiB&sz=w1200" data-cap="Fantasia de empregada sexy, ensaio completo do site oficial"><figcaption>Fantasia de empregada sexy, ensaio completo do site oficial</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1z-UqH3I6Clu7McUUzmLfkptwvD5GXwCA&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1z-UqH3I6Clu7McUUzmLfkptwvD5GXwCA&sz=w1200" data-cap="Fantasia de empregada sexy, pose em pé no apartamento"><figcaption>Fantasia de empregada sexy, pose em pé no apartamento</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iK_EvL5plU-3seMTUJVh82Skh8fAXBey&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iK_EvL5plU-3seMTUJVh82Skh8fAXBey&sz=w1200" data-cap="Fantasia de empregada sexy, de costas olhando para a câmera"><figcaption>Fantasia de empregada sexy, de costas olhando para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1tZb0ecTjD7Mxrkj1P49UMhxAbVdil3fn&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1tZb0ecTjD7Mxrkj1P49UMhxAbVdil3fn&sz=w1200" data-cap="Fantasia de empregada sexy, close apoiada no sofá"><figcaption>Fantasia de empregada sexy, close apoiada no sofá</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1DTipy_5KceSiTMeb6VMf5sL1Nq1lkie9&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1DTipy_5KceSiTMeb6VMf5sL1Nq1lkie9&sz=w1200" data-cap="Vestido claro em ensaio ao ar livre no parque"><figcaption>Vestido claro em ensaio ao ar livre no parque</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1AYmzC7W65NaXwl0fJhsNO5qH8g73SASC&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AYmzC7W65NaXwl0fJhsNO5qH8g73SASC&sz=w1200" data-cap="Lingerie preta e prata deitada na cama"><figcaption>Lingerie preta e prata deitada na cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iBApoF03xYBjxCEvDSv3f1y9PXWwPMaT&sz=w600" alt="Patrícia Kimberly" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iBApoF03xYBjxCEvDSv3f1y9PXWwPMaT&sz=w1200" data-cap="Selfie recente de cabelo castanho claro, foto de perfil de plataforma"><figcaption>Selfie recente de cabelo castanho claro, foto de perfil de plataforma</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Carnaval 2006</b></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Foda de Elite</b><div class="meta" style="text-align:left">indicada a Melhor Cena Livre no Erótika Video Awards (EVA) 2009, segundo o Filmow</div></div><div class="meta"><span class="ano">2009</span><br>Sexxxy World</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Pés do Prazer</b><div class="meta" style="text-align:left">vencedor de Melhor Cena de Fetiche no Sexy Hot 2015</div></div><div class="meta"><span class="ano">2015</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>As Fantasias de Paty</b><div class="meta" style="text-align:left">ano do prêmio; venceu Melhor Cena de Ménage e Melhor Cena de Dupla Penetração no Sexy Hot 2016</div></div><div class="meta"><span class="ano">2016</span><br>WestSex Brasil</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cornolândia 3</b><div class="meta" style="text-align:left">Melhor Cena de Fetiche, Sexy Hot 2016</div></div><div class="meta"><span class="ano">2016</span><br>MM Vídeo</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Orgia na Piscina</b><div class="meta" style="text-align:left">Melhor Cena de Orgia/Gang Bang, Sexy Hot 2016</div></div><div class="meta"><span class="ano">2016</span><br>Brad Montana</div></div><div class="filme" data-grupo="Anos 2010"><div><b>UberXXX da Paty</b><div class="meta" style="text-align:left">Melhor Atriz Hétero, Sexy Hot 2017</div></div><div class="meta"><span class="ano">2017</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Orgasmos Múltiplos</b><div class="meta" style="text-align:left">Melhor Cena de Orgia/Gang Bang, Sexy Hot 2017</div></div><div class="meta"><span class="ano">2017</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Garotas da Van Rolê Vip</b><div class="meta" style="text-align:left">indicada a Melhor Cena Homo Feminina, Sexy Hot 2017</div></div><div class="meta"><span class="ano">2017</span><br>Garotas da Van</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Halloween das Atrizes</b></div><div class="meta"><span class="ano">2017</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>CarnaFunk 2017</b></div><div class="meta"><span class="ano">2017</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Carnated 2017</b><div class="meta" style="text-align:left">Melhor Cena de Orgia/Gang Bang, Sexy Hot 2018</div></div><div class="meta"><span class="ano">2017</span><br>HardBrazil</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Encontro com os Fãs 2</b><div class="meta" style="text-align:left">Melhor Cena de Ménage, Sexy Hot 2018</div></div><div class="meta"><span class="ano">2018</span><br>HardBrazil</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Garotas da Van em Reunião da Diretoria</b><div class="meta" style="text-align:left">Melhor Atriz Homo Feminina, Sexy Hot 2018</div></div><div class="meta"><span class="ano">2018</span><br>Garotas da Van</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Amarradas e Dominadas</b><div class="meta" style="text-align:left">Melhor Atriz Homo Feminina, Sexy Hot 2019</div></div><div class="meta"><span class="ano">2019</span><br>Fetishboxxx</div></div><div class="filme" data-grupo="Anos 2020"><div><b>A Casa das Brasileirinhas - Vol. 97</b></div><div class="meta"><span class="ano">2024</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Poderosas 4</b></div><div class="meta"><span class="ano">2024</span></div></div><div class="filme" data-grupo="Anos 2020"><div><b>Carnaval Brasileirinhas 2025</b></div><div class="meta"><span class="ano">2025</span><br>Brasileirinhas</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2015</b> — Prêmio Sexy Hot — Melhor Cena de Fetiche. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — Prêmio Sexy Hot — Melhor Cena de Dupla Penetração. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — Prêmio Sexy Hot — Melhor Cena de Ménage. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — Prêmio Sexy Hot — Melhor Cena de Fetiche. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — Prêmio Sexy Hot — Melhor Cena de Orgia/Gang Bang. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Prêmio Sexy Hot — Melhor Atriz Hétero. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Prêmio Sexy Hot — Melhor Cena de Orgia/Gang Bang. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Prêmio Sexy Hot — Melhor Cena Homo Feminina. indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Prêmio Sexy Hot — Melhor Atriz Homo Feminina. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Prêmio Sexy Hot — Melhor Cena de Ménage. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Prêmio Sexy Hot — Melhor Cena de Orgia/Gang Bang. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Prêmio Sexy Hot — Melhor Atriz Homo Feminina. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2009</b> — Erótika Video Awards (EVA) — Melhor Cena Livre. indicada (segundo o Filmow; sem confirmação em segunda fonte)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Patrícia?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="abby-lee-brazil.html"><img src="https://drive.google.com/thumbnail?id=11xYiVJv6ixsRP8gQHP9_u9KTGzMIqOcC&sz=w600" alt="Abby Lee Brazil" loading="lazy"><b>Abby Lee Brazil ➜</b></a><a href="angel-lima.html"><img src="https://drive.google.com/thumbnail?id=1Wccudz7ei31AOSVHR6ZJUySfm3mbHyhy&sz=w600" alt="Angel Lima" loading="lazy"><b>Angel Lima ➜</b></a><a href="anne-midori.html"><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w600" alt="Anne Midori" loading="lazy"><b>Anne Midori ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia EN — Patrícia Kimberly — <a href="https://en.wikipedia.org/wiki/Patr%C3%ADcia_Kimberly" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Patr%C3%ADcia_Kimberly</a></li><li>Wikipédia PT — Prêmio Sexy Hot — <a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Sexy_Hot" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Sexy_Hot</a></li><li>Filmow — Patrícia Kimberly — <a href="https://filmow.com/patricia-kimberly-a635750/" target="_blank" rel="noopener">https://filmow.com/patricia-kimberly-a635750/</a></li><li>TMDB — Patricia Kimberly — <a href="https://www.themoviedb.org/person/1160826-patricia-kimberly?language=pt-PT" target="_blank" rel="noopener">https://www.themoviedb.org/person/1160826-patricia-kimberly?language=pt-PT</a></li><li>Mercado Erótico — Prêmio Sexy Hot 2018 — <a href="https://mercadoerotico.org/premio-sexy-hot-shiroma/" target="_blank" rel="noopener">https://mercadoerotico.org/premio-sexy-hot-shiroma/</a></li><li>Manual do Homem Moderno — melhores atrizes 2017/2018 — <a href="https://manualdohomemmoderno.com.br/sexo/9-melhores-atrizes-pornos-brasileiras-em-2017" target="_blank" rel="noopener">https://manualdohomemmoderno.com.br/sexo/9-melhores-atrizes-pornos-brasileiras-em-2017</a></li><li>Lado M/Medium — O mundo por trás das câmeras do pornô — <a href="https://medium.com/lado-m/o-mundo-por-tr%C3%A1s-das-c%C3%A2meras-do-porn%C3%B4-7c3ab7e2ee35" target="_blank" rel="noopener">https://medium.com/lado-m/o-mundo-por-tr%C3%A1s-das-c%C3%A2meras-do-porn%C3%B4-7c3ab7e2ee35</a></li><li>Site oficial patriciakimberly.com (ensaios) — <a href="https://www.patriciakimberly.com/ensaios/ensaio-completo-empregada-sexy/" target="_blank" rel="noopener">https://www.patriciakimberly.com/ensaios/ensaio-completo-empregada-sexy/</a></li><li>Bases de ficha profissional (Xbrunch/CherryStars/BabeWiki/SirenIndex) — <a href="https://xbrunch.com/star/649823/patricia-kimberly" target="_blank" rel="noopener">https://xbrunch.com/star/649823/patricia-kimberly</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Patrícia Kimberly v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Patrícia Kimberly"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Era professora de inglês e cursava Tradução e Interpretação quando começou nos palcos.", "fonte": "Filmow; Extra (01/07/2016, citado na Wikipédia); entrevista Lado M/Medium"}, {"texto": "Achou que a indústria seria temporária, mas gostou de se arrumar, ser olhada e sonhava ser capa de revista — e posou para Brazil, Private, Buttman e Sexo e Êxtase.", "fonte": "Lado M/Medium; Filmow"}, {"texto": "Foi a primeira a vencer quatro categorias de atuação numa única edição do Prêmio Sexy Hot (2016); Emme White igualou o feito em 2017.", "fonte": "Wikipédia PT, Prêmio Sexy Hot (com referências ao G1)"}, {"texto": "Em 2017 levou o prêmio máximo de Melhor Atriz Hétero e foi ao The Noite, do Danilo Gentili, com os vencedores.", "fonte": "Wikipédia EN (refs. G1 e SBT/The Noite, 19/06/2017)"}, {"texto": "Foi musa de bateria da Acadêmicos do Tatuapé em 2018, ano do título da escola no Carnaval de São Paulo.", "fonte": "Wikipédia EN (Facebook oficial da escola, 01/02/2018); Wikipédia PT, Acadêmicos do Tatuapé e Resultados do Carnaval 2018"}, {"texto": "A Marie Claire a chamou de 'influenciadora do sexo' em 2018, com centenas de milhares de seguidores e reconhecimento nas ruas.", "fonte": "Marie Claire, 16/02/2018 (citada na Wikipédia); Extra, 2016"}, {"texto": "Apresentou o programa Assinante Garanhão, do Canal Adulto, e participou do quadro Garotas da Van.", "fonte": "Filmow"}, {"texto": "O nome artístico seria homenagem à atriz americana Patricia Kennedy, com quem teria semelhança física.", "fonte": "Manual do Homem Moderno (2017/2018) — fonte única, tratar como versão divulgada, não fato confirmado por ela"}, {"texto": "Gerencia a própria presença online e o contato com fãs, sem intermediários, desde a era das redes sociais.", "fonte": "Lado M/Medium; Marie Claire 2018"}, {"texto": "Matérias da época falam em mais de 270 filmes no currículo, mas as bases internacionais listam bem menos créditos (TMDB: 37 conhecidos) — o número real depende do que se conta como filme/cena.", "fonte": "Filmow e Manual do Homem Moderno x TMDB"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual cidade Patrícia Kimberly é?", "opcoes": ["Rio de Janeiro", "São Paulo", "Belo Horizonte", "Curitiba"], "certa": 1}, {"pergunta": "Qual era a profissão dela antes da fama?", "opcoes": ["Enfermeira", "Professora de inglês", "Jornalista", "Vendedora"], "certa": 1}, {"pergunta": "Em que ano ela começou nos filmes adultos?", "opcoes": ["1999", "2005", "2012", "2015"], "certa": 1}, {"pergunta": "Qual faculdade ela cursava no começo da carreira?", "opcoes": ["Direito", "Psicologia", "Tradução e Interpretação", "Publicidade"], "certa": 2}, {"pergunta": "Quantos prêmios ela levou numa só noite do Sexy Hot 2016, feito inédito?", "opcoes": ["Dois", "Três", "Quatro", "Seis"], "certa": 2}, {"pergunta": "Por qual filme ela venceu Melhor Atriz Hétero em 2017?", "opcoes": ["As Fantasias de Paty", "UberXXX da Paty", "Cornolândia 3", "Pés do Prazer"], "certa": 1}, {"pergunta": "De qual escola de samba ela foi musa no Carnaval campeão de 2018?", "opcoes": ["Vai-Vai", "Gaviões da Fiel", "Acadêmicos do Tatuapé", "Mocidade Alegre"], "certa": 2}, {"pergunta": "Qual quadro famoso da internet brasileira ela integrou?", "opcoes": ["Garotas da Van", "Teste de Fidelidade", "Pânico na TV", "Câmera Escondida"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

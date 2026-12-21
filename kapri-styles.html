@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kapri Styles — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Kapri Styles: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w900" alt="Kapri Styles" data-lb="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w1200" data-cap="Ensaio em body rosa, corpo inteiro"><figcaption>Ensaio em body rosa, corpo inteiro · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Kapri Styles</h1>
+<p class="sub">Americana (EUA)</p>
+<p>Kapri Styles entra em cena em 2005, já adulta, creditada muitas vezes como Capri Styles nos primeiros titulos. Em um ano o nome aparece em dezenas de produções e, logo em 2006, ela já esta no radar das premiações: o trabalho em Addicted to Black Crack rende indicação no AVN Awards de 2007.</p>
+<div class="chips"><span class="chip">🌎 Americana</span><span class="chip">🎂 27 de novembro de 1981</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>14</b><span>trabalhos de destaque</span></div><div class="stat"><b>10</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>27 de novembro de 1981</dd></div><div><dt>Signo</dt><dd>Sagitário</dd></div><div><dt>Nacionalidade</dt><dd>Americana (EUA)</dd></div><div><dt>Cidade associada</dt><dd>Atlanta, Geórgia - cidade mais citada como origem/base da carreira</dd></div><div><dt>Local nascimento divergência</dt><dd>TMDB/maioria: Atlanta, Geórgia; bases derivadas de ficha (AllTheBabes/BabeWiki): Adrian, Michigan. Não fechar como certeza unica.</dd></div><div><dt>Base pública recente</dt><dd>Houston, Texas, declarado nos perfis públicos recentes - sem endereco</dd></div><div><dt>Altura</dt><dd>1,70 m (5&#x27;7&quot;)</dd></div><div><dt>Peso ficha</dt><dd>56 kg (123 lb)</dd></div><div><dt>Medidas ficha profissional</dt><dd>Divergentes: 32AA-19-36 (TMDB), 32C-19-40 (AllTheBabes/BabeWiki), 32A-22-35 (ficha antiga). Publicar com avisó ou omitir numero exato.</dd></div><div><dt>Cabelo</dt><dd>Preto (fãses recentes com cabelo rosa)</dd></div><div><dt>Olhos</dt><dd>Castanhos</dd></div><div><dt>Anos ativa estúdio</dt><dd>2005-2013 núcleo em estúdios; créditos ate 2014 e relançamentos depois</dd></div><div><dt>Profissões</dt><dd>atriz adulta, modelo, modelo fetish (bases secundárias), criadora de conteúdo independente</dd></div><div><dt>Estúdios citados</dt><dd>Reality Kings, West Coast Productions, Naughty America, Elegant Angel, Black Ice, Hustler, Black Market, Digital Playground, Alexander DeVoe Productions, Heatwave, Acid Rain, Exquisite, Video Team/Metro, Private</dd></div><div><dt>Total créditos</dt><dd>103 titulos filme/video no IMDbPro + 7 series; outras bases 119+ conforme compilações</dd></div><div><dt>Também creditada como</dt><dd>Capri Styles, Kapri Stylez, Kapri</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/iamkapri" target="_blank" rel="noopener">OnlyFans</a><a class="btn btn-roxo" href="https://x.com/Mskapristyles" target="_blank" rel="noopener">X</a><a class="btn btn-roxo" href="https://www.snapchat.com/@snapswithpri" target="_blank" rel="noopener">Snapchat</a><a class="btn btn-roxo" href="https://link.me/iamkapri" target="_blank" rel="noopener">Link hub</a><a class="btn btn-roxo" href="https://www.tiktok.com/@luvkapristyles" target="_blank" rel="noopener">TikTok</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2005-2006</span>Chegada e explosão</summary><div class="corpo">Kapri Styles entra em cena em 2005, já adulta, creditada muitas vezes como Capri Styles nos primeiros titulos. Em um ano o nome aparece em dezenas de produções e, logo em 2006, ela já esta no radar das premiações: o trabalho em Addicted to Black Crack rende indicação no AVN Awards de 2007. Para uma estreante, era o sinal claro de que não seria só mais um nome na prateleira da locadora - havia presença, carisma e um visual inconfundível, com as tatuagens de caracteres chineses que viraram sua marca registrada entre os fãs.</div></details><details class="era"><summary><span class="anos">2007-2009</span>Nome forte da era DVD</summary><div class="corpo">Entre 2007 e 2009 Kapri vira figurinha carimbada dos grandes selos da epoca: Digital Playground, Naughty America, West Coast, Elegant Angel, Black Market e Alexander DeVoe, entre outros. E a fãse dos titulos que os fãs citam ate hoje como clássicos, como Shake Dat Money Maker, Jack&#x27;s Leg Show e a paródia The Jeffersons: A XXX Parody (2009), ao lado de Jada Fire e Marie Luv. Também aparece em series da epoca, como Round and Brown e Big Wet Butts, ampliando o público além do DVD.</div></details><details class="era"><summary><span class="anos">2010</span>Ano de ouro e prêmios</summary><div class="corpo">2010 e o ano da consagração. No Urban X Awards, premiacao criada para reconhecer artistas negros, latinos, asiaticos e produções interraciais, Kapri vence duas categorias na mesma noite, em Los Angeles: Best Anal Performer e Best Three-Way Sex Scene, por Nuttin&#x27; Butt Pinky 3, ao lado de Pinky e Richard Mann, pela Black Market. Ganhar dois trofeus numa edição só colocou o nome dela, de vez, na prateleira das grandes da geração 2000.</div></details><details class="era"><summary><span class="anos">2011-2014</span>Últimos anos de estúdio e virada</summary><div class="corpo">De 2011 a 2013 os lancamentos de estúdio vao rareando, num mercado que migrava do DVD para a internet. O crédito mais curiosó dessa reta final e fora do circuito tradicional: em 2014 ela aparece como &#x27;Porn Star Kapri&#x27; no longa independente The Life: Sex, Drugs &amp; Violence Part II. Depois disso, o nome some dos lancamentos novos e passa a viver de relançamentos e compilações - o destino comum das estrelas da era DVD.</div></details><details class="era"><summary><span class="anos">2019-hoje</span>Hall da Fama e era criadora</summary><div class="corpo">O reconhecimento definitivo vem em 2019, quando Kapri Styles entra para o Hall da Fama do Urban X Awards, ao lado de Alana Evans, Axel Braun e Mick Blue. Na era das plataformas, ela volta a falar direto com os fãs: perfil verificado no OnlyFans desde julho de 2019 como @iamkapri, presença no X como @Mskapristyles e base pública em Houston, no Texas, se apresentando tambem como empreendedora. E a mesma Kapri dos anos 2000, agora dona do próprio canal - e com fãs nostálgicos que a tratam como lenda subestimada da geração dela.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>27/11/1981</b> — </button><div class="det"></div></div><div class="marco"><button><b>2005</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>13/01/2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>09/01/2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>13/07/2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>2013</b> — </button><div class="det"></div></div><div class="marco"><button><b>2014</b> — </button><div class="det"></div></div><div class="marco"><button><b>2019</b> — </button><div class="det"></div></div><div class="marco"><button><b>2020-hoje</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (10 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w1200" data-cap="Ensaio em body rosa, corpo inteiro"><figcaption>Ensaio em body rosa, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1T_hFvLJqPDuYT-7f1l8t2KLZI51F2CNV&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1T_hFvLJqPDuYT-7f1l8t2KLZI51F2CNV&sz=w1200" data-cap="Ensaio de lingerie preta e branca, sentada na cama"><figcaption>Ensaio de lingerie preta e branca, sentada na cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Mr2Kg9b1me31972bMLpcVbIV4gWEDI3U&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Mr2Kg9b1me31972bMLpcVbIV4gWEDI3U&sz=w1200" data-cap="Ensaio de lingerie estampada, corpo inteiro"><figcaption>Ensaio de lingerie estampada, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1WelUN_peI6tGXWCLMqf1W3oSe_6Lh58G&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WelUN_peI6tGXWCLMqf1W3oSe_6Lh58G&sz=w1200" data-cap="Foto recente de cabelo rosa, macacão de oncinha no sofá"><figcaption>Foto recente de cabelo rosa, macacão de oncinha no sofá</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1vYUfKth5KrLLJIjyGVx9Ak5JgU8mbkfr&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1vYUfKth5KrLLJIjyGVx9Ak5JgU8mbkfr&sz=w1200" data-cap="Selfie recente de cabelo rosa e lingerie rosa"><figcaption>Selfie recente de cabelo rosa e lingerie rosa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Zbfg9_oPXLcH57lZ8nMUfO79-w81hboZ&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Zbfg9_oPXLcH57lZ8nMUfO79-w81hboZ&sz=w1200" data-cap="Retrato sorrindo, regata estampada"><figcaption>Retrato sorrindo, regata estampada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1fnvUyGTuNFK5GjfaMJFBKLRls8KupPoW&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1fnvUyGTuNFK5GjfaMJFBKLRls8KupPoW&sz=w1200" data-cap="Retrato próximo sorrindo, argolas"><figcaption>Retrato próximo sorrindo, argolas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1T_3QhIMy0QgvmBdTyzWVuoycHKgBWZxy&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1T_3QhIMy0QgvmBdTyzWVuoycHKgBWZxy&sz=w1200" data-cap="Ensaio de biquíni azul listrado, corpo inteiro"><figcaption>Ensaio de biquíni azul listrado, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=16ntzWVLtdsliqd3x0rSMKpxSaddCK8T6&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=16ntzWVLtdsliqd3x0rSMKpxSaddCK8T6&sz=w1200" data-cap="Retrato próximo sorrindo, batom rosa"><figcaption>Retrato próximo sorrindo, batom rosa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17-OyB_Kj7PNWJeMWqmZMaXhCZjvFtcoR&sz=w600" alt="Kapri Styles" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17-OyB_Kj7PNWJeMWqmZMaXhCZjvFtcoR&sz=w1200" data-cap="Retrato ao ar livre, argolas e alça rosa"><figcaption>Retrato ao ar livre, argolas e alça rosa</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Black &amp; Famous</b><div class="meta" style="text-align:left">primeiros créditos, como Capri Styles</div></div><div class="meta"><span class="ano">2005</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Shake Dat Money Maker</b><div class="meta" style="text-align:left">citado entre os clássicos</div></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Addicted to Black Crack</b><div class="meta" style="text-align:left">indicação AVN 2007 com Ariel Alexis</div></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Indigo Noir</b><div class="meta" style="text-align:left">como Capri Styles</div></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Jack&#x27;s Leg Show</b><div class="meta" style="text-align:left">com Teagan Presley e Audrey Bitoni</div></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>From the Hood to the Hills</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Womenopoly 2</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Butt Showdown 2</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>The Jeffersons: A XXX Parody</b><div class="meta" style="text-align:left">com Jada Fire e Marie Luv</div></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Nuttin&#x27; Butt Pinky 3</b><div class="meta" style="text-align:left">prêmio Urban X 2010</div></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Black Ass Addiction 4</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Black Reign 16</b><div class="meta" style="text-align:left">como Capri Styles</div></div><div class="meta"><span class="ano">2010</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Ebony Pussy Pals 2</b><div class="meta" style="text-align:left">últimos créditos de estúdio</div></div><div class="meta"><span class="ano">2013</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Life: Sex, Drugs &amp; Violence Part II</b><div class="meta" style="text-align:left">longa narrativo, papel Porn Star Kapri</div></div><div class="meta"><span class="ano">2014</span></div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<p>Nenhum prêmio ou indicação confirmado nas fontes consultadas.</p></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Kapri?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="skin-diamond.html"><img src="https://drive.google.com/thumbnail?id=1kHdTfIKEne3JBBAWWZFCN2APVgaAyCT9&sz=w600" alt="Skin Diamond" loading="lazy"><b>Skin Diamond ➜</b></a><a href="cherokee-dass.html"><img src="https://drive.google.com/thumbnail?id=1Yh3fBOCBboM5PUFerSGzI_mL6448YKRB&sz=w600" alt="Cherokee D&#x27;Ass" loading="lazy"><b>Cherokee D&#x27;Ass ➜</b></a><a href="jada-fire.html"><img src="https://drive.google.com/thumbnail?id=1ewaSxMDSg77M9lig6yrjycxAzJVIQXQh&sz=w600" alt="Jada Fire" loading="lazy"><b>Jada Fire ➜</b></a><a href="lacey-duvalle.html"><img src="https://drive.google.com/thumbnail?id=1Rrl_YxS3YRefaoA-6SEeAoRmWN7DK5BM&sz=w600" alt="Lacey Duvalle" loading="lazy"><b>Lacey Duvalle ➜</b></a><a href="misty-stone.html"><img src="https://drive.google.com/thumbnail?id=1FEUT5Vwk-_qouPyh5L_p9sDD8qRkJpx-&sz=w600" alt="Misty Stone" loading="lazy"><b>Misty Stone ➜</b></a><a href="nyomi-banxxx.html"><img src="https://drive.google.com/thumbnail?id=1hb3T3sG08lK0gx8UhAZnNISWXjMnWPDo&sz=w600" alt="Nyomi Banxxx" loading="lazy"><b>Nyomi Banxxx ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikidata Q16913561 — <a href="https://www.wikidata.org/wiki/Q16913561" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q16913561</a></li><li>TMDB - Kapri Styles — <a href="https://www.themoviedb.org/person/929871-kapri-styles?language=en-NZ" target="_blank" rel="noopener">https://www.themoviedb.org/person/929871-kapri-styles?language=en-NZ</a></li><li>IMDbPro nm2133733 — <a href="https://pro.imdb.com/name/nm2133733/?ref_=tt_pub_cst_300" target="_blank" rel="noopener">https://pro.imdb.com/name/nm2133733/?ref_=tt_pub_cst_300</a></li><li>Wikipedia EN - Urban X Awards — <a href="https://en.wikipedia.org/wiki/Urban_X_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Urban_X_Awards</a></li><li>Adult Industry News 16/07/2010 — <a href="https://ainews.xxx/2010/07/16/urban-x-award-winners/" target="_blank" rel="noopener">https://ainews.xxx/2010/07/16/urban-x-award-winners/</a></li><li>Wikipedia EN - 24th AVN Awards — <a href="https://en.wikipedia.org/wiki/24th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/24th_AVN_Awards</a></li><li>Kulture Vulturez — <a href="https://www.kulturevulturez.com/2000s-black-adult-film-stars/" target="_blank" rel="noopener">https://www.kulturevulturez.com/2000s-black-adult-film-stars/</a></li><li>AllTheBabes/BabeWiki — <a href="https://allthebabes.com/kapri-styles" target="_blank" rel="noopener">https://allthebabes.com/kapri-styles</a></li><li>SirenIndex — <a href="https://sirenindex.com/models/kapri-styles" target="_blank" rel="noopener">https://sirenindex.com/models/kapri-styles</a></li><li>OnlyFinds @iamkapri — <a href="https://onlyfinds.com/iamkapri" target="_blank" rel="noopener">https://onlyfinds.com/iamkapri</a></li><li>Snapchat @snapswithpri — <a href="https://www.snapchat.com/@snapswithpri" target="_blank" rel="noopener">https://www.snapchat.com/@snapswithpri</a></li><li>Link.me @iamkapri — <a href="https://link.me/iamkapri" target="_blank" rel="noopener">https://link.me/iamkapri</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Kapri Styles v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Kapri Styles"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "O nome aparece de três jeitos nos créditos: Kapri Styles, Capri Styles e Kapri Stylez - e ate só Kapri.", "fonte": "TMDB/IMDbPro"}, {"texto": "As tatuagens de caracteres chineses viraram a marca visual mais citada pelos fãs.", "fonte": "Kulture Vulturez/AllTheBabes"}, {"texto": "Venceu dois trofeus na mesma noite do Urban X 2010, em Los Angeles.", "fonte": "Adult Industry News 16/07/2010"}, {"texto": "Hall da Fama do Urban X em 2019, mesma turma de Alana Evans, Axel Braun e Mick Blue.", "fonte": "Wikipedia EN Urban X"}, {"texto": "Ja no segundo ano de carreira, indicada ao AVN.", "fonte": "Wikipedia EN 24th AVN"}, {"texto": "Fez paródia de sitcom clássica: The Jeffersons: A XXX Parody (2009).", "fonte": "IMDbPro/TMDB"}, {"texto": "Credito em longa independente: The Life Part II (2014), como Porn Star Kapri.", "fonte": "IMDbPro"}, {"texto": "IMDbPro lista 103 titulos filme/video entre 2005 e 2014, fora series/arquivo.", "fonte": "IMDbPro"}, {"texto": "Perfil @iamkapri desde julho de 2019, base pública Houston.", "fonte": "OnlyFinds"}, {"texto": "Listas de fãs a colocam entre as maiores dos anos 2000, chamada de subestimada.", "fonte": "Kulture Vulturez"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano Kapri Styles comecou nos estúdios?", "opcoes": ["1999", "2005", "2010", "2015"], "certa": 1}, {"pergunta": "Qual e um nome alternativo dela nos créditos?", "opcoes": ["Capri Styles", "Kapri Diamond", "Stylez Monroe", "Capri Lane"], "certa": 0}, {"pergunta": "Quantos prêmios venceu no Urban X 2010?", "opcoes": ["Nenhum", "Um", "Dois", "Quatro"], "certa": 2}, {"pergunta": "Por qual filme venceu Melhor Cena a Três em 2010?", "opcoes": ["Jack's Leg Show", "Nuttin' Butt Pinky 3", "Womenopoly 2", "Black Reign 16"], "certa": 1}, {"pergunta": "Em que ano entrou para o Hall da Fama do Urban X?", "opcoes": ["2010", "2013", "2019", "2023"], "certa": 2}, {"pergunta": "Qual paródia de sitcom fez em 2009?", "opcoes": ["The Jeffersons: A XXX Parody", "Friends: A XXX Parody", "Seinfeld: A XXX Parody", "Cheers: A XXX Parody"], "certa": 0}, {"pergunta": "Qual a altura dela nas fichas?", "opcoes": ["1,55 m", "1,62 m", "1,70 m", "1,80 m"], "certa": 2}, {"pergunta": "Qual o handle dela como criadora independente?", "opcoes": ["@kaprioficial", "@iamkapri", "@styleskapri", "@misskapri"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

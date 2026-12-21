@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Babalu — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Babalu: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=10W6kc378T7Qdv5-t6wSFg27PnkEeuDD3&sz=w900" alt="Babalu" data-lb="https://drive.google.com/thumbnail?id=10W6kc378T7Qdv5-t6wSFg27PnkEeuDD3&sz=w1200" data-cap="Retrato de estúdio, fase loira de franja"><figcaption>Retrato de estúdio, fase loira de franja · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Babalu</h1>
+<p class="sub">Brasileira · 2004–2011 (IAFD via Wikipédia; título listado em 2003 e coletâneas até 2012; algumas bases con…</p>
+<p>Babalu entrou para o cinema adulto brasileiro em 2004, por volta dos 19–20 anos, quando a Brasileirinhas vivia seu auge de locadoras e bancas. Em poucos anos virou um dos rostos mais reconhecíveis do catálogo: só para essa produtora foram mais de 50 filmes.</p>
+<div class="chips"><span class="chip">🌎 Brasileira</span><span class="chip">🎬 2004–2011</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>15</b><span>trabalhos de destaque</span></div><div class="stat"><b>1</b><span>prêmios/indicações</span></div><div class="stat"><b>11</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>3 de outubro de 1985, Rio de Janeiro, Brasil (versão majoritária IMDb/TMDB; divergências: cópia antiga da Wikipédia a chamava de gaúcha e uma base menor traz 14/09/1984; sem fonte primária localizada)</dd></div><div><dt>Nacionalidade</dt><dd>Brasileira</dd></div><div><dt>Altura ficha profissional</dt><dd>1,67–1,68 m (fichas divergem)</dd></div><div><dt>Medidas ficha profissional</dt><dd>34F-24-34 (TMDB) ou 36G-24-34 (ficha antiga) — divergem entre bases</dd></div><div><dt>Anos de atividade</dt><dd>2004–2011 (IAFD via Wikipédia; título listado em 2003 e coletâneas até 2012; algumas bases contam arquivo até 2013)</dd></div><div><dt>Volume</dt><dd>quase 200 filmes; mais de 50 só para a Brasileirinhas</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Elegant Angel, Hustler Video, Private, Zero Tolerance, 3rd Degree</dd></div><div><dt>Também creditada como</dt><dd>Babalu Brazil, Babalu Monique, Babalu Monike, Babaloo, Babaloo Monique, Babaloun</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://privacy.com.br/checkout/babalubrasileirinha" target="_blank" rel="noopener">Privacy</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2004–2006</span>Chegada e explosão na Brasileirinhas</summary><div class="corpo">Babalu entrou para o cinema adulto brasileiro em 2004, por volta dos 19–20 anos, quando a Brasileirinhas vivia seu auge de locadoras e bancas. Em poucos anos virou um dos rostos mais reconhecíveis do catálogo: só para essa produtora foram mais de 50 filmes. Títulos como Anal Total 13 (2005) e Sexo no Salão (2006) mostram uma atriz que já entrava como estrela, com o nome vendendo a capa.</div></details><details class="era"><summary><span class="anos">2007–2008</span>A loira de franja vira marca</summary><div class="corpo">Nasce a imagem que os fãs guardam: cabelo platinado e franja reta. Em 2007 ela está em Funk, da Brasileirinhas, com participação da Gaiola das Popozudas e elenco com Anne Midori, Pâmela Butt e Nikki Rio. No mesmo período um filme levou o nome dela como assinatura: Babalu: A Assinatura do Sexo. Em 2008, uma coletânea reuniu as melhores cenas da carreira dela até ali, com Thammy Gretchen (crédito da época) e Pâmela Butt — lançamento típico de quem já é estrela.</div></details><details class="era"><summary><span class="anos">2008–2009</span>Reconhecimento no Brasil e trabalho lá fora</summary><div class="corpo">Babalu filmou para produtoras internacionais: a Elegant Angel a colocou como destaque de Big Wet Brazilian Tits e Big Wet Brazilian Asses! 3 (2008), e há créditos em Hustler Video, Private e Zero Tolerance. Em casa, venceu Melhor Atriz na primeira edição do Erotika Video Awards (2009), premiação considerada o prêmio máximo do cinema pornográfico brasileiro. No mesmo ano, ganhou Deu a Louca na Babalu.</div></details><details class="era"><summary><span class="anos">2010–2011 em diante</span>Despedida e vida fora das câmeras</summary><div class="corpo">Depois de quase 200 filmes, deixou a carreira em 2011 segundo o IAFD; As Panteras – Irmãs Avassaladoras está entre os últimos créditos. As fontes da época a registram evangélica, casada e mãe. Anos depois o nome voltou a circular em redes sociais (ver ressalvas). Dunia Montenegro já a citou como uma das atrizes que mais admira no cinema adulto brasileiro, e páginas de memória do setor ainda a chamam de lenda da velha guarda da Brasileirinhas.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1985</b> — </button><div class="det"></div></div><div class="marco"><button><b>2004</b> — </button><div class="det"></div></div><div class="marco"><button><b>2005</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2007</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011</b> — </button><div class="det"></div></div><div class="marco"><button><b>pós-2011</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (11 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=10W6kc378T7Qdv5-t6wSFg27PnkEeuDD3&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=10W6kc378T7Qdv5-t6wSFg27PnkEeuDD3&sz=w1200" data-cap="Retrato de estúdio, fase loira de franja"><figcaption>Retrato de estúdio, fase loira de franja</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LfUpJH4WN-bmEMN-QyMLsgPj2z5BwK0b&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LfUpJH4WN-bmEMN-QyMLsgPj2z5BwK0b&sz=w1200" data-cap="Ensaio em lingerie preta, fase loira (faixa de marca d&#x27;água inferior cortada)"><figcaption>Ensaio em lingerie preta, fase loira (faixa de marca d&#x27;água inferior cortada)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1BjfUnuFid_m2sZWjO0ub1a8yySx6mpYL&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1BjfUnuFid_m2sZWjO0ub1a8yySx6mpYL&sz=w1200" data-cap="Ensaio em lingerie azul-turquesa com o nome Babalu Brazil"><figcaption>Ensaio em lingerie azul-turquesa com o nome Babalu Brazil</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12chcKpi7-FImgAyhXcmZwU7W6qShFn-p&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12chcKpi7-FImgAyhXcmZwU7W6qShFn-p&sz=w1200" data-cap="Ensaio em lingerie azul-turquesa, pose em pé (faixa de marca cortada)"><figcaption>Ensaio em lingerie azul-turquesa, pose em pé (faixa de marca cortada)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1z2BIinTjf_wAtL4P0TWpxQolUS-JlXov&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1z2BIinTjf_wAtL4P0TWpxQolUS-JlXov&sz=w1200" data-cap="Retrato promocional Babalu Brazil, corpete verde e estrela no ombro"><figcaption>Retrato promocional Babalu Brazil, corpete verde e estrela no ombro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12UQVC1rsTAtAR0qqfHy_qUHLOm_ZrOEi&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12UQVC1rsTAtAR0qqfHy_qUHLOm_ZrOEi&sz=w1200" data-cap="Ensaio de costas em biquíni verde, rabo de cavalo loiro"><figcaption>Ensaio de costas em biquíni verde, rabo de cavalo loiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12LjCgLYTH4LU-CcLRktHY0xbJxU4kVUr&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12LjCgLYTH4LU-CcLRktHY0xbJxU4kVUr&sz=w1200" data-cap="Selfie em escada, estrela tatuada no ombro visível"><figcaption>Selfie em escada, estrela tatuada no ombro visível</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11UHpkc5i_RftY2oRgthUThvJ_1K1ITxE&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11UHpkc5i_RftY2oRgthUThvJ_1K1ITxE&sz=w1200" data-cap="Fase morena: biquíni rosa à beira-mar, barcos ao fundo"><figcaption>Fase morena: biquíni rosa à beira-mar, barcos ao fundo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1IWvoFzZknDzIUqItSI5jeUaTe6M5mkPk&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1IWvoFzZknDzIUqItSI5jeUaTe6M5mkPk&sz=w1200" data-cap="Fase morena: top e saia jeans na praia"><figcaption>Fase morena: top e saia jeans na praia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LaFwZekqUe0qaMJoBGVKHskoh8M6ZYX3&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LaFwZekqUe0qaMJoBGVKHskoh8M6ZYX3&sz=w1200" data-cap="Fase morena: retrato sorrindo na praia"><figcaption>Fase morena: retrato sorrindo na praia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13CaPhiOH9YAgWltkzdIfKiqqDj9OOmHr&sz=w600" alt="Babalu" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13CaPhiOH9YAgWltkzdIfKiqqDj9OOmHr&sz=w1200" data-cap="Retrato de perfil usado em base de cinema, fase morena"><figcaption>Retrato de perfil usado em base de cinema, fase morena</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Kid Bengala</b></div><div class="meta"><span class="ano">2004</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Anal Total 13</b></div><div class="meta"><span class="ano">2005</span><br>Brasileirinhas (série da casa)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sexo no Salão</b></div><div class="meta"><span class="ano">2006</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Funk</b></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Babalu: A Assinatura do Sexo</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Parabéns Pra Você</b></div><div class="meta"><span class="ano">2007</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Brazilian Boobs</b></div><div class="meta"><span class="ano">2007</span><br>Hustler Video</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Real Racks 3</b></div><div class="meta"><span class="ano">2007</span><br>3rd Degree</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Wet Brazilian Tits</b></div><div class="meta"><span class="ano">2008</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Wet Brazilian Asses! 3</b></div><div class="meta"><span class="ano">2008</span><br>Elegant Angel</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Carnaval 2008</b></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Sex Machine 3</b></div><div class="meta"><span class="ano">2008</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>Deu a Louca na Babalu</b></div><div class="meta"><span class="ano">2009</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>Aulas de Sexologia vol. 1</b></div><div class="meta"><span class="ano">2010</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>As Panteras – Irmãs Avassaladoras</b></div><div class="meta"><span class="ano">2011</span></div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2009</b> — Erotika Video Awards (EVA) — Melhor Atriz</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Babalu?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="abby-lee-brazil.html"><img src="https://drive.google.com/thumbnail?id=11xYiVJv6ixsRP8gQHP9_u9KTGzMIqOcC&sz=w600" alt="Abby Lee Brazil" loading="lazy"><b>Abby Lee Brazil ➜</b></a><a href="angel-lima.html"><img src="https://drive.google.com/thumbnail?id=1Wccudz7ei31AOSVHR6ZJUySfm3mbHyhy&sz=w600" alt="Angel Lima" loading="lazy"><b>Angel Lima ➜</b></a><a href="anne-midori.html"><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w600" alt="Anne Midori" loading="lazy"><b>Anne Midori ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://pt.wikipedia.org/wiki/Erotika_Fair — <a href="https://pt.wikipedia.org/wiki/Erotika_Fair" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Erotika_Fair</a></li><li>https://en.wikipedia.org/wiki/Brasileirinhas — <a href="https://en.wikipedia.org/wiki/Brasileirinhas" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Brasileirinhas</a></li><li>https://www.themoviedb.org/person/1161252-babalu — <a href="https://www.themoviedb.org/person/1161252-babalu" target="_blank" rel="noopener">https://www.themoviedb.org/person/1161252-babalu</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Babalu v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Babalu"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Mais de 50 filmes só para a Brasileirinhas — praticamente elenco fixo da casa.", "fonte": "Wikipédia"}, {"texto": "Quase 200 filmes entre 2004 e 2011, ritmo da era das locadoras.", "fonte": "Wikipédia/IAFD"}, {"texto": "Em 2008 ganhou coletânea de melhores cenas ainda em atividade, com Thammy Gretchen (crédito da época) e Pâmela Butt.", "fonte": "Wikipédia"}, {"texto": "Dunia Montenegro a citou como uma das atrizes que mais admira no cinema adulto brasileiro.", "fonte": "Wikipédia"}, {"texto": "Estrela tatuada em cada ombro (letras M e S), além de desenho floral com carpa nas costas; a estrela do ombro esquerdo aparece nas fotos e confirma a identidade.", "fonte": "IMDb (cópia arquivada) + conferência visual"}, {"texto": "Nos créditos internacionais foi Babalu Monique, Babalu Monike, Babaloo, Babalun e até só Michelle.", "fonte": "IMDb/TMDB"}, {"texto": "Separava personagem e vida pessoal: dizia que os personagens ficavam para as produções.", "fonte": "citação registrada na Wikipédia"}, {"texto": "Após a aposentadoria, as fontes a descrevem evangélica, casada e mãe.", "fonte": "Wikipédia/IAFD"}, {"texto": "O nome confunde com a Babalu de Letícia Spiller em Quatro por Quatro; a atriz certa é a loira de franja com estrela no ombro (morena nas fotos de praia do início).", "fonte": "conferência visual desta pesquisa"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano Babalu estreou no cinema adulto?", "opcoes": ["1998", "2004", "2010", "2015"], "certa": 1}, {"pergunta": "Qual produtora brasileira foi a casa dela, com mais de 50 filmes?", "opcoes": ["Sexxxy", "Buttman", "Brasileirinhas", "Private"], "certa": 2}, {"pergunta": "Que prêmio ela venceu em 2009?", "opcoes": ["AVN de Melhor Atriz", "Erotika Video Awards de Melhor Atriz", "Prêmio Sexy Hot de Revelação", "Ninfa Award"], "certa": 1}, {"pergunta": "Qual filme de 2007 juntou Babalu, Anne Midori e Pâmela Butt com a Gaiola das Popozudas?", "opcoes": ["Carnaval 2008", "Funk", "Sex Machine 3", "As Panteras"], "certa": 1}, {"pergunta": "Como ela era creditada em vários filmes internacionais?", "opcoes": ["Babalu Monique", "Babalu Sobral", "Michelle Spiller", "Babalu Hamu"], "certa": 0}, {"pergunta": "Qual tatuagem ajuda a reconhecer a Babalu nas fotos?", "opcoes": ["Borboleta no tornozelo", "Estrela no ombro", "Dragão no braço", "Rosa no pescoço"], "certa": 1}, {"pergunta": "Para qual produtora internacional ela foi destaque em Big Wet Brazilian Tits (2008)?", "opcoes": ["Elegant Angel", "Brazzers", "Wicked", "Digital Playground"], "certa": 0}, {"pergunta": "Segundo o IAFD, em que ano ela deixou a carreira?", "opcoes": ["2007", "2009", "2011", "2016"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

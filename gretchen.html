@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gretchen — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Gretchen: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1SNisptr0ivpp-TludqNs4wzAhm-1dPcL&sz=w900" alt="Gretchen" data-lb="https://drive.google.com/thumbnail?id=1SNisptr0ivpp-TludqNs4wzAhm-1dPcL&sz=w1200" data-cap="Vestido branco ornamental, retrato"><figcaption>Vestido branco ornamental, retrato · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Gretchen</h1>
+<p class="sub">brasileira</p>
+<p>Maria Odete nasceu no Rio e cresceu em família humilde, criada em São Paulo, filha de empresário de circo que pôs as filhas em balé, piano e violão — aos 16 ela já dava aulas de violão. Venceu festival do colégio, entrou para a orquestra do maestro Zaccaro em 1976 e, como caloura em programa de Silvio Santos, chamou a atenção do produt…</p>
+<div class="chips"><span class="chip">🌎 brasileira</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>8</b><span>trabalhos de destaque</span></div><div class="stat"><b>12</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento publico</dt><dd>29 de maio de 1959, Rio de Janeiro (RJ), Brasil</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Cidade natal</dt><dd>Rio de Janeiro; criada na periferia de São Paulo (Ipiranga, segundo Jornalismo Júnior)</dd></div><div><dt>Residencia publica</dt><dd>Coimbra, Portugal (Wikipédia PT, consultada dez/2026) — não publicar endereço</dd></div><div><dt>Ocupacoes</dt><dd>cantora, dançarina, personalidade de televisão, empresária, youtuber, atriz</dd></div><div><dt>Generos</dt><dd>disco, mambo, pop, forró, lambada (shows anos 1990)</dd></div><div><dt>Anos ativa geral</dt><dd>1976–presente (orquestra Zaccaro 1976; Wikipédia infobox 1978–presente)</dd></div><div><dt>Anos ativa adulta</dt><dd>2006–2007/2008 (3 filmes Brasileirinhas gravados a partir de contrato de 2006; anos de lançamento divergem entre fontes)</dd></div><div><dt>Estudios adultos</dt><dd>Brasileirinhas</dd></div><div><dt>Gravadoras</dt><dd>Building Records/Copacabana, Copacabana, 3M, Musicolor, Line Records, Universal Music (coletânea The Queen, 2017)</dd></div><div><dt>Altura medidas nota</dt><dd>Não localizada em ficha profissional confiável (IAFD/AVN/XBIZ sem perfil localizado; Wikipédia sem altura). Não inventar — lacuna assumida.</dd></div><div><dt>Vendas discos</dt><dd>15 milhões de discos em quase quatro décadas (número repetido por Wikipédia/AllMusic; discografia PT cita fontes de &#x27;mais de cinco milhões&#x27; — divergência registrada, usar com ressalva)</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/mariagretchen/" target="_blank" rel="noopener">Instagram</a><a class="btn btn-roxo" href="https://x.com/GretchenCantora" target="_blank" rel="noopener">X (Twitter)</a><a class="btn btn-roxo" href="https://www.tiktok.com/@gretchenoficial" target="_blank" rel="noopener">TikTok</a><a class="btn btn-roxo" href="https://www.facebook.com/gretcheninternacionaldiva" target="_blank" rel="noopener">Facebook</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1976–1978</span>Da orquestra ao nome Gretchen</summary><div class="corpo">Maria Odete nasceu no Rio e cresceu em família humilde, criada em São Paulo, filha de empresário de circo que pôs as filhas em balé, piano e violão — aos 16 ela já dava aulas de violão. Venceu festival do colégio, entrou para a orquestra do maestro Zaccaro em 1976 e, como caloura em programa de Silvio Santos, chamou a atenção do produtor argentino Mister Sam, que queria criar uma &#x27;Charo brasileira&#x27;. Como cantaria em inglês, a gravadora pediu outro nome: ela mesma escolheu Gretchen, inspirada no filme Aleluia, Gretchen (1976). Com as irmãs Sula e Yara (e Paula, sua aluna de violão), formou As Melindrosas, cujo LP Disco Baby vendeu milhões — mas ela logo saiu para a carreira solo.</div></details><details class="era"><summary><span class="anos">1979–1988</span>Rainha do Rebolado: o auge disco</summary><div class="corpo">A estreia solo na TV foi no Programa Carlos Imperial (Rede Tupi) e vieram os hits que o Brasil inteiro conhece: Dance With Me, Freak le Boom Boom, Me Gusta El Cha-Cha-Cha, Conga Conga Conga e Melô do Piripipi, com discos de ouro e platina. Os álbuns My Name Is Gretchen (1979), You and Me (1981) e Lonely (1982) são os mais bem-sucedidos. Gretchen virou recordista: mil espetáculos em menos de três anos, presença constante de Chacrinha a Silvio Santos e shows na Europa, EUA e Coreia do Sul. No cinema, fez o infantil Vamos Cantar Disco Baby (1979) e a pornochanchada cult Aluga-se Moças (1982), ao lado de Rita Cadillac. Também posou para revistas masculinas da época (Playboy, Status, Homem, Sexy, Hunter), com edições especiais da Homem em 1984–85.</div></details><details class="era"><summary><span class="anos">1989–2010</span>Reinvenção, gospel, forró e a fase adulta</summary><div class="corpo">Com a queda da febre disco, Gretchen testou lambada, pop e, nos anos 1990, converteu-se ao protestantismo e gravou música gospel (Jesus Dance, 1996). Em 2006 virou cantora de forró no Nordeste e, no mesmo ano, assinou contrato milionário com a Brasileirinhas: oito cenas ao lado do então marido Guto Guitar geraram três filmes adultos — La Conga Sex (2006), Carnaval 2007 e A Rainha do Bumbum. Foram sucesso de vendas (La Conga Sex vendeu 120 mil DVDs e em 2019 ainda era o título mais assistido do catálogo online da produtora), mas ela declarou depois, várias vezes, que esse trabalho é seu maior arrependimento, embora o cachê tenha reerguido sua vida financeira. Em 2008 candidatou-se a prefeita de Ilha de Itamaracá (PE), ficou em 3º lugar, e a campanha virou o documentário Gretchen Filme Estrada (2010).</div></details><details class="era"><summary><span class="anos">2010–2019</span>Reality, memes e Katy Perry</summary><div class="corpo">A segunda vida pública veio pela TV e pela internet: Troca de Família (2010), A Fazenda 5 (2012, desistiu após 39 dias) e Power Couple Brasil (2016). As caras e bocas de A Fazenda viraram GIFs e memes por todo o Brasil — nasceu a Rainha dos Memes. Em 3 de julho de 2017 ela protagonizou o lyric video de Swish Swish, de Katy Perry, gravado em Salvador com o FitDance; o vídeo passou de 90 milhões de visualizações e Katy disse que Gretchen &#x27;é a própria internet&#x27;. No mesmo ano assinou com a Universal e lançou a coletânea The Queen. Em 2018 ganhou reality próprio, Os Gretchens (Multishow), e em 2019 fez participação na novela A Dona do Pedaço (Globo), como Gina.</div></details><details class="era"><summary><span class="anos">2020–presente</span>Diva pop permanente</summary><div class="corpo">Gretchen segue ativa em shows, redes sociais e TV: foi a Rosa do The Masked Singer Brasil 2 (2022, desmascarada na estreia), jurada convidada do Drag Race Brasil (2023) e voltou ao Power Couple Brasil 7 em 2025, ao lado do marido Esdras de Souza. É recordista brasileira de participações em reality shows. Em 2024–2025 também foi à Justiça contra áudios e vídeos falsos de IA usando sua voz e imagem, vencendo ações de remoção — a rainha dos memes defende o meme de verdade, mas não a falsificação.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1959</b> — Nasce Maria Odete Brito de Miranda, no Rio de Janeiro (29/maio)</button><div class="det">Nasce Maria Odete Brito de Miranda, no Rio de Janeiro (29/maio)</div></div><div class="marco"><button><b>1976</b> — Entra para a orquestra do maestro Zaccaro</button><div class="det">Entra para a orquestra do maestro Zaccaro</div></div><div class="marco"><button><b>1978</b> — As Melindrosas com as irmãs; estreia solo na TV</button><div class="det">As Melindrosas com as irmãs; estreia solo na TV</div></div><div class="marco"><button><b>1979</b> — Álbum My Name Is Gretchen; Freak le Boom Boom; filme Vamos Cantar Disco Baby</button><div class="det">Álbum My Name Is Gretchen; Freak le Boom Boom; filme Vamos Cantar Disco Baby</div></div><div class="marco"><button><b>1981</b> — You and Me e o hit Conga Conga Conga</button><div class="det">You and Me e o hit Conga Conga Conga</div></div><div class="marco"><button><b>1982</b> — Lonely, Melô do Piripipi e Aluga-se Moças no cinema</button><div class="det">Lonely, Melô do Piripipi e Aluga-se Moças no cinema</div></div><div class="marco"><button><b>1996</b> — Fase gospel: álbum Jesus Dance</button><div class="det">Fase gospel: álbum Jesus Dance</div></div><div class="marco"><button><b>2006</b> — Contrato com a Brasileirinhas; La Conga Sex</button><div class="det">Contrato com a Brasileirinhas; La Conga Sex</div></div><div class="marco"><button><b>2008</b> — Candidata a prefeita de Itamaracá; A Rainha do Bumbum</button><div class="det">Candidata a prefeita de Itamaracá; A Rainha do Bumbum</div></div><div class="marco"><button><b>2012</b> — A Fazenda 5 — nascem os memes</button><div class="det">A Fazenda 5 — nascem os memes</div></div><div class="marco"><button><b>2017</b> — Lyric video Swish Swish, de Katy Perry; coletânea The Queen</button><div class="det">Lyric video Swish Swish, de Katy Perry; coletânea The Queen</div></div><div class="marco"><button><b>2018</b> — Reality próprio Os Gretchens (Multishow)</button><div class="det">Reality próprio Os Gretchens (Multishow)</div></div><div class="marco"><button><b>2025</b> — Power Couple Brasil 7; vitória judicial contra deepfakes de IA</button><div class="det">Power Couple Brasil 7; vitória judicial contra deepfakes de IA</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (12 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1SNisptr0ivpp-TludqNs4wzAhm-1dPcL&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1SNisptr0ivpp-TludqNs4wzAhm-1dPcL&sz=w1200" data-cap="Vestido branco ornamental, retrato"><figcaption>Vestido branco ornamental, retrato</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1d0gscBmAe1tn2bYFwI8UgcaXJENYrMaB&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1d0gscBmAe1tn2bYFwI8UgcaXJENYrMaB&sz=w1200" data-cap="Retrato de estúdio, top preto"><figcaption>Retrato de estúdio, top preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1kPNkBHYz9oKsuc8D0dArQ-4R9tEQeFbv&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1kPNkBHYz9oKsuc8D0dArQ-4R9tEQeFbv&sz=w1200" data-cap="Retrato de estúdio 2024"><figcaption>Retrato de estúdio 2024</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1pDLPEof9iM7jzJfpm7zH4qBSmU7tYaGo&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1pDLPEof9iM7jzJfpm7zH4qBSmU7tYaGo&sz=w1200" data-cap="Divulgação Sigue el Ritmo, 2020"><figcaption>Divulgação Sigue el Ritmo, 2020</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1RB-Ixd3-NLVjQdE499SBcI8mf0iVuvh1&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RB-Ixd3-NLVjQdE499SBcI8mf0iVuvh1&sz=w1200" data-cap="Retrato promocional, mãos na cintura"><figcaption>Retrato promocional, mãos na cintura</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1nhs3isGkxCNQdkRGwW2nnrLYcOoiBYjP&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1nhs3isGkxCNQdkRGwW2nnrLYcOoiBYjP&sz=w1200" data-cap="Gravação de DVD aos 60 anos, palco"><figcaption>Gravação de DVD aos 60 anos, palco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1jTU54O_c2agiexGIuNAs4ow8KQed_PC8&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1jTU54O_c2agiexGIuNAs4ow8KQed_PC8&sz=w1200" data-cap="Swish Swish, bastidores/divulgação"><figcaption>Swish Swish, bastidores/divulgação</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1A4uIRceNSuWHoiSlPT5Csly59CYHjSE9&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1A4uIRceNSuWHoiSlPT5Csly59CYHjSE9&sz=w1200" data-cap="Carnaval de rua em São Paulo, 2017"><figcaption>Carnaval de rua em São Paulo, 2017</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Ebr5pnXVlHXYsFK9D4ZGxRbbHfkt6lnU&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Ebr5pnXVlHXYsFK9D4ZGxRbbHfkt6lnU&sz=w1200" data-cap="Retrato de estúdio, mãos na cintura"><figcaption>Retrato de estúdio, mãos na cintura</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1G070jZhAyKHA_4RwXZek2yNm_R65PJ6_&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1G070jZhAyKHA_4RwXZek2yNm_R65PJ6_&sz=w1200" data-cap="Gravação do primeiro DVD, São Paulo 2019"><figcaption>Gravação do primeiro DVD, São Paulo 2019</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1WEuZnWr6mLYUTNi0R7YYtyEzTl62GDsW&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WEuZnWr6mLYUTNi0R7YYtyEzTl62GDsW&sz=w1200" data-cap="Vestido de festa amarelo, 2019"><figcaption>Vestido de festa amarelo, 2019</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1EQSWlF78t6ymRcxOreQtzEcgV_91gwMp&sz=w600" alt="Gretchen" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1EQSWlF78t6ymRcxOreQtzEcgV_91gwMp&sz=w1200" data-cap="Milkshake Festival, Anhembi 2018"><figcaption>Milkshake Festival, Anhembi 2018</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 1970">Anos 1970</button><button class="filtro" data-filtro="Anos 1980">Anos 1980</button><button class="filtro" data-filtro="Anos 1990">Anos 1990</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 1970"><div><b>Vamos Cantar Disco Baby</b><div class="meta" style="text-align:left">com as irmãs; personagem Nara</div></div><div class="meta"><span class="ano">1979</span></div></div><div class="filme" data-grupo="Anos 1980"><div><b>Aluga-se Moças</b><div class="meta" style="text-align:left">com Rita Cadillac; personagem Beth Lara; virou cult</div></div><div class="meta"><span class="ano">1982</span></div></div><div class="filme" data-grupo="Anos 1990"><div><b>A Rota do Brilho</b><div class="meta" style="text-align:left">com Deni Cavalcanti e Alexandre Frota</div></div><div class="meta"><span class="ano">1990</span></div></div><div class="filme" data-grupo="Anos 2000"><div><b>La Conga Sex</b><div class="meta" style="text-align:left">direção J. Gaspar; com Guto Guitar; 90 min; 120 mil DVDs</div></div><div class="meta"><span class="ano">2006</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Carnaval 2007 (Gretchen: Carnaval)</b><div class="meta" style="text-align:left">cenas do mesmo contrato de 2006; Wikipédia PT lista 2006, EN fev/2007</div></div><div class="meta"><span class="ano">2007</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Rainha do Bumbum (Gretchen: A Rainha do Bumbum)</b><div class="meta" style="text-align:left">Wikipédia PT lista 2007, EN 2008 — divergência registrada</div></div><div class="meta"><span class="ano">2008</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Gretchen Filme Estrada</b><div class="meta" style="text-align:left">sobre a campanha a prefeita de Itamaracá</div></div><div class="meta"><span class="ano">2010</span></div></div><div class="filme" data-grupo="Anos 2010"><div><b>A Dona do Pedaço (TV)</b><div class="meta" style="text-align:left">personagem Gina Leão</div></div><div class="meta"><span class="ano">2019</span><br>Rede Globo</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<p>Nenhum prêmio ou indicação confirmado nas fontes consultadas.</p></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Gretchen?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="monica-mattos.html"><img src="https://drive.google.com/thumbnail?id=1_dyZyPUJ_tDgdKGR3aqSRn-PMdmsExaM&sz=w600" alt="Monica Mattos" loading="lazy"><b>Monica Mattos ➜</b></a><a href="bruna-ferraz.html"><img src="https://drive.google.com/thumbnail?id=149zhjiHWGEJj_IG6TIyzPTPYgOjqUHNL&sz=w600" alt="Bruna Ferraz" loading="lazy"><b>Bruna Ferraz ➜</b></a><a href="elisa-sanches.html"><img src="https://drive.google.com/thumbnail?id=1soZYNsa8JJiKRfbvG2JlaaYDloxsYLTg&sz=w600" alt="Elisa Sanches" loading="lazy"><b>Elisa Sanches ➜</b></a><a href="abby-lee-brazil.html"><img src="https://drive.google.com/thumbnail?id=11xYiVJv6ixsRP8gQHP9_u9KTGzMIqOcC&sz=w600" alt="Abby Lee Brazil" loading="lazy"><b>Abby Lee Brazil ➜</b></a><a href="angel-lima.html"><img src="https://drive.google.com/thumbnail?id=1Wccudz7ei31AOSVHR6ZJUySfm3mbHyhy&sz=w600" alt="Angel Lima" loading="lazy"><b>Angel Lima ➜</b></a><a href="anne-midori.html"><img src="https://drive.google.com/thumbnail?id=1c_hmvQyHAn4x6wl-E8nTFjyism-o24Cu&sz=w600" alt="Anne Midori" loading="lazy"><b>Anne Midori ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://pt.wikipedia.org/wiki/Gretchen — <a href="https://pt.wikipedia.org/wiki/Gretchen" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Gretchen</a></li><li>https://pt.wikipedia.org/wiki/La_Conga_Sex — <a href="https://pt.wikipedia.org/wiki/La_Conga_Sex" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/La_Conga_Sex</a></li><li>https://pt.wikipedia.org/wiki/Discografia_de_Gretchen — <a href="https://pt.wikipedia.org/wiki/Discografia_de_Gretchen" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Discografia_de_Gretchen</a></li><li>https://finissimo.com.br/katy-perry-lanca-lyric-video-oficial-de-swish-swish-com-a-participacao-de-gretchen-a-rainha-do-bumbum-brasileiro/ — <a href="https://finissimo.com.br/katy-perry-lanca-lyric-video-oficial-de-swish-swish-com-a-participacao-de-gretchen-a-rainha-do-bumbum-brasileiro/" target="_blank" rel="noopener">https://finissimo.com.br/katy-perry-lanca-lyric-video-oficial-de-swish-swish-com-a-participacao-de-gretchen-a-rainha-do-bumbum-brasileiro/</a></li><li>https://knowyourmeme.com/memes/people/gretchen — <a href="https://knowyourmeme.com/memes/people/gretchen" target="_blank" rel="noopener">https://knowyourmeme.com/memes/people/gretchen</a></li><li>https://www.adorocinema.com/televisao/noticias/noticia-1000102428.html — <a href="https://www.adorocinema.com/televisao/noticias/noticia-1000102428.html" target="_blank" rel="noopener">https://www.adorocinema.com/televisao/noticias/noticia-1000102428.html</a></li><li>https://rd1.com.br/apos-13-anos-filme-porno-de-gretchen-ainda-e-o-mais-visto-em-site-de-produtora/ — <a href="https://rd1.com.br/apos-13-anos-filme-porno-de-gretchen-ainda-e-o-mais-visto-em-site-de-produtora/" target="_blank" rel="noopener">https://rd1.com.br/apos-13-anos-filme-porno-de-gretchen-ainda-e-o-mais-visto-em-site-de-produtora/</a></li><li>https://jornalismojunior.com.br/66-anos-de-gretchen/ — <a href="https://jornalismojunior.com.br/66-anos-de-gretchen/" target="_blank" rel="noopener">https://jornalismojunior.com.br/66-anos-de-gretchen/</a></li><li>https://www.mixpalestras.com.br/palestrante/2144/gretchen — <a href="https://www.mixpalestras.com.br/palestrante/2144/gretchen" target="_blank" rel="noopener">https://www.mixpalestras.com.br/palestrante/2144/gretchen</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Gretchen v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Gretchen"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "O nome Gretchen veio do filme brasileiro Aleluia, Gretchen (1976); o produtor Mister Sam queria vendê-la inicialmente como cantora alemã que nem falava português.", "fonte": "pt.wikipedia.org"}, {"texto": "Ela fez mil espetáculos em menos de três anos no auge, recorde para a época.", "fonte": "pt.wikipedia.org"}, {"texto": "Aluga-se Moças (1982) teria quebrado recordes de bilheteria, à frente de Caçadores da Arca Perdida na época.", "fonte": "pt.wikipedia.org"}, {"texto": "La Conga Sex vendeu 120 mil DVDs e, em 2019, ainda era o filme mais assistido do catálogo online da Brasileirinhas.", "fonte": "pt.wikipedia.org"}, {"texto": "Ela declarou que os filmes adultos são seu maior arrependimento, mas que o cachê reergueu sua vida financeira e a carreira.", "fonte": "pt.wikipedia.org"}, {"texto": "Katy Perry a chamou para o lyric video de Swish Swish (2017) depois que fãs mandaram memes da Gretchen para ela; Katy disse que Gretchen 'é a própria internet'.", "fonte": "finissimo.com.br"}, {"texto": "É recordista brasileira de reality shows: Troca de Família, A Fazenda, Power Couple (2x), Os Gretchens, The Masked Singer e outros.", "fonte": "adorocinema.com"}, {"texto": "Em 2008 candidatou-se a prefeita de Ilha de Itamaracá (PE), teve 343 votos (2,85%) e a campanha virou documentário.", "fonte": "pt.wikipedia.org"}, {"texto": "Emanuelle Araújo interpretou Gretchen no filme Bingo: O Rei das Manhãs (2017).", "fonte": "pt.wikipedia.org"}, {"texto": "Em 2025 venceu na Justiça ação contra vídeos de IA que falsificavam sua imagem e voz.", "fonte": "pt.wikipedia.org"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De onde veio o nome artístico Gretchen?", "opcoes": ["De uma cantora alemã famosa", "Do filme Aleluia, Gretchen (1976)", "Do apelido de infância dela", "De uma personagem de novela"], "certa": 1}, {"pergunta": "Qual é o maior hit associado à Gretchen?", "opcoes": ["Conga Conga Conga", "Garota de Ipanema", "Evidências", "Ai Se Eu Te Pego"], "certa": 0}, {"pergunta": "Quem produziu o início da carreira solo dela?", "opcoes": ["Chacrinha", "Mister Sam", "Silvio Santos", "Raul Seixas"], "certa": 1}, {"pergunta": "Com quem Gretchen formou As Melindrosas?", "opcoes": ["Com as filhas", "Com as irmãs Sula e Yara", "Com Rita Cadillac", "Sozinha, era nome de banda fictícia"], "certa": 1}, {"pergunta": "Qual produtora lançou os filmes adultos dela em 2006?", "opcoes": ["Brasileirinhas", "Globo Filmes", "Vera Cruz", "Embrafilme"], "certa": 0}, {"pergunta": "Em qual reality de 2012 nasceram os memes da Gretchen?", "opcoes": ["BBB", "A Fazenda 5", "Power Couple", "The Masked Singer"], "certa": 1}, {"pergunta": "De qual cantora internacional ela protagonizou o lyric video em 2017?", "opcoes": ["Madonna", "Beyoncé", "Katy Perry", "Shakira"], "certa": 2}, {"pergunta": "Como ela é conhecida no Brasil?", "opcoes": ["Rainha do Rebolado", "Rainha do Sertanejo", "Rainha do Rock", "Rainha do Axé"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>

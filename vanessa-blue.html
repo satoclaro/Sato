@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vanessa Blue — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Vanessa Blue: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1RMuVFOjPXl5cONOEKE7bu5CQ9colIE-P&sz=w900" alt="Vanessa Blue" data-lb="https://drive.google.com/thumbnail?id=1RMuVFOjPXl5cONOEKE7bu5CQ9colIE-P&sz=w1200" data-cap="Retrato glamour de Vanessa Blue com fundo vermelho"><figcaption>Retrato glamour de Vanessa Blue com fundo vermelho · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Vanessa Blue</h1>
+<p class="sub">Norte-americana</p>
+<p>Antes das câmeras, Vanessa Blue trabalhava como dançarina enquanto estudava para ser técnica de emergência médica. Na entrevista ao HipHopDX em 2008, ela contou que uma colega de clube, a modelo e dominatrix Persephone, a apresentou à modelagem fetish, e que outra colega, Kitten, sugeriu que ela tentasse o cinema adulto.</p>
+<div class="chips"><span class="chip">🌎 Norte-americana</span><span class="chip">🎂 27 de maio de 1974</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>11</b><span>trabalhos de destaque</span></div><div class="stat"><b>5</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>27 de maio de 1974 (Wikipédia PT, Wikimedia Commons/Wikidata e Rotten Tomatoes)</dd></div><div><dt>Idade em 2026</dt><dd>52 anos (completou em maio/2026)</dd></div><div><dt>Local de nascimento</dt><dd>Long Beach, Califórnia, EUA</dd></div><div><dt>Criacao</dt><dd>Beaumont, Texas, e Omaha, Nebraska (relato biográfico secundário/IMDb via Edgepedia; não confirmado em entrevista primária localizada)</dd></div><div><dt>Nacionalidade</dt><dd>Norte-americana</dd></div><div><dt>Altura</dt><dd>1,60 m (5 ft 3 in) — Wikipédia PT e fichas profissionais públicas</dd></div><div><dt>Medidas ficha publica</dt><dd>36F-28-38 em bases secundárias (Xbrunch/Celebritate); outra base registra 36G-28-38 — divergência de copa, usar só como ficha pública com ressalva</dd></div><div><dt>Peso ficha publica</dt><dd>Cerca de 55–57 kg nas mesmas fichas secundárias divergentes — opcional, com ressalva</dd></div><div><dt>Cabelo e olhos</dt><dd>Cabelo preto; olhos azuis na maioria das fichas (uma base registra castanhos — divergência anotada)</dd></div><div><dt>Anos ativa adulto</dt><dd>Estreia em 1996; pausa de cerca de três anos e retorno em 2000; direção a partir de 2003 (Wikipédia PT); retorno breve a cenas em 2011 pela Brazzers (Wikipédia EN). Bases de catálogo registram créditos até 2016 (IAFD …</dd></div><div><dt>Estudios citados</dt><dd>Mercenary Pictures, Hustler, Playboy TV/Radio, DVSX, Adam &amp; Eve, Justin Slayer International (Evil Angel), Brazzers</dd></div><div><dt>Site historico</dt><dd>vanessablue.com (infobox da Wikipédia EN/PT)</dd></div><div><dt>Também creditada como</dt><dd>Domina X, VBX, Vanessa / Venessa / Vanessa Smoke</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://twitter.com/Vanessa_Blue" target="_blank" rel="noopener">X (Twitter)</a><a class="btn btn-roxo" href="http://www.vanessablue.com/" target="_blank" rel="noopener">Site oficial histórico</a><a class="btn btn-roxo" href="https://allmylinks.com/vanessablue" target="_blank" rel="noopener">AllMyLinks</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">antes de 1996</span>Dança, estudo e descoberta</summary><div class="corpo">Antes das câmeras, Vanessa Blue trabalhava como dançarina enquanto estudava para ser técnica de emergência médica. Na entrevista ao HipHopDX em 2008, ela contou que uma colega de clube, a modelo e dominatrix Persephone, a apresentou à modelagem fetish, e que outra colega, Kitten, sugeriu que ela tentasse o cinema adulto. É o começo clássico de quem entrou pela porta do palco — e já com olhar de quem queria mandar no próprio trabalho.</div></details><details class="era"><summary><span class="anos">1996–2000</span>Estreia, pausa e retorno</summary><div class="corpo">A estreia foi em 1996, numa produção com Ed Powers — bases secundárias citam Black Snatch como primeiro título. Depois de cerca de um ano e algumas dezenas de cenas, ela não gostou do ambiente, saiu e passou cerca de três anos em Nebraska, perto da família. Voltou em 2000 decidida a fazer diferente: aprender o negócio por dentro, inclusive web design e produção, em vez de só aparecer na frente da câmera.</div></details><details class="era"><summary><span class="anos">2000–2006</span>Mercenary Pictures e a diretora Domina X</summary><div class="corpo">Nos anos 2000, Vanessa virou peça central da Mercenary Pictures, de Lexington Steele, atuando e dirigindo várias séries da casa. Como diretora, assinou também como Domina X, com contrato de direção na DVSX e na Adam &amp; Eve e acordo exclusivo com a Hustler anunciado pela AVN em 2004. O auge veio com Black Reign, vencedora do AVN de Melhor Série Temática Étnica em 2005 — feito que bases de fãs citam como o de primeira mulher afro-americana a vencer um AVN como diretora. Ela ainda apresentou programas na Playboy TV e na Playboy Radio até 2008.</div></details><details class="era"><summary><span class="anos">2006–2011</span>Independência, disputa e selo próprio</summary><div class="corpo">Em 2006, Vanessa deixou a Mercenary Pictures. A separação profissional e pessoal de Lexington Steele virou disputa judicial federal em 2008 pela titularidade de vídeos do selo, encerrada em acordo em março de 2009, segundo a XBIZ. Livre para tocar o próprio catálogo, ela assinou em abril de 2010 com a Justin Slayer International para distribuir seus filmes, lançando V is for Vanessa e R is for Roxy. Em 2011, fez um retorno breve a cenas, numa série para a Brazzers.</div></details><details class="era"><summary><span class="anos">2008–hoje</span>Hall da Fama e legado</summary><div class="corpo">O reconhecimento veio em sequência: Urban X de Videografia em 2008, Urban X Hall of Fame em 2009 e, em 2013, a entrada para o AVN Hall of Fame, a honraria máxima da indústria. Estudos acadêmicos sobre diretoras negras, como o capítulo em The Feminist Porn Book (2013), citam Vanessa como exemplo de artista que aprendeu cinema e web design por conta própria, montou o próprio estúdio de edição e passou a produzir com mais controle sobre imagem, equipe e distribuição. Para o fã, é a trajetória completa: estrela, diretora premiada e dona do próprio nome.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1974</b> — </button><div class="det"></div></div><div class="marco"><button><b>1996</b> — </button><div class="det"></div></div><div class="marco"><button><b>1997–2000</b> — </button><div class="det"></div></div><div class="marco"><button><b>2003</b> — </button><div class="det"></div></div><div class="marco"><button><b>2004</b> — </button><div class="det"></div></div><div class="marco"><button><b>2005</b> — </button><div class="det"></div></div><div class="marco"><button><b>2006</b> — </button><div class="det"></div></div><div class="marco"><button><b>2008</b> — </button><div class="det"></div></div><div class="marco"><button><b>2009</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011</b> — </button><div class="det"></div></div><div class="marco"><button><b>2013</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1RMuVFOjPXl5cONOEKE7bu5CQ9colIE-P&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RMuVFOjPXl5cONOEKE7bu5CQ9colIE-P&sz=w1200" data-cap="Retrato glamour de Vanessa Blue com fundo vermelho"><figcaption>Retrato glamour de Vanessa Blue com fundo vermelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1HkSN_wsg0hkHEwc7QWa2alcJgyX2umLR&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1HkSN_wsg0hkHEwc7QWa2alcJgyX2umLR&sz=w1200" data-cap="Vanessa Blue de vestido preto brilhante e luvas vermelhas"><figcaption>Vanessa Blue de vestido preto brilhante e luvas vermelhas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XJ7nPSXewlWcCa09gGKER2SYi1tFrWgD&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XJ7nPSXewlWcCa09gGKER2SYi1tFrWgD&sz=w1200" data-cap="Vanessa Blue de vestido preto e luvas longas em ensaio"><figcaption>Vanessa Blue de vestido preto e luvas longas em ensaio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1BlB6LGhmyodKJAfa4xlCfV82eftCvBf2&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1BlB6LGhmyodKJAfa4xlCfV82eftCvBf2&sz=w1200" data-cap="Vanessa Blue de corset vermelho segurando microfone retrô"><figcaption>Vanessa Blue de corset vermelho segurando microfone retrô</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1KRpbC8h2Fm6k7ieN5Ww-ilkrFKouXOaS&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1KRpbC8h2Fm6k7ieN5Ww-ilkrFKouXOaS&sz=w1200" data-cap="Vanessa Blue de vestido roxo em tapete vermelho da AVN"><figcaption>Vanessa Blue de vestido roxo em tapete vermelho da AVN</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1_UVClEjNCnZpEpgwC72AeHFr3kwrEAu1&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1_UVClEjNCnZpEpgwC72AeHFr3kwrEAu1&sz=w1200" data-cap="Vanessa Blue de maiô metálico em ensaio ao ar livre"><figcaption>Vanessa Blue de maiô metálico em ensaio ao ar livre</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1fqlJGD-tuXg_apeoCThLwNhETAS9OZMN&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1fqlJGD-tuXg_apeoCThLwNhETAS9OZMN&sz=w1200" data-cap="Vanessa Blue sorrindo de blusa marrom em evento"><figcaption>Vanessa Blue sorrindo de blusa marrom em evento</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Q37xdOlp4dlcLXzm7KY9yUmD9nKzwYd5&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Q37xdOlp4dlcLXzm7KY9yUmD9nKzwYd5&sz=w1200" data-cap="Retrato de Vanessa Blue de blusa preta e colares"><figcaption>Retrato de Vanessa Blue de blusa preta e colares</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ZTDDk1WbFcS5SLpKc3d1wzUPVpBFYymF&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ZTDDk1WbFcS5SLpKc3d1wzUPVpBFYymF&sz=w1200" data-cap="Vanessa Blue de blusa branca e cinto largo em convenção"><figcaption>Vanessa Blue de blusa branca e cinto largo em convenção</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1juGs8-EZ3V02dC5Ti-0ult_agugv5crH&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1juGs8-EZ3V02dC5Ti-0ult_agugv5crH&sz=w1200" data-cap="Vanessa Blue de vestido roxo acetinado em convenção"><figcaption>Vanessa Blue de vestido roxo acetinado em convenção</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=168s5tK4eItjbX9oQpi2FU9g114nxRUBS&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=168s5tK4eItjbX9oQpi2FU9g114nxRUBS&sz=w1200" data-cap="Vanessa Blue de vestido roxo longo em evento noturno"><figcaption>Vanessa Blue de vestido roxo longo em evento noturno</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1nd3k9xoyfKBuvf8-v6uT3--_qI7f1_ed&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1nd3k9xoyfKBuvf8-v6uT3--_qI7f1_ed&sz=w1200" data-cap="Vanessa Blue de corset preto em ensaio de estúdio"><figcaption>Vanessa Blue de corset preto em ensaio de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1RDMg3l_UTzKxLuynZb8cvkzi8qhr9UwL&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RDMg3l_UTzKxLuynZb8cvkzi8qhr9UwL&sz=w1200" data-cap="Vanessa Blue de vestido preto, luvas vermelhas e botas"><figcaption>Vanessa Blue de vestido preto, luvas vermelhas e botas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1HqFjfgOpYZrsMyZhEZxNtVlnYxqWDZOp&sz=w600" alt="Vanessa Blue" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1HqFjfgOpYZrsMyZhEZxNtVlnYxqWDZOp&sz=w1200" data-cap="Vanessa Blue de roupa preta e luvas vermelhas em ensaio"><figcaption>Vanessa Blue de roupa preta e luvas vermelhas em ensaio</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 1990">Anos 1990</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 1990"><div><b>Black Snatch</b></div><div class="meta"><span class="ano">1996</span><br>Não confirmado nas fontes localizadas</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Black Reign (série)</b></div><div class="meta"><span class="ano">2003</span><br>Mercenary Pictures</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Black Reign 3 e Black Reign 4</b></div><div class="meta"><span class="ano">2004</span><br>Mercenary Pictures</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Ass Worship 6</b></div><div class="meta"><span class="ano">2004</span><br>Jules Jordan (direção citada em base secundária)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Hustler&#x27;s Slipping into Darkness</b></div><div class="meta"><span class="ano">2005</span><br>Hustler</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Dark Confessions</b></div><div class="meta"><span class="ano">2007</span><br>Adam &amp; Eve</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Taking Memphis</b></div><div class="meta"><span class="ano">2008</span><br>Adam &amp; Eve (distribuição citada em base de catálogo)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>V is for Vanessa</b></div><div class="meta"><span class="ano">2010</span><br>Justin Slayer International</div></div><div class="filme" data-grupo="Anos 2010"><div><b>R is for Roxy</b></div><div class="meta"><span class="ano">2010</span><br>Justin Slayer International</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Black Submission</b></div><div class="meta"><span class="ano">2010</span><br>Justin Slayer International</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cenas para a Brazzers (série)</b></div><div class="meta"><span class="ano">2011</span><br>Brazzers</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2005</b> — AVN Award — Best Ethnic-Themed Series (Melhor Série Temática Étnica), por Black Reign</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2008</b> — Urban X Award — Videography (Videografia) / Urban Spice Best Videographer na Wikipédia PT</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2009</b> — Urban X Hall of Fame</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — AVN Hall of Fame (Video Branch)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b></b> — Indicação ao XFanz Awards 2010 de Ebony Performer of the Year (Wikipédia PT). Outras indicações AVN/XBIZ não foram confirmadas em fonte primária nesta pesquisa — não listar sem conferir.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Vanessa?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="skin-diamond.html"><img src="https://drive.google.com/thumbnail?id=1kHdTfIKEne3JBBAWWZFCN2APVgaAyCT9&sz=w600" alt="Skin Diamond" loading="lazy"><b>Skin Diamond ➜</b></a><a href="cherokee-dass.html"><img src="https://drive.google.com/thumbnail?id=1Yh3fBOCBboM5PUFerSGzI_mL6448YKRB&sz=w600" alt="Cherokee D&#x27;Ass" loading="lazy"><b>Cherokee D&#x27;Ass ➜</b></a><a href="jada-fire.html"><img src="https://drive.google.com/thumbnail?id=1ewaSxMDSg77M9lig6yrjycxAzJVIQXQh&sz=w600" alt="Jada Fire" loading="lazy"><b>Jada Fire ➜</b></a><a href="kapri-styles.html"><img src="https://drive.google.com/thumbnail?id=1F9bh8scZjtbniTAgT-_C0L9owdMW-8nx&sz=w600" alt="Kapri Styles" loading="lazy"><b>Kapri Styles ➜</b></a><a href="lacey-duvalle.html"><img src="https://drive.google.com/thumbnail?id=1Rrl_YxS3YRefaoA-6SEeAoRmWN7DK5BM&sz=w600" alt="Lacey Duvalle" loading="lazy"><b>Lacey Duvalle ➜</b></a><a href="misty-stone.html"><img src="https://drive.google.com/thumbnail?id=1FEUT5Vwk-_qouPyh5L_p9sDD8qRkJpx-&sz=w600" alt="Misty Stone" loading="lazy"><b>Misty Stone ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia EN — Vanessa Blue — <a href="https://en.wikipedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Vanessa_Blue</a></li><li>Wikipédia PT — Vanessa Blue — <a href="https://pt.wikipedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Vanessa_Blue</a></li><li>Wikimedia Commons/Wikidata — Vanessa Blue — <a href="https://commons.wikimedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/Vanessa_Blue</a></li><li>HipHopDX — Vanessa Blue: My Blue Heaven Part 1 (21/01/2008) — <a href="https://en.wikipedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Vanessa_Blue</a></li><li>AVN via Wikipédia — acordo Hustler (16/11/2004), saída da Mercenary (20/06/2006), Hall of Fame 2013 (21/12/2012) — <a href="https://en.wikipedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Vanessa_Blue</a></li><li>XBIZ via Wikipédia — acordo da disputa (13/03/2009) e V is for Vanessa (22/04/2010) — <a href="https://en.wikipedia.org/wiki/Vanessa_Blue" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Vanessa_Blue</a></li><li>IMDbPro — Vanessa Blue nm0089546 — <a href="https://pro.imdb.com/name/nm0089546/" target="_blank" rel="noopener">https://pro.imdb.com/name/nm0089546/</a></li><li>The Feminist Porn Book (2013) — capítulo Interventions (trecho) — <a href="https://www.academia.edu/3244718/Interventions_The_Deviant_and_Defiant_Art_of_Black_Women_Porn_Directors_excerpt_from_The_Feminist_Porn_Book_" target="_blank" rel="noopener">https://www.academia.edu/3244718/Interventions_The_Deviant_and_Defiant_Art_of_Black_Women_Porn_Directors_excerpt_from_The_Feminist_Porn_Book_</a></li><li>Sexualities (2010) — Putting Hypersexuality to Work — <a href="http://www.academia.edu/569422/Putting_Hypersexuality_to_Work_Black_Women_and_Illicit_Eroticism_in_Pornography" target="_blank" rel="noopener">http://www.academia.edu/569422/Putting_Hypersexuality_to_Work_Black_Women_and_Illicit_Eroticism_in_Pornography</a></li><li>AINews — releases de 2010 (Miami/XFanz) — <a href="https://ainews.xxx/2010/05/12/blue-hayes-kougar-in-miami/" target="_blank" rel="noopener">https://ainews.xxx/2010/05/12/blue-hayes-kougar-in-miami/</a></li><li>PulseNSFW — Vanessa Blue — <a href="https://www.pulsensfw.com/stars/vanessa-blue" target="_blank" rel="noopener">https://www.pulsensfw.com/stars/vanessa-blue</a></li><li>BabeWiki / AllTheBabes / Xbrunch (bases secundárias) — <a href="https://babewiki.com/performer/vanessa-blue" target="_blank" rel="noopener">https://babewiki.com/performer/vanessa-blue</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Vanessa Blue v1.0 · Site v7.1 — 21/12/2026 03:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Vanessa Blue"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Ela estudava para ser técnica de emergência médica enquanto trabalhava como dançarina, antes de entrar para o cinema adulto.", "fonte": "Entrevista HipHopDX, 21/01/2008, via Wikipédia EN"}, {"texto": "Quem a apresentou à modelagem fetish foi a colega Persephone; quem sugeriu tentar filme adulto foi outra colega, Kitten.", "fonte": "Entrevista HipHopDX, 2008"}, {"texto": "Depois da estreia, ela largou a indústria por cerca de três anos e morou em Nebraska, perto da família, antes de voltar em 2000.", "fonte": "Wikipédia EN/HipHopDX"}, {"texto": "Como diretora, ela assina também como Domina X — e num filme, Taking Memphis, foi creditada como VBX na direção, edição e trilha.", "fonte": "Wikipédia EN/AVN 2004; IMDbPro"}, {"texto": "Black Reign, série que ela dirigiu na Mercenary Pictures, venceu o AVN de Melhor Série Temática Étnica em 2005; bases de fãs a citam como a primeira mulher afro-americana a vencer um AVN como diretora (afirmação de base secundária, sem confirmação primária da AVN localizada).", "fonte": "Wikipédia EN; BabeWiki/AllTheBabes para a afirmação de pioneirismo"}, {"texto": "Ela apresentou os programas Private Calls e Night Calls na Playboy Radio e apareceu na Playboy TV até 2008.", "fonte": "Wikipédia EN citando AVN"}, {"texto": "Aprendeu cinema e web design por conta própria, com livros, e montou o próprio estúdio de edição — virando exemplo em estudo acadêmico sobre diretoras negras.", "fonte": "The Feminist Porn Book (2013), capítulo Interventions; Sexualities (2010)"}, {"texto": "Em 2010, o lançamento V is for Vanessa chegou ao nº 1 de vendas da categoria Black na loja Gamelink, segundo release da época.", "fonte": "Release reproduzido pela AINews, 12/05/2010"}, {"texto": "Ela entrou para dois halls da fama: Urban X em 2009 e AVN em 2013.", "fonte": "Wikipédia EN"}, {"texto": "Na entrevista de 2008, ela disse que tentava desaconselhar garotas que queriam entrar na indústria sem preparo — postura de quem conhecia os bastidores e queria proteger as novatas.", "fonte": "Entrevista HipHopDX, 2008 (resumo em texto próprio)"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Qual é o pseudônimo de diretora de Vanessa Blue?", "opcoes": ["Domina X", "Lady Blue", "Miss V", "Queen B"], "certa": 0}, {"pergunta": "Em que ano Vanessa Blue estreou no cinema adulto?", "opcoes": ["1990", "1996", "2000", "2005"], "certa": 1}, {"pergunta": "Antes da indústria, ela estudava para ser o quê?", "opcoes": ["Enfermeira-chefe", "Técnica de emergência médica", "Professora", "Advogada"], "certa": 1}, {"pergunta": "Qual série dirigida por ela venceu o AVN de 2005?", "opcoes": ["Dark Confessions", "Taking Memphis", "Black Reign", "V is for Vanessa"], "certa": 2}, {"pergunta": "Em qual estúdio ela trabalhou por vários anos como atriz e diretora?", "opcoes": ["Mercenary Pictures", "Brazzers", "Vivid", "Digital Playground"], "certa": 0}, {"pergunta": "Ela apresentou programas em qual rádio/TV até 2008?", "opcoes": ["Hustler TV", "Playboy Radio/TV", "XBIZ TV", "AVN Radio"], "certa": 1}, {"pergunta": "Com qual distribuidora ela assinou em abril de 2010?", "opcoes": ["Adam & Eve", "DVSX", "Justin Slayer International", "Elegant Angel"], "certa": 2}, {"pergunta": "Em que ano ela entrou para o AVN Hall of Fame?", "opcoes": ["2008", "2009", "2011", "2013"], "certa": 3}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.1" defer></script>
+</body>
+</html>
