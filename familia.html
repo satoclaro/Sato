@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Família — Massao e Saori | Fernando Sato</title>
+<meta name="description" content="Página da família: Massao e Saori, signo, características, comidas favoritas, gostos, desenhos e GIFs animados.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#170b2e;color:#fff}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px 40px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0 4px}
+.logo{font-weight:900;letter-spacing:1px}.logo span{color:#facc15}
+.menu{position:relative}.menu button{background:#2a1450;color:#fff;border:1px solid #a855f7;border-radius:10px;padding:10px 14px;font-size:1rem;cursor:pointer;min-height:48px}
+.menu nav{display:none;position:absolute;right:0;top:56px;background:#1e0f3d;border:1px solid #a855f7;border-radius:14px;padding:8px;min-width:210px;z-index:30;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.menu nav.aberto{display:block}.menu nav a{display:block;color:#fff;text-decoration:none;padding:12px 14px;border-radius:9px}
+.menu nav a:hover{background:#3b1d6e;color:#facc15}
+.hero{text-align:center;padding:22px 6px 6px;background:radial-gradient(600px 260px at 50% -60px,#7c3aed88,transparent)}
+h1{margin:0;font-size:36px;color:#facc15}.hero p{color:#ddd6fe;margin:8px 0 0}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 4px}
+.dupla figure{margin:0}.dupla img{width:100%;height:auto;border-radius:18px;border:3px solid #a855f7;display:block}
+.dupla figcaption{text-align:center;color:#fde68a;font-weight:800;margin-top:6px}
+.tabs{display:flex;gap:10px;justify-content:center;padding:16px 0;position:sticky;top:0;background:#170b2ee8;backdrop-filter:blur(6px);z-index:5}
+.tabs button{border:2px solid #a855f7;background:#2a1450;color:#fff;padding:12px 24px;border-radius:999px;font-size:18px;font-weight:700;cursor:pointer;min-height:52px}
+.tabs button.on{background:#facc15;color:#2a1450;border-color:#facc15}
+.card{display:none;background:linear-gradient(160deg,#2a1450,#1e0f3d);border:1px solid #a855f766;border-radius:24px;padding:20px;box-shadow:0 18px 40px #0008}
+.card.on{display:block;animation:up .45s ease}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-gif{text-align:center}.hero-gif img{max-width:min(320px,86vw);width:100%;height:auto;border-radius:18px;border:3px solid #facc15}
+h2{font-size:32px;margin:16px 0 2px}.signo{color:#facc15;font-weight:800;font-size:19px}
+h3{color:#facc15;margin:26px 0 10px;font-size:20px}
+.traits{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.trait{background:#ffffff12;border:1px solid #a855f755;border-radius:14px;padding:12px;line-height:1.35}
+.trait b{display:block;color:#e9d5ff;margin-bottom:3px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid #a855f7;background:#3b1d6e;color:#fff;border-radius:999px;padding:10px 14px;font-size:16px;cursor:pointer;transition:transform .15s;min-height:46px}
+.chip:active{transform:scale(1.12) rotate(-2deg)}
+.chip.fav{background:#facc15;color:#2a1450;font-weight:800}
+.hint{color:#c4b5fd;font-size:14px}
+.gifs,.desenhos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+figure.gif,figure.desenho{margin:0;text-align:center}
+.gif img,.desenho img{width:100%;height:auto;border-radius:14px;border:2px solid #a855f7;display:block;background:#fff}
+.desenho img{cursor:zoom-in}
+figcaption{color:#ddd6fe;font-size:14px;margin-top:5px;font-weight:700}
+.reacao{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,4,26,.72);z-index:60}
+.reacao.on{display:flex}.reacao img{max-width:min(300px,80vw);border-radius:20px;border:4px solid #facc15;animation:pop .35s ease}
+@keyframes pop{from{transform:scale(.6) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+#zoom{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,4,26,.9);z-index:70;padding:16px}
+#zoom.on{display:flex}#zoom img{max-width:100%;max-height:92vh;border-radius:16px}
+footer{text-align:center;color:#a78bfa;padding:26px 10px 6px;font-size:14px}
+@media(max-width:560px){.traits{grid-template-columns:1fr}h1{font-size:30px}.card{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+<header><div class="logo">FERNANDO <span>SATO</span></div>
+<div class="menu"><button id="btnMenu" aria-expanded="false" aria-controls="menuNav">☰ Menu</button>
+<nav id="menuNav">
+<a href="index.html">Página principal</a><a href="familia.html">Família</a><a href="games.html">Games</a><a href="series.html">Séries</a><a href="filmes.html">Filmes</a><a href="corinthians.html">Corinthians</a><a href="zumbi.html">Zumbi</a><a href="musica.html">Música</a><a href="index.html#trabalho">Trabalho</a><a href="index.html#links">Links</a><a href="index.html#adm">ADM</a>
+</nav></div></header>
+<div class="hero"><h1>⭐ Família ⭐</h1><p>Massao e Saori — nome, signo, características e tudo que eles gostam</p>
+<div class="dupla">
+<figure><img src="https://drive.google.com/thumbnail?id=1d1yP9e56zNQFJtPhAYEpyVoRpHHABPfF&sz=w440" alt="GIF animado do Massao pulando de alegria"><figcaption>Massao ♈</figcaption></figure>
+<figure><img src="https://drive.google.com/thumbnail?id=10lqwpuEzpEHNlcoH4ka4o2PxJn3Hw0n7&sz=w440" alt="GIF animado da Saori comemorando LEGAL!"><figcaption>Saori ♒</figcaption></figure>
+</div></div>
+<nav class="tabs"><button class="on" onclick="show('massao',this)">🧒 Massao</button><button onclick="show('saori',this)">👧 Saori</button></nav>
+<main>
+<section class="card on" id="massao">
+<div class="hero-gif"><img src="https://drive.google.com/thumbnail?id=1kihiGmgEAZiDviyg0SFbAsW_wsYvg2e8&sz=w440" alt="GIF animado do Massao: opa!" loading="lazy"></div>
+<h2>Massao</h2><div class="signo">♈ Áries — fogo, iniciativa e coração grande</div>
+<h3>✨ Características do signo que combinam com ele</h3>
+<div class="traits">
+<div class="trait"><b>💡 Inventivo e cheio de ideias</b>Áries adora começar coisas novas — igual a ele, que inventa coisas.</div>
+<div class="trait"><b>🎁 Generoso</b>Lembra das pessoas e dá presentes: coração grande, do jeitinho ariano.</div>
+<div class="trait"><b>🏰 Aventureiro</b>Esconderijo, Nerf e videogame: energia pra brincar e explorar.</div>
+<div class="trait"><b>🗂️ Guarda as coisas dele</b>Cuida do que é dele e sabe onde cada coisa está.</div>
+</div>
+<h3>🍽️ Comidas favoritas</h3><p class="hint">Toca numa comida pra marcar como favorita ⭐ — ele reage na tela!</p>
+<div class="chips" id="foods-massao"></div>
+<h3>🎮 Ele também gosta</h3>
+<div class="chips"><span class="chip">🎯 Armas Nerf</span><span class="chip">🎮 Videogame</span><span class="chip">🧱 Roblox</span><span class="chip">🏰 Esconderijo</span><span class="chip">💡 Inventar coisas</span><span class="chip">🎁 Dar presentes</span><span class="chip">🗂️ Guardar as coisas</span></div>
+<h3>🎞️ Animações do Massao</h3><div class="gifs"><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1d1yP9e56zNQFJtPhAYEpyVoRpHHABPfF&sz=w440" alt="GIF animado: Pulando de alegria" loading="lazy"><figcaption>Pulando de alegria</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1kihiGmgEAZiDviyg0SFbAsW_wsYvg2e8&sz=w440" alt="GIF animado: Opa!" loading="lazy"><figcaption>Opa!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=13hO3OXQew9s-jivzAeL7F04OUbUoffQf&sz=w440" alt="GIF animado: LEGAL!" loading="lazy"><figcaption>LEGAL!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1BqxirYUxk-mgFIgW3RzYtIUf2zWDrPuV&sz=w440" alt="GIF animado: Tchau!" loading="lazy"><figcaption>Tchau!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1JHnumuZKayC50r8HB0TS3GjaMDrZuNTD&sz=w440" alt="GIF animado: Refrigerante geladinho" loading="lazy"><figcaption>Refrigerante geladinho</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1SI3jukgdOR8izHYTbqVsc115rua56VvN&sz=w440" alt="GIF animado: Hummm… pensando" loading="lazy"><figcaption>Hummm… pensando</figcaption></figure></div>
+<h3>🎨 Desenhos do Massao</h3><p class="hint">Toca num desenho pra ampliar.</p><div class="desenhos"><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1d09c5uM-qolM72-OMFjp-R3tNO5PvXCA&sz=w600" alt="Desenho: Pulando" loading="lazy" onclick="zoom(this)"><figcaption>Pulando</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=16mLc1ll5fcWv_Y537wSNQDNZPELntsh_&sz=w600" alt="Desenho: Opa" loading="lazy" onclick="zoom(this)"><figcaption>Opa</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1rm5y02eRZSLvRqMT3tk1vI71rlsSS0lU&sz=w600" alt="Desenho: Tchau" loading="lazy" onclick="zoom(this)"><figcaption>Tchau</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1ic3DnHLsTDc0ETMyLff7Yg5arEe1y9rw&sz=w600" alt="Desenho: Bebendo refrigerante" loading="lazy" onclick="zoom(this)"><figcaption>Bebendo refrigerante</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1JbhM10XqRpC73HuM_q1sIlhSCaPbOGOB&sz=w600" alt="Desenho: Pensando" loading="lazy" onclick="zoom(this)"><figcaption>Pensando</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1PjOBx-Ja-SVlV15HOME7LbEU8k1AQ2AS&sz=w600" alt="Desenho: LEGAL!" loading="lazy" onclick="zoom(this)"><figcaption>LEGAL!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1mmb3vKID01_WjuV3kvhEgGFNg8drFsgw&sz=w600" alt="Desenho: KKKK!" loading="lazy" onclick="zoom(this)"><figcaption>KKKK!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1gOnN78BTLoZAINqtzupI1r7NTbkfXBEi&sz=w600" alt="Desenho: AMO!" loading="lazy" onclick="zoom(this)"><figcaption>AMO!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1cam3vzKE-MCLMK6yA1HfI7dDcQjHICgH&sz=w600" alt="Desenho: UÉ?" loading="lazy" onclick="zoom(this)"><figcaption>UÉ?</figcaption></figure></div>
+</section>
+<section class="card" id="saori">
+<div class="hero-gif"><img src="https://drive.google.com/thumbnail?id=1CidBfTB1JnUftttmhwBL9paFkGFbVaX5&sz=w440" alt="GIF animado da Saori: opa!" loading="lazy"></div>
+<h2>Saori</h2><div class="signo">♒ Aquário — original, curiosa e cheia de imaginação</div>
+<h3>✨ Características do signo que combinam com ela</h3>
+<div class="traits">
+<div class="trait"><b>🌟 Original</b>Aquário tem um jeitinho próprio de ver o mundo — igual a ela.</div>
+<div class="trait"><b>👻 Imaginação sem medo</b>Professor Baldi e terror infantil: curiosidade pelo diferente.</div>
+<div class="trait"><b>🎮 Ligada em tecnologia</b>Roblox e videogame combinam com o signo mais inventivo do zodíaco.</div>
+<div class="trait"><b>💜 Carinhosa do jeito dela</b>Independente, mas com coração enorme pra família.</div>
+</div>
+<h3>🍽️ Comidas favoritas</h3><p class="hint">Toca numa comida pra marcar como favorita ⭐ — ela reage na tela!</p>
+<div class="chips" id="foods-saori"></div>
+<h3>🎮 Ela também gosta</h3>
+<div class="chips"><span class="chip">🧱 Roblox</span><span class="chip">🎮 Videogame</span><span class="chip">📏 Professor Baldi</span><span class="chip">👻 Terror infantil</span></div>
+<h3>🎞️ Animações da Saori</h3><div class="gifs"><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1CidBfTB1JnUftttmhwBL9paFkGFbVaX5&sz=w440" alt="GIF animado: Opa!" loading="lazy"><figcaption>Opa!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=10lqwpuEzpEHNlcoH4ka4o2PxJn3Hw0n7&sz=w440" alt="GIF animado: LEGAL!" loading="lazy"><figcaption>LEGAL!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1qX7WGlOyLuR220X53RjUwF46I3BcbCfv&sz=w440" alt="GIF animado: KKKK!" loading="lazy"><figcaption>KKKK!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1x1xituBJnVrUmmmnimHQVt8EE0OQlVFt&sz=w440" alt="GIF animado: AMO!" loading="lazy"><figcaption>AMO!</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1nxAIaVQd81ibrRPuzXr7g0u6sckpPBJz&sz=w440" alt="GIF animado: UÉ?" loading="lazy"><figcaption>UÉ?</figcaption></figure><figure class="gif"><img src="https://drive.google.com/thumbnail?id=1alwrisv80FoMjJWITOx_M3tfVr-TsrQ7&sz=w440" alt="GIF animado: Tchau!" loading="lazy"><figcaption>Tchau!</figcaption></figure></div>
+<h3>🎨 Desenhos da Saori</h3><p class="hint">Toca num desenho pra ampliar.</p><div class="desenhos"><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1TysJR-ZZoVEflrHqtj9ZayUBAbNvJJne&sz=w600" alt="Desenho: Opa" loading="lazy" onclick="zoom(this)"><figcaption>Opa</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1HMcjHvmrNLVu6PQikV8IsyYQdUf4Th1H&sz=w600" alt="Desenho: LEGAL!" loading="lazy" onclick="zoom(this)"><figcaption>LEGAL!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1wzFkeyQsHaIE5oYceAYDj-8Zh-piZkNK&sz=w600" alt="Desenho: KKKK!" loading="lazy" onclick="zoom(this)"><figcaption>KKKK!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=11UJrndFy0PdXBTHKf7s_WWTs08HiUapT&sz=w600" alt="Desenho: AMO!" loading="lazy" onclick="zoom(this)"><figcaption>AMO!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1PmnabS9KMPUD1hlSdnMvEgDNAzbAwHxb&sz=w600" alt="Desenho: UÉ?" loading="lazy" onclick="zoom(this)"><figcaption>UÉ?</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1REKQ8fT0v285cNr3xPNR8CWFH7E2r1Gs&sz=w600" alt="Desenho: Tchau" loading="lazy" onclick="zoom(this)"><figcaption>Tchau</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1cq4Z--_NSWPT2bQZIHTwYOjzuPRmMR1U&sz=w600" alt="Desenho: Bebendo refrigerante" loading="lazy" onclick="zoom(this)"><figcaption>Bebendo refrigerante</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1vIkV5bOs24O8h7AHzFSYrQtOecttJKFN&sz=w600" alt="Desenho: Pensando" loading="lazy" onclick="zoom(this)"><figcaption>Pensando</figcaption></figure></div>
+</section>
+</main>
+<footer>Família v1.0 — parte do site do Fernando Sato. Feita com carinho pros filhos. 💜</footer>
+</div>
+<div class="reacao" id="reacao" onclick="this.classList.remove('on')"><img id="reacaoImg" alt="Reação animada"></div>
+<div id="zoom" onclick="this.classList.remove('on')"><img id="zoomImg" alt="Desenho ampliado"></div>
+<script>
+const foods={
+ massao:[["🍤","Camarão"],["🥪","Misto quente"],["🍛","Strogonoff"],["🥟","Pastel"],["🍗","Coxinha"],["🥤","Refrigerante"],["🧀","Bolinho de queijo"],["🍜","Yakissoba"],["🍔","Cheeseburger"],["🫓","Esfiha de queijo"],["🧅","Cebola empanada"],["🍟","Batata frita"],["🍦","Sorvete"]],
+ saori:[["🍦","Sorvete"],["🍟","Batata frita"],["🫓","Esfiha de carne"],["🍞","Pão com manteiga"],["🍪","Bolacha maisena"],["🍛","Strogonoff"],["🍝","Lasanha"],["🥔","Carne moída com batata"],["🍜","Yakissoba"],["🥟","Pastel"],["🌭","Salsicha"],["🍢","Empanado de salsicha"],["🥤","Refrigerante"]]
+};
+const reacoes={
+ massao:["https://drive.google.com/thumbnail?id=13hO3OXQew9s-jivzAeL7F04OUbUoffQf&sz=w440","https://drive.google.com/thumbnail?id=1d1yP9e56zNQFJtPhAYEpyVoRpHHABPfF&sz=w440","https://drive.google.com/thumbnail?id=1kihiGmgEAZiDviyg0SFbAsW_wsYvg2e8&sz=w440"],
+ saori:["https://drive.google.com/thumbnail?id=10lqwpuEzpEHNlcoH4ka4o2PxJn3Hw0n7&sz=w440","https://drive.google.com/thumbnail?id=1x1xituBJnVrUmmmnimHQVt8EE0OQlVFt&sz=w440","https://drive.google.com/thumbnail?id=1qX7WGlOyLuR220X53RjUwF46I3BcbCfv&sz=w440"]
+};
+let ri={massao:0,saori:0};
+function reagir(k){const r=document.getElementById('reacao'),im=document.getElementById('reacaoImg');
+ im.src=reacoes[k][ri[k]++%reacoes[k].length];r.classList.add('on');
+ clearTimeout(r._t);r._t=setTimeout(()=>r.classList.remove('on'),1800)}
+for(const k in foods){const box=document.getElementById('foods-'+k);
+ foods[k].forEach(([i,n])=>{const b=document.createElement('button');b.className='chip';b.textContent=i+' '+n;
+  b.onclick=()=>{const fav=b.classList.toggle('fav');b.textContent=(fav?'⭐ ':'')+i+' '+n;if(fav)reagir(k)};box.appendChild(b)})}
+function show(id,btn){document.querySelectorAll('.card').forEach(c=>c.classList.toggle('on',c.id===id));
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===btn));
+ document.querySelector('.tabs').scrollIntoView({behavior:'smooth'})}
+function zoom(img){const z=document.getElementById('zoom');document.getElementById('zoomImg').src=img.src.replace('sz=w600','sz=w1200');z.classList.add('on')}
+const nav=document.getElementById('menuNav'),btnMenu=document.getElementById('btnMenu');
+btnMenu.onclick=()=>{const a=nav.classList.toggle('aberto');btnMenu.setAttribute('aria-expanded',a)};
+document.addEventListener('click',e=>{if(!e.target.closest('.menu'))nav.classList.remove('aberto')});
+</script></body></html>

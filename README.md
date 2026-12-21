@@ -1,3 +1,6 @@
+## v6.5 — 21/12/2026 01:19
+- Página da família (familia.html): Massao e Saori, signo/características, comidas tocáveis com reação em GIF, desenhos e GIFs animados (Drive site/assets/familia). Cartão Pessoal da Galeria ligado e cartão na seção Links (38 links).
+
 ## v6.4 — 20/12/2026 21:46
 - Passeio (passeio.html) e Biblioteca Visual (biblioteca-visual.html) como cópias estáticas, cartões na seção Links (37 links), marcas só no navegador.
 
