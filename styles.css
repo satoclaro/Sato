@@ -351,17 +351,3 @@ html{scrollbar-gutter:stable}
 .fundo-unico>.hero,.fundo-unico>.secao-scan{position:relative;z-index:1;background:transparent}
 .fundo-unico .hero::after,.fundo-unico .secao-scan::before{content:none}
 .fundo-unico .hero .raios-luz,.fundo-unico .secao-scan #gridScan{-webkit-mask-image:none;mask-image:none}
-
-/* Seção XXX (área secreta do ADM) */
-.xxx-busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #a855f7;background:#160a2b;color:#fff;font-size:1rem;margin:10px 0}
-.xxx-filtros{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
-.xxx-filtro{background:#2a1450;color:#fff;border:1px solid #4c2a85;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
-.xxx-filtro.on{background:#facc15;color:#241433}
-.xxx-contador{color:#d8c9f5;font-size:.9rem}
-.xxx-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:12px}
-.xxx-cartao{display:block;background:#1e0f3d;border:1px solid #a855f7;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
-.xxx-cartao img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
-.xxx-cartao span.xxx-sem-foto{display:flex;height:190px;align-items:center;justify-content:center;font-size:4rem;background:#2a1450}
-.xxx-cartao strong{display:block;padding:12px 14px 2px;color:#facc15;font-size:1.05rem}
-.xxx-cartao span{display:block;padding:0 14px;color:#d8c9f5;font-size:.88rem}
-.xxx-cartao em{display:block;margin:12px 14px 14px;background:#facc15;color:#241433;font-style:normal;font-weight:800;text-align:center;border-radius:10px;padding:10px}

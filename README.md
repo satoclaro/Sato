@@ -1,3 +1,8 @@
+## v7.3 — 21/12/2026 17:12
+
+- Carregamento leve em todas as páginas: JS pesado fora do HTML (arquivo defer próprio), base64 do Passeio/cabeçalho no Drive com lazy, decoding async + lazy + miniatura menor, preconnect Drive, contador/sprites no idle. HTML total ~10,1 MB -> ~2,6 MB.
+- Seção XXX virou um cartão só no ADM (formato Diário, roxo+amarelo, ilustração própria), abrindo a página separada xxx.html com busca sem acento, filtros, contador e os 48 cartões (46 atrizes + rankings + funk), fotos lazy. Grade, dados e CSS da XXX saíram do index/script.js/styles.css da principal — nada da XXX carrega na principal. xxx.html só monta a grade com sessão ADM ativa e tem noindex. Continua sem entrada pública (menu/Links/home fora do ADM).
+
 ## v7.1 — 21/12/2026 03:20
 
 - v7.2 (21/12/2026 03:46): +4 páginas especiais na área reservada do ADM (total 46) + rankings e galeria atualizados.
