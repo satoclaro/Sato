@@ -190,6 +190,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .personagem .pers-desc{display:block;color:var(--muted);font-size:.83rem;line-height:1.45;margin-top:5px}
 .personagem.aberto img{height:230px}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <div class="wrap">
@@ -293,7 +294,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <p><button class="btn ghost" id="quizReset">Reiniciar quiz</button></p>
 
 <p class="nota-rodape">Onde assistir: os filmes da Marvel e de Star Wars estão no Disney+; Obsessão está no Prime Video desde 14/11/2026, A Hora do Mal na HBO Max e Claro tv+, e O Silêncio dos Inocentes nos canais MGM+ e Universal+ do Prime Video (conferido em dezembro de 2026). Para os demais, o catálogo dos streamings muda toda hora — confira no JustWatch ou na busca do seu streaming; aluguel/compra digital costuma estar no Prime Video e na Apple TV. Orçamentos, bilheterias e notas são valores aproximados amplamente divulgados.</p>
-<footer>Fernando Sato - Versão 1.9 - 16/12/2026 21:24</footer>
+<footer>Fernando Sato - Versão 1.9 - 16/12/2026 21:24<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
 <button id="voltarTopo" aria-label="Voltar ao topo">↑</button>
@@ -1101,5 +1102,6 @@ vt.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"}
 <script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
 document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var s=t.getAttribute('src')||'';if(s.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=s.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>
