@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard — Fernando Sato</title>
+<meta name="description" content="Painel do site pessoal de Fernando Sato: saúde das páginas, versões, contadores, atalhos e pendências.">
+<style>
+:root{--fundo:#0f1115;--card:#1d212b;--texto:#f2f2f2;--muted:#b8bec9;--roxo:#a855f7;--amarelo:#ffcc00;--borda:#2c3240}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#241433 0%,var(--fundo) 60%);color:var(--texto);line-height:1.55;padding:18px 14px 40px}
+.wrap{max-width:880px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.logo{font-weight:900;letter-spacing:1px}.logo span{color:var(--roxo)}
+.menu{position:relative}
+.menu button{background:var(--card);color:var(--texto);border:1px solid var(--borda);border-radius:10px;padding:10px 14px;font-size:1rem;cursor:pointer;min-height:48px}
+.menu nav{display:none;position:absolute;right:0;top:56px;background:#171a21;border:1px solid var(--borda);border-radius:14px;padding:8px;min-width:210px;z-index:20;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.menu nav.aberto{display:block}
+.menu nav a{display:block;color:var(--texto);text-decoration:none;padding:12px 14px;border-radius:9px}
+.menu nav a:hover{background:#241433;color:var(--amarelo)}
+h1{font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.1;margin:14px 0 4px}
+h1 span{color:var(--amarelo)}
+.sub{color:var(--muted);margin-bottom:20px}
+section{background:rgba(29,33,43,.86);border:1px solid var(--borda);border-radius:18px;padding:18px;margin-bottom:16px}
+h2{color:var(--amarelo);font-size:1.15rem;margin-bottom:12px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.numero{background:#171a21;border:1px solid var(--borda);border-radius:14px;padding:16px;text-align:center}
+.numero b{display:block;font-size:2rem;color:var(--roxo)}
+.numero span{color:var(--muted);font-size:.9rem}
+.btn{display:inline-block;background:var(--amarelo);color:#000;font-weight:800;border:none;border-radius:12px;padding:13px 20px;font-size:1rem;cursor:pointer;text-decoration:none;min-height:48px}
+.btn.roxo{background:var(--roxo);color:#fff}
+.linha{display:flex;justify-content:space-between;gap:10px;padding:11px 4px;border-bottom:1px solid #262c39}
+.linha:last-child{border-bottom:none}
+.ok{color:var(--amarelo);font-weight:700}.problema{color:#ff6b6b;font-weight:700}.esperando{color:var(--muted)}
+.barra-linha{display:grid;grid-template-columns:92px 1fr 44px;align-items:center;gap:10px;margin:9px 0;font-size:.92rem}
+.barra{height:18px;background:#171a21;border-radius:999px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7e22ce,var(--roxo),var(--amarelo));border-radius:999px;transition:width .8s ease}
+.atalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.atalhos a{background:#171a21;border:1px solid var(--borda);border-radius:14px;padding:15px;color:var(--texto);text-decoration:none;font-weight:700;min-height:52px}
+.atalhos a:hover{border-color:var(--roxo);color:var(--amarelo)}
+input[type=search],input[type=text]{width:100%;background:#171a21;border:1px solid var(--borda);border-radius:12px;color:var(--texto);padding:14px;font-size:1rem;margin-bottom:10px}
+.pendencia{display:flex;gap:10px;align-items:center;background:#171a21;border:1px solid var(--borda);border-radius:12px;padding:12px;margin-bottom:9px}
+.pendencia label{flex:1;cursor:pointer}
+.pendencia input{width:24px;height:24px;accent-color:var(--roxo)}
+.pendencia.feita label{text-decoration:line-through;color:var(--muted)}
+.pendencia button{background:none;border:1px solid var(--borda);color:var(--muted);border-radius:8px;padding:8px 11px;cursor:pointer}
+.nota{color:var(--muted);font-size:.9rem;margin-top:10px}
+footer{text-align:center;color:var(--muted);margin-top:24px;font-size:.92rem}
+@media (prefers-reduced-motion:reduce){.barra i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">FERNANDO <span>SATO</span></div>
+  <div class="menu">
+    <button id="btnMenu" aria-expanded="false" aria-controls="menuNav">☰ Menu</button>
+    <nav id="menuNav">
+      <a href="index.html">Página principal</a>
+      <a href="games.html">Games</a>
+      <a href="series.html">Séries</a>
+      <a href="filmes.html">Filmes</a>
+      <a href="corinthians.html">Corinthians</a>
+      <a href="zumbi.html">Zumbi</a>
+      <a href="musica.html">Música</a>
+      <a href="index.html#trabalho">Trabalho</a>
+      <a href="index.html#links">Links</a>
+      <a href="index.html#adm">ADM</a>
+    </nav>
+  </div>
+</header>
+<h1>Dashboard <span>do site</span></h1>
+<p class="sub">Saúde das páginas, versões, números, atalhos e pendências — tudo num lugar só.</p>
+
+<section>
+  <h2>👀 Visitas e online agora</h2>
+  <div class="grade">
+    <div class="numero"><b id="visitasTotal">…</b><span>visitas no total</span></div>
+    <div class="numero"><b id="visitasHoje">…</b><span>visitas hoje</span></div>
+    <div class="numero"><b id="onlineAgora">…</b><span>online agora</span></div>
+  </div>
+  <p class="nota">Contagem real pelo serviço gratuito Abacus (sem conta e sem dado pessoal): visita conta 1 vez por sessão do navegador; online é quem abriu o site nos últimos 2 minutos.</p>
+</section>
+
+<section>
+  <h2>📊 O site em números</h2>
+  <div class="grade">
+    <div class="numero"><b data-conta="274">0</b><span>jogos na Seção Games</span></div>
+    <div class="numero"><b data-conta="30">0</b><span>séries, animes e animações</span></div>
+    <div class="numero"><b data-conta="149">0</b><span>filmes</span></div>
+    <div class="numero"><b data-conta="35">0</b><span>links na seção Links</span></div>
+  </div>
+  <h2 style="margin-top:20px">📈 Crescimento do acervo</h2>
+  <div id="grafico"></div>
+</section>
+
+<section>
+  <h2>🩺 Saúde do site</h2>
+  <button class="btn" id="btnConferir">Conferir agora</button>
+  <div id="saude" style="margin-top:12px"></div>
+</section>
+
+<section>
+  <h2>🔎 Busca rápida</h2>
+  <input type="search" id="busca" placeholder="Buscar página ou seção… (ex.: games, tradutor, corinthians)">
+  <div class="atalhos" id="resultadosBusca"></div>
+</section>
+
+<section>
+  <h2>🛠️ Atalhos do trabalho</h2>
+  <div class="atalhos">
+    <a href="https://satoclaro.github.io/Equipamentos-/v4/">Controle de Equipamentos</a>
+    <a href="https://satoclaro.github.io/Equipamentos-/v4/galeria.html">Galeria Equipamentos</a>
+    <a href="https://satoclaro.github.io/Equipamentos-/endereco/">Endereço no Mapa</a>
+    <a href="https://satoclaro.github.io/Equipamentos-/simulador/">Simulador escala 5x2</a>
+    <a href="tradutor.html">Tradutor técnico</a>
+    <a href="diario.html">Diário de soluções</a>
+    <a href="aparelhos.html">Configurar Aparelhos</a>
+    <a href="prompts.html">Prompts Muse</a>
+  </div>
+</section>
+
+<section>
+  <h2>🏠 Família</h2>
+  <div class="atalhos">
+    <a href="jogo/">🎮 Aventura em Família</a>
+    <a href="assistir.html">🍿 O que assistir hoje</a>
+    <a href="index.html#galeria">🖼️ Galeria</a>
+    <a href="index.html#timao">⚫⚪ Timão</a>
+  </div>
+  <p class="nota">Material da Saori, passeio do fim de semana e bom dia da mãe continuam na Biblioteca do Muse — aqui só atalhos públicos, sem dado privado.</p>
+</section>
+
+<section>
+  <h2>✅ Pendências</h2>
+  <div id="listaPendencias"></div>
+  <input type="text" id="novaPendencia" placeholder="Nova pendência…">
+  <button class="btn roxo" id="btnAddPendencia">Adicionar</button>
+  <p class="nota">Salvas só neste navegador/celular (localStorage), sem sincronizar.</p>
+</section>
+
+<section>
+  <h2>🆕 Últimas novidades</h2>
+  <div id="novidades"></div>
+</section>
+
+<section>
+  <h2>🧾 Histórico de versões</h2>
+  <div id="historico"></div>
+</section>
+
+<section>
+  <h2>💬 Mandar link no WhatsApp</h2>
+  <div class="atalhos" id="whats"></div>
+</section>
+
+<footer>Fernando Sato - Dashboard - Versão 6.3 - 20/12/2026 21:35</footer>
+</div>
+<script>
+const PAGINAS=[
+ ["Página principal","index.html"],["Games — 274 jogos","games.html"],["Séries","series.html"],["Filmes","filmes.html"],
+ ["Corinthians","corinthians.html"],["Zumbi","zumbi.html"],["Música","musica.html"],["Assistir","assistir.html"],
+ ["Prompts Muse","prompts.html"],["Manual do Muse","manual-muse.html"],["Aparelhos","aparelhos.html"],
+ ["Tradutor","tradutor.html"],["Diário","diario.html"],["Aventura em Família","jogo/"],
+ ["Trabalho","index.html#trabalho"],["Links","index.html#links"],["ADM","index.html#adm"],["Contato","index.html#contato"]
+];
+const VERSOES=[
+ ["6.3","Dashboard do site + contador de visitas e online agora (rodapé e dashboard)"],
+ ["6.2","Seção Games publicada (274 jogos) e cartões Games/Galeria/Timão ligados"],
+ ["6.1","Cartão Prompts na seção Trabalho no formato grande"],
+ ["6.0","Menu sem Aparelhos, Prompts e Assistir; cartões nas seções"],
+ ["5.9","Manual do Muse + 12 skills e Diário com fotos técnicas"],
+ ["5.7","O que assistir hoje, Tradutor, Aparelhos no Trabalho e Cofre no ADM"],
+ ["5.6","Página Prompts Muse"],
+ ["5.5","Página principal com visual novo"],
+ ["5.4","Contato com e-mail de destino"],
+ ["5.3","Música v1.2 — integrantes clicáveis e quiz de 147"],
+ ["5.1","Corinthians v1.2 — títulos, camisas e escudos"],
+ ["5.0","Seção Música publicada"],
+ ["4.2","Seção Zumbi publicada"],
+ ["4.0","Séries, Filmes e Corinthians publicados"],
+ ["3.8","Seções sem título e legenda"],
+ ["3.6","Cabeçalho Guizzi em grafite"],
+ ["3.3","Cores verdes viraram roxo"],
+ ["3.1","Light Rays no menu e cabeçalho"],
+ ["1.3","Site publicado no GitHub Pages"]
+];
+// menu
+const nav=document.getElementById('menuNav'),btnMenu=document.getElementById('btnMenu');
+btnMenu.onclick=()=>{const a=nav.classList.toggle('aberto');btnMenu.setAttribute('aria-expanded',a)};
+// contadores animados
+document.querySelectorAll('[data-conta]').forEach(el=>{
+  const alvo=+el.dataset.conta;let n=0;const passo=Math.max(1,Math.round(alvo/40));
+  const t=setInterval(()=>{n+=passo;if(n>=alvo){n=alvo;clearInterval(t)}el.textContent=n},30);
+});
+// gráfico
+const dados=[["Jogos",274],["Filmes",149],["Links",35],["Séries",30],["Especiais",12]];
+const maior=Math.max(...dados.map(d=>d[1]));
+document.getElementById('grafico').innerHTML=dados.map(([nome,v])=>
+ `<div class="barra-linha"><span>${nome}</span><div class="barra"><i data-w="${Math.round(v/maior*100)}"></i></div><b>${v}</b></div>`).join('');
+requestAnimationFrame(()=>document.querySelectorAll('.barra i').forEach(i=>i.style.width=i.dataset.w+'%'));
+// saúde
+document.getElementById('btnConferir').onclick=async()=>{
+  const caixa=document.getElementById('saude');
+  caixa.innerHTML=PAGINAS.map(([nome])=>`<div class="linha"><span>${nome}</span><span class="esperando">conferindo…</span></div>`).join('');
+  const linhas=caixa.children;
+  await Promise.all(PAGINAS.map(async([nome,url],i)=>{
+    try{
+      const r=await fetch(url,{method:'HEAD',cache:'no-store'});
+      linhas[i].children[1].outerHTML=r.ok?'<span class="ok">no ar ✓</span>':`<span class="problema">problema (${r.status})</span>`;
+    }catch(e){linhas[i].children[1].outerHTML='<span class="problema">não respondeu</span>'}
+  }));
+};
+// busca
+const busca=document.getElementById('busca'),res=document.getElementById('resultadosBusca');
+function mostrarBusca(){
+  const q=busca.value.trim().toLowerCase();
+  const achadas=PAGINAS.filter(([nome])=>!q||nome.toLowerCase().includes(q));
+  res.innerHTML=achadas.map(([nome,url])=>`<a href="${url}">${nome}</a>`).join('')||'<p class="nota">Nada encontrado.</p>';
+}
+busca.oninput=mostrarBusca;mostrarBusca();
+// pendências localStorage
+const CHAVE='dashboard-pendencias-v1';
+let pendencias=JSON.parse(localStorage.getItem(CHAVE)||'[]');
+function salvarPend(){localStorage.setItem(CHAVE,JSON.stringify(pendencias))}
+function mostrarPend(){
+  const caixa=document.getElementById('listaPendencias');
+  caixa.innerHTML=pendencias.length?'':'<p class="nota">Nenhuma pendência. 🎉</p>';
+  pendencias.forEach((p,i)=>{
+    const div=document.createElement('div');div.className='pendencia'+(p.feita?' feita':'');
+    div.innerHTML=`<input type="checkbox" ${p.feita?'checked':''} aria-label="Marcar feita"><label></label><button aria-label="Apagar">✕</button>`;
+    div.querySelector('label').textContent=p.texto;
+    div.querySelector('input').onchange=e=>{p.feita=e.target.checked;salvarPend();mostrarPend()};
+    div.querySelector('button').onclick=()=>{pendencias.splice(i,1);salvarPend();mostrarPend()};
+    caixa.appendChild(div);
+  });
+}
+document.getElementById('btnAddPendencia').onclick=()=>{
+  const campo=document.getElementById('novaPendencia'),texto=campo.value.trim();
+  if(!texto)return;pendencias.push({texto,feita:false});campo.value='';salvarPend();mostrarPend();
+};
+mostrarPend();
+// novidades + histórico
+document.getElementById('novidades').innerHTML=VERSOES.slice(0,4).map(([v,t])=>`<div class="linha"><span><b>v${v}</b> — ${t}</span></div>`).join('');
+document.getElementById('historico').innerHTML=VERSOES.map(([v,t])=>`<div class="linha"><span><b>v${v}</b></span><span style="text-align:right">${t}</span></div>`).join('');
+// WhatsApp
+document.getElementById('whats').innerHTML=PAGINAS.slice(0,8).map(([nome,url])=>{
+  const link=new URL(url,location.href).href;
+  return `<a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(nome+': '+link)}">💬 ${nome}</a>`;
+}).join('');
+// contador de visitas + online (Abacus, sem conta)
+const NS='satoclaro-sato-site',API='https://abacus.jasoncameron.dev';
+const hoje=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});
+async function contador(acao,chave){
+  try{const r=await fetch(`${API}/${acao}/${NS}/${chave}`);const j=await r.json();return j.value}catch(e){return null}
+}
+(async()=>{
+  const jaContou=sessionStorage.getItem('visita-contada');
+  const total=await contador(jaContou?'get':'hit','visitas-total');
+  const dia=await contador(jaContou?'get':'hit','visitas-'+hoje);
+  if(!jaContou)sessionStorage.setItem('visita-contada','1');
+  document.getElementById('visitasTotal').textContent=total??'—';
+  document.getElementById('visitasHoje').textContent=dia??'—';
+  async function online(){
+    const balde='online-'+Math.floor(Date.now()/120000);
+    const ja=sessionStorage.getItem('online-balde')===balde;
+    const v=await contador(ja?'get':'hit',balde);
+    if(!ja)sessionStorage.setItem('online-balde',balde);
+    document.getElementById('onlineAgora').textContent=v??'—';
+  }
+  online();setInterval(online,45000);
+})();
+</script>
+</body>
+</html>

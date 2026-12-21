@@ -1,3 +1,6 @@
+## v6.3 — 20/12/2026 21:35
+- Dashboard (dashboard.html) com as 10 ideias aprovadas + visitas/online pelo Abacus (sem conta); contadores também no rodapé da principal; link do dashboard dentro do ADM.
+
 ## v6.2 — 20/12/2026 21:25
 - Seção Games publicada (games.html, 274 jogos, imagens pelo Drive: 2.437 do inventário + 526 novas enviadas para Assets Seção Games/v62-novos). Cartões de Games, Galeria e Timão ligados.
 
