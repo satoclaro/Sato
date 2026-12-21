@@ -1,3 +1,6 @@
+## v6.6 — 20/12/2026 22:54
+- Cartão da página da família (familia.html) dentro do painel ADM, ao lado do Dashboard, visível só depois da senha (pedido do Fernando em 20/12/2026 22:53).
+
 ## v6.5 — 21/12/2026 01:19
 - Página da família (familia.html): Massao e Saori, signo/características, comidas tocáveis com reação em GIF, desenhos e GIFs animados (Drive site/assets/familia). Cartão Pessoal da Galeria ligado e cartão na seção Links (38 links).
 
