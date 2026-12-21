@@ -1,3 +1,6 @@
+## v6.2 — 20/12/2026 21:25
+- Seção Games publicada (games.html, 274 jogos, imagens pelo Drive: 2.437 do inventário + 526 novas enviadas para Assets Seção Games/v62-novos). Cartões de Games, Galeria e Timão ligados.
+
 ## v6.1 — 20/12/2026 20:59
 - Cartão Prompts Muse na seção Trabalho igual ao formato da foto (Tradutor/Aparelhos): título amarelo, chips, botão amarelo, ilustração própria. Assistir já estava nesse formato em Séries & Filmes.
 
