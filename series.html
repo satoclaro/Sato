@@ -285,6 +285,7 @@ html{scroll-padding-top:150px}
 .sentai-item a{color:var(--amarelo);font-weight:700}
 .sentai-selo{display:inline-block;background:var(--amarelo);color:#1a0533;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:800;opacity:1}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <div class="wrap">
@@ -420,7 +421,7 @@ html{scroll-padding-top:150px}
 <footer>
   <p>Dados de temporadas, episódios e streaming conferidos em dezembro de 2026 — catálogos mudam, confirme no aplicativo da plataforma. Títulos de episódios no idioma original e datas da exibição original; sinopses de episódios traduzidas e resumidas em português a partir da base pública TVmaze; notas são médias do público. Pôsteres e fotos meramente ilustrativos, direitos dos respectivos estúdios. Recortes desta versão: Shin-chan com guia de 1992–2025 e Doraemon (série de 2005) até out/2026, sem sinopses de episódio na base pública; Ranma ½ com o clássico completo e as temporadas 1–2 do remake; Cavaleiros do Zodíaco com o clássico + Hades; Turma da Mônica até 2021 na base usada; Ultraman, Ultraseven e Maskman completos, sem foto oficial de episódio na base — nesses casos o episódio aberto mostra o pôster com aviso.</p>
   <p><strong>Fernando Sato - Versão 1.7 - 16/12/2026</strong></p>
-</footer>
+<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Foto ampliada">
@@ -1612,5 +1613,6 @@ lb.addEventListener('touchend',function(ev){
 <script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
 document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var s=t.getAttribute('src')||'';if(s.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=s.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>
