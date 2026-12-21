@@ -1,3 +1,6 @@
+## v6.7 — 20/12/2026 23:07
+- Página especial Problemas e Soluções — HFC (problemas-hfc.html v1.3): 24 problemas da rede coaxial (14 da experiência de campo anonimizada + 10 de pesquisa técnica), sintoma, teste rápido, causa provável e como solucionar, busca sem acento e filtros por grupo/origem, cartão na seção Trabalho. Faixa do menu fixa, botão flutuante voltar ao topo, links do menu para as páginas reais do site. Sem dados de cliente.
+
 ## v6.6 — 20/12/2026 22:54
 - Cartão da página da família (familia.html) dentro do painel ADM, ao lado do Dashboard, visível só depois da senha (pedido do Fernando em 20/12/2026 22:53).
 

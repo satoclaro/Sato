@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problemas e Soluções — HFC — Fernando Sato</title>
+<meta name="description" content="Problemas reais de campo na rede coaxial HFC e como solucionar: sintoma, teste rápido, causa provável e solução. Experiência de campo + pesquisa.">
+<meta property="og:title" content="Problemas e Soluções — HFC">
+<meta property="og:description" content="24 problemas de HFC: sintoma, teste rápido, causa e solução.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1115'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='900' fill='%23a855f7' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+:root{--roxo:#a855f7;--roxo-escuro:#7e22ce;--roxo-fundo:#2a1450;--amarelo:#facc15;--tinta-amarelo:#241433;--fundo:#0f1115;--cartao:#171a21;--borda:#3b2a5e;--texto:#f4f1fa;--muted:#d8d0ea}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.35),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.14),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:#0f1115;border-bottom:1px solid var(--borda);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.topo-interno{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:12px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none;font-size:1.05rem}
+.logo span{color:var(--roxo)}
+.botao-menu{margin-left:auto;min-width:48px;min-height:42px;border-radius:12px;border:2px solid var(--amarelo);background:var(--amarelo);color:var(--tinta-amarelo);font-size:1.15rem;font-weight:900;cursor:pointer}
+.menu-drop{display:none;max-width:1080px;margin:0 auto;padding:0 16px 14px;max-height:calc(100dvh - 60px);overflow-y:auto}
+.menu-drop.aberto{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.menu-drop a{color:var(--texto);text-decoration:none;padding:10px 12px;border:1px solid var(--borda);border-radius:12px;background:#12141b;font-weight:700;min-height:44px;display:flex;align-items:center}
+.menu-drop a.ativo{background:var(--roxo-escuro);border-color:var(--roxo);color:#fff}
+.container{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{padding:16px 0 2px;display:grid;grid-template-columns:1fr;gap:14px}
+.selo{display:inline-block;background:var(--amarelo);color:var(--tinta-amarelo);border-radius:999px;padding:4px 11px;font-size:.75rem;font-weight:900}
+.hero h1{font-size:clamp(1.55rem,6.4vw,2.4rem);line-height:1.12;margin:10px 0 6px;color:#fff}
+.hero h1 .roxo{color:var(--roxo)}
+.hero h1 .amarelo{color:var(--amarelo)}
+.hero p{color:var(--muted);max-width:720px;font-size:.95rem;line-height:1.45;margin:0 0 8px}
+.hero-arte{background:linear-gradient(150deg,#3b1470,#1b0f33);border:1px solid var(--borda);border-radius:16px;padding:12px}
+.hero-arte svg{width:100%;height:auto;display:block}
+.legenda-arte{color:#fff;font-weight:800;text-align:center;margin-top:8px}
+.ferramentas{position:static;margin:14px 0 0}
+.busca{width:100%;height:48px;border-radius:12px;border:2px solid var(--borda);background:#fff;color:#17102a;padding:10px 14px;font-size:.95rem;font-weight:600}
+.busca::placeholder{color:#5b5170}
+.busca:focus{outline:3px solid var(--amarelo);outline-offset:1px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px}
+.chip{min-height:40px;padding:8px 13px;border-radius:999px;border:2px solid var(--borda);background:#12141b;color:var(--texto);font-size:.875rem;font-weight:700;cursor:pointer}
+.chip.ativo{background:var(--amarelo);border-color:var(--amarelo);color:var(--tinta-amarelo);font-weight:900}
+.rotulo-filtro{color:#fff;font-weight:900;margin:12px 2px 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.contagem{color:var(--muted);font-size:.88rem;margin:10px 2px 0;font-weight:700}
+.grade{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+@media(min-width:760px){.grade{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1.25fr .75fr;align-items:center}.menu-drop.aberto{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:759px){.hero-arte{display:none}.hero-extra{display:none}}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:18px}
+.cartao h2{font-size:1.1rem;line-height:1.3;margin:10px 0 6px;color:#fff}
+.etiquetas{display:flex;gap:8px;flex-wrap:wrap}
+.etiqueta{border-radius:999px;padding:5px 12px;font-size:.82rem;font-weight:900}
+.etq-exp{background:var(--amarelo);color:var(--tinta-amarelo)}
+.etq-pesq{background:var(--roxo-escuro);color:#fff}
+.etq-grupo{background:#241a3d;color:#e9d5ff;border:1px solid var(--roxo)}
+.etq-resultado{background:#fff;color:#241433}
+.botao-abrir{width:100%;min-height:48px;margin-top:12px;border-radius:14px;border:2px solid var(--amarelo);background:var(--amarelo);color:var(--tinta-amarelo);font-size:1rem;font-weight:900;cursor:pointer}
+.detalhe{display:none;margin-top:14px;border-top:1px dashed var(--borda);padding-top:12px}
+.cartao.aberto .detalhe{display:block}
+.detalhe h3{margin:14px 0 4px;font-size:.95rem;text-transform:uppercase;letter-spacing:.05em;color:var(--amarelo)}
+.detalhe h3:first-child{margin-top:0}
+.detalhe p,.detalhe li{color:var(--texto)}
+.detalhe p{margin:0}
+.detalhe ol{margin:4px 0 0;padding-left:22px}
+.detalhe li{margin:4px 0}
+.aviso{background:#fff7d6;color:#241433;border:2px solid var(--amarelo);border-radius:14px;padding:16px 18px;margin-top:22px;font-weight:600;line-height:1.55;font-size:.95rem}
+.aviso strong{color:#241433}
+.fontes{margin-top:34px;border-top:1px solid var(--borda);padding-top:16px;color:var(--muted)}
+.fontes h2{color:#fff;font-size:1.1rem}
+.fontes li{margin:6px 0}
+.rodape{margin-top:30px;border-top:1px solid var(--borda);padding-top:16px;color:var(--muted);text-align:center}
+.rodape .versao{color:#fff;font-weight:900}
+.voltar-topo{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;width:52px;height:52px;border-radius:50%;border:2px solid var(--tinta-amarelo);background:var(--amarelo);color:var(--tinta-amarelo);font-size:1.55rem;font-weight:900;line-height:1;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.55);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s,transform .2s}
+.voltar-topo.visivel{opacity:1;pointer-events:auto;transform:none}
+.vazio{display:none;background:var(--cartao);border:1px dashed var(--roxo);border-radius:16px;padding:22px;text-align:center;color:var(--texto);font-weight:700;margin-top:16px}
+</style>
+</head>
+<body id="topo">
+<header class="topo">
+  <div class="topo-interno">
+    <a class="logo" href="https://satoclaro.github.io/Sato/">SATO <span>•</span> HFC</a>
+    <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="menu-drop" id="menuDrop" aria-label="Menu">
+    <a href="https://satoclaro.github.io/Sato/">Início</a>
+    <a href="https://satoclaro.github.io/Sato/#trabalho">Trabalho</a>
+    <a href="#topo" class="ativo" id="menuAtual">Problemas e Soluções — HFC</a>
+    <a href="https://satoclaro.github.io/Sato/diario.html">Diário de soluções</a>
+    <a href="https://satoclaro.github.io/Sato/tradutor.html">Tradutor técnico</a>
+    <a href="https://satoclaro.github.io/Sato/aparelhos.html">Configurar Aparelhos</a>
+    <a href="https://satoclaro.github.io/Sato/games.html">Games</a>
+    <a href="https://satoclaro.github.io/Sato/#links">Links</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <div>
+      <span class="selo">PÁGINA ESPECIAL • REDE COAXIAL</span>
+      <h1>Problemas e <span class="amarelo">Soluções</span> — <span class="roxo">HFC</span></h1>
+      <p>Da <strong>experiência de campo</strong> e de <strong>pesquisa técnica</strong>: <strong>sintoma → teste → causa → solução</strong>. Busque pelo sintoma e abra o cartão.</p>
+      <p class="hero-extra">Caso de campo sem fechamento está marcado <strong>em aberto</strong> — sem solução inventada.</p>
+    </div>
+    <div class="hero-arte" aria-hidden="true">
+      <svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de modem coaxial com cabo e chave de fenda">
+        <rect x="70" y="70" width="180" height="105" rx="16" fill="#171a21" stroke="#a855f7" stroke-width="4"/>
+        <circle cx="100" cy="105" r="10" fill="#facc15"/><circle cx="133" cy="105" r="10" fill="#a855f7"/><circle cx="166" cy="105" r="10" fill="#facc15"/><circle cx="205" cy="105" r="10" fill="#ffffff"/>
+        <text x="100" y="135" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#ffffff">DS</text>
+        <text x="133" y="135" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#ffffff">US</text>
+        <text x="166" y="135" text-anchor="middle" font-family="Arial" font-size="10" font-weight="900" fill="#ffffff">ONLINE</text>
+        <text x="205" y="135" text-anchor="middle" font-family="Arial" font-size="11" font-weight="900" fill="#ffffff">WI-FI</text>
+        <path d="M70 150 C 30 150, 25 105, 8 80" fill="none" stroke="#facc15" stroke-width="7" stroke-linecap="round"/>
+        <path d="M250 150 C 290 150, 295 105, 312 80" fill="none" stroke="#a855f7" stroke-width="7" stroke-linecap="round"/>
+        <rect x="105" y="148" width="110" height="20" rx="10" fill="#facc15"/>
+        <text x="160" y="163" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#241433">TESTAR ANTES</text>
+        <path d="M255 30 l22 22 M277 30 l-10 10 M255 52 l10-10" stroke="#facc15" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="48" cy="42" r="17" fill="none" stroke="#a855f7" stroke-width="6"/>
+        <path d="M60 54 l18 18" stroke="#a855f7" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+      <div class="legenda-arte">sintoma → teste → causa → solução</div>
+    </div>
+  </section>
+
+  <section class="ferramentas" aria-label="Busca e filtros">
+    <input class="busca" id="busca" type="search" placeholder="Buscar sintoma: ingress, fonte…" aria-label="Buscar problema">
+    <p class="rotulo-filtro">Grupo</p>
+    <div class="chips" id="filtrosGrupo"></div>
+    <p class="rotulo-filtro">Origem</p>
+    <div class="chips" id="filtrosOrigem"></div>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+  </section>
+
+  <section class="grade" id="grade" aria-label="Lista de problemas"></section>
+  <div class="vazio" id="vazio">Nenhum problema encontrado com essa busca/filtro. Limpe a busca ou toque em “Todos”.</div>
+
+  <div class="aviso"><strong>Como ler as etiquetas:</strong> amarelo = <strong>da experiência de campo</strong> (caso real, anonimizado, sem dado de cliente); roxo = <strong>pesquisa</strong> técnica. Faixas de nível citadas são <strong>referência geral de estudo</strong> — o padrão que vale é o da operadora/rede. Relacionado: <a href="https://satoclaro.github.io/Sato/diario.html" style="color:#7e22ce;font-weight:900">Diário de soluções de campo</a> (casos completos) e <a href="https://satoclaro.github.io/Sato/tradutor.html" style="color:#7e22ce;font-weight:900">Tradutor técnico pro cliente</a>.</div>
+
+  <section class="fontes">
+    <h2>Fontes da pesquisa</h2>
+    <ul>
+      <li><a href="https://volpefirm.com/docsis_timeout_descriptions/" target="_blank" rel="noopener">The Volpe Firm — DOCSIS T3 &amp; T4 Timeouts Explained</a> (timeouts, ingress e retorno)</li>
+      <li><a href="https://packetsaver.com/cable-modem-signal-levels-guide/" target="_blank" rel="noopener">Packetsaver — Cable Modem Signal Levels Guide (DOCSIS 3.1)</a> (níveis, MER e perda de divisor)</li>
+      <li><a href="https://vma-broadcast.com/training/DVB-C%20Course/lesson_diagnostics.html" target="_blank" rel="noopener">VMA Broadcast Academy — Diagnostic scenarios</a> (tilt, MER, pixelação e ingress)</li>
+      <li><a href="https://www.speedguide.net/faq/docsis-t1-t2-t3-t4-timeout-errors-515" target="_blank" rel="noopener">SpeedGuide — DOCSIS T1, T2, T3, T4 Timeout Errors</a></li>
+    </ul>
+  </section>
+
+  <footer class="rodape">
+    <p class="versao">Problemas e Soluções — HFC v1.3 • 20/12/2026 23:04</p>
+    <p>Experiência de campo anonimizada + pesquisa técnica • sem dados de cliente</p>
+  </footer>
+</main>
+<button class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+<script>
+const CARTOES = [{"n": 1, "grupo": "Sinal e EMTA", "origem": "exp", "resultado": "resolveu", "titulo": "EMTA só acende o Power, reinicia, faz zunido ou o Wi-Fi some depois do reset", "teste": "Troque a fonte por outra compatível e observe se o aparelho sobe inteiro e segura ligado.", "causa": "Fonte fraca/queimada: entrega energia só para acender o Power, mas não sustenta o aparelho trabalhando. Num caso real, fonte e EMTA estavam ruins juntos.", "solucao": ["Testar com fonte boa antes de condenar o EMTA.", "Se subir com a fonte nova, deixar a fonte nova instalada.", "Se nem com fonte boa segurar, trocar o equipamento."]}, {"n": 2, "grupo": "Sinal e EMTA", "origem": "exp", "resultado": "resolveu", "titulo": "RX ruim e DS/US não fixando", "teste": "Medir o nível no ponto do cliente e comparar com o nível na saída da rede (TAP).", "causa": "Sinal chegando fora do ponto certo no caminho até o cliente; no caso real, o ajuste foi feito no TAP e o RX normalizou.", "solucao": ["Comparar medição no TAP e no ponto interno para isolar onde o nível se perde.", "Corrigir a ligação/ajuste no TAP.", "Confirmar DS e US fixos e Online aceso antes de sair."]}, {"n": 3, "grupo": "Sinal e EMTA", "origem": "exp", "resultado": "resolveu", "titulo": "Sinal bom, mas off-line: DS fixa e US piscando", "teste": "Com sinal conferido e bom, resetar o EMTA e aguardar a subida completa sem desligar no meio.", "causa": "Aparelho travado na etapa de registro do retorno, mesmo com sinal presente. No caso real, só o reset resolveu: conectou, reiniciou sozinho e subiu.", "solucao": ["Conferir cabo bem rosqueado e sinal presente.", "Resetar o EMTA uma vez e esperar todas as luzes firmarem.", "Se voltar a travar sempre, testar outro equipamento no mesmo ponto."]}, {"n": 4, "grupo": "Sinal e EMTA", "origem": "exp", "resultado": "aberto", "titulo": "DS/US piscando e Online não fixa, mesmo com cabeamento novo", "teste": "Medir direto na saída da rede e depois no ponto do cliente; testar outro cabo/trecho e outro equipamento no mesmo ponto.", "causa": "Pode ser trecho interno, ponto de rede externo ou registro do aparelho. Em casos reais, mesmo com cabeamento novo não fechou no dia — ficou em aberto, sem solução inventada.", "solucao": ["Isolar: se na saída da rede já está ruim, o problema é da rede externa.", "Se na saída está bom e no ponto não, refazer o trecho interno.", "Registrar medições dos dois pontos para a equipe de rede agir com dado na mão."]}, {"n": 5, "grupo": "Sinal e EMTA", "origem": "exp", "resultado": "aberto", "titulo": "Velocidade oscilando, conectando e desconectando", "teste": "Testar com cabo direto no EMTA (sem Wi-Fi), em horários diferentes, e anotar se cai junto com as luzes DS/US/Online.", "causa": "Oscilação pode vir do retorno, de trecho interno ou da rede externa. Em caso real, mesmo com cabeamento refeito e troca de ponto de rede, não ficou resolvido no registro.", "solucao": ["Separar Wi-Fi de sinal: cabo direto elimina a dúvida do sem fio.", "Observar se a queda acompanha as luzes do EMTA.", "Medir níveis no momento da queda, não só com tudo normal."]}, {"n": 6, "grupo": "Cabo e instalação", "origem": "exp", "resultado": "caminho", "titulo": "Sinal ruim com várias emendas no cabo", "teste": "Seguir o cabo do ponto de rede até o aparelho contando emendas, conectores velhos e trechos reaproveitados.", "causa": "Cada emenda é um ponto de perda e de entrada de ruído. No caso real, o caminho foi passar um drop novo, sem emenda.", "solucao": ["Passar cabo novo direto, sem emendar trecho velho.", "Conectores novos nas duas pontas, bem crimpados e rosqueados.", "Medir antes e depois para confirmar a melhora."]}, {"n": 7, "grupo": "Cabo e instalação", "origem": "exp", "resultado": "caminho", "titulo": "Divisor cheio ou sem saída livre para o ponto", "teste": "Conferir quantas saídas do divisor estão ocupadas e se DS/US acendem no ponto novo.", "causa": "Divisor sem saída livre ou saída com perda demais para aquele ponto: o aparelho não fixa DS/US.", "solucao": ["Usar saída livre do divisor, sem empilhar divisor em cima de divisor.", "Se todas as saídas estão ocupadas, reorganizar a distribuição.", "Confirmar DS/US acesos no ponto antes de finalizar."]}, {"n": 8, "grupo": "Cabo e instalação", "origem": "exp", "resultado": "caminho", "titulo": "⚠️ TAP ou cordoalha energizada — risco de choque", "teste": "NÃO encostar para testar. Observar de longe sinais de energia na estrutura e manter pessoas afastadas.", "causa": "Estrutura da rede energizada por falha externa — é risco de vida, não é defeito para resolver na mão.", "solucao": ["Não tocar, não subir e não tentar manobra nenhuma.", "Afastar o cliente e quem estiver perto.", "Acionar a equipe responsável pela rede/energia e só voltar com a área liberada."]}, {"n": 9, "grupo": "Wi-Fi", "origem": "exp", "resultado": "resolveu", "titulo": "Celular do cliente só fica “autenticando” no Wi-Fi", "teste": "Testar com outro aparelho na mesma rede: se o seu conecta e o do cliente não, o problema está naquele aparelho ou na senha salva nele.", "causa": "Senha salva errada/antiga no aparelho do cliente ou configuração da rede esquecida pela metade. No caso real, resolveu no aparelho do cliente.", "solucao": ["Esquecer a rede no aparelho e conectar de novo digitando a senha atual.", "Conferir se está conectando na rede certa (nome parecido confunde).", "Testar perto do EMTA antes de culpar cobertura."]}, {"n": 10, "grupo": "Wi-Fi", "origem": "exp", "resultado": "resolveu", "titulo": "Senha do Wi-Fi não entra — a da etiqueta é outra", "teste": "Comparar a senha digitada com a configurada de verdade, prestando atenção em 0 (zero) × letra O e maiúsculas.", "causa": "Senha foi trocada depois da instalação e a etiqueta ficou desatualizada; ou leitura trocada de zero por letra O. No caso real, era zero.", "solucao": ["Digitar devagar, conferindo zero × O e maiúscula × minúscula.", "Se a senha atual é outra, deixar a senha certa anotada para o cliente.", "Testar a conexão na frente do cliente antes de sair."]}, {"n": 11, "grupo": "Wi-Fi", "origem": "exp", "resultado": "aberto", "titulo": "EMTA não liga o Wi-Fi (2.4/5 GHz) depois do reset", "teste": "Aguardar a subida completa, conferir se as luzes de Wi-Fi acendem e procurar as redes no celular bem perto do aparelho.", "causa": "Em caso real, após o reset as redes não voltaram e ficou em aberto no registro — sem fechamento inventado.", "solucao": ["Esperar o aparelho terminar de subir antes de concluir que não ligou.", "Reiniciar uma vez e observar as luzes de Wi-Fi.", "Se as redes não aparecerem, testar outro equipamento no mesmo ponto."]}, {"n": 12, "grupo": "Wi-Fi", "origem": "exp", "resultado": "caminho", "titulo": "Wi-Fi lento, vídeo não carrega, reset não resolve", "teste": "Testar velocidade no cabo direto e no Wi-Fi perto do aparelho; olhar quantas redes/roteadores existem no local.", "causa": "Muitas redes vizinhas e até dois roteadores disputando a mesma rede/IP bagunçam o Wi-Fi. No caso real, a suspeita foi conflito de rede/IP e o caminho foi simplificar a instalação.", "solucao": ["Deixar um só aparelho comandando a rede da casa.", "Testar perto do EMTA: se perto vai bem, é cobertura, não sinal.", "Afastar o EMTA de canto fechado, atrás de móvel ou perto de metal."]}, {"n": 13, "grupo": "Wi-Fi", "origem": "exp", "resultado": "caminho", "titulo": "Plano rápido caindo e velocidade não batendo no Wi-Fi", "teste": "Medir no cabo direto no EMTA e depois no Wi-Fi, perto e longe, anotando os três números.", "causa": "Wi-Fi perde velocidade por distância, parede e banda; no cabo costuma chegar bem mais. Em caso real, chegava bem menos no Wi-Fi do que o plano, com sinal bom mas não perfeito.", "solucao": ["Se no cabo bate e no Wi-Fi não, o problema é cobertura/banda, não a rede coaxial.", "Usar a banda de 5 GHz perto do aparelho e 2.4 GHz para longe.", "Reposicionar o EMTA para o cômodo de maior uso, se o ponto permitir."]}, {"n": 14, "grupo": "TV e decoder", "origem": "exp", "resultado": "caminho", "titulo": "Decoder dado como “queimado”, mas era cabo cortado", "teste": "Antes de condenar o decoder, medir/conferir se chega sinal no ponto dele.", "causa": "Cabo cortado por terceiro derruba o sinal e o decoder parece morto. Aprendizado de campo: conferir o sinal antes de acreditar no diagnóstico.", "solucao": ["Testar sinal no ponto do decoder.", "Seguir o cabo procurando corte, esmagamento ou conector solto.", "Refazer o trecho e só trocar o decoder se o sinal estiver bom e ele não responder."]}, {"n": 15, "grupo": "Retorno e rede", "origem": "pesq", "resultado": "", "titulo": "Modem cai toda hora, mas a TV está quase normal (ingress no retorno)", "teste": "Observar se a queda é do modem/Online com a TV funcionando; medir o retorno e procurar conector frouxo ou cabo danificado no caminho.", "causa": "Ruído entrando no caminho de retorno (ingress) por blindagem aberta: conector frouxo, cabo danificado, porta sem terminação. O retorno soma o ruído de várias casas, então um ponto vazando afeta vizinhos.", "solucao": ["Apertar e refazer conectores frouxos ou oxidados.", "Terminar portas abertas sem uso.", "Trocar trecho de cabo com blindagem danificada."]}, {"n": 16, "grupo": "Sinal e EMTA", "origem": "pesq", "resultado": "", "titulo": "Upstream alto demais e quedas tipo T3/T4", "teste": "Ler o nível de transmissão (upstream) do modem: como referência geral de estudo, valores encostando ou passando de ~51 dBmV indicam retorno sofrendo — vale o padrão da operadora/rede.", "causa": "Perda grande no caminho de volta (divisores em cascata, conector ruim, água no cabo) obriga o modem a “gritar”; no limite, ele perde o registro e cai.", "solucao": ["Tirar divisores desnecessários do caminho do modem.", "Refazer conectores e conferir trecho externo.", "Medir de novo: upstream tem que cair depois da correção."]}, {"n": 17, "grupo": "Cabo e instalação", "origem": "pesq", "resultado": "", "titulo": "Divisor em cima de divisor derrubando o sinal", "teste": "Contar quantos divisores o sinal atravessa até o EMTA e medir o nível antes/depois de cada um.", "causa": "Cada divisor de 2 vias tira cerca de 3,5 dB e sobe o upstream na mesma medida; em cascata, a perda soma e o modem fica sem margem.", "solucao": ["Ligar o EMTA o mais direto possível da entrada.", "Divisor sem uso sai do caminho; saída aberta recebe terminação.", "Reorganizar a distribuição em vez de empilhar divisor."]}, {"n": 18, "grupo": "TV e decoder", "origem": "pesq", "resultado": "", "titulo": "Pixelando só nos canais de frequência alta (tilt)", "teste": "Medir nível e qualidade (MER) em canal baixo, médio e alto e comparar a diferença entre eles.", "causa": "Perda maior nas frequências altas (cabo longo/velho, equalização errada) inclina o sinal: canal baixo bom, canal alto fraco e pixelando.", "solucao": ["Conferir trecho de cabo e conectores do ponto.", "Comparar com outro ponto da casa para isolar o trecho.", "Se a inclinação já vem da rua, é ajuste de rede, não do aparelho."]}, {"n": 19, "grupo": "TV e decoder", "origem": "pesq", "resultado": "", "titulo": "Nível bom, mas qualidade (MER) baixa e imagem quebrando", "teste": "Medir nível E qualidade juntos: nível dentro do esperado com MER baixo aponta ruído/distorsão, não falta de força.", "causa": "Ruído, reflexo ou distorsão sujando o sinal. Aumentar ganho não resolve — pode piorar.", "solucao": ["Procurar conector frouxo, cabo danificado e porta aberta.", "Testar em outro ponto para separar trecho interno de rede.", "Não trocar decoder antes de conferir a qualidade do sinal."]}, {"n": 20, "grupo": "Cabo e instalação", "origem": "pesq", "resultado": "", "titulo": "Porta aberta sem terminação virando antena de ruído", "teste": "Olhar todas as saídas de divisor e pontos sem aparelho ligado: porta aberta sem tampa/terminação é suspeita.", "causa": "Porta aberta reflete sinal e deixa ruído entrar no retorno, afetando a casa e podendo afetar vizinhos.", "solucao": ["Terminar toda porta sem uso.", "Retirar divisor que não alimenta nada.", "Reapertar os conectores do caminho."]}, {"n": 21, "grupo": "Cabo e instalação", "origem": "pesq", "resultado": "", "titulo": "Piora quando chove: água e corrosão em conector", "teste": "Perguntar se o defeito acompanha chuva/umidade e inspecionar conectores externos em busca de oxidação e água.", "causa": "Água dentro do conector/cabo corrói o contato e muda a perda conforme o tempo — defeito intermitente clássico.", "solucao": ["Refazer conector oxidado, cortando a parte atingida do cabo.", "Proteger a emenda externa da chuva.", "Medir depois e, se possível, confirmar em dia úmido."]}, {"n": 22, "grupo": "Cabo e instalação", "origem": "pesq", "resultado": "", "titulo": "Cabo amassado, dobrado ou esmagado atrás do móvel", "teste": "Seguir o cabo com a mão e o olho: dobra fechada, esmagamento de móvel/porta e grampo apertando demais.", "causa": "Dobra/esmagamento deforma o cabo por dentro, cria reflexo do sinal e perda em algumas frequências — defeito que “vai e volta” ao mexer no móvel.", "solucao": ["Trocar o trecho deformado, sem tentar desamassar.", "Passar o cabo sem dobra fechada e longe de quina de móvel.", "Medir nível e qualidade depois da troca."]}, {"n": 23, "grupo": "Retorno e rede", "origem": "pesq", "resultado": "", "titulo": "Prédio ou rua inteira sem sinal ao mesmo tempo", "teste": "Confirmar se vizinhos/prédio todo caíram juntos e se algum equipamento de rede do prédio está sem energia.", "causa": "Amplificador ou ativo de rede sem alimentação derruba todos os clientes depois dele — não é defeito de uma casa só.", "solucao": ["Não trocar aparelho do cliente por queda coletiva.", "Verificar, sem manobra perigosa, se há ativo de rede desligado no prédio.", "Acionar a equipe de rede com o alcance do problema (quantos afetados)."]}, {"n": 24, "grupo": "Sinal e EMTA", "origem": "pesq", "resultado": "", "titulo": "Sinal forte demais saturando o aparelho", "teste": "Ler o nível de descida (downstream): como referência geral de estudo, muito acima da faixa de trabalho distorce igual a sinal fraco — vale o padrão da operadora/rede.", "causa": "Nível alto demais satura a entrada do modem/decoder e gera erro mesmo com “sinal sobrando”.", "solucao": ["Confirmar a leitura em mais de um canal/ponto.", "Ajuste é de rede/distribuição, não de trocar aparelho.", "Registrar a medição para a equipe de rede corrigir o nível."]}];
+const GRUPOS = [["Todos","Todos"],["Sinal e EMTA","Sinal/EMTA"],["Cabo e instalação","Cabo/instalação"],["Wi-Fi","Wi-Fi"],["TV e decoder","TV/decoder"],["Retorno e rede","Retorno/rede"]];
+const ORIGENS = [["todas","Todas"],["exp","Da experiência"],["pesq","Pesquisa"]];
+let grupoAtivo="Todos", origemAtiva="todas";
+const norm = s => (s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const grade=document.getElementById("grade"), contagem=document.getElementById("contagem"), vazio=document.getElementById("vazio"), busca=document.getElementById("busca");
+function chips(el,itens,ativo,fn){el.innerHTML="";itens.forEach(([v,r])=>{const b=document.createElement("button");b.className="chip"+(v===ativo?" ativo":"");b.textContent=r;b.onclick=()=>fn(v);el.appendChild(b);});}
+function resultadoTxt(r){return {resolveu:"✓ Resolveu",caminho:"➜ Caminho",aberto:"◐ Em aberto"}[r]||"";}
+function render(){
+  chips(document.getElementById("filtrosGrupo"),GRUPOS,grupoAtivo,v=>{grupoAtivo=v;render();});
+  chips(document.getElementById("filtrosOrigem"),ORIGENS,origemAtiva,v=>{origemAtiva=v;render();});
+  const q=norm(busca.value.trim());
+  const lista=CARTOES.filter(c=>(grupoAtivo==="Todos"||c.grupo===grupoAtivo)&&(origemAtiva==="todas"||c.origem===origemAtiva)&&(!q||norm(c.titulo+" "+c.teste+" "+c.causa+" "+c.solucao.join(" ")+" "+c.grupo).includes(q)));
+  grade.innerHTML="";
+  lista.forEach(c=>{
+    const art=document.createElement("article");art.className="cartao";
+    const origem=c.origem==="exp"?'<span class="etiqueta etq-exp">★ DA EXPERIÊNCIA</span>':'<span class="etiqueta etq-pesq">🔎 PESQUISA</span>';
+    const res=c.resultado?'<span class="etiqueta etq-resultado">'+resultadoTxt(c.resultado)+'</span>':"";
+    art.innerHTML='<div class="etiquetas">'+origem+'<span class="etiqueta etq-grupo">'+c.grupo+'</span>'+res+'</div>'
+      +'<h2>'+c.n+'. '+c.titulo+'</h2>'
+      +'<button class="botao-abrir" aria-expanded="false">Ver teste, causa e solução ▾</button>'
+      +'<div class="detalhe"><h3>🔍 Teste rápido</h3><p>'+c.teste+'</p>'
+      +'<h3>🎯 Causa provável</h3><p>'+c.causa+'</p>'
+      +'<h3>🛠️ Como solucionar</h3><ol>'+c.solucao.map(s=>'<li>'+s+'</li>').join("")+'</ol></div>';
+    const btn=art.querySelector(".botao-abrir");
+    btn.onclick=()=>{const aberto=art.classList.toggle("aberto");btn.setAttribute("aria-expanded",aberto);btn.textContent=aberto?"Fechar ▴":"Ver teste, causa e solução ▾";};
+    grade.appendChild(art);
+  });
+  contagem.textContent="Mostrando "+lista.length+" de "+CARTOES.length+" problemas";
+  vazio.style.display=lista.length?"none":"block";
+}
+busca.addEventListener("input",render);
+const botaoMenu=document.getElementById("botaoMenu"),menuDrop=document.getElementById("menuDrop");
+botaoMenu.onclick=()=>{const a=menuDrop.classList.toggle("aberto");botaoMenu.setAttribute("aria-expanded",a);};
+document.getElementById("menuAtual").onclick=()=>{menuDrop.classList.remove("aberto");botaoMenu.setAttribute("aria-expanded","false");};
+const voltarTopo=document.getElementById("voltarTopo");
+const mostrarTopo=()=>voltarTopo.classList.toggle("visivel",window.scrollY>400);
+window.addEventListener("scroll",mostrarTopo,{passive:true});mostrarTopo();
+voltarTopo.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+render();
+</script>
+</body>
+</html>
