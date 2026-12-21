@@ -546,8 +546,8 @@ if(formContato){
 // #2F293A e escaneamento #FF9FFC) para JavaScript puro, sem React. Só anima
 // quando a seção está na tela.
 (function(){
-  const secao = document.getElementById("games");
   const canvas = document.getElementById("gridScan");
+  const secao = canvas ? canvas.parentElement : null; // v6.9: grade na camada única cabeçalho+Games
   if(!secao || !canvas) return;
   const ctx = canvas.getContext("2d");
   if(!ctx) return;

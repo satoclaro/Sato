@@ -1,3 +1,7 @@
+## v6.9 — 21/12/2026 01:07
+
+- Fundo único de verdade entre cabeçalho e Games (correção do print do Fernando): hero e Games dentro de uma camada só (.fundo-unico) com gradiente contínuo e os canvas Grid Scan + Light Rays cobrindo as duas partes; hero/Games transparentes, sem máscara nem corte na emenda. Sem mudar conteúdo, cartões ou links.
+
 ## v6.8 — 21/12/2026 01:05
 
 - Fundo único cabeçalho + Games: base escura roxa contínua na junção, Light Rays com fade embaixo, Grid Scan com fade em cima e brilho roxo atravessando a emenda; sem mudar conteúdo, cartões ou links.

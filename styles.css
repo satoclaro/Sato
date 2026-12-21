@@ -334,3 +334,20 @@ html{scrollbar-gutter:stable}
 .secao-scan #gridScan{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 260px);mask-image:linear-gradient(180deg,transparent 0,#000 260px)}
 .secao-scan::before{content:"";position:absolute;left:0;right:0;top:0;height:230px;pointer-events:none;z-index:0;
   background:radial-gradient(ellipse 90% 100% at 50% -15%,rgba(168,85,247,.30),transparent 68%)}
+
+/* ===== v6.9 (21/12/2026): fundo ÚNICO de verdade cabeçalho + Games =====
+   Correção do print do Fernando ("Acho q vc não consegue"): a v6.8 só
+   suavizava a emenda. Agora hero e Games ficam dentro de .fundo-unico,
+   uma camada só com um gradiente contínuo e os dois canvas (Grid Scan +
+   Light Rays) cobrindo do topo do cabeçalho ao fim da seção Games.
+   Hero e Games transparentes, sem fundo próprio, sem máscara, sem corte. */
+.fundo-unico{position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse 120% 34% at 50% 0%,rgba(168,85,247,.38),transparent 62%),
+    radial-gradient(ellipse 100% 26% at 50% 46%,rgba(124,58,237,.20),transparent 65%),
+    linear-gradient(180deg,#160b2a 0%,#120826 30%,#0d0719 62%,#0a0812 100%)}
+.fundo-unico>#gridScan{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;opacity:.6}
+.fundo-unico>.raios-luz{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.fundo-unico>.hero,.fundo-unico>.secao-scan{position:relative;z-index:1;background:transparent}
+.fundo-unico .hero::after,.fundo-unico .secao-scan::before{content:none}
+.fundo-unico .hero .raios-luz,.fundo-unico .secao-scan #gridScan{-webkit-mask-image:none;mask-image:none}
