@@ -1,3 +1,7 @@
+## v6.8 — 21/12/2026 01:05
+
+- Fundo único cabeçalho + Games: base escura roxa contínua na junção, Light Rays com fade embaixo, Grid Scan com fade em cima e brilho roxo atravessando a emenda; sem mudar conteúdo, cartões ou links.
+
 ## v6.7 — 20/12/2026 23:07
 - Página especial Problemas e Soluções — HFC (problemas-hfc.html v1.3): 24 problemas da rede coaxial (14 da experiência de campo anonimizada + 10 de pesquisa técnica), sintoma, teste rápido, causa provável e como solucionar, busca sem acento e filtros por grupo/origem, cartão na seção Trabalho. Faixa do menu fixa, botão flutuante voltar ao topo, links do menu para as páginas reais do site. Sem dados de cliente.
 

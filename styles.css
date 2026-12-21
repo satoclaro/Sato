@@ -317,3 +317,20 @@ html{scrollbar-gutter:stable}
   .aparelhos-ilustracao{flex-basis:96px}
   .aparelhos-ilustracao svg{width:96px}
 }
+
+/* ===== v6.8 (21/12/2026): fundo único cabeçalho + Games =====
+   Pedido do Fernando com print: alinhar os backgrounds para parecerem
+   um só, sem corte entre o cabeçalho (Light Rays) e a seção Games
+   (Grid Scan). Mesma cor base escura roxa na junção, raios sumindo
+   aos poucos embaixo, grade surgindo aos poucos em cima e um brilho
+   roxo atravessando a emenda. Efeitos e conteúdo intactos. */
+.hero{background:linear-gradient(180deg,#0a0812 0%,#1d1033 42%,#170c2b 78%,#0a0812 100%)}
+.hero .raios-luz{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:190px;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(ellipse 90% 100% at 50% 115%,rgba(168,85,247,.34),transparent 68%),
+    linear-gradient(180deg,transparent 0%,rgba(10,8,18,.55) 62%,#0a0812 100%)}
+.secao-scan{background:linear-gradient(180deg,#0a0812 0%,#0d0a1a 240px,#0a0812 100%)}
+.secao-scan #gridScan{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 260px);mask-image:linear-gradient(180deg,transparent 0,#000 260px)}
+.secao-scan::before{content:"";position:absolute;left:0;right:0;top:0;height:230px;pointer-events:none;z-index:0;
+  background:radial-gradient(ellipse 90% 100% at 50% -15%,rgba(168,85,247,.30),transparent 68%)}
