@@ -133,6 +133,7 @@ details.era[open] summary .seta{transform:rotate(180deg)}
 .sheet{margin-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 .tabbody{padding-bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <div class="bgfx"></div><div class="eq" id="eq" aria-hidden="true"></div>
@@ -194,7 +195,7 @@ details.era[open] summary .seta{transform:rotate(180deg)}
   🎵 Seção Música <b>v1.2</b> · 16/12/2026 às 21:52<br>
   38 artistas · 10 categorias · história em eras · 95 fichas de integrante clicáveis · 268 álbuns catalogados: 265 com capa e 267 com lista completa de faixas e contexto por álbum · 174 sucessos com ficha própria — fotos inteiras, sem corte, toque para ampliar.<br>
   <span id="lacunas"></span>
- </footer>
+ <p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </main>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
@@ -948,5 +949,6 @@ function tabContent(a){
 <script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
 document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var src=t.getAttribute('src')||'';if(src.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=src.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>
