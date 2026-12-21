@@ -1,5 +1,6 @@
 ## v7.1 — 21/12/2026 03:20
 
+- v7.2 (21/12/2026 03:46): +4 páginas especiais na área reservada do ADM (total 46) + rankings e galeria atualizados.
 - Nova seção na área secreta do ADM, montada só após a senha (mesmo padrão dos links secretos), com páginas especiais e rankings. Nenhuma entrada pública no menu, na home ou na seção Links.
 
 ## v6.9 — 21/12/2026 01:07

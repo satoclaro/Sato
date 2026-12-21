@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SARAH — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de SARAH: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1KHuQ_assE-m5ssxQeMizY5diE7iT1TrT&sz=w900" alt="SARAH" data-lb="https://drive.google.com/thumbnail?id=1KHuQ_assE-m5ssxQeMizY5diE7iT1TrT&sz=w1200" data-cap="Capa de estreia AV Debut SARAH (SOD, 2010)"><figcaption>Capa de estreia AV Debut SARAH (SOD, 2010) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>SARAH</h1>
+<p class="sub">2010-2012 (DVD de imagem em out/2010; AV dez/2010 a mar/2012); relançamentos digitais posteriores não são a…</p>
+<p>SARAH nasceu no Brasil em 7 de outubro de 1991, filha de pai japonês e mãe brasileira. No Japão, trabalhava como acompanhante de eventos e era fã declarada de anime e games.</p>
+<div class="chips"><span class="chip">🎂 1991-10-07</span><span class="chip">🎬 2010-2012</span><span class="chip">🏆 Prêmios e indicações</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>17</b><span>trabalhos de destaque</span></div><div class="stat"><b>1</b><span>prêmios/indicações</span></div><div class="stat"><b>11</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nome artistico</dt><dd>SARAH</dd></div><div><dt>Aliases</dt><dd>サラ, Sara (romanização)</dd></div><div><dt>Nascimento</dt><dd>1991-10-07</dd></div><div><dt>Idade em 2026</dt><dd>35</dd></div><div><dt>Origem</dt><dd>Brasil (cidade não confirmada)</dd></div><div><dt>Ascendencia</dt><dd>Pai japonês e mãe brasileira (meia-japonesa brasileira)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>B86 W54 H83</dd></div><div><dt>Cup</dt><dd>F (ficha profissional)</dd></div><div><dt>Tipo sanguineo</dt><dd>B (WEBザテレビジョン)</dd></div><div><dt>Signo</dt><dd>Libra</dd></div><div><dt>Hobbies</dt><dd>passear com o cachorro, dirigir, andar de moto, anime e games (entrevista Cyzo)</dd></div><div><dt>Habilidade especial</dt><dd>português</dd></div><div><dt>Anos de atividade</dt><dd>2010-2012 (DVD de imagem em out/2010; AV dez/2010 a mar/2012); relançamentos digitais posteriores não são atividade nova</dd></div><div><dt>Estúdios</dt><dd>SOD Create (selo SODstar, exclusiva na prática: 14 obras FANZA), RIDING/MEGASPARK (DVD de imagem Revolution)</dd></div><div><dt>Agencia</dt><dd>não confirmado em fonte confiável</dd></div><div><dt>Favoritos xcity</dt><dd>323</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">até 2010</span>Brasil → Japão e o cosplay</summary><div class="corpo">SARAH nasceu no Brasil em 7 de outubro de 1991, filha de pai japonês e mãe brasileira. No Japão, trabalhava como acompanhante de eventos e era fã declarada de anime e games. Foi no Comiket de verão de 2010, fazendo cosplay de Shin Koihime Musou no estande de uma empresa, que recebeu cartões de várias produtoras — a virada da vida dela em poucos meses, como contou à revista Cyzo.</div></details><details class="era"><summary><span class="anos">out-dez/2010</span>A estreia relâmpago</summary><div class="corpo">Do Comiket ao DVD foram só dois meses: em 7 de outubro de 2010, no dia do aniversário de 19 anos, saiu Revolution, seu primeiro DVD de imagem, gravado em Okinawa. Em dezembro, estreou no adulto pela SOD Create, no selo SODstar das estrelas da casa, com AV Debut SARAH. Na entrevista de lançamento, ela disse o sonho com todas as letras: aparecer também em programas de variedade para o Japão conhecer melhor o Brasil.</div></details><details class="era"><summary><span class="anos">2011</span>O ano intenso na SOD</summary><div class="corpo">2011 foi o ano dela: uma sequência mensal de lançamentos solo pela SOD — do biquíni na piscina ao terninho de investigadora, do visual de escritório ao vestido dourado. O título mais bem avaliado pelos compradores no AVログ é o da &#x27;experiência de admissão na SOD&#x27; (STAR-286). No meio do ano, a marca NPG lançou o produto licenciado com o nome dela, Meiki no Shoumei 007 Sarah, sinal de que a novata meia-brasileira tinha virado nome vendável.</div></details><details class="era"><summary><span class="anos">2012</span>Formatura no Brasil e despedida</summary><div class="corpo">A despedida foi desenhada como homenagem às raízes: SOD卒業旅行inブラジル, a &#x27;viagem de formatura da SOD no Brasil&#x27;, gravada em solo brasileiro e lançada em março de 2012. A Wikipédia japonesa da SOD Create registra essa obra como a aposentadoria dela do AV — uma carreira curta, de pouco mais de um ano, encerrada justamente onde ela nasceu.</div></details><details class="era"><summary><span class="anos">2012-hoje</span>Legado de catálogo</summary><div class="corpo">Depois de 2012 não há carreira nova confirmada: o que existe é catálogo vivo. O XCity mantém a ficha dela (323 favoritos) com 16 títulos listados entre 2011 e 2016 — datas repetidas que indicam relançamento digital — e em 2026 a SOD relançou dois títulos em versão AI remasterizada. Para o fã brasileiro, SARAH segue sendo um caso raro: uma meia-japonesa nascida no Brasil que fez carreira no Japão falando português e sonhando em apresentar o Brasil aos japoneses.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1991-10-07</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010-08</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010-10-07</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010-10-27</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010-11-22</b> — </button><div class="det"></div></div><div class="marco"><button><b>2010-12-07</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011-01-07</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011-04-19</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011-06/07</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011-08</b> — </button><div class="det"></div></div><div class="marco"><button><b>2011-12-19</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012-01-22</b> — </button><div class="det"></div></div><div class="marco"><button><b>2012-03-22</b> — </button><div class="det"></div></div><div class="marco"><button><b>2026-08/09</b> — </button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (11 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1KHuQ_assE-m5ssxQeMizY5diE7iT1TrT&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1KHuQ_assE-m5ssxQeMizY5diE7iT1TrT&sz=w1200" data-cap="Capa de estreia AV Debut SARAH (SOD, 2010)"><figcaption>Capa de estreia AV Debut SARAH (SOD, 2010)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1GeDrZk_aluEdguKQgoO2PEPOZrsbKPJR&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1GeDrZk_aluEdguKQgoO2PEPOZrsbKPJR&sz=w1200" data-cap="Capa STAR-251, biquíni à beira da piscina (2011)"><figcaption>Capa STAR-251, biquíni à beira da piscina (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1eHtO9Ao1jWbozVNpiBe0R1wKNJwnkvge&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1eHtO9Ao1jWbozVNpiBe0R1wKNJwnkvge&sz=w1200" data-cap="Capa STAR-258 (2011)"><figcaption>Capa STAR-258 (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-5UR3VNFHauYHe8gywoKOrNNVyDH-nBd&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-5UR3VNFHauYHe8gywoKOrNNVyDH-nBd&sz=w1200" data-cap="Capa STAR-266, lingerie branca (2011)"><figcaption>Capa STAR-266, lingerie branca (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aL-pYJiRk6lrJ_NXxA0sES8_bjSmEw-2&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aL-pYJiRk6lrJ_NXxA0sES8_bjSmEw-2&sz=w1200" data-cap="Capa STAR-279, terninho de professora (2011)"><figcaption>Capa STAR-279, terninho de professora (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-bi6gZN1sgV-fuuiIBtyswB2Jeume2Bh&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-bi6gZN1sgV-fuuiIBtyswB2Jeume2Bh&sz=w1200" data-cap="Capa STAR-286, visual de escritório SOD (2011)"><figcaption>Capa STAR-286, visual de escritório SOD (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1vWIVA9dixkCiymQuDkzxY6dw0Xh5sVB0&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1vWIVA9dixkCiymQuDkzxY6dw0Xh5sVB0&sz=w1200" data-cap="Capa STAR-294, investigadora de terninho (2011)"><figcaption>Capa STAR-294, investigadora de terninho (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1NnrP_HeXfO2cGFXxBJTmp9wvyWspBaRu&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1NnrP_HeXfO2cGFXxBJTmp9wvyWspBaRu&sz=w1200" data-cap="Capa STAR-298, vestido branco em tatame (2011)"><figcaption>Capa STAR-298, vestido branco em tatame (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1vHyGJDXo0clXheF2h64PxDnruFwH6z38&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1vHyGJDXo0clXheF2h64PxDnruFwH6z38&sz=w1200" data-cap="Capa STAR-305, lingerie preta e branca (2011)"><figcaption>Capa STAR-305, lingerie preta e branca (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1gdS1uo0DCz8o-SA6sIo9C9yRfJU5a_5r&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1gdS1uo0DCz8o-SA6sIo9C9yRfJU5a_5r&sz=w1200" data-cap="Capa STAR-320, vestido dourado (2011)"><figcaption>Capa STAR-320, vestido dourado (2011)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1q1KK4fchf8NSN7ht1uj4s8BmY9FRO1jE&sz=w600" alt="SARAH" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1q1KK4fchf8NSN7ht1uj4s8BmY9FRO1jE&sz=w1200" data-cap="Capa STAR-346, SOD卒業旅行inブラジル — despedida no Brasil (2012)"><figcaption>Capa STAR-346, SOD卒業旅行inブラジル — despedida no Brasil (2012)</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Revolution (DVD de imagem, MEG-001)</b><div class="meta" style="text-align:left">Primeiro DVD de imagem, gravado em Okinawa; biquíni/lingerie, pré-estreia adulta.</div></div><div class="meta"><span class="ano">2010</span><br>RIDING / MEGASPARK</div></div><div class="filme" data-grupo="Anos 2010"><div><b>AV Debut SARAH (STAR-243)</b><div class="meta" style="text-align:left">Estreia adulta. O XCity lista 28/10/2011 para &#x27;Sarah AV Debut&#x27; — divergência de catálogo, tratar com ressalva.</div></div><div class="meta"><span class="ano">2010</span><br>SOD Create (SODstar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>人生初！ドキドキ◆露出青姦SEX SARAH (STAR-251)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>貴方だけのご奉仕ソープ嬢 SARAH (STAR-258)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>19歳、性欲、覚醒 SARAH (STAR-266)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>女教師凌●レ●プ SARAH (STAR-279)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>超ドキドキ◆ SOD体験入社 SARAH (STAR-286)</b><div class="meta" style="text-align:left">Melhor avaliada no AVログ (4,60).</div></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>SARAH 美人捜査官 連続絶頂アクメ地獄 (STAR-294)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>愛する夫の目の前で私を犯して…。 SARAH (STAR-298)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>初中出し解禁 ～誘惑痴女スタイル～ SARAH (STAR-305)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>挿入したら5分で発射 SARAH (STAR-314)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>中出し超高級ソープ嬢 SARAH (STAR-320)</b></div><div class="meta"><span class="ano">2011</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>公然ワイセツSEX SARAH (STAR-326)</b></div><div class="meta"><span class="ano">2012</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>超豪華！温泉旅館ソープ (SDDS-022, coletivo SODstar×SODACE)</b></div><div class="meta"><span class="ano">2012</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>監禁飼育された女子校生ペット SARAH (STAR-333)</b></div><div class="meta"><span class="ano">2012</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2010"><div><b>SOD卒業旅行inブラジル SARAH (STAR-346)</b><div class="meta" style="text-align:left">Obra de formatura/despedida, gravada no Brasil; aposentadoria do AV após ela (Wikipédia ja da SOD Create).</div></div><div class="meta"><span class="ano">2012</span><br>SOD Create</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Relançamentos digitais/AIリマスター de STAR-258 e STAR-320</b><div class="meta" style="text-align:left">Remasterizações de catálogo, não retorno à carreira. O XCity lista 16 títulos (2011-2016) com datas repetidas de 01/05/2016, provavelmente relançamento digital.</div></div><div class="meta"><span class="ano">2026</span><br>SOD Create</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b></b> — Nenhum prêmio ou indicação localizado em fontes públicas confiáveis (não confirmado = não inventar). Destaque de catálogo: STAR-286 é a obra mais bem avaliada dela no AVログ/FANZA (4,60).</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece SARAH?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="velicity-von.html"><img src="https://drive.google.com/thumbnail?id=17OYZc1UZy7V34hSNhOuxuZZ-_2emrzDw&sz=w600" alt="Velicity Von" loading="lazy"><b>Velicity Von ➜</b></a><a href="cameron-canada.html"><img src="https://drive.google.com/thumbnail?id=1Di7li5CqCZLywpW20oW1zxpRR7tvbOdY&sz=w600" alt="Cameron Canada" loading="lazy"><b>Cameron Canada ➜</b></a><a href="joyce-oliveira.html"><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w600" alt="Joyce Oliveira" loading="lazy"><b>Joyce Oliveira ➜</b></a><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a><a href="maria-ozawa.html"><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w600" alt="Maria Ozawa" loading="lazy"><b>Maria Ozawa ➜</b></a><a href="mia-khalifa.html"><img src="https://drive.google.com/thumbnail?id=1RRpwW9h6AF4ESUo7KtStyPJZbz8yPWMk&sz=w600" alt="Mia Khalifa" loading="lazy"><b>Mia Khalifa ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>https://xxx.xcity.jp/idol/detail/3288/ — <a href="https://xxx.xcity.jp/idol/detail/3288/" target="_blank" rel="noopener">https://xxx.xcity.jp/idol/detail/3288/</a></li><li>https://www.cyzo.com/2010/11/post_5926_entry.html — <a href="https://www.cyzo.com/2010/11/post_5926_entry.html" target="_blank" rel="noopener">https://www.cyzo.com/2010/11/post_5926_entry.html</a></li><li>https://vamosaobrasil.com/nikkei-beautiful-woman — <a href="https://vamosaobrasil.com/nikkei-beautiful-woman" target="_blank" rel="noopener">https://vamosaobrasil.com/nikkei-beautiful-woman</a></li><li>https://av-log.jp/actress/sarah — <a href="https://av-log.jp/actress/sarah" target="_blank" rel="noopener">https://av-log.jp/actress/sarah</a></li><li>https://actress-db.net/index.php/actress/1008280 — <a href="https://actress-db.net/index.php/actress/1008280" target="_blank" rel="noopener">https://actress-db.net/index.php/actress/1008280</a></li><li>https://www.gravurefit.com/en/profile/sarah/ — <a href="https://www.gravurefit.com/en/profile/sarah/" target="_blank" rel="noopener">https://www.gravurefit.com/en/profile/sarah/</a></li><li>https://ja.wikipedia.org/wiki/SOD%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88 — <a href="https://ja.wikipedia.org/wiki/SOD%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88" target="_blank" rel="noopener">https://ja.wikipedia.org/wiki/SOD%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88</a></li><li>https://thetv.jp/person/1000083741/ — <a href="https://thetv.jp/person/1000083741/" target="_blank" rel="noopener">https://thetv.jp/person/1000083741/</a></li><li>https://avactress.blog.jp/archives/2010-10-27.html — <a href="https://avactress.blog.jp/archives/2010-10-27.html" target="_blank" rel="noopener">https://avactress.blog.jp/archives/2010-10-27.html</a></li><li>https://www.at-mania.com/al/DVD/SARAH/1.html — <a href="https://www.at-mania.com/al/DVD/SARAH/1.html" target="_blank" rel="noopener">https://www.at-mania.com/al/DVD/SARAH/1.html</a></li><li>https://www.idrugstore.jp/product/315304 — <a href="https://www.idrugstore.jp/product/315304" target="_blank" rel="noopener">https://www.idrugstore.jp/product/315304</a></li><li>https://en.aiavmatch.com/actress/1008280 — <a href="https://en.aiavmatch.com/actress/1008280" target="_blank" rel="noopener">https://en.aiavmatch.com/actress/1008280</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="index.html#adm">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial SARAH v1.0 · Site v7.2 — 21/12/2026 03:44</footer>
+<div id="lightbox"><img id="lbImg" alt="SARAH"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Foi descoberta fazendo cosplay de Shin Koihime Musou no Comiket de verão de 2010, onde recebeu cartões de várias produtoras.", "fonte": "cyzo.com"}, {"texto": "Entre o Comiket e a estreia adulta foram cerca de 4 meses: DVD de imagem em outubro e AV Debut em dezembro de 2010.", "fonte": "cyzo.com"}, {"texto": "O DVD de imagem Revolution saiu em 07/10/2010, dia em que ela completou 19 anos, gravado em Okinawa — primeira vez dela na ilha e primeira sessão de biquíni.", "fonte": "at-mania.com"}, {"texto": "Ela declarou sonhar em atuar em programas de variedade para fazer o Japão conhecer melhor o Brasil.", "fonte": "cyzo.com"}, {"texto": "Fã de One Piece, queria ir ao Comiket de inverno de cosplay da Nami — mesmo com o biquíni no frio — e pediu a permissão da agência na entrevista.", "fonte": "cyzo.com"}, {"texto": "Hobbies oficiais: passear com o cachorro, dirigir e andar de moto; habilidade especial declarada: português.", "fonte": "xxx.xcity.jp"}, {"texto": "O blog oficial dela se chamava 'Quarto de Sarah' (サラの部屋) — título em português, do jeitinho brasileiro.", "fonte": "avactress.blog.jp"}, {"texto": "Em 2011 a NPG lançou o produto licenciado Meiki no Shoumei 007 Sarah, com assinatura dela na caixa.", "fonte": "idrugstore.jp"}, {"texto": "A obra de despedida foi gravada no Brasil: a 'viagem de formatura' da SOD, lançada em março de 2012.", "fonte": "ja.wikipedia.org"}, {"texto": "Carreira curtíssima e exclusiva: 14 obras no catálogo FANZA, todas da SOD Create.", "fonte": "av-log.jp"}, {"texto": "Mesmo aposentada desde 2012, a ficha dela no XCity soma 323 favoritos e a SOD relançou títulos dela em AI remaster em 2026.", "fonte": "xxx.xcity.jp"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Onde SARAH nasceu?", "opcoes": ["Japão", "Brasil", "Estados Unidos", "Coreia do Sul"], "certa": 1}, {"pergunta": "Qual é a ascendência dela?", "opcoes": ["Pai brasileiro e mãe japonesa", "Pai japonês e mãe brasileira", "Pais japoneses", "Pai coreano e mãe brasileira"], "certa": 1}, {"pergunta": "Como ela foi descoberta?", "opcoes": ["Num concurso de beleza", "Fazendo cosplay no Comiket", "Num programa de TV", "Pelas redes sociais"], "certa": 1}, {"pergunta": "Qual estúdio lançou a carreira adulta dela?", "opcoes": ["Brasileirinhas", "SOD Create", "kira☆kira", "FALENO"], "certa": 1}, {"pergunta": "Qual foi o primeiro DVD de imagem dela, gravado em Okinawa?", "opcoes": ["AV Debut", "Revolution", "SOD卒業旅行", "Meiki 007"], "certa": 1}, {"pergunta": "Qual personagem ela queria fazer cosplay no Comiket de inverno?", "opcoes": ["Nami (One Piece)", "Sailor Moon", "Asuka (Evangelion)", "Pikachu"], "certa": 0}, {"pergunta": "Qual é a habilidade especial declarada na ficha dela?", "opcoes": ["Inglês", "Português", "Coreano", "Libras"], "certa": 1}, {"pergunta": "Como foi a despedida dela do AV em 2012?", "opcoes": ["Show em Tóquio", "Viagem de formatura gravada no Brasil", "Filme de cinema", "Mudança para os EUA"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<script src="sprites.js?v=7.2" defer></script>
+</body>
+</html>
