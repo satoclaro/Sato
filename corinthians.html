@@ -75,7 +75,8 @@ footer{text-align:center;color:#aaa;padding:26px 12px 40px}
 #golGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:420px;margin:10px auto}
 #golGrid button{background:rgba(168,85,247,.18);color:#fff;border:2px dashed #a855f7;border-radius:12px;padding:20px 4px;font-size:24px;cursor:pointer;min-height:64px}
 #golGrid button:disabled{opacity:.55}
-</style></head><body>
+</style><link rel="stylesheet" href="sprites.css?v=7.0">
+</head><body>
 <div class="stripes"></div>
 <nav id="nav"><button id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menuList">☰ Menu</button><span id="menuAtual">⚫⚪ Seções do Timão</span><div id="menuList" role="menu"></div></nav>
 <header class="hero"><img class="bg" src="https://drive.google.com/thumbnail?id=1QI3agE5RNH3jXpROfa7JD-ZRcLdrpfHx&sz=w900" alt="Neo Química Arena lotada pela Fiel">
@@ -98,7 +99,7 @@ footer{text-align:center;color:#aaa;padding:26px 12px 40px}
 <footer><div class="stripes" style="margin-bottom:14px"></div>
 <p>🏴🏳️ Aqui é Corinthians! Seção especial com História, Títulos, Jogos Marcantes, Ídolos, Times Campeões, Estádios, Torcida, Clássicos, Base, Brabas, Camisas Marcantes e Evolução do Escudo, lista completa de 54 títulos com ficha de campanha clicável, Recordes, Galeria, ranking, comparador, linha do tempo, pênaltis e quiz de 62 perguntas. Dados conferidos até 16/12/2026 (Paulista 2025, tetra da Copa do Brasil 2025, Supercopa Rei 2026 e os títulos Sub-17 de 2026 incluídos).</p>
 <p class="muted">Lacunas honestas: são 77 assets locais (60 fotos JPG, 13 WEBP e 4 GIFs animados com selo 🎞️), incluindo 11 fotos novas dos ídolos históricos e 11 das camisas marcantes/painel de escudos, conferidas uma a uma; nos títulos antigos (Paulistas das primeiras décadas e Rio-São Paulo), escalações jogo a jogo e depoimentos nem sempre têm registro público completo — a lacuna é declarada na própria ficha, sem texto genérico; nas fichas de Times Campeões, Base e Camisas, algumas fotos são do ídolo/troféu/estádio relacionado ao tema (legenda no cartão), pois não foi localizada foto própria e confiável de cada escalação; contagens históricas de jogos/gols variam um pouco entre fontes e são apresentadas com essa ressalva; o elenco atual foi conferido em 15/12/2026 e pode mudar na janela de transferências.</p>
-<p><b>Fernando Sato - Versão 1.2 - 16/12/2026 21:43</b> <span id="hora"></span></p></footer>
+<p><b>Fernando Sato - Versão 1.2 - 16/12/2026 21:43</b> <span id="hora"></span></p><p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </main>
 <div id="lightbox" role="dialog" aria-label="Foto ampliada"><img id="lbImg" alt=""><div id="lbCap"></div><div class="lbBtns"><button class="btn ghost" onclick="lbNav(-1)">◀ Anterior</button><button class="btn y" onclick="lbClose()">Fechar ✕</button><button class="btn ghost" onclick="lbNav(1)">Próxima ▶</button></div></div>
 <div id="confetti"></div><button id="topBtn" aria-label="Voltar ao topo" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
@@ -639,4 +640,5 @@ $('#hora').textContent='· '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digi
 <script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
 document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var src=t.getAttribute('src')||'';if(src.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=src.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body></html>

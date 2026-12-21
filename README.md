@@ -219,3 +219,6 @@ Coloque o arquivo na pasta do site (ex.: `roms/mario.zip`) e crie um link na se�
 ```html
 <a href="roms/mario.zip" download>Baixar Mario.zip</a>
 ```
+
+## v7.0 — 21/12/2026 01:45
+Sprites pixel em todas as páginas: flutuante sorteado a cada carregamento, paisagem pixel + faixa Pac-Man antes do rodapé, moeda girando, ícones nos títulos; Games reforçada com cena, fileira interativa de 20 sprites e 4 referências. Assets no Drive `site/assets/sprites-pixel` (100 sprites recortados + 2 montagens + 4 referências). Novos arquivos: `sprites.css`, `sprites.js`.

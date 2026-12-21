@@ -170,6 +170,7 @@ footer{border-top:2px solid var(--roxo);margin-top:44px;padding:18px 0 8px;color
 #menuSel{display:block;max-width:230px}
 @media(max-width:760px){#menuSel{max-width:none}}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <div class="fog" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -351,7 +352,7 @@ footer{border-top:2px solid var(--roxo);margin-top:44px;padding:18px 0 8px;color
 <footer>
 <b style="color:var(--amarelo)">Seção Zumbi</b> — filmes, jogos, George Romero e as 9 seções do Universo Zumbi<br>
 Versão v1.2 · 16/12/2026 às 17:25 · As 9 seções do Universo Zumbi dentro da Seção Zumbi: Séries, Animes e Mangás, Quadrinhos/HQs, Livros, Música, Jogos de Tabuleiro e RPG, Zumbi no Brasil, Cultura Pop e Eventos e Ciência e Origem — 73 itens, todos os personagens com foto. Pôsteres, fotos e GIFs dos respectivos filmes, jogos e obras, para fins de fã e estudo.
-</footer>
+<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="painel" id="modalPainel"></div></div>
@@ -1141,5 +1142,6 @@ go("inicio");
 <script>/* Drive thumbnail: tenta de novo com espera crescente se falhar (limite temporário) */
 document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var src=t.getAttribute('src')||'';if(src.indexOf('drive.google.com/thumbnail')<0)return;var n=+(t.dataset.retry||0);if(n>=8)return;t.dataset.retry=n+1;var base=src.split('&retry=')[0];setTimeout(function(){t.src=base+'&retry='+(n+1)},800*(n+1)+Math.random()*800)},true);
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>

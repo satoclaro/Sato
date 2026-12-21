@@ -84,6 +84,7 @@ a{color:var(--amarelo)}
 @media(max-width:420px){.capa{flex-basis:100px}.corpo{padding:14px 13px 16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <header class="topo">
@@ -135,7 +136,7 @@ a{color:var(--amarelo)}
 <footer class="rodape">
 <p class="versao">Fernando Sato — O que assistir hoje v1.0 — site v5.7 — 20/12/2026 16:32</p>
 <p>Games • Galeria • Timão • Trabalho • Aparelhos • Séries • Filmes • Corinthians • Zumbi • Música • Prompts Muse • O que assistir hoje • Download • Links • ADM • Contato</p>
-</footer>
+<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTexto"></span><button type="button" id="toastDesfazer">Desfazer</button></div>
 
@@ -310,5 +311,6 @@ window.__assistir = { TITULOS, PLATAFORMAS, estado, alternar, render,
   visiveis: () => document.querySelectorAll(".cartao").length,
   assistidos: () => [...assistidos] };
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>

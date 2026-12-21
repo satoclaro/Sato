@@ -47,7 +47,8 @@ figcaption{color:#ddd6fe;font-size:14px;margin-top:5px;font-weight:700}
 footer{text-align:center;color:#a78bfa;padding:26px 10px 6px;font-size:14px}
 @media(max-width:560px){.traits{grid-template-columns:1fr}h1{font-size:30px}.card{padding:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body><div class="wrap">
+</style><link rel="stylesheet" href="sprites.css?v=7.0">
+</head><body><div class="wrap">
 <header><div class="logo">FERNANDO <span>SATO</span></div>
 <div class="menu"><button id="btnMenu" aria-expanded="false" aria-controls="menuNav">☰ Menu</button>
 <nav id="menuNav">
@@ -95,7 +96,7 @@ footer{text-align:center;color:#a78bfa;padding:26px 10px 6px;font-size:14px}
 <h3>🎨 Desenhos da Saori</h3><p class="hint">Toca num desenho pra ampliar.</p><div class="desenhos"><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1TysJR-ZZoVEflrHqtj9ZayUBAbNvJJne&sz=w600" alt="Desenho: Opa" loading="lazy" onclick="zoom(this)"><figcaption>Opa</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1HMcjHvmrNLVu6PQikV8IsyYQdUf4Th1H&sz=w600" alt="Desenho: LEGAL!" loading="lazy" onclick="zoom(this)"><figcaption>LEGAL!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1wzFkeyQsHaIE5oYceAYDj-8Zh-piZkNK&sz=w600" alt="Desenho: KKKK!" loading="lazy" onclick="zoom(this)"><figcaption>KKKK!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=11UJrndFy0PdXBTHKf7s_WWTs08HiUapT&sz=w600" alt="Desenho: AMO!" loading="lazy" onclick="zoom(this)"><figcaption>AMO!</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1PmnabS9KMPUD1hlSdnMvEgDNAzbAwHxb&sz=w600" alt="Desenho: UÉ?" loading="lazy" onclick="zoom(this)"><figcaption>UÉ?</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1REKQ8fT0v285cNr3xPNR8CWFH7E2r1Gs&sz=w600" alt="Desenho: Tchau" loading="lazy" onclick="zoom(this)"><figcaption>Tchau</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1cq4Z--_NSWPT2bQZIHTwYOjzuPRmMR1U&sz=w600" alt="Desenho: Bebendo refrigerante" loading="lazy" onclick="zoom(this)"><figcaption>Bebendo refrigerante</figcaption></figure><figure class="desenho"><img src="https://drive.google.com/thumbnail?id=1vIkV5bOs24O8h7AHzFSYrQtOecttJKFN&sz=w600" alt="Desenho: Pensando" loading="lazy" onclick="zoom(this)"><figcaption>Pensando</figcaption></figure></div>
 </section>
 </main>
-<footer>Família v1.0 — parte do site do Fernando Sato. Feita com carinho pros filhos. 💜</footer>
+<footer>Família v1.0 — parte do site do Fernando Sato. Feita com carinho pros filhos. 💜<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 <div class="reacao" id="reacao" onclick="this.classList.remove('on')"><img id="reacaoImg" alt="Reação animada"></div>
 <div id="zoom" onclick="this.classList.remove('on')"><img id="zoomImg" alt="Desenho ampliado"></div>
@@ -122,4 +123,5 @@ function zoom(img){const z=document.getElementById('zoom');document.getElementBy
 const nav=document.getElementById('menuNav'),btnMenu=document.getElementById('btnMenu');
 btnMenu.onclick=()=>{const a=nav.classList.toggle('aberto');btnMenu.setAttribute('aria-expanded',a)};
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))nav.classList.remove('aberto')});
-</script></body></html>
+</script><script src="sprites.js?v=7.0" defer></script>
+</body></html>

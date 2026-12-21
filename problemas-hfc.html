@@ -75,6 +75,7 @@ a{color:var(--amarelo)}
 .voltar-topo.visivel{opacity:1;pointer-events:auto;transform:none}
 .vazio{display:none;background:var(--cartao);border:1px dashed var(--roxo);border-radius:16px;padding:22px;text-align:center;color:var(--texto);font-weight:700;margin-top:16px}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body id="topo">
 <header class="topo">
@@ -148,7 +149,7 @@ a{color:var(--amarelo)}
   <footer class="rodape">
     <p class="versao">Problemas e Soluções — HFC v1.3 • 20/12/2026 23:04</p>
     <p>Experiência de campo anonimizada + pesquisa técnica • sem dados de cliente</p>
-  </footer>
+  <p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </main>
 <button class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
 <script>
@@ -193,5 +194,6 @@ window.addEventListener("scroll",mostrarTopo,{passive:true});mostrarTopo();
 voltarTopo.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 render();
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>

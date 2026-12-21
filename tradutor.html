@@ -92,6 +92,7 @@ a{color:var(--amarelo)}
 :focus-visible{outline:2px solid var(--amarelo);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="sprites.css?v=7.0">
 </head>
 <body>
 <header class="topo">
@@ -142,7 +143,7 @@ a{color:var(--amarelo)}
 <footer class="rodape">
 <p class="versao">Fernando Sato — Tradutor técnico v1.0 no site — site v5.7 — 20/12/2026 16:32</p>
 <p>Games • Galeria • Timão • Trabalho • Aparelhos • Séries • Filmes • Corinthians • Zumbi • Música • Prompts Muse • O que assistir hoje • Tradutor técnico • Download • Links • ADM • Contato</p>
-</footer>
+<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 
 <div class="tela-cheia" id="telaCheia" role="dialog" aria-modal="true" aria-label="Explicação em tela cheia">
 <div class="tela-interna">
@@ -356,5 +357,6 @@ window.__tradutor = { CARTOES, render, abrir, fechar,
   visiveis: () => document.querySelectorAll(".cartao").length,
   favoritos: () => [...favoritos], proprias: () => proprias.length };
 </script>
+<script src="sprites.js?v=7.0" defer></script>
 </body>
 </html>
