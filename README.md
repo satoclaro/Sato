@@ -1,3 +1,6 @@
+## v6.4 — 20/12/2026 21:46
+- Passeio (passeio.html) e Biblioteca Visual (biblioteca-visual.html) como cópias estáticas, cartões na seção Links (37 links), marcas só no navegador.
+
 ## v6.3 — 20/12/2026 21:35
 - Dashboard (dashboard.html) com as 10 ideias aprovadas + visitas/online pelo Abacus (sem conta); contadores também no rodapé da principal; link do dashboard dentro do ADM.
 
