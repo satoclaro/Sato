@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Seção XXX — Fernando Sato</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0a0812;color:#f2efff;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+  .topo{position:sticky;top:0;z-index:5;background:rgba(10,8,18,.94);border-bottom:1px solid #4c2a85;padding:12px 16px;display:flex;align-items:center;gap:12px}
+  .logo{font-weight:900;letter-spacing:.04em;font-size:1.05rem;white-space:nowrap}
+  .logo b{color:#a855f7}
+  .btn-voltar{margin-left:auto;background:#ffcc00;color:#241433;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center}
+  .container{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+  h1{color:#ffcc00;font-size:1.6rem;margin:6px 0 4px}
+  .sub{color:#d8c9f5;margin:0 0 6px}
+  .xxx-busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #a855f7;background:#160a2b;color:#fff;font-size:1rem;margin:10px 0}
+  .xxx-filtros{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+  .xxx-filtro{background:#2a1450;color:#fff;border:1px solid #4c2a85;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+  .xxx-filtro.on{background:#facc15;color:#241433}
+  .xxx-contador{color:#d8c9f5;font-size:.9rem}
+  .xxx-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:12px}
+  .xxx-cartao{display:block;background:#1e0f3d;border:1px solid #a855f7;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+  .xxx-cartao img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+  .xxx-cartao span.xxx-sem-foto{display:flex;height:190px;align-items:center;justify-content:center;font-size:4rem;background:#2a1450}
+  .xxx-cartao strong{display:block;padding:12px 14px 2px;color:#facc15;font-size:1.05rem}
+  .xxx-cartao span{display:block;padding:0 14px;color:#d8c9f5;font-size:.88rem}
+  .xxx-cartao em{display:block;margin:12px 14px 14px;background:#facc15;color:#241433;font-style:normal;font-weight:800;text-align:center;border-radius:10px;padding:10px}
+  .trava{background:#1e0f3d;border:2px solid #a855f7;border-radius:16px;padding:22px;text-align:center;margin-top:28px}
+  .trava p{color:#d8c9f5}
+  .rodape{color:#d8c9f5;text-align:center;font-size:.85rem;padding:0 16px 28px}
+  @media(max-width:560px){.xxx-grade{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}h1{font-size:1.35rem}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <span class="logo">FERNANDO <b>SATO</b></span>
+  <a class="btn-voltar" href="index.html#adm">← Voltar ao ADM</a>
+</header>
+<main class="container">
+  <div id="xxxTrava" class="trava" hidden>
+    <h1>🔞 Seção XXX</h1>
+    <p>Esta área abre só depois da senha do ADM.</p>
+    <a class="btn-voltar" href="index.html#adm" style="margin-left:0">Entrar pelo ADM ▶</a>
+  </div>
+  <div id="xxxConteudo" hidden>
+    <h1>🔞 Seção XXX</h1>
+    <p class="sub">46 páginas especiais + rankings + galeria de funk. Página separada pra principal continuar leve.</p>
+    <input id="xxxBusca" class="xxx-busca" type="search" placeholder="🔎 Buscar atriz, rankings ou funk..." aria-label="Buscar na Seção XXX">
+    <div id="xxxFiltros" class="xxx-filtros"></div>
+    <p id="xxxContador" class="xxx-contador"></p>
+    <div id="xxxGrade" class="xxx-grade"></div>
+  </div>
+</main>
+<p class="rodape">Fernando Sato - Versão 7.3 - 21/12/2026 17:12</p>
+<script>
+// Trava: a grade (xxx.js, com os dados) só é carregada com sessão ADM ativa.
+// Sem sessão, nenhum nome/foto é montado nem baixado.
+(function(){
+  if(sessionStorage.getItem("sato_adm")==="1"){
+    document.getElementById("xxxConteudo").hidden = false;
+    var s = document.createElement("script");
+    s.src = "xxx.js?v=7.3";
+    document.body.appendChild(s);
+  } else {
+    document.getElementById("xxxTrava").hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
