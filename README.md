@@ -1,3 +1,7 @@
+## v8.2 — 22/12/2026 14:43 — Home da Seção Games enxuta
+
+A pedido do Fernando com prints do moto g04s: removido o bloco pixel decorativo da home da Games (paisagem, fileira de personagens e 4 cartões de referência, com o JS/CSS só dele em sprites.js/sprites.css) e o parágrafo abaixo do título SEÇÃO GAMES. Título, busca e chips mantidos. Seção Games v1.8.
+
 ## v8.1 — 22/12/2026 14:27 — Top Games: Top 100 de cada console
 
 Página nova `top-games.html` (+ `top-games.js` e `top-games-dados/<console>.js`, um arquivo por console carregado só ao abrir a aba): Top 100 dos 15 consoles, 1.500 posições, capa real conferida, critério declarado na página (crítica, vendas, influência, história). 189 jogos já estão na Seção Games (selo + ficha); 1.311 capas novas em Assets Top Games no Drive. Chip e cartão na Seção Games (v1.7).
