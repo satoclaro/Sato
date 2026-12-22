@@ -1,3 +1,7 @@
+## v8.5 — 22/12/2026 16:44 — Busca Sato na Cloudflare
+
+Cartão Busca Sato da seção Links trocado do Replit para https://sato-apps.satoclaro78.workers.dev/busca.
+
 ## v8.4 — 22/12/2026 16:32 — Apps novos na seção Links
 
 Hub Apps Sato + 8 apps Cloudflare (Extrato, Encurtador, Status, Contador, Quiz, Mural da Família, Tradutor de Etiqueta, Calendário do Corinthians) + Busca Sato (Replit) na seção Links (49 links). Monitor Sato fora: sem URL pública confirmada.
