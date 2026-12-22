@@ -134,7 +134,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .mininav button{background:var(--card2);border:1px solid var(--linha);color:var(--texto);border-radius:999px;padding:8px 13px;cursor:pointer;font-size:.86rem;min-height:40px}
 .mininav button:active{background:var(--roxo2)}
 .gifbox{margin:14px 0;text-align:center}
-.gifbox img{max-width:100%;width:520px;border-radius:14px;border:2px solid var(--roxo);background:#000}
+.gifbox img{max-width:100%;width:520px;max-height:300px;object-fit:contain;border-radius:14px;border:2px solid var(--roxo);background:#000}
 .gifbox figcaption{color:var(--muted);font-size:.86rem;margin-top:7px}
 .elenco-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:11px;margin:10px 0}
 @media(max-width:480px){.elenco-grid{grid-template-columns:repeat(2,1fr)}}
@@ -183,14 +183,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .personagens-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px;margin:10px 0}
 @media(max-width:480px){.personagens-grid{grid-template-columns:repeat(2,1fr)}}
 .personagem .pers-foto{position:relative;display:block}
-.personagem img{width:100%;height:150px;object-fit:cover;background:#0a0512;display:block}
+.personagem img{width:100%;height:150px;object-fit:contain;background:#0a0512;display:block}
 .personagem .foto-tipo{position:absolute;left:7px;bottom:7px;background:rgba(13,7,20,.85);border:1px solid var(--amarelo);color:var(--amarelo);font-size:.66rem;font-weight:700;border-radius:999px;padding:2px 8px}
 .personagem .pers-nome{display:block;font-size:.98rem;color:var(--amarelo);line-height:1.25}
 .personagem .pers-ator{display:block;color:var(--texto);font-size:.84rem;margin-top:2px}
 .personagem .pers-desc{display:block;color:var(--muted);font-size:.83rem;line-height:1.45;margin-top:5px}
 .personagem.aberto img{height:230px}
 </style>
-<link rel="stylesheet" href="sprites.css?v=7.0">
+<link rel="stylesheet" href="sprites.css?v=7.6">
 <link rel="preconnect" href="https://drive.google.com">
 </head>
 <body>

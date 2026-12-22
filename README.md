@@ -1,3 +1,7 @@
+## v7.6 — 22/12/2026 16:37
+
+Revisão do tamanho das fotos do site inteiro em tela de celular (pedido do Fernando): carrosséis da principal proporcionais 16/9 com foto inteira sem corte, pôster de Séries menor (420→320px), atores/personagens/episódios de Séries e personagens de Filmes inteiros (contain), fotos do Passeio inteiras, teto de altura em Corinthians (escudo/GIF/fotos), Família (GIFs/desenhos em grade uniforme), Zumbi e Música (fotos grandes), sprites pixel com teto e referências inteiras. Sem mudar conteúdo; páginas XXX não mexidas nesta versão.
+
 ## v7.5 — 22/12/2026 13:34
 
 Correção dos sprites gigantes nas páginas da seção XXX do ADM (prints do Fernando na página da Mia Khalifa): as 48 páginas (46 atrizes + rankings + funk) carregavam sprites.js sem sprites.css, então o ícone pixel dos títulos abria no tamanho natural da imagem. Adicionado o link do sprites.css nas 48; sprites mantidos, pequenos e proporcionais ao título, sem mexer em conteúdo.

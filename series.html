@@ -38,7 +38,7 @@ h2.sec span{color:var(--roxo)}
 .card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .card.oculto{display:none}
 .poster{position:relative;background:#000;cursor:zoom-in;border:0;padding:0;display:block;width:100%}
-.poster img{width:100%;height:420px;object-fit:contain;display:block;background:#0a0714}
+.poster img{width:100%;height:320px;object-fit:contain;display:block;background:#0a0714}
 .badge{position:absolute;top:12px;left:12px;background:var(--amarelo);color:#241a00;font-weight:800;font-size:.78rem;padding:5px 12px;border-radius:999px}
 .nota{position:absolute;top:12px;right:12px;background:rgba(13,10,22,.88);border:1px solid var(--roxo);color:#fff;font-weight:800;font-size:.85rem;padding:5px 12px;border-radius:999px}
 .nota b{color:var(--amarelo)}
@@ -75,7 +75,7 @@ h2.sec span{color:var(--roxo)}
 .frase{font-style:italic;background:rgba(250,204,21,.08);border-radius:12px;padding:12px 14px;margin:6px 0}
 .painel{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--linha);border-radius:20px;padding:22px}
 .sorteio-resultado{text-align:center;padding:10px 0 4px}
-.sorteio-resultado img{max-height:340px;max-width:100%;border-radius:14px;object-fit:contain;cursor:zoom-in}
+.sorteio-resultado img{max-height:300px;max-width:100%;border-radius:14px;object-fit:contain;cursor:zoom-in}
 .sorteio-resultado h3{font-size:1.6rem;margin:12px 0 2px}
 table{width:100%;border-collapse:collapse;font-size:.95rem}
 th,td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--linha)}
@@ -119,7 +119,7 @@ footer{text-align:center;color:var(--muted);margin-top:52px;padding-top:20px;bor
 .temp-painel h5{margin:0 0 4px;font-size:1.15rem;color:#fff}
 .temp-painel .temp-meta{color:var(--amarelo);font-weight:700;font-size:.9rem;margin:0 0 10px}
 .temp-foto{display:block;width:100%;border:0;padding:0;background:#0a0714;border-radius:14px;cursor:zoom-in;margin-bottom:6px}
-.temp-foto img{width:100%;max-height:380px;object-fit:contain;display:block;border-radius:14px}
+.temp-foto img{width:100%;max-height:300px;object-fit:contain;display:block;border-radius:14px}
 .temp-foto-leg{color:var(--muted);font-size:.82rem;text-align:center;margin:0 0 10px}
 .temp-painel h6{margin:14px 0 4px;color:var(--amarelo);font-size:.98rem}
 .temp-painel p{margin:4px 0}
@@ -159,7 +159,7 @@ html{scroll-padding-top:150px}
 .marquee-trilho{display:flex;gap:10px;width:max-content;animation:marquee 55s linear infinite}
 .marquee:active .marquee-trilho{animation-play-state:paused}
 .marquee-item{border:2px solid var(--linha);border-radius:14px;background:#0a0714;flex:0 0 auto;position:relative;display:block}
-.marquee img{height:120px;width:84px;object-fit:cover;display:block;border-radius:12px}
+.marquee img{height:120px;width:84px;object-fit:contain;background:#0a0714;display:block;border-radius:12px}
 .marquee-item>span{position:absolute;bottom:4px;right:6px;font-size:1.15rem;text-shadow:0 1px 4px #000}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .icones-nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
@@ -180,7 +180,7 @@ html{scroll-padding-top:150px}
 .elenco-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:8px}
 @media(max-width:560px){.elenco-grid{grid-template-columns:repeat(2,1fr)}}
 .ator-card{background:var(--bg2);border:2px solid var(--linha);border-radius:16px;overflow:hidden;text-align:left;color:var(--texto);cursor:pointer;padding:0;font-family:inherit;width:100%}
-.ator-card img{width:100%;height:170px;object-fit:cover;object-position:top center;display:block;background:#0a0714}
+.ator-card img{width:100%;height:170px;object-fit:contain;display:block;background:#0a0714}
 .ator-card .ator-info{padding:9px 11px}
 .ator-card b{display:block;font-size:.92rem;line-height:1.25}
 .ator-card .personagem{color:var(--amarelo);font-size:.82rem;display:block;margin-top:2px}
@@ -245,7 +245,7 @@ html{scroll-padding-top:150px}
 /* ===== v1.5: personagens e fotos dentro de cada temporada/episódio ===== */
 .personagens-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin:8px 0 4px}
 .personagem-card{background:var(--bg2);border:2px solid var(--linha);border-radius:14px;overflow:hidden;text-align:left;color:var(--texto);cursor:pointer;padding:0;font-family:inherit;width:100%}
-.personagem-card img{width:100%;height:104px;object-fit:cover;object-position:top center;display:block;background:#0a0714}
+.personagem-card img{width:100%;height:104px;object-fit:contain;display:block;background:#0a0714}
 .personagem-card .p-info{padding:7px 9px;display:block}
 .personagem-card b{display:block;font-size:.82rem;line-height:1.25;color:var(--amarelo)}
 .personagem-card .p-ator{display:block;font-size:.74rem;color:var(--muted);margin-top:2px;line-height:1.3}
@@ -255,7 +255,7 @@ html{scroll-padding-top:150px}
 .personagem-card .toque{display:block;color:var(--muted);font-size:.68rem;margin-top:5px}
 .fotos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:8px 0 4px}
 .fotos-grid button{border:2px solid var(--linha);border-radius:12px;overflow:hidden;padding:0;background:#0a0714;cursor:zoom-in;font-family:inherit;color:var(--muted)}
-.fotos-grid img{width:100%;height:74px;object-fit:cover;display:block}
+.fotos-grid img{width:100%;height:74px;object-fit:contain;background:#0a0714;display:block}
 .fotos-grid span{display:block;font-size:.66rem;padding:4px 6px;line-height:1.25;text-align:left}
 .guia-controles{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 .guia-controles select{flex:1 1 170px;min-height:48px;border-radius:12px;border:2px solid var(--linha);background:var(--bg2);color:var(--texto);padding:0 12px;font-size:.95rem;font-family:inherit}
@@ -268,7 +268,7 @@ html{scroll-padding-top:150px}
 .temp-nav button:active{background:var(--roxo);color:#fff}
 .ep-personagens{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:7px;margin:8px 0 2px}
 .ep-personagens figure{margin:0;background:var(--card);border:1px solid var(--linha);border-radius:10px;overflow:hidden}
-.ep-personagens img{width:100%;height:64px;object-fit:cover;object-position:top center;display:block;max-width:none;border:0;border-radius:0}
+.ep-personagens img{width:100%;height:64px;object-fit:contain;background:#0a0714;display:block;max-width:none;border:0;border-radius:0}
 .ep-personagens figcaption{font-size:.68rem;line-height:1.25;padding:5px 6px;color:#e6defc}
 .ep-personagens figcaption b{color:var(--amarelo);display:block}
 .temp-painel span{background:none;border:0;padding:0;text-align:left}
@@ -285,7 +285,7 @@ html{scroll-padding-top:150px}
 .sentai-item a{color:var(--amarelo);font-weight:700}
 .sentai-selo{display:inline-block;background:var(--amarelo);color:#1a0533;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:800;opacity:1}
 </style>
-<link rel="stylesheet" href="sprites.css?v=7.0">
+<link rel="stylesheet" href="sprites.css?v=7.6">
 <link rel="preconnect" href="https://drive.google.com">
 </head>
 <body>

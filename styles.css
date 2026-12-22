@@ -35,8 +35,8 @@ a{color:inherit}
 .secao-cabecalho p{color:var(--muted)}
 /* Carrossel */
 .carrossel{position:relative;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--borda)}
-.carrossel .slides{position:relative;height:360px}
-.carrossel .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.carrossel .slides{position:relative;width:100%;aspect-ratio:16/9;max-height:360px}
+.carrossel .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:0;transition:opacity .6s}
 .carrossel .slides img.ativo{opacity:1}
 .seta{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(0,0,0,.6);color:#fff;border:0;width:42px;height:42px;border-radius:50%;font-size:1.6rem;cursor:pointer}
 .seta.prev{left:12px}.seta.next{right:12px}
@@ -45,7 +45,7 @@ a{color:inherit}
 .dots button.ativo{background:#fff}
 .legenda-carrossel{font-size:.85rem;color:var(--muted);margin-top:8px;text-align:center}
 .carrossel-secao{margin-bottom:28px}
-.carrossel-secao .slides{height:320px}
+.carrossel-secao .slides{width:100%;aspect-ratio:16/9;max-height:320px}
 /* Blocos */
 .grid-blocos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .bloco{background:var(--card);border:1px solid var(--borda);border-radius:14px;padding:20px}
@@ -85,15 +85,15 @@ a{color:inherit}
   .menu{display:none;position:absolute;top:64px;left:0;right:0;background:#0f1115;flex-direction:column;padding:16px;border-bottom:1px solid var(--borda)}
   .menu.aberto{display:flex}
   .menu-mobile{display:block}
-  .carrossel .slides{height:260px}
-  .carrossel-secao .slides{height:240px}
+  .carrossel .slides{height:auto}
+  .carrossel-secao .slides{height:auto}
 }
 
 .bloco-largo{grid-column:1/-1}
 
-.banner-secao{width:100%;display:block;border-radius:16px;border:1px solid var(--borda);margin-bottom:28px;aspect-ratio:16/9;object-fit:cover;background:#000}
+.banner-secao{width:100%;display:block;border-radius:16px;border:1px solid var(--borda);margin-bottom:28px;aspect-ratio:16/9;object-fit:contain;background:#000}
 
-.bloco-banner{width:100%;display:block;border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;background:#000}
+.bloco-banner{width:100%;display:block;border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:contain;background:#000}
 
 /* Fundo Neon Glyphs (inspirado no componente do React Bits) na seção Links */
 .secao-neon{position:relative;overflow:hidden;background:#070a12}
@@ -125,7 +125,7 @@ a{color:inherit}
 .secao-grade{position:relative;overflow:hidden;background:#0b0e14}
 .secao-grade #gridMotion{position:absolute;inset:-12% -6%;transform:rotate(-7deg);display:flex;flex-direction:column;gap:10px;justify-content:center;pointer-events:none;opacity:.55}
 .secao-grade .grade-fileira{display:flex;gap:10px;width:max-content;will-change:transform}
-.secao-grade .grade-tile{width:150px;height:84px;object-fit:cover;border-radius:10px;flex:0 0 auto;filter:brightness(.75) saturate(.9)}
+.secao-grade .grade-tile{width:150px;height:84px;object-fit:contain;background:#000;border-radius:10px;flex:0 0 auto;filter:brightness(.75) saturate(.9)}
 .secao-grade .container{position:relative;z-index:1}
 .secao-grade .bloco{background:rgba(15,19,29,.86);backdrop-filter:blur(3px)}
 @media (min-width:760px){.secao-grade .grade-tile{width:210px;height:118px}}
@@ -274,7 +274,7 @@ html{scrollbar-gutter:stable}
 .assistir-chips span{border:1px solid #a855f7;color:#e9d5ff;border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:700}
 .btn-assistir{margin-top:14px;background:#ffcc00;color:#241433;min-height:48px;display:inline-flex;align-items:center}
 .assistir-capa{flex:0 0 150px;display:flex;flex-direction:column;gap:8px;text-decoration:none}
-.assistir-capa img{width:150px;aspect-ratio:2/3;object-fit:cover;border-radius:12px;border:1px solid #a855f7;display:block}
+.assistir-capa img{width:150px;aspect-ratio:2/3;object-fit:contain;background:#241433;border-radius:12px;border:1px solid #a855f7;display:block}
 .assistir-capa-legenda{font-size:.82rem;color:#e9d5ff;text-align:center;font-weight:700}
 .assistir-capa.sem-capa::before{content:"🍿 Rio 2";display:flex;align-items:center;justify-content:center;width:150px;aspect-ratio:2/3;border-radius:12px;border:1px solid #a855f7;background:linear-gradient(160deg,#7e22ce,#a855f7 55%,#ffcc00);color:#fff;font-weight:900;text-align:center;padding:10px;box-sizing:border-box}
 @media(max-width:560px){
