@@ -15,7 +15,7 @@ function burst(x,y){
 function floater(){
   var el=document.createElement('button');el.type='button';el.className='sp-floater';el.setAttribute('aria-label','Sprite pixel flutuante — toque para pular');
   var im=img(rnd(D.floaters),'sp-floater-img','Sprite pixel');im.loading='eager';el.appendChild(im);
-  var dir=Math.random()<0.5?1:-1, size=54+Math.random()*30;
+  var dir=Math.random()<0.5?1:-1, size=34+Math.random()*16;
   el.style.width=size+'px';el.style.height=size+'px';
   el.style.top=(12+Math.random()*55)+'vh';
   if(dir<0)im.style.transform='scaleX(-1)';
@@ -35,8 +35,19 @@ function scenery(){
   var foot=document.querySelector('footer');if(!foot)return;
   var wrap=document.createElement('div');wrap.className='sp-scenery';wrap.setAttribute('aria-hidden','true');
   var pac=document.createElement('div');pac.className='sp-pac-track';pac.appendChild(img(D.pacmanFaixa,'sp-pac-img'));
+  var landWrap=document.createElement('div');landWrap.className='sp-land-wrap';
   var land=img(D.paisagem,'sp-landscape');land.alt='';
-  wrap.appendChild(pac);wrap.appendChild(land);
+  if(Math.random()<0.5)land.style.transform='scaleX(-1)';
+  landWrap.appendChild(land);
+  var pool=D.floaters.concat(D.strip,D.icons),n=5+Math.floor(Math.random()*4),used={};
+  for(var i=0;i<n;i++){var src=rnd(pool);if(used[src])continue;used[src]=1;
+    var sp=img(src,'sp-land-sprite');var sz=26+Math.random()*20;
+    sp.style.width=sz+'px';sp.style.height=sz+'px';
+    sp.style.left=(2+Math.random()*92)+'%';
+    sp.style.bottom=(Math.random()*38)+'%';
+    if(Math.random()<0.5)sp.style.transform='scaleX(-1)';
+    landWrap.appendChild(sp);}
+  wrap.appendChild(pac);wrap.appendChild(landWrap);
   foot.parentNode.insertBefore(wrap,foot);
 }
 idle(scenery);
