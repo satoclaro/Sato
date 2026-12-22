@@ -1,3 +1,7 @@
+## v8.1 — 22/12/2026 14:27 — Top Games: Top 100 de cada console
+
+Página nova `top-games.html` (+ `top-games.js` e `top-games-dados/<console>.js`, um arquivo por console carregado só ao abrir a aba): Top 100 dos 15 consoles, 1.500 posições, capa real conferida, critério declarado na página (crítica, vendas, influência, história). 189 jogos já estão na Seção Games (selo + ficha); 1.311 capas novas em Assets Top Games no Drive. Chip e cartão na Seção Games (v1.7).
+
 ## v8.0 — 22/12/2026 14:25
 
 Jogos Especiais de 14 para 15 seções: cartão novo da Seção StarCraft v1.0 (do StarCraft de 1998 ao StarCraft II, Terranos, Zergs e Protoss no setor Koprulu, Raynor, Kerrigan e a Rainha das Lâminas, Brood War e o esporte nacional da Coreia do Sul; capa norte-americana original do PC de 1998, variante Protoss, inteira do Drive), contagem automática no catálogo (StarCraft 1). Busca acha o cartão novo; o StarCraft do PC ganhou o selo Ver Seção Especial StarCraft. Seção Games v1.6.

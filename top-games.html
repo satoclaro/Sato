@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Games — Top 100 de cada console | Fernando Sato</title>
+<meta name="description" content="Top 100 jogos de cada um dos 15 consoles da Seção Games: 1.500 posições com capa real, ano, gênero e o porquê de cada posição.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda)}
+.topo-in{max-width:900px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px}
+.voltar{margin-left:auto}
+.wrap{max-width:900px;margin:0 auto;padding:0 14px 48px}
+.hero{text-align:center;padding:28px 6px 6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(1.9rem,7vw,3rem);color:var(--amarelo);line-height:1.1}
+.sub{color:var(--muted);max-width:640px;margin:8px auto}
+.criterio{background:var(--cartao);border:1px solid var(--borda);border-left:4px solid var(--amarelo);border-radius:14px;padding:14px 16px;margin:18px 0;text-align:left}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin:6px 0 4px}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:12px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer;min-height:44px;font-size:.95rem}
+.aba.ativa{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+.contador{color:var(--muted);margin:10px 2px;font-size:.95rem}
+.lista{display:flex;flex-direction:column;gap:12px}
+.item{display:flex;gap:14px;background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:14px;align-items:flex-start}
+.item.top3{border-color:var(--amarelo);background:linear-gradient(135deg,var(--cartao2),var(--cartao))}
+.rank{flex:0 0 auto;width:52px;text-align:center;font-weight:900;font-size:1.5rem;color:var(--amarelo);line-height:1.1}
+.rank small{display:block;font-size:.62rem;color:var(--muted);letter-spacing:.08em}
+.capa{flex:0 0 auto;width:104px;height:130px;display:flex;align-items:center;justify-content:center;background:#160a2b;border-radius:10px;overflow:hidden;cursor:zoom-in;border:1px solid var(--borda)}
+.capa img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.info{min-width:0;flex:1}
+.info h3{margin:0 0 2px;font-size:1.12rem;line-height:1.25}
+.meta{color:var(--muted);font-size:.88rem;margin:0 0 6px}
+.why{margin:0;font-size:.96rem}
+.tag{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:2px 10px;font-size:.74rem;font-weight:800;margin-top:8px;text-decoration:none}
+a.tag{background:var(--amarelo);color:#241433}
+.vazio{text-align:center;color:var(--muted);padding:36px 10px}
+.rodape{text-align:center;color:var(--muted);margin-top:36px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:18px}
+#lightbox.aberto{display:flex}
+#lightbox img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:12px}
+#lightbox p{margin:0;color:#fff;font-weight:700;text-align:center}
+@media(max-width:480px){.capa{width:84px;height:106px}.rank{width:40px;font-size:1.25rem}.item{gap:10px;padding:12px}}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+  <a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+  <a class="btn voltar" href="games.html">← Seção Games</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <span class="selo">🏆 RANKINGS</span>
+    <h1>Top Games</h1>
+    <p class="sub">Os <b>100 maiores jogos de cada console</b> — 15 consoles, <b>1.500 posições</b> com capa real, ano, gênero e o porquê de cada lugar na lista.</p>
+    <div class="criterio"><b>Como a lista foi feita:</b> ranking editorial cruzando recepção crítica da época e de hoje, vendas, influência/legado e importância histórica de cada jogo naquele console — a partir de listas de melhores de todos os tempos, Metacritic/OpenCritic quando existe e vendas oficiais. Jogo multiplataforma só entra com a versão daquele console; remake, port e importado marcante vêm declarados no texto. Quem já está na Seção Games ganha o selo amarelo e abre a ficha completa.</div>
+    <input class="busca" id="busca" type="search" placeholder="Buscar neste Top 100… (ex.: Mario, RPG, Capcom)" aria-label="Buscar no ranking do console aberto">
+  </section>
+  <nav class="abas" id="abas" aria-label="Consoles">
+        <button class="aba" data-console="atari2600">Atari 2600</button>
+        <button class="aba" data-console="nes">Nintendo</button>
+        <button class="aba" data-console="snes">Super Nintendo</button>
+        <button class="aba" data-console="n64">Nintendo 64</button>
+        <button class="aba" data-console="gba">Game Boy Advance</button>
+        <button class="aba" data-console="megadrive">Mega Drive</button>
+        <button class="aba" data-console="arcade">Arcade</button>
+        <button class="aba" data-console="pc">PC</button>
+        <button class="aba" data-console="dreamcast">Dreamcast</button>
+        <button class="aba" data-console="ps1">PlayStation</button>
+        <button class="aba" data-console="ps2">PlayStation 2</button>
+        <button class="aba" data-console="ps3">PlayStation 3</button>
+        <button class="aba" data-console="ps4">PlayStation 4</button>
+        <button class="aba" data-console="ps5">PlayStation 5</button>
+        <button class="aba" data-console="xbox360">Xbox 360</button>
+  </nav>
+  <p class="contador" id="contador" aria-live="polite"></p>
+  <section class="lista" id="lista"></section>
+  <p class="vazio" id="vazio" hidden>Nenhum jogo com esse termo neste Top 100. Limpe a busca para ver a lista inteira.</p>
+  <footer class="rodape">
+    <p>Top Games v1.0 · Site v8.1 · Atualizado em 22/12/2026 às 14:27</p>
+    <p><a href="games.html">← Voltar à Seção Games</a></p>
+  </footer>
+</main>
+<div id="lightbox" role="dialog" aria-label="Capa ampliada"><img id="lbImg" alt=""><p id="lbTxt"></p><button class="btn" id="lbFechar">Fechar</button></div>
+<script src="top-games.js?v=8.1" defer></script>
+</body>
+</html>
