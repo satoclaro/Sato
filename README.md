@@ -1,3 +1,7 @@
+## v7.4 — 22/12/2026 05:09
+
+Trilhas sonoras nos 274 jogos: 206 com tema principal conferido no Drive (player roxo/amarelo, toca após o 1º toque, Pausar/Parar/volume salvo, só o áudio do jogo aberto carrega) e 68 sem fonte confiável marcados na página. Sobre a v7.3 (XXX em cartão no ADM + carregamento leve em todas as páginas).
+
 ## v7.3 — 21/12/2026 17:12
 
 - Carregamento leve em todas as páginas: JS pesado fora do HTML (arquivo defer próprio), base64 do Passeio/cabeçalho no Drive com lazy, decoding async + lazy + miniatura menor, preconnect Drive, contador/sprites no idle. HTML total ~10,1 MB -> ~2,6 MB.
