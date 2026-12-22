@@ -1,3 +1,7 @@
+## v8.0 — 22/12/2026 14:25
+
+Jogos Especiais de 14 para 15 seções: cartão novo da Seção StarCraft v1.0 (do StarCraft de 1998 ao StarCraft II, Terranos, Zergs e Protoss no setor Koprulu, Raynor, Kerrigan e a Rainha das Lâminas, Brood War e o esporte nacional da Coreia do Sul; capa norte-americana original do PC de 1998, variante Protoss, inteira do Drive), contagem automática no catálogo (StarCraft 1). Busca acha o cartão novo; o StarCraft do PC ganhou o selo Ver Seção Especial StarCraft. Seção Games v1.6.
+
 ## v7.9 — 22/12/2026 13:59
 
 Rankings XXX: 12 categorias novas Top 50, 23 listas, 483 nomes únicos.

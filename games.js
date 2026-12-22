@@ -1520,7 +1520,7 @@
         });
         var TOTAL = Object.keys(CATALOG).reduce(function(n, k){ return n + CATALOG[k].length; }, 0);
 
-        /* ===== Jogos Especiais: as 14 seções especiais de franquia =====
+        /* ===== Jogos Especiais: as 15 seções especiais de franquia =====
            A contagem de jogos de cada franquia é conferida no próprio catálogo
            (274 jogos) pelo título; a capa real de cada franquia reaproveita o
            asset já existente na seção especial dela, sem duplicar no Drive. */
@@ -1594,7 +1594,12 @@
             img:"https://drive.google.com/thumbnail?id=1j45KP9HKeqokkV1nfjrl1GThwj1X0CaT&sz=w1200",
             alt:"Capa PAL de Metal Gear Solid do PlayStation, com o rosto de Solid Snake em pinceladas vermelhas e cinzas atrás do logotipo vermelho",
             cover:"Metal Gear Solid (PlayStation)",
-            desc:"Do MSX de 1987 ao Metal Gear Solid Delta e à Master Collection Vol. 2: os 22 jogos da saga de espionagem de Hideo Kojima, Snake, Big Boss, a FOXHOUND, os Metal Gears, caixas de papelão e o filme ainda sem estreia." }
+            desc:"Do MSX de 1987 ao Metal Gear Solid Delta e à Master Collection Vol. 2: os 22 jogos da saga de espionagem de Hideo Kojima, Snake, Big Boss, a FOXHOUND, os Metal Gears, caixas de papelão e o filme ainda sem estreia." },
+          { name:"Seção StarCraft", franchise:"StarCraft", match:/starcraft/i, term:"StarCraft",
+            img:"https://drive.google.com/thumbnail?id=1XOGRD0wDBXT17yBGi_WZ2OOipB7Vpu2f&sz=w1200",
+            alt:"Capa de StarCraft do PC, com o rosto roxo de um Protoss de olhos laranja brilhantes entre uma caveira e um soldado Terran de óculos",
+            cover:"StarCraft (PC)",
+            desc:"Do StarCraft de 1998 ao StarCraft II: Terranos, Zergs e Protoss disputando o setor Koprulu, todos os jogos, Raynor, Kerrigan e a Rainha das Lâminas, o Brood War, o esporte nacional da Coreia do Sul e os comerciais." }
         ];
         SPECIALS.forEach(function(sp){
           sp.count = 0;
