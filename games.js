@@ -1824,6 +1824,41 @@
             '</div></div>';
           return card;
         }
+
+        /* Páginas especiais dentro dos Jogos Especiais (pedido do Fernando
+           em 22/12/2026): saíram da área Destaques da home e viraram cartões
+           no mesmo padrão das franquias, abrindo direto a página completa. */
+        var FEATURED_PAGES = [
+          { name:"Double Dragon — Arcade (1987)", href:"#/jogo/arcade/double-dragon",
+            img:"https://drive.google.com/thumbnail?id=1cZo0QmU-_lcr8hOGqwY-YKeINffHHZvK&sz=w1200",
+            alt:"GIF animado do gameplay de Double Dragon no arcade",
+            meta:"Página especial · Arcade",
+            desc:"O beat 'em up que inventou a briga de rua cooperativa: ficha técnica, história, personagens com sprites, as 4 missões em abas, golpes, galeria e o botão de ficha que toca o som da moeda." },
+          { name:"Super Ghouls 'n Ghosts — Super Nintendo (1991)", href:"#/jogo/snes/super-ghouls-n-ghosts",
+            img:"https://drive.google.com/thumbnail?id=1J7LIATNde5JqKyHckC8XOM_vdP8vowWO&sz=w1200",
+            alt:"Arthur de armadura no cemitério de Super Ghouls 'n Ghosts, no Super Nintendo",
+            meta:"Página especial · Super Nintendo",
+            desc:"O cavaleiro Arthur contra o Reino dos Ghouls: sprites, GIF animado, as 5 fases em abas, o arsenal de 7 armas, as magias da armadura de ouro — e um laboratório para testar quantos golpes a armadura aguenta." },
+          { name:"Prehistoric Isle in 1930 — Arcade (1989)", href:"#/jogo/arcade/prehistoric-isle-in-1930",
+            img:"https://drive.google.com/thumbnail?id=1FEZ_jgQ1dCKbzYMj2pIsiaHRbLs4RTY9&sz=w1200",
+            alt:"Biplano vermelho enfrentando dinossauros na selva de Prehistoric Isle in 1930, no arcade",
+            meta:"Página especial · Arcade",
+            desc:"Biplanos de 1930 contra dinossauros numa ilha perdida: GIF animado na tela CRT, ficha técnica, os chefões com o alerta “CAUTION!” e suas medidas oficiais, mecânicas do módulo orbital e galeria." }
+        ];
+        function makeFeaturedCard(fp){
+          var card = document.createElement('article');
+          card.className = 'special-card';
+          card.innerHTML =
+            '<div class="sp-img"><img src="' + fp.img + '" alt="' + fp.alt + '" loading="lazy" decoding="async" />' +
+            '<span class="sp-count">★ PÁGINA ESPECIAL</span></div>' +
+            '<div class="sp-body"><h3>' + fp.name + '</h3>' +
+            '<p class="sp-desc">' + fp.desc + '</p>' +
+            '<p class="sp-games">' + fp.meta + '</p>' +
+            '<div class="sp-actions">' +
+            '<a class="btn-copy-special" style="text-decoration:none;" href="' + fp.href + '"><span class="sp-star">★</span> Abrir a página completa →</a>' +
+            '</div></div>';
+          return card;
+        }
         function findGame(plat, id){
           var list = CATALOG[plat] || [];
           for(var i = 0; i < list.length; i++){ if(list[i].id === id){ return list[i]; } }
@@ -1901,6 +1936,7 @@
         /* ===== Home: Jogos Especiais + categorias + busca global ===== */
         var specialsGrid = document.getElementById('specialsGrid');
         SPECIALS.forEach(function(sp){ specialsGrid.appendChild(makeSpecialCard(sp)); });
+        FEATURED_PAGES.forEach(function(fp){ specialsGrid.appendChild(makeFeaturedCard(fp)); });
         var catGrid = document.getElementById('catGrid');
         Object.keys(PLATFORMS).forEach(function(key){
           var p = PLATFORMS[key];
@@ -1921,13 +1957,13 @@
         var homeSearchCount = document.getElementById('homeSearchCount');
         var ALL = [];
         Object.keys(CATALOG).forEach(function(k){ CATALOG[k].forEach(function(g){ ALL.push(g); }); });
-        homeSearchCount.textContent = TOTAL + ' jogos no catálogo';
+        homeSearchCount.textContent = '';
         var homeSearchTimer = null;
         function runHomeSearch(){
           var q = normalize(homeSearch.value.trim());
           if(!q){
             homeResults.hidden = true; homeBrowse.hidden = false;
-            homeSearchCount.textContent = TOTAL + ' jogos no catálogo';
+            homeSearchCount.textContent = '';
             return;
           }
           homeResults.hidden = false; homeBrowse.hidden = true;
@@ -1938,6 +1974,10 @@
             var haySp = normalize(sp.name + ' ' + sp.franchise + ' ' + sp.term + ' jogos especiais secao especial franquia');
             if(haySp.indexOf(q) !== -1){ frag.appendChild(makeSpecialCard(sp)); m++; }
           });
+          FEATURED_PAGES.forEach(function(fp){
+            var hayFp = normalize(fp.name + ' ' + fp.meta + ' pagina especial jogos especiais');
+            if(hayFp.indexOf(q) !== -1){ frag.appendChild(makeFeaturedCard(fp)); m++; }
+          });
           ALL.forEach(function(g){
             var sp = specialOf(g);
             var hay = normalize(g.t + ' ' + g.dv + ' ' + g.g + ' ' + g.y + ' ' + (g.a || '') + ' ' + PLATFORMS[g.plat].name + ' ' + PLATFORMS[g.plat].badge + (sp ? ' ' + sp.name + ' ' + sp.franchise + ' jogos especiais' : ''));
@@ -1947,7 +1987,7 @@
           homeNoResults.hidden = (n + m) !== 0;
           homeSearchCount.textContent =
             (n === 1 ? '1 jogo encontrado' : n + ' jogos encontrados') +
-            (m ? ' · ' + (m === 1 ? '1 seção especial' : m + ' seções especiais') : '');
+            (m ? ' · ' + (m === 1 ? '1 especial' : m + ' especiais') : '');
         }
         homeSearch.addEventListener('input', function(){
           clearTimeout(homeSearchTimer);

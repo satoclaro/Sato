@@ -1,3 +1,7 @@
+## v8.3 — 22/12/2026 15:01 — Home da Games só título e busca; páginas especiais nos Jogos Especiais
+
+A pedido do Fernando com prints do moto g04s ("Remova esses campos falando da quantidade de jogos deixa só o campo de busca, coloque os 3 páginas especiais na seção jogos especiais"): abaixo do título SEÇÃO GAMES ficaram só o selo, o título e o campo de busca — fora os chips Jogos 274 / Plataformas 15 / Páginas especiais / Jogos Especiais 15 / Top Games 1.500 e o texto "274 jogos no catálogo". A área Destaques/Páginas especiais saiu da home e as 3 páginas especiais (Double Dragon — Arcade 1987, Super Ghouls 'n Ghosts — SNES 1991, Prehistoric Isle in 1930 — Arcade 1989) viraram cartões dentro dos Jogos Especiais, no mesmo padrão visual das franquias, abrindo direto a página completa: área com 15 franquias + 3 páginas especiais = 18 cartões. Seção Games v1.9.
+
 ## v8.2 — 22/12/2026 14:43 — Home da Seção Games enxuta
 
 A pedido do Fernando com prints do moto g04s: removido o bloco pixel decorativo da home da Games (paisagem, fileira de personagens e 4 cartões de referência, com o JS/CSS só dele em sprites.js/sprites.css) e o parágrafo abaixo do título SEÇÃO GAMES. Título, busca e chips mantidos. Seção Games v1.8.
