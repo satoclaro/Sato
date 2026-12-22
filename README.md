@@ -1,3 +1,7 @@
+## v7.9 — 22/12/2026 13:59
+
+Rankings XXX: 12 categorias novas Top 50, 23 listas, 483 nomes únicos.
+
 ## v7.8 — 22/12/2026 13:54
 
 Página nova na XXX, rankings Top 50 Peitos/Bundas/Teens (18+), sprites menores e paisagem do rodapé randômica.
