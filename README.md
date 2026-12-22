@@ -1,3 +1,7 @@
+## v8.6 — 22/12/2026 16:52 — Monitor Sato na seção Links
+
+Cartão Monitor Sato (https://sato-apps.satoclaro78.workers.dev/monitor — links das páginas + preço do PS5 Slim Digital, teto R$ 3.800) na seção Links, que passa a 50 links.
+
 ## v8.5 — 22/12/2026 16:44 — Busca Sato na Cloudflare
 
 Cartão Busca Sato da seção Links trocado do Replit para https://sato-apps.satoclaro78.workers.dev/busca.
