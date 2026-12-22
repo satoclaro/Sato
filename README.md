@@ -1,3 +1,7 @@
+## v7.7 — 22/12/2026 13:50
+
+Jogos Especiais de 12 para 14 seções: cartões novos da Seção XCOM v1.0 (13 jogos, 1994 → Chimera Squad, alienígenas, sem filme oficial declarado, quiz/sorteador; capa europeia de UFO: Enemy Unknown do PC) e da Seção Metal Gear v1.0 (22 jogos, 1987 → Delta/Master Collection Vol. 2, FOXHOUND, os Metal Gears, filme sem estreia; capa PAL de Metal Gear Solid do PlayStation), capas inteiras do Drive e contagem automática no catálogo (XCOM 1, Metal Gear 3). Cartão do Mega Man atualizado (seção v1.1: 53 jogos e Dual Override em 23/04/2027; contagem aqui segue 30). Busca acha os cartões novos; UFO: Enemy Unknown e os Metal Gear Solid ganharam o selo Ver Seção Especial. Seção Games v1.5.
+
 ## v7.6 — 22/12/2026 16:37
 
 Revisão do tamanho das fotos do site inteiro em tela de celular (pedido do Fernando): carrosséis da principal proporcionais 16/9 com foto inteira sem corte, pôster de Séries menor (420→320px), atores/personagens/episódios de Séries e personagens de Filmes inteiros (contain), fotos do Passeio inteiras, teto de altura em Corinthians (escudo/GIF/fotos), Família (GIFs/desenhos em grade uniforme), Zumbi e Música (fotos grandes), sprites pixel com teto e referências inteiras. Sem mudar conteúdo; páginas XXX não mexidas nesta versão.

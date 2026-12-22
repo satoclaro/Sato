@@ -1520,7 +1520,7 @@
         });
         var TOTAL = Object.keys(CATALOG).reduce(function(n, k){ return n + CATALOG[k].length; }, 0);
 
-        /* ===== Jogos Especiais: as 12 seções especiais de franquia =====
+        /* ===== Jogos Especiais: as 14 seções especiais de franquia =====
            A contagem de jogos de cada franquia é conferida no próprio catálogo
            (274 jogos) pelo título; a capa real de cada franquia reaproveita o
            asset já existente na seção especial dela, sem duplicar no Drive. */
@@ -1559,7 +1559,7 @@
             img:"https://drive.google.com/thumbnail?id=1YF1tN98drYN4KRSs1eUCxal0cDiuDApn&sz=w1200",
             alt:"Capa de Mega Man X do Super Nintendo, com o robô X de armadura azul em pose de batalha",
             cover:"Mega Man X (Super Nintendo)",
-            desc:"As 7 séries — Clássico, X, Zero, ZX, Legends, Battle Network e Star Force — com todos os jogos, chefes, armas, desenhos, comerciais e a capa famosa de 1987." },
+            desc:"As 7 séries — Clássico, X, Zero, ZX, Legends, Battle Network e Star Force — com os 53 jogos, chefes, armas, desenhos, comerciais, a capa famosa de 1987 e o novo Mega Man: Dual Override, anunciado para 23/04/2027." },
           { name:"Seção King of Fighters", franchise:"King of Fighters", match:/king of fighters/i, term:"King of Fighters",
             img:"https://drive.google.com/thumbnail?id=1pBVM56WbV8EHcZu9YR7VmMXOe3twnbvu&sz=w1200",
             alt:"Capa de The King of Fighters '94 do arcade, com as equipes de lutadores da SNK reunidas",
@@ -1584,7 +1584,17 @@
             img:"https://drive.google.com/thumbnail?id=1PcVL-7qAJ8Grdw-6H6gQITKdgs1UL5fY&sz=w1200",
             alt:"Capa de Age of Empires para PC, com guerreiros de várias eras da história em batalha",
             cover:"Age of Empires (PC)",
-            desc:"Da Ensemble ao AoE IV: todos os jogos e Definitive Editions, civilizações com ficha completa, campanhas históricas, maravilhas, taunts e o Wololo com som." }
+            desc:"Da Ensemble ao AoE IV: todos os jogos e Definitive Editions, civilizações com ficha completa, campanhas históricas, maravilhas, taunts e o Wololo com som." },
+          { name:"Seção XCOM", franchise:"XCOM", match:/ufo: enemy unknown|x-?com/i, term:"XCOM",
+            img:"https://drive.google.com/thumbnail?id=1PLvW_LcgizyEdZZ5-04iXXSnDHcgMx2V&sz=w1200",
+            alt:"Capa europeia de UFO: Enemy Unknown do PC, com um alienígena verde gigante de tentáculos e olhos dourados sobre um soldado com rifle ao pôr do sol",
+            cover:"UFO: Enemy Unknown (PC)",
+            desc:"Do UFO: Enemy Unknown de 1994 ao XCOM: Chimera Squad: os 13 jogos da guerra secreta contra os alienígenas, soldados com nome que morrem para sempre, bases, pesquisas, Sectoides e Mutons, quiz e sorteador — e nenhum filme oficial, declarado na seção." },
+          { name:"Seção Metal Gear", franchise:"Metal Gear", match:/metal gear/i, term:"Metal Gear",
+            img:"https://drive.google.com/thumbnail?id=1j45KP9HKeqokkV1nfjrl1GThwj1X0CaT&sz=w1200",
+            alt:"Capa PAL de Metal Gear Solid do PlayStation, com o rosto de Solid Snake em pinceladas vermelhas e cinzas atrás do logotipo vermelho",
+            cover:"Metal Gear Solid (PlayStation)",
+            desc:"Do MSX de 1987 ao Metal Gear Solid Delta e à Master Collection Vol. 2: os 22 jogos da saga de espionagem de Hideo Kojima, Snake, Big Boss, a FOXHOUND, os Metal Gears, caixas de papelão e o filme ainda sem estreia." }
         ];
         SPECIALS.forEach(function(sp){
           sp.count = 0;
