@@ -1,3 +1,7 @@
+## v9.4 — 23/12/2026 19:40 — Banners na Seção Games
+
+Pedido do Fernando: usar os banners da pasta Banners do Drive dele nos cartões/categorias da Seção Games; ele escolheu banner só nas 4 categorias que têm banner próprio + áreas Jogos Especiais e Top Games. Mapeamento conferido abrindo cada imagem: Arcade = banner-arcade-novo.jpg ("ARCADE — a era dos fliperamas"), Nintendo = banner-nes.jpg ("NES — clássicos em 8-bits"), Super Nintendo = banner-super-nes.jpg ("SUPER NES — a era de ouro dos 16-bits"), Mega Drive = banner-mega-drive.jpg ("MEGA DRIVE — a velocidade dos 16-bits"), Jogos Especiais = banner-games-novo.jpg ("COLEÇÃO RETRO — GAMES, os melhores clássicos"), Top Games = banner-games.jpg ("GAMES — explore o universo dos jogos"). O banner-games-online ("jogue online sem baixar") não entrou porque não combina com nenhuma das duas áreas. As outras 11 categorias ficaram exatamente como estavam, sem banner inventado. Imagens inteiras (contain, 16/9), lazy, links thumbnail do Drive sem duplicar arquivo. games.js?v=9.4.
+
 ## v9.3 — 23/12/2026 18:55 — Séries v1.9: 43 obras (Sintonia e Inuyasha)
 
 Séries/Animes/Animações v1.9 com 43 obras: entraram Sintonia (Netflix, em Séries) e Inuyasha (em Animes) no padrão máximo. Central do Brasil já estava em Filmes e não foi repetido. JS pesado fora do HTML (series.js defer), imagens lazy. 318 assets novos únicos em `site/assets/series/v19-fotos` e `v19-gifs` no Google Drive; página só com thumbnails do Drive.

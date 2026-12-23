@@ -1937,12 +1937,23 @@
         var specialsGrid = document.getElementById('specialsGrid');
         SPECIALS.forEach(function(sp){ specialsGrid.appendChild(makeSpecialCard(sp)); });
         FEATURED_PAGES.forEach(function(fp){ specialsGrid.appendChild(makeFeaturedCard(fp)); });
+        /* Banners do Fernando (pasta Banners do Drive) nas 4 categorias que têm banner próprio — v9.4.
+           As outras 11 categorias ficam exatamente como estavam. */
+        var CAT_BANNERS = {
+          arcade:    { id:'1Qf0jSV9DCj1ZJPKirfQnQjcnb5jXGofj', alt:'Banner Arcade — a era dos fliperamas' },
+          nes:       { id:'1AqwXEtarF9kx1gt-zCgEVDYTptL3SHbN', alt:'Banner NES — clássicos em 8-bits' },
+          snes:      { id:'1jn5Uys7kErY9RkR-DLi15_V9bOE2uLr_', alt:'Banner Super NES — a era de ouro dos 16-bits' },
+          megadrive: { id:'1hrsarXdTI-JUXBOyUbG6ywi-EDOZfArE', alt:'Banner Mega Drive — a velocidade dos 16-bits' }
+        };
         var catGrid = document.getElementById('catGrid');
         Object.keys(PLATFORMS).forEach(function(key){
           var p = PLATFORMS[key];
           var a = document.createElement('a');
           a.className = 'cat-card'; a.href = '#/categoria/' + key;
-          a.innerHTML = '<span class="cat-banner" style="--pa:' + p.color + '; background:repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 2px, transparent 2px 4px), linear-gradient(150deg, ' + p.color + ', #170d33 85%); display:block;"><span class="px">' + p.badge + '</span></span>' +
+          var bannerHtml = CAT_BANNERS[key]
+            ? '<span class="cat-banner-img"><img src="https://drive.google.com/thumbnail?id=' + CAT_BANNERS[key].id + '&sz=w800" alt="' + CAT_BANNERS[key].alt + '" loading="lazy" decoding="async" /></span>'
+            : '<span class="cat-banner" style="--pa:' + p.color + '; background:repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 2px, transparent 2px 4px), linear-gradient(150deg, ' + p.color + ', #170d33 85%); display:block;"><span class="px">' + p.badge + '</span></span>';
+          a.innerHTML = bannerHtml +
             '<span class="cat-body" style="display:block;"><h3>' + p.name + ' <span style="color:var(--purple-ink);">' + p.accent + '</span></h3>' +
             '<p>' + CATALOG[key].length + (CATALOG[key].length === 1 ? ' jogo na galeria — com página completa.' : ' jogos na galeria — cada um com página completa.') + '</p>' +
             '<span class="go">Abrir a galeria →</span></span>';

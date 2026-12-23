@@ -2,9 +2,9 @@
   "autor": "Fernando Sato",
   "data": "23/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "9.3",
-  "versao_anterior": "9.2",
+  "versao": "9.4",
+  "versao_anterior": "9.3",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Séries v1.9: 43 obras — entraram Sintonia (série brasileira da Netflix, em Séries) e Inuyasha (em Animes), no padrão máximo com guia de temporada/episódios, personagens com foto, GIF, galeria e mini-quiz. Central do Brasil já estava em Filmes e não foi repetido. 318 assets novos únicos em site/assets/series/v19-fotos e v19-gifs no Drive. + Correção das trilhas sonoras da Seção Games: o player não tocava no celular porque o link do Drive não entrega streaming confiável; agora os 206 MP3 vêm pelo Worker sato-trilhas na Cloudflare (audio/mpeg com Range), com reservas. 206/206 conferidas.",
-  "hora": "18:55"
+  "novidade": "Banners do Fernando (pasta Banners do Drive) na Seção Games: banner nas 4 categorias que têm banner próprio (Arcade, Nintendo/NES, Super Nintendo e Mega Drive) e nas áreas Jogos Especiais (banner-games-novo, coleção retro) e Top Games (banner-games, explore o universo dos jogos). As outras 11 categorias ficaram exatamente como estavam. 6 banners conferidos imagem a imagem contra o cartão.",
+  "hora": "19:40"
 }

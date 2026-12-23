@@ -345,6 +345,11 @@
       .cat-body h3{ margin:0 0 .3rem; font-size:1.12rem; font-weight:800; }
       .cat-body p{ margin:0; color:var(--ink2); font-size:.92rem; }
       .cat-body .go{ display:inline-block; margin-top:.6rem; font-weight:800; color:var(--purple-ink); font-size:.92rem; }
+      /* Banners do Fernando (pasta Banners do Drive) — v9.4 */
+      .cat-banner-img{ display:block; background:#170d33; }
+      .cat-banner-img img{ display:block; width:100%; aspect-ratio:16/9; object-fit:contain; }
+      .area-banner{ display:block; margin:1rem 0 .4rem; border:1px solid var(--line); border-radius:1.1rem; overflow:hidden; background:#170d33; box-shadow:var(--shadow); }
+      .area-banner img{ display:block; width:100%; max-height:340px; aspect-ratio:16/9; object-fit:contain; }
       .feat-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:1.1rem; }
       .feat-card{
         display:block; text-decoration:none; color:var(--ink);
@@ -803,6 +808,7 @@
           <section style="padding-top:2.2rem;">
             <span class="sec-tag">🏆 Rankings</span>
             <h2>Top <span class="accent">Games</span></h2>
+            <a class="area-banner" href="top-games.html" aria-label="Abrir o Top Games"><img src="https://drive.google.com/thumbnail?id=1OwJ2R0JFXteyam9iphejm-DEzCY1G8QT&sz=w1200" alt="Banner Games — explore o universo dos jogos" loading="lazy" decoding="async" /></a>
             <p class="sec-sub">O <b>Top 100 de cada um dos 15 consoles</b> — 1.500 posições com capa real conferida, ano, gênero e o porquê de cada lugar: recepção crítica, vendas, influência e importância histórica. Quem já está aqui na Seção Games ganha selo e abre a ficha completa.</p>
             <p><a href="top-games.html" style="display:inline-block;background:#facc15;color:#241433;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;min-height:48px;">🏆 Abrir o Top Games</a></p>
           </section>
@@ -810,6 +816,7 @@
           <section class="specials-sec" id="jogos-especiais" style="padding-top:2.6rem;">
             <span class="sec-tag">★ Franquias</span>
             <h2>Jogos <span class="accent">Especiais</span></h2>
+            <a class="area-banner" href="#/especiais" aria-label="Ir para os Jogos Especiais"><img src="https://drive.google.com/thumbnail?id=1hELLlQD3GeyD8Pbfj72T_TvzarI8Fhq5&sz=w1200" alt="Banner Games — coleção retro, os melhores clássicos" loading="lazy" decoding="async" /></a>
             <p class="sec-sub">As seções especiais de franquia e as páginas especiais, junto dos jogos: história completa, todos os jogos, personagens, filmes, comerciais e marketing, GIFs e interações. Como link direto entre seções não é possível, o botão roxo das franquias mostra o nome exato da seção especial e <b>copia o nome ao tocar</b> — aí é só abrir a seção especial pelo nome nas suas seções; o botão de baixo filtra aqui mesmo os jogos da franquia. Já as páginas especiais abrem direto daqui.</p>
             <div class="specials-grid" id="specialsGrid"></div>
           </section>
@@ -1503,7 +1510,7 @@
       </figure>
     </div>
 
-    <script src="games.js?v=8.3" defer></script>
+    <script src="games.js?v=9.4" defer></script>
     <script src="trilhas.js?v=9.2" defer></script>
   <script src="sprites.js?v=8.3" defer></script>
 </body>
