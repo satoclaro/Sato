@@ -1,6 +1,12 @@
-# Site Fernando Sato — v9.0 (23/12/2026 02:40)
+# Site Fernando Sato — v9.1 (22/12/2026 23:58)
 
-Novidade: Torres de Games, Anos Saudades (8 décadas) e Em Português.
+Novidade: Rankings XXX com Top 50 Animes Hentai e Top 50 Personagens Hentai (18+).
+
+## v9.1 — 22/12/2026 23:58 — Rankings XXX: Animes Hentai + Personagens Hentai (18+)
+
+Duas categorias novas Top 50 nos rankings da seção XXX secreta do ADM (25 listas no total: 23 de atrizes, 483 nomes únicos, + 2 hentai com 100 posições fictícias contadas à parte). Só obras/personagens adultas verificadas; idade ambígua, aparência infantil e contexto escolar com menores excluídos. 100 imagens conferidas sem nudez explícita no Drive `site/assets/atrizes/rankings/`.
+
+## v9.0 — Torres de Games, Anos Saudades e Em Português
 
 ## v8.9 — 22/12/2026 22:42 — Séries v1.8: 41 obras + universo Walking Dead completo
 
