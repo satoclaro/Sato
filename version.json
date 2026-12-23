@@ -1,10 +1,10 @@
 {
   "autor": "Fernando Sato",
-  "data": "22/12/2026",
+  "data": "23/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "9.1",
-  "versao_anterior": "9.0",
+  "versao": "9.2",
+  "versao_anterior": "9.1",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Rankings XXX: duas categorias novas Top 50 Animes Hentai e Top 50 Personagens Hentai (18+), só obras/personagens adultas verificadas, 100 imagens conferidas no Drive.",
-  "hora": "23:58"
+  "novidade": "Correção das trilhas sonoras da Seção Games: o player não tocava no celular porque o link do Drive não entrega streaming confiável; agora os 206 MP3 vêm pelo Worker sato-trilhas na Cloudflare (audio/mpeg com Range), com reservas. 206/206 conferidas.",
+  "hora": "00:13"
 }

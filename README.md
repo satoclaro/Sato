@@ -1,6 +1,10 @@
-# Site Fernando Sato — v9.1 (22/12/2026 23:58)
+# Site Fernando Sato — v9.2 (23/12/2026 00:13)
 
-Novidade: Rankings XXX com Top 50 Animes Hentai e Top 50 Personagens Hentai (18+).
+Novidade: correção das trilhas sonoras da Seção Games (player tocando no celular via Worker sato-trilhas na Cloudflare, 206/206 conferidas).
+
+## v9.2 — 23/12/2026 00:13 — Correção das trilhas sonoras
+
+Fernando reportou com print do Cuphead (PS4) que as trilhas não tocavam no moto g04s. Causa: o player usava o link uc?export=download do Google Drive, que não entrega streaming confiável para <audio> no celular. Correção: os 206 MP3 (que continuam no Drive em Assets Seção Games/trilhas-sonoras) agora são entregues pelo Worker sato-trilhas na Cloudflare do Fernando (https://sato-trilhas.satoclaro78.workers.dev/<id>.mp3, audio/mpeg com Range e cache), com reserva direta no drive.usercontent e por último uc?export=open; erro de fonte tenta a próxima e mostra mensagem clara. Conferência: 206/206 trilhas respondendo audio/mpeg com Range pela rota nova; player testado em 390px tocando/pausando/parando e jogo sem trilha mantendo o aviso. Falta ele confirmar o som no moto g04s.
 
 ## v9.1 — 22/12/2026 23:58 — Rankings XXX: Animes Hentai + Personagens Hentai (18+)
 
