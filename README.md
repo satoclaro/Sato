@@ -1,3 +1,7 @@
+## v9.3 — 23/12/2026 18:55 — Séries v1.9: 43 obras (Sintonia e Inuyasha)
+
+Séries/Animes/Animações v1.9 com 43 obras: entraram Sintonia (Netflix, em Séries) e Inuyasha (em Animes) no padrão máximo. Central do Brasil já estava em Filmes e não foi repetido. JS pesado fora do HTML (series.js defer), imagens lazy. 318 assets novos únicos em `site/assets/series/v19-fotos` e `v19-gifs` no Google Drive; página só com thumbnails do Drive.
+
 # Site Fernando Sato — v9.2 (23/12/2026 00:13)
 
 Novidade: correção das trilhas sonoras da Seção Games (player tocando no celular via Worker sato-trilhas na Cloudflare, 206/206 conferidas).
