@@ -189,6 +189,28 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .personagem .pers-ator{display:block;color:var(--texto);font-size:.84rem;margin-top:2px}
 .personagem .pers-desc{display:block;color:var(--muted);font-size:.83rem;line-height:1.45;margin-top:5px}
 .personagem.aberto img{height:230px}
+
+/* TOP 50 */
+.top50-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.top50-controls select{flex:1 1 200px;background:var(--card);border:1px solid var(--linha);border-radius:12px;color:var(--texto);padding:10px}
+.top50-controls input[type=search]{flex:1 1 200px;background:var(--card);border:1px solid var(--linha);border-radius:12px;color:var(--texto);padding:10px 14px}
+.top50-lista{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.top50-lista{grid-template-columns:1fr 1fr}}
+.top50-item{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:10px;color:var(--texto);cursor:pointer}
+.top50-item:active{border-color:var(--roxo)}
+.top50-pos{flex:0 0 44px;height:44px;border-radius:50%;background:var(--roxo2);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.top50-item:nth-child(-n+3) .top50-pos{background:var(--amarelo);color:#241a02}
+.top50-item img{flex:0 0 62px;width:62px;height:92px;object-fit:contain;background:#000;border-radius:8px}
+.top50-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.top50-titulo{font-weight:700;line-height:1.25}
+.top50-meta{color:var(--muted);font-size:.86rem;line-height:1.4}
+.top50-nota{color:var(--amarelo);font-weight:700}
+.top50-selo{align-self:flex-start;font-size:.7rem;font-weight:700;background:var(--card2);border:1px solid var(--roxo);color:var(--texto);border-radius:999px;padding:2px 8px}
+.top50-ficha{display:none;background:var(--card2);border:1px solid var(--linha);border-radius:14px;padding:14px 16px;line-height:1.55}
+.top50-ficha.aberta{display:block}
+.top50-ficha h4{margin:0 0 6px;color:var(--amarelo)}
+.top50-ficha p{margin:0;color:var(--texto)}
+.top50-vazio{display:none;color:var(--muted);padding:8px 2px}
 </style>
 <link rel="stylesheet" href="sprites.css?v=7.9">
 <link rel="preconnect" href="https://drive.google.com">
@@ -197,8 +219,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="wrap">
 <header class="hero">
 <h1>Seção <span>Filmes</span> 🎬</h1>
-<p>Os 149 filmes escolhidos, cada um com ícone próprio, GIF animado da cena icônica, principais personagens com foto e descrição, elenco com mini-bio, galeria de cenas e bastidores, mini-quiz de 3 perguntas, ficha técnica, sinopse, bilheteria, prêmios, curiosidades, frase icônica e final explicado (com aviso de spoiler). Toque no pôster para ampliar e em <b>Abrir guia</b> para expandir.</p>
-<div class="stats"><span><b data-conta="149">0</b> filmes</span><span><b data-conta="149">0</b> GIFs animados</span><span><b data-conta="793">0</b> personagens principais com foto</span><span><b data-conta="894">0</b> fotos de cenas e bastidores</span><span><b>1960–2026</b> 66 anos de cinema</span><span>Quiz de <b>149</b> perguntas + mini-quiz em cada guia</span></div>
+<p>Os 150 filmes escolhidos, cada um com ícone próprio, GIF animado da cena icônica, principais personagens com foto e descrição, elenco com mini-bio, galeria de cenas e bastidores, mini-quiz de 3 perguntas, ficha técnica, sinopse, bilheteria, prêmios, curiosidades, frase icônica e final explicado (com aviso de spoiler). Toque no pôster para ampliar e em <b>Abrir guia</b> para expandir.</p>
+<div class="stats"><span><b data-conta="150">0</b> filmes</span><span><b data-conta="150">0</b> GIFs animados</span><span><b data-conta="798">0</b> personagens principais com foto</span><span><b data-conta="900">0</b> fotos de cenas e bastidores</span><span><b>1960–2026</b> 66 anos de cinema</span><span>Quiz de <b>150</b> perguntas + mini-quiz em cada guia</span></div>
 </header>
 
 <div class="toolbar">
@@ -209,11 +231,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <select id="fFranquia" aria-label="Franquia"><option value="">Todas as franquias</option></select>
 </div>
 <nav class="atalhos">
-<a href="#filmes">🎞️ Filmes</a><a href="#sorteador">🎲 Que filme assistir hoje</a><a href="#ranking">🏆 Ranking</a><a href="#linha">🕰️ Linha do tempo</a><a href="#maratonas">🍿 Maratonas</a><a href="#quiz">❓ Quiz</a>
+<a href="#filmes">🎞️ Filmes</a><a href="#sorteador">🎲 Que filme assistir hoje</a><a href="#ranking">🏆 Ranking</a><a href="#top50">🥇 TOP 50</a><a href="#linha">🕰️ Linha do tempo</a><a href="#maratonas">🍿 Maratonas</a><a href="#quiz">❓ Quiz</a>
 </nav>
 </div>
 
-<h2 class="sec" id="filmes">Os <span>149 filmes</span></h2>
+<h2 class="sec" id="filmes">Os <span>150 filmes</span></h2>
 <p class="sub" id="contador"></p>
 <div class="grid" id="grid"></div>
 <p class="vazio" id="vazio">Nenhum filme bate com essa busca/filtro. Limpe a busca para ver todos.</p>
@@ -236,7 +258,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </div>
 
 <h2 class="sec" id="ranking">🏆 Ranking <span>comparativo</span></h2>
-<p class="sub">Ordene os 149 filmes do jeito que quiser. Notas são médias aproximadas do IMDb; bilheterias mundiais em dólares, valores aproximados de época (sem correção de inflação).</p>
+<p class="sub">Ordene os 150 filmes do jeito que quiser. Notas são médias aproximadas do IMDb; bilheterias mundiais em dólares, valores aproximados de época (sem correção de inflação).</p>
 <div class="painel">
 <div class="chips" id="rankBtns">
 <button data-rank="nota" class="ativo">⭐ Nota</button>
@@ -246,6 +268,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <button data-rank="lucro">📈 Retorno (bilheteria ÷ orçamento)</button>
 </div>
 <div id="rankingLista" style="margin-top:10px"></div>
+</div>
+
+
+<h2 class="sec" id="top50">🏆 TOP <span>50</span></h2>
+<p class="sub">Os 50 maiores filmes no geral e os 50 maiores de cada categoria — 21 rankings, 1.050 posições. Ordem editorial baseada em listas consagradas (Sight and Sound, AFI, BFI e, no Cinema Brasileiro, Abraccine) e nas notas aproximadas do IMDb mostradas em cada filme. Toque num filme com selo <b>📖 Na seção</b> para abrir o guia completo dele; os demais abrem a ficha resumida.</p>
+<div class="painel">
+<div class="top50-controls">
+<select id="top50Cat" aria-label="Categoria do Top 50"></select>
+<input type="search" id="top50Busca" placeholder="Buscar neste Top 50 (filme, diretor, ano)..." aria-label="Buscar no Top 50">
+</div>
+<p class="sub" id="top50Contador" style="margin-bottom:12px"></p>
+<div class="top50-lista" id="top50Lista"></div>
+<p class="top50-vazio" id="top50Vazio">Nenhum filme deste Top 50 bate com essa busca.</p>
 </div>
 
 <h2 class="sec" id="linha">🕰️ Linha do <span>tempo</span></h2>
@@ -285,17 +320,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <article><h3>📌 Trilogia Hellraiser</h3><p>Renascido do Inferno (1987) → Renascido das Trevas (1988) → Inferno na Terra (1992). A caixa, o labirinto e Pinhead solto na cidade: três noites de dor e prazer, sem chorar — é perda de boas lágrimas.</p></article>
 <article><h3>🦇 Universo Snyder</h3><p>Batman vs Superman: A Origem da Justiça e depois a Liga da Justiça de Zack Snyder, com Transformers para abrir a noite de destruição em escala gigante.</p></article>
 <article><h3>🦔 Trilogia Sonic</h3><p>Sonic: O Filme (2020) → Sonic 2 (2022) → Sonic 3 (2024), um atrás do outro: são 5h31 com Tails, Knuckles e Shadow entrando um por filme. Para ver com as crianças e terminar no mais sério dos três.</p></article>
+<article><h3>🪽 Distopia burocrática</h3><p>Brazil - O Filme (1985) e depois Blade Runner (1982): o futuro de papelada, dutos e chuva de Terry Gilliam e o de neon e replicantes de Ridley Scott. Dois clássicos dos anos 80 que previram o mundo dos formulários e da vigilância — termine cantarolando “Aquarela do Brasil”.</p></article>
 <article><h3>🎮 Terror de videogame</h3><p>Resident Evil: O Hóspede Maldito (2002) e Terror em Silent Hill (2006) na mesma noite: a Colmeia da Umbrella e a cidade de cinzas, os dois clássicos que provaram que jogo de terror também assusta no cinema.</p></article>
 </div>
 
 <h2 class="sec" id="quiz">❓ Quiz: você conhece <span>esses filmes?</span></h2>
-<p class="sub">149 perguntas, uma por filme. Toque numa alternativa para responder — o gabarito comentado aparece na hora.</p>
+<p class="sub">150 perguntas, uma por filme. Toque numa alternativa para responder — o gabarito comentado aparece na hora.</p>
 <p id="placar">Placar: 0 de 0 respondidas</p>
 <div id="quizLista"></div>
 <p><button class="btn ghost" id="quizReset">Reiniciar quiz</button></p>
 
 <p class="nota-rodape">Onde assistir: os filmes da Marvel e de Star Wars estão no Disney+; Obsessão está no Prime Video desde 14/11/2026, A Hora do Mal na HBO Max e Claro tv+, e O Silêncio dos Inocentes nos canais MGM+ e Universal+ do Prime Video (conferido em dezembro de 2026). Para os demais, o catálogo dos streamings muda toda hora — confira no JustWatch ou na busca do seu streaming; aluguel/compra digital costuma estar no Prime Video e na Apple TV. Orçamentos, bilheterias e notas são valores aproximados amplamente divulgados.</p>
-<footer>Fernando Sato - Versão 1.9 - 16/12/2026 21:24<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
+<footer>Fernando Sato - Versão 2.1 - 22/12/2026 22:24<p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
 <button id="voltarTopo" aria-label="Voltar ao topo">↑</button>
@@ -305,10 +341,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="lb-nav"><button class="btn ghost" id="lbPrev" aria-label="Foto anterior">◀ Anterior</button><button class="btn amarelo" id="lightboxFechar">Fechar</button><button class="btn ghost" id="lbNext" aria-label="Próxima foto">Próxima ▶</button></div>
 </figure>
 
-<script src="filmes.js?v=7.3" defer></script>
-
+<script src="filmes.js?v=8.8" defer></script>
 <a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
-
 <script src="sprites.js?v=7.9" defer></script>
+
 </body>
 </html>

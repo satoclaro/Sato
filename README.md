@@ -1,3 +1,7 @@
+## v8.8 — 22/12/2026 22:24 — Filmes v2.1: Brazil (1985) + seção TOP 50
+
+Filmes v2.1 com 150 filmes (entrou Brazil - O Filme, 1985, de Terry Gilliam, sem repetir título) e seção nova TOP 50 dentro de Filmes: Top 50 geral + Top 50 de cada categoria, 21 rankings e 1.050 posições (Geral, Ação, Aventura, Animação, Biografia, Comédia, Crime/Policial, Documentário, Drama, Família, Fantasia, Faroeste/Western, Ficção Científica, Guerra, História/Épico, Musical, Mistério, Romance, Suspense/Thriller, Terror, Cinema Brasileiro), pôster de cada filme carregando só na categoria escolhida (lazy), busca dentro do ranking e selo nos filmes já na seção abrindo o guia. JS pesado continua fora do HTML (filmes.js defer). 623/623 assets novos em `site/assets/filmes/v21-fotos`, `v21-gifs` e `top50` no Google Drive; página só com thumbnails do Drive.
+
 ## v8.7 — 22/12/2026 21:44 — Página da família completa
 
 familia.html v2.0: entraram Isa (Peixes), Saphira Kimie (Leão) e Day (Virgem) no mesmo padrão interativo do Massao e da Saori (aba de cada um, signo e características, comidas favoritas tocáveis, gostos com ícones, ilustração própria roxo/amarelo das três); karê nas comidas do Massao e da Saori. Só signo na página pública, sem data de nascimento e sem nome completo. Cartões da Galeria, Links e ADM atualizados com os cinco nomes.
