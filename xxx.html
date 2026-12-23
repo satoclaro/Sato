@@ -53,7 +53,7 @@
     <div id="xxxGrade" class="xxx-grade"></div>
   </div>
 </main>
-<p class="rodape">Fernando Sato - Versão 9.2 - 23/12/2026 00:13</p>
+<p class="rodape">Fernando Sato - Versão 9.5 - 23/12/2026 20:35</p>
 <script>
 // Trava: a grade (xxx.js, com os dados) só é carregada com sessão ADM ativa.
 // Sem sessão, nenhum nome/foto é montado nem baixado.
@@ -61,7 +61,7 @@
   if(sessionStorage.getItem("sato_adm")==="1"){
     document.getElementById("xxxConteudo").hidden = false;
     var s = document.createElement("script");
-    s.src = "xxx.js?v=7.9";
+    s.src = "xxx.js?v=9.5";
     document.body.appendChild(s);
   } else {
     document.getElementById("xxxTrava").hidden = false;

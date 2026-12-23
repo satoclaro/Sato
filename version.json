@@ -2,9 +2,9 @@
   "autor": "Fernando Sato",
   "data": "23/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "9.4",
-  "versao_anterior": "9.3",
+  "versao": "9.5",
+  "versao_anterior": "9.4",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Banners do Fernando (pasta Banners do Drive) na Seção Games: banner nas 4 categorias que têm banner próprio (Arcade, Nintendo/NES, Super Nintendo e Mega Drive) e nas áreas Jogos Especiais (banner-games-novo, coleção retro) e Top Games (banner-games, explore o universo dos jogos). As outras 11 categorias ficaram exatamente como estavam. 6 banners conferidos imagem a imagem contra o cartão.",
-  "hora": "19:40"
+  "novidade": "Galeria de Funk da XXX do ADM ajustada para 25 vídeos por página (240 vídeos, 10 páginas), a pedido do Fernando. Busca, ordenação, favoritos, miniatura lazy e player do Drive mantidos.",
+  "hora": "20:35"
 }
