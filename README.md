@@ -1,3 +1,7 @@
+## v8.7 — 22/12/2026 21:44 — Página da família completa
+
+familia.html v2.0: entraram Isa (Peixes), Saphira Kimie (Leão) e Day (Virgem) no mesmo padrão interativo do Massao e da Saori (aba de cada um, signo e características, comidas favoritas tocáveis, gostos com ícones, ilustração própria roxo/amarelo das três); karê nas comidas do Massao e da Saori. Só signo na página pública, sem data de nascimento e sem nome completo. Cartões da Galeria, Links e ADM atualizados com os cinco nomes.
+
 ## v8.6 — 22/12/2026 16:52 — Monitor Sato na seção Links
 
 Cartão Monitor Sato (https://sato-apps.satoclaro78.workers.dev/monitor — links das páginas + preço do PS5 Slim Digital, teto R$ 3.800) na seção Links, que passa a 50 links.
