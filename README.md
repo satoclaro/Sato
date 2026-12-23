@@ -1,3 +1,7 @@
+# Site Fernando Sato — v9.0 (23/12/2026 02:40)
+
+Novidade: Torres de Games, Anos Saudades (8 décadas) e Em Português.
+
 ## v8.9 — 22/12/2026 22:42 — Séries v1.8: 41 obras + universo Walking Dead completo
 
 Séries/Animes/Animações v1.8 com 41 obras: Prison Break, Lupin (Netflix), O Gambito da Rainha, Fringe, Heroes (+ Reborn), Dexter completo (original, New Blood, Pecado Original e Ressurreição) e os cinco spin-offs restantes de The Walking Dead (Um Novo Universo, Contos, Dead City, Daryl Dixon, The Ones Who Live), completando as 7 séries do universo com painel da franquia, ordens para assistir, conexões e webisódios. Round 6 já estava na seção e não foi repetido. 8.811 episódios no guia, quiz de 82 perguntas. JS pesado fora do HTML (series.js defer), imagens lazy. 734/734 assets novos únicos em `site/assets/series/v18-fotos` e `v18-gifs` no Google Drive; página só com thumbnails do Drive.

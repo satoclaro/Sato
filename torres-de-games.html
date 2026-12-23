@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torres de Games | Fernando Sato</title>
+<meta name="description" content="Uma torre de jogos para cada console, do Atari 2600 ao PlayStation 5, em ordem de lançamento. Toque na foto para ampliar.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#140826;color:#f5efff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45}
+a{color:#facc15}
+.topo{position:relative;padding:14px 16px 10px;background:linear-gradient(180deg,#2a0f4d,#140826);border-bottom:3px solid #a855f7}
+.barra{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto}
+.marca{font-weight:800;letter-spacing:.02em;color:#fff}.marca span{color:#facc15}
+.menu-btn{margin-left:auto;background:#facc15;color:#1c0a33;border:0;border-radius:10px;font-size:22px;line-height:1;padding:9px 14px;cursor:pointer;font-weight:800}
+.menu{display:none;position:absolute;right:16px;top:58px;z-index:50;background:#21103f;border:2px solid #a855f7;border-radius:14px;padding:8px;min-width:190px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.menu.aberto{display:block}
+.menu a{display:block;padding:10px 12px;border-radius:9px;color:#fff;text-decoration:none;font-weight:650}
+.menu a:hover,.menu a:focus{background:#a855f7;color:#fff}
+.hero{max-width:1100px;margin:0 auto;padding:18px 16px 6px}
+h1{margin:0;font-size:clamp(30px,8vw,52px);line-height:1.05;color:#fff}
+h1 .destaque{color:#facc15}
+.sub{color:#d9c7ff;margin:10px 0 0;max-width:720px}
+.busca{max-width:1100px;margin:0 auto;padding:14px 16px 4px}
+.busca label{display:block;font-weight:700;margin-bottom:6px;color:#e9d5ff}
+.busca input{width:100%;font-size:17px;padding:13px 14px;border-radius:12px;border:2px solid #a855f7;background:#21103f;color:#fff;outline:none}
+.busca input:focus{border-color:#facc15}
+.busca input::placeholder{color:#bda8e8}
+.contagem{color:#d9c7ff;font-size:14px;margin:8px 2px 0}
+.grade{max-width:1100px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.grade{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grade{grid-template-columns:repeat(3,1fr)}}
+.cartao{background:#21103f;border:2px solid #5b21b6;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cartao:hover{border-color:#a855f7}
+.foto{background:#0d0518;display:block;width:100%;padding:0;border:0;cursor:zoom-in}
+.foto img{display:block;width:100%;height:auto;min-height:160px;max-height:72vh;object-fit:contain;background:#0d0518;color:#d9c7ff;transition:max-height .3s ease}
+.corpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.corpo h2{margin:0;font-size:21px;line-height:1.2;color:#fff}
+.ano{display:inline-block;align-self:flex-start;background:#facc15;color:#1c0a33;font-weight:800;border-radius:999px;padding:3px 11px;font-size:14px}
+.acoes{margin-top:auto;display:flex;flex-wrap:wrap;gap:9px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:11px;padding:11px 14px;font-size:15px;border:2px solid #a855f7;cursor:pointer;font-family:inherit}
+.btn-principal{background:#facc15;color:#1c0a33;border-color:#facc15}
+.btn-secundario{background:#3b1470;color:#fff}
+.btn:active{transform:translateY(1px)}
+.vazio{display:none;max-width:1100px;margin:0 auto;padding:8px 16px 24px;color:#e9d5ff}
+footer{border-top:3px solid #a855f7;margin-top:10px;padding:20px 16px 30px;text-align:center;color:#d9c7ff;background:#1c0a33}
+.oculto{display:none!important}
+/* lightbox */
+.lightbox{display:none;position:fixed;inset:0;z-index:100;background:rgba(10,3,24,.96);padding:14px;overflow:auto}
+.lightbox.aberto{display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;border:2px solid #a855f7;border-radius:14px;background:#0d0518}
+.lightbox .legenda{color:#fff;font-weight:750;margin:12px 0;text-align:center}
+.fechar{align-self:flex-end;background:#facc15;color:#1c0a33;border:0;border-radius:11px;font-weight:800;font-size:16px;padding:11px 16px;cursor:pointer;margin-bottom:12px}
+/* expansão em português */
+.cartao.expandido{grid-column:1/-1;border-color:#facc15}
+.cartao.expandido .foto{cursor:zoom-out}
+.cartao.expandido .foto img{max-height:none}
+.zoom-wrap{overflow:auto;background:#0d0518;-webkit-overflow-scrolling:touch}
+.cartao.zoom .foto img{width:200%;max-width:none}
+.dica{color:#d9c7ff;font-size:14px;margin:0}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="barra">
+    <div class="marca">Fernando <span>Sato</span></div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu principal">
+    <a href="index.html">Início</a>
+    <a href="games.html">Games</a>
+    <a href="series.html">Séries</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="familia.html">Família</a>
+    <a href="index.html#links">Links</a>
+  </nav>
+  <div class="hero"><h1>Torres de <span class="destaque">Games</span></h1><p class="sub">Uma torre de jogos para cada console, do Atari 2600 ao PlayStation 5, em ordem de lançamento. Toque na foto para ampliar.</p></div>
+</header>
+<main>
+  <div class="busca">
+    <label for="busca">Buscar</label>
+    <input id="busca" type="search" placeholder="Buscar console… ex.: PS2, Nintendo, Wii" autocomplete="off">
+    <p class="contagem" id="contagem">14 itens</p>
+  </div>
+  <section class="grade" id="grade" aria-label="Torres de Games">
+    <article class="cartao" data-busca="Atari 2600 1977">
+      <button class="foto" type="button" data-ampliar data-nome="Atari 2600 (1977)" data-grande="https://drive.google.com/thumbnail?id=1RT36H01spZMqH70Nr7wTkgDLqufEGfRw&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Atari 2600">
+        <img src="https://drive.google.com/thumbnail?id=1RT36H01spZMqH70Nr7wTkgDLqufEGfRw&sz=w800" alt="Torre de jogos do Atari 2600" loading="eager">
+      </button>
+      <div class="corpo">
+        <h2>Atari 2600</h2>
+        <span class="ano">1977</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/atari2600">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1RT36H01spZMqH70Nr7wTkgDLqufEGfRw/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="NES 1983">
+      <button class="foto" type="button" data-ampliar data-nome="NES (1983)" data-grande="https://drive.google.com/thumbnail?id=1sxItKHUnAup0NvmwKoofcCx1KMDxy4RN&sz=w1600" aria-label="Ampliar imagem: torre de jogos do NES">
+        <img src="https://drive.google.com/thumbnail?id=1sxItKHUnAup0NvmwKoofcCx1KMDxy4RN&sz=w800" alt="Torre de jogos do NES" loading="eager">
+      </button>
+      <div class="corpo">
+        <h2>NES</h2>
+        <span class="ano">1983</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/nes">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1sxItKHUnAup0NvmwKoofcCx1KMDxy4RN/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Master System 1985">
+      <button class="foto" type="button" data-ampliar data-nome="Master System (1985)" data-grande="https://drive.google.com/thumbnail?id=1QgrpM5UJx0kNysVQVZkSH560dYX8PgAn&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Master System">
+        <img src="https://drive.google.com/thumbnail?id=1QgrpM5UJx0kNysVQVZkSH560dYX8PgAn&sz=w800" alt="Torre de jogos do Master System" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Master System</h2>
+        <span class="ano">1985</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1QgrpM5UJx0kNysVQVZkSH560dYX8PgAn/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Game Boy 1989">
+      <button class="foto" type="button" data-ampliar data-nome="Game Boy (1989)" data-grande="https://drive.google.com/thumbnail?id=16-76crvah9KTNH3f5yWSzZS2eGiptbIU&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Game Boy">
+        <img src="https://drive.google.com/thumbnail?id=16-76crvah9KTNH3f5yWSzZS2eGiptbIU&sz=w800" alt="Torre de jogos do Game Boy" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Game Boy</h2>
+        <span class="ano">1989</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/16-76crvah9KTNH3f5yWSzZS2eGiptbIU/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="PlayStation (PS1) 1994">
+      <button class="foto" type="button" data-ampliar data-nome="PlayStation (PS1) (1994)" data-grande="https://drive.google.com/thumbnail?id=10A0urpu6H3mLph3kJvJ4uH3SqdwSpJJs&sz=w1600" aria-label="Ampliar imagem: torre de jogos do PlayStation (PS1)">
+        <img src="https://drive.google.com/thumbnail?id=10A0urpu6H3mLph3kJvJ4uH3SqdwSpJJs&sz=w800" alt="Torre de jogos do PlayStation (PS1)" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>PlayStation (PS1)</h2>
+        <span class="ano">1994</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/ps1">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/10A0urpu6H3mLph3kJvJ4uH3SqdwSpJJs/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Nintendo 64 1996">
+      <button class="foto" type="button" data-ampliar data-nome="Nintendo 64 (1996)" data-grande="https://drive.google.com/thumbnail?id=1UVCsUUDTwDZMdo-nXJxcCZ-Yhwykqfyn&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Nintendo 64">
+        <img src="https://drive.google.com/thumbnail?id=1UVCsUUDTwDZMdo-nXJxcCZ-Yhwykqfyn&sz=w800" alt="Torre de jogos do Nintendo 64" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Nintendo 64</h2>
+        <span class="ano">1996</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/n64">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1UVCsUUDTwDZMdo-nXJxcCZ-Yhwykqfyn/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="PlayStation 2 (PS2) 2000">
+      <button class="foto" type="button" data-ampliar data-nome="PlayStation 2 (PS2) (2000)" data-grande="https://drive.google.com/thumbnail?id=1Tke-uPAbyeZG390l65juzmwPIRWTUB_c&sz=w1600" aria-label="Ampliar imagem: torre de jogos do PlayStation 2 (PS2)">
+        <img src="https://drive.google.com/thumbnail?id=1Tke-uPAbyeZG390l65juzmwPIRWTUB_c&sz=w800" alt="Torre de jogos do PlayStation 2 (PS2)" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>PlayStation 2 (PS2)</h2>
+        <span class="ano">2000</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/ps2">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1Tke-uPAbyeZG390l65juzmwPIRWTUB_c/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="GameCube 2001">
+      <button class="foto" type="button" data-ampliar data-nome="GameCube (2001)" data-grande="https://drive.google.com/thumbnail?id=1x_JHYre9g81utBePXNEjE_vx6hsh0Y3c&sz=w1600" aria-label="Ampliar imagem: torre de jogos do GameCube">
+        <img src="https://drive.google.com/thumbnail?id=1x_JHYre9g81utBePXNEjE_vx6hsh0Y3c&sz=w800" alt="Torre de jogos do GameCube" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>GameCube</h2>
+        <span class="ano">2001</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1x_JHYre9g81utBePXNEjE_vx6hsh0Y3c/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Xbox 2001">
+      <button class="foto" type="button" data-ampliar data-nome="Xbox (2001)" data-grande="https://drive.google.com/thumbnail?id=1Xh8J-U1yj67xwa3Lo4L7mOjdnrwVOqPp&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Xbox">
+        <img src="https://drive.google.com/thumbnail?id=1Xh8J-U1yj67xwa3Lo4L7mOjdnrwVOqPp&sz=w800" alt="Torre de jogos do Xbox" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Xbox</h2>
+        <span class="ano">2001</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1Xh8J-U1yj67xwa3Lo4L7mOjdnrwVOqPp/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="PlayStation 3 (PS3) 2006">
+      <button class="foto" type="button" data-ampliar data-nome="PlayStation 3 (PS3) (2006)" data-grande="https://drive.google.com/thumbnail?id=1D3BQDIXMTO7Pqy5sXA3eroESTWgz5R0K&sz=w1600" aria-label="Ampliar imagem: torre de jogos do PlayStation 3 (PS3)">
+        <img src="https://drive.google.com/thumbnail?id=1D3BQDIXMTO7Pqy5sXA3eroESTWgz5R0K&sz=w800" alt="Torre de jogos do PlayStation 3 (PS3)" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>PlayStation 3 (PS3)</h2>
+        <span class="ano">2006</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/ps3">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1D3BQDIXMTO7Pqy5sXA3eroESTWgz5R0K/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Wii 2006">
+      <button class="foto" type="button" data-ampliar data-nome="Wii (2006)" data-grande="https://drive.google.com/thumbnail?id=1BtpnEwueA-b4jPjqnQS1DWCqnX9_KHZl&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Wii">
+        <img src="https://drive.google.com/thumbnail?id=1BtpnEwueA-b4jPjqnQS1DWCqnX9_KHZl&sz=w800" alt="Torre de jogos do Wii" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Wii</h2>
+        <span class="ano">2006</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1BtpnEwueA-b4jPjqnQS1DWCqnX9_KHZl/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="PlayStation 4 (PS4) 2013">
+      <button class="foto" type="button" data-ampliar data-nome="PlayStation 4 (PS4) (2013)" data-grande="https://drive.google.com/thumbnail?id=1CMpBy00_QEVZ4Kvunmc4xh9BlanVySJS&sz=w1600" aria-label="Ampliar imagem: torre de jogos do PlayStation 4 (PS4)">
+        <img src="https://drive.google.com/thumbnail?id=1CMpBy00_QEVZ4Kvunmc4xh9BlanVySJS&sz=w800" alt="Torre de jogos do PlayStation 4 (PS4)" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>PlayStation 4 (PS4)</h2>
+        <span class="ano">2013</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/ps4">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1CMpBy00_QEVZ4Kvunmc4xh9BlanVySJS/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Nintendo Switch 2017">
+      <button class="foto" type="button" data-ampliar data-nome="Nintendo Switch (2017)" data-grande="https://drive.google.com/thumbnail?id=16sgx9HRSS1KSrS5UPgOEi33pG80IQnjQ&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Nintendo Switch">
+        <img src="https://drive.google.com/thumbnail?id=16sgx9HRSS1KSrS5UPgOEi33pG80IQnjQ&sz=w800" alt="Torre de jogos do Nintendo Switch" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>Nintendo Switch</h2>
+        <span class="ano">2017</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/16sgx9HRSS1KSrS5UPgOEi33pG80IQnjQ/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="PlayStation 5 (PS5) 2020">
+      <button class="foto" type="button" data-ampliar data-nome="PlayStation 5 (PS5) (2020)" data-grande="https://drive.google.com/thumbnail?id=1Hh0GI7U2FjCnKeOD7FwXSGwvYlf9UExs&sz=w1600" aria-label="Ampliar imagem: torre de jogos do PlayStation 5 (PS5)">
+        <img src="https://drive.google.com/thumbnail?id=1Hh0GI7U2FjCnKeOD7FwXSGwvYlf9UExs&sz=w800" alt="Torre de jogos do PlayStation 5 (PS5)" loading="lazy">
+      </button>
+      <div class="corpo">
+        <h2>PlayStation 5 (PS5)</h2>
+        <span class="ano">2020</span>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html#/categoria/ps5">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1Hh0GI7U2FjCnKeOD7FwXSGwvYlf9UExs/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
+  </section>
+  <p class="vazio" id="vazio">Nada encontrado com essa busca. Limpe a busca para ver tudo de novo.</p>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <button class="fechar" id="fecharLightbox" type="button">✕ Fechar</button>
+  <img id="lightboxImg" src="" alt="">
+  <p class="legenda" id="lightboxLegenda"></p>
+</div>
+<footer>Fernando Sato · v9.0 · 22/12/2026</footer>
+<script>
+
+var mb=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+mb.addEventListener('click',function(){var a=menu.classList.toggle('aberto');mb.setAttribute('aria-expanded',a);});
+document.addEventListener('click',function(e){if(!menu.contains(e.target)&&e.target!==mb){menu.classList.remove('aberto');mb.setAttribute('aria-expanded','false');}});
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function ligarBusca(){
+ var input=document.getElementById('busca'),cards=[].slice.call(document.querySelectorAll('.cartao')),
+     cont=document.getElementById('contagem'),vazio=document.getElementById('vazio'),total=cards.length;
+ input.addEventListener('input',function(){
+  var q=norm(input.value.trim()),n=0;
+  cards.forEach(function(c){var ok=!q||norm(c.getAttribute('data-busca')).indexOf(q)>-1;c.classList.toggle('oculto',!ok);if(ok)n++;});
+  cont.textContent=n===total?total+' itens':n+' de '+total+' itens';
+  vazio.style.display=n?'none':'block';
+ });
+}
+ligarBusca();
+
+
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lightboxImg'),lbCap=document.getElementById('lightboxLegenda');
+function fecharLb(){lb.classList.remove('aberto');lbImg.removeAttribute('src');document.body.style.overflow='';}
+document.querySelectorAll('[data-ampliar]').forEach(function(b){
+ b.addEventListener('click',function(){
+  lbImg.src=b.getAttribute('data-grande');
+  lbImg.alt='Torre de jogos do '+b.getAttribute('data-nome');
+  lbCap.textContent=b.getAttribute('data-nome');
+  lb.classList.add('aberto');document.body.style.overflow='hidden';
+  document.getElementById('fecharLightbox').focus();
+ });
+});
+document.getElementById('fecharLightbox').addEventListener('click',fecharLb);
+lb.addEventListener('click',function(e){if(e.target===lb)fecharLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fecharLb();});
+
+</script>
+</body>
+</html>

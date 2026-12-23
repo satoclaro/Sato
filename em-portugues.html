@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Em Português | Fernando Sato</title>
+<meta name="description" content="Infográficos em português reunidos numa página só. Toque num cartão para expandir aqui mesmo e ler melhor.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#140826;color:#f5efff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45}
+a{color:#facc15}
+.topo{position:relative;padding:14px 16px 10px;background:linear-gradient(180deg,#2a0f4d,#140826);border-bottom:3px solid #a855f7}
+.barra{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto}
+.marca{font-weight:800;letter-spacing:.02em;color:#fff}.marca span{color:#facc15}
+.menu-btn{margin-left:auto;background:#facc15;color:#1c0a33;border:0;border-radius:10px;font-size:22px;line-height:1;padding:9px 14px;cursor:pointer;font-weight:800}
+.menu{display:none;position:absolute;right:16px;top:58px;z-index:50;background:#21103f;border:2px solid #a855f7;border-radius:14px;padding:8px;min-width:190px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.menu.aberto{display:block}
+.menu a{display:block;padding:10px 12px;border-radius:9px;color:#fff;text-decoration:none;font-weight:650}
+.menu a:hover,.menu a:focus{background:#a855f7;color:#fff}
+.hero{max-width:1100px;margin:0 auto;padding:18px 16px 6px}
+h1{margin:0;font-size:clamp(30px,8vw,52px);line-height:1.05;color:#fff}
+h1 .destaque{color:#facc15}
+.sub{color:#d9c7ff;margin:10px 0 0;max-width:720px}
+.busca{max-width:1100px;margin:0 auto;padding:14px 16px 4px}
+.busca label{display:block;font-weight:700;margin-bottom:6px;color:#e9d5ff}
+.busca input{width:100%;font-size:17px;padding:13px 14px;border-radius:12px;border:2px solid #a855f7;background:#21103f;color:#fff;outline:none}
+.busca input:focus{border-color:#facc15}
+.busca input::placeholder{color:#bda8e8}
+.contagem{color:#d9c7ff;font-size:14px;margin:8px 2px 0}
+.grade{max-width:1100px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.grade{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grade{grid-template-columns:repeat(3,1fr)}}
+.cartao{background:#21103f;border:2px solid #5b21b6;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cartao:hover{border-color:#a855f7}
+.foto{background:#0d0518;display:block;width:100%;padding:0;border:0;cursor:zoom-in}
+.foto img{display:block;width:100%;height:auto;min-height:160px;max-height:72vh;object-fit:contain;background:#0d0518;color:#d9c7ff;transition:max-height .3s ease}
+.corpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.corpo h2{margin:0;font-size:21px;line-height:1.2;color:#fff}
+.ano{display:inline-block;align-self:flex-start;background:#facc15;color:#1c0a33;font-weight:800;border-radius:999px;padding:3px 11px;font-size:14px}
+.acoes{margin-top:auto;display:flex;flex-wrap:wrap;gap:9px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:11px;padding:11px 14px;font-size:15px;border:2px solid #a855f7;cursor:pointer;font-family:inherit}
+.btn-principal{background:#facc15;color:#1c0a33;border-color:#facc15}
+.btn-secundario{background:#3b1470;color:#fff}
+.btn:active{transform:translateY(1px)}
+.vazio{display:none;max-width:1100px;margin:0 auto;padding:8px 16px 24px;color:#e9d5ff}
+footer{border-top:3px solid #a855f7;margin-top:10px;padding:20px 16px 30px;text-align:center;color:#d9c7ff;background:#1c0a33}
+.oculto{display:none!important}
+/* lightbox */
+.lightbox{display:none;position:fixed;inset:0;z-index:100;background:rgba(10,3,24,.96);padding:14px;overflow:auto}
+.lightbox.aberto{display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;border:2px solid #a855f7;border-radius:14px;background:#0d0518}
+.lightbox .legenda{color:#fff;font-weight:750;margin:12px 0;text-align:center}
+.fechar{align-self:flex-end;background:#facc15;color:#1c0a33;border:0;border-radius:11px;font-weight:800;font-size:16px;padding:11px 16px;cursor:pointer;margin-bottom:12px}
+/* expansão em português */
+.cartao.expandido{grid-column:1/-1;border-color:#facc15}
+.cartao.expandido .foto{cursor:zoom-out}
+.cartao.expandido .foto img{max-height:none}
+.zoom-wrap{overflow:auto;background:#0d0518;-webkit-overflow-scrolling:touch}
+.cartao.zoom .foto img{width:200%;max-width:none}
+.dica{color:#d9c7ff;font-size:14px;margin:0}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="barra">
+    <div class="marca">Fernando <span>Sato</span></div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu principal">
+    <a href="index.html">Início</a>
+    <a href="games.html">Games</a>
+    <a href="series.html">Séries</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="familia.html">Família</a>
+    <a href="index.html#links">Links</a>
+  </nav>
+  <div class="hero"><h1>Em <span class="destaque">Português</span></h1><p class="sub">Infográficos em português reunidos numa página só. Toque num cartão para expandir aqui mesmo e ler melhor.</p></div>
+</header>
+<main>
+  <div class="busca">
+    <label for="busca">Buscar</label>
+    <input id="busca" type="search" placeholder="Buscar infográfico… ex.: prompts, consoles, sprites" autocomplete="off">
+    <p class="contagem" id="contagem">16 itens</p>
+  </div>
+  <section class="grade" id="grade" aria-label="Em Português">
+    <article class="cartao" data-busca="Mega Drive — Torre de Jogos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Mega Drive — Torre de Jogos">
+          <img src="https://drive.google.com/thumbnail?id=170nYHk3GWWF8eN7sfOuIzYuD1iVkmdgg&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=170nYHk3GWWF8eN7sfOuIzYuD1iVkmdgg&sz=w800" data-grande="https://drive.google.com/thumbnail?id=170nYHk3GWWF8eN7sfOuIzYuD1iVkmdgg&sz=w1600" alt="Mega Drive — Torre de Jogos" loading="eager">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Mega Drive — Torre de Jogos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/170nYHk3GWWF8eN7sfOuIzYuD1iVkmdgg/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Street Fighter II Arcade">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Street Fighter II Arcade">
+          <img src="https://drive.google.com/thumbnail?id=1HeZndYO-c9tVlQaQ0dbsXeahruaocfA4&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1HeZndYO-c9tVlQaQ0dbsXeahruaocfA4&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1HeZndYO-c9tVlQaQ0dbsXeahruaocfA4&sz=w1600" alt="Street Fighter II Arcade" loading="eager">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Street Fighter II Arcade</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1HeZndYO-c9tVlQaQ0dbsXeahruaocfA4/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Consoles e Controles">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Consoles e Controles">
+          <img src="https://drive.google.com/thumbnail?id=1ac4owjJZRHmC1HeGtnLmXmrRzx63o75_&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1ac4owjJZRHmC1HeGtnLmXmrRzx63o75_&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1ac4owjJZRHmC1HeGtnLmXmrRzx63o75_&sz=w1600" alt="Consoles e Controles" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Consoles e Controles</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1ac4owjJZRHmC1HeGtnLmXmrRzx63o75_/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Super Nintendo — Torre de Jogos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Super Nintendo — Torre de Jogos">
+          <img src="https://drive.google.com/thumbnail?id=1ze_fuIoLdc8XKnKvV6Iam9LS_DXO3X9M&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1ze_fuIoLdc8XKnKvV6Iam9LS_DXO3X9M&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1ze_fuIoLdc8XKnKvV6Iam9LS_DXO3X9M&sz=w1600" alt="Super Nintendo — Torre de Jogos" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Super Nintendo — Torre de Jogos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1ze_fuIoLdc8XKnKvV6Iam9LS_DXO3X9M/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Evolução dos Consoles">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Evolução dos Consoles">
+          <img src="https://drive.google.com/thumbnail?id=1IT1rZcKllliUNnp7CdV6CBwPmpnHrv8n&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1IT1rZcKllliUNnp7CdV6CBwPmpnHrv8n&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1IT1rZcKllliUNnp7CdV6CBwPmpnHrv8n&sz=w1600" alt="Evolução dos Consoles" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Evolução dos Consoles</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1IT1rZcKllliUNnp7CdV6CBwPmpnHrv8n/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="20 Prompts Secretos de Imagem">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 20 Prompts Secretos de Imagem">
+          <img src="https://drive.google.com/thumbnail?id=1VsYTRKQm9Ch0wzInPkR-mbn2sWmKrgF7&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1VsYTRKQm9Ch0wzInPkR-mbn2sWmKrgF7&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1VsYTRKQm9Ch0wzInPkR-mbn2sWmKrgF7&sz=w1600" alt="20 Prompts Secretos de Imagem" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>20 Prompts Secretos de Imagem</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1VsYTRKQm9Ch0wzInPkR-mbn2sWmKrgF7/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="20 Prompts Virais de Imagem">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 20 Prompts Virais de Imagem">
+          <img src="https://drive.google.com/thumbnail?id=11Wu-v8CQ3W7ECMMXupf7f2kTkRQx1w6y&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=11Wu-v8CQ3W7ECMMXupf7f2kTkRQx1w6y&sz=w800" data-grande="https://drive.google.com/thumbnail?id=11Wu-v8CQ3W7ECMMXupf7f2kTkRQx1w6y&sz=w1600" alt="20 Prompts Virais de Imagem" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>20 Prompts Virais de Imagem</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/11Wu-v8CQ3W7ECMMXupf7f2kTkRQx1w6y/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="14 Comandos Isométricos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 14 Comandos Isométricos">
+          <img src="https://drive.google.com/thumbnail?id=1IYirgDZR4hZUp6zlEgP_5mCljNaIiKD4&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1IYirgDZR4hZUp6zlEgP_5mCljNaIiKD4&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1IYirgDZR4hZUp6zlEgP_5mCljNaIiKD4&sz=w1600" alt="14 Comandos Isométricos" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>14 Comandos Isométricos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1IYirgDZR4hZUp6zlEgP_5mCljNaIiKD4/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="30 Assets de Sprites 2D Grátis">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 30 Assets de Sprites 2D Grátis">
+          <img src="https://drive.google.com/thumbnail?id=1I-UqaGGn7v_GBB-2A21pASYwKM2Ycc_X&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1I-UqaGGn7v_GBB-2A21pASYwKM2Ycc_X&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1I-UqaGGn7v_GBB-2A21pASYwKM2Ycc_X&sz=w1600" alt="30 Assets de Sprites 2D Grátis" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>30 Assets de Sprites 2D Grátis</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1I-UqaGGn7v_GBB-2A21pASYwKM2Ycc_X/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Platformer 2D">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Platformer 2D">
+          <img src="https://drive.google.com/thumbnail?id=1N9R0IG0-CCeoVgc28WVGf9Uazp-Q3PDP&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1N9R0IG0-CCeoVgc28WVGf9Uazp-Q3PDP&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1N9R0IG0-CCeoVgc28WVGf9Uazp-Q3PDP&sz=w1600" alt="Platformer 2D" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Platformer 2D</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1N9R0IG0-CCeoVgc28WVGf9Uazp-Q3PDP/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Construa Seu Primeiro App de Jogo">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Construa Seu Primeiro App de Jogo">
+          <img src="https://drive.google.com/thumbnail?id=1WsC-9fTxOzWG4O2d4TLc0iXsr_Cy1ay2&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1WsC-9fTxOzWG4O2d4TLc0iXsr_Cy1ay2&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1WsC-9fTxOzWG4O2d4TLc0iXsr_Cy1ay2&sz=w1600" alt="Construa Seu Primeiro App de Jogo" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Construa Seu Primeiro App de Jogo</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1WsC-9fTxOzWG4O2d4TLc0iXsr_Cy1ay2/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Sites Mais Estranhos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Sites Mais Estranhos">
+          <img src="https://drive.google.com/thumbnail?id=1oxTgBuk-qqOcry1HQg_8bAotoZzEBUVm&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1oxTgBuk-qqOcry1HQg_8bAotoZzEBUVm&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1oxTgBuk-qqOcry1HQg_8bAotoZzEBUVm&sz=w1600" alt="Sites Mais Estranhos" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Sites Mais Estranhos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1oxTgBuk-qqOcry1HQg_8bAotoZzEBUVm/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="100 Ferramentas para Designers Gráficos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 100 Ferramentas para Designers Gráficos">
+          <img src="https://drive.google.com/thumbnail?id=1fWsNRDiEucJf5zkQSuciu3MPVAnlxcAd&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1fWsNRDiEucJf5zkQSuciu3MPVAnlxcAd&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1fWsNRDiEucJf5zkQSuciu3MPVAnlxcAd&sz=w1600" alt="100 Ferramentas para Designers Gráficos" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>100 Ferramentas para Designers Gráficos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1fWsNRDiEucJf5zkQSuciu3MPVAnlxcAd/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="11 Ferramentas de IA para Criar Jogos">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 11 Ferramentas de IA para Criar Jogos">
+          <img src="https://drive.google.com/thumbnail?id=1VYXb9jM_drI_jCIMLIeIyv98Qzk9sEiz&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1VYXb9jM_drI_jCIMLIeIyv98Qzk9sEiz&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1VYXb9jM_drI_jCIMLIeIyv98Qzk9sEiz&sz=w1600" alt="11 Ferramentas de IA para Criar Jogos" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>11 Ferramentas de IA para Criar Jogos</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1VYXb9jM_drI_jCIMLIeIyv98Qzk9sEiz/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="10 Projetos de Desenvolvimento de Jogos para Iniciantes">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: 10 Projetos de Desenvolvimento de Jogos para Iniciantes">
+          <img src="https://drive.google.com/thumbnail?id=15cuSEptyjRx-R0HJQ5MWDVVys4JKMXCI&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=15cuSEptyjRx-R0HJQ5MWDVVys4JKMXCI&sz=w800" data-grande="https://drive.google.com/thumbnail?id=15cuSEptyjRx-R0HJQ5MWDVVys4JKMXCI&sz=w1600" alt="10 Projetos de Desenvolvimento de Jogos para Iniciantes" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>10 Projetos de Desenvolvimento de Jogos para Iniciantes</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/15cuSEptyjRx-R0HJQ5MWDVVys4JKMXCI/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+    <article class="cartao" data-busca="Tipos e Estilos de Arte 2D">
+      <div class="zoom-wrap">
+        <button class="foto" type="button" data-expandir aria-expanded="false" aria-label="Expandir: Tipos e Estilos de Arte 2D">
+          <img src="https://drive.google.com/thumbnail?id=1MCHJjqTVbQI73uEqoPnmsjyV6vj1nHKo&sz=w800" data-pequena="https://drive.google.com/thumbnail?id=1MCHJjqTVbQI73uEqoPnmsjyV6vj1nHKo&sz=w800" data-grande="https://drive.google.com/thumbnail?id=1MCHJjqTVbQI73uEqoPnmsjyV6vj1nHKo&sz=w1600" alt="Tipos e Estilos de Arte 2D" loading="lazy">
+        </button>
+      </div>
+      <div class="corpo">
+        <h2>Tipos e Estilos de Arte 2D</h2>
+        <p class="dica">Toque na imagem para expandir e ler melhor.</p>
+        <div class="acoes">
+          <button class="btn btn-principal" type="button" data-expandir aria-expanded="false">Expandir</button>
+          <button class="btn btn-secundario oculto" type="button" data-zoom>Zoom</button>
+          <button class="btn btn-secundario oculto" type="button" data-fechar>Fechar</button>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/1MCHJjqTVbQI73uEqoPnmsjyV6vj1nHKo/view" target="_blank" rel="noopener">Abrir no Drive</a>
+        </div>
+      </div>
+    </article>
+  </section>
+  <p class="vazio" id="vazio">Nada encontrado com essa busca. Limpe a busca para ver tudo de novo.</p>
+</main>
+
+<footer>Fernando Sato · v9.0 · 22/12/2026</footer>
+<script>
+
+var mb=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+mb.addEventListener('click',function(){var a=menu.classList.toggle('aberto');mb.setAttribute('aria-expanded',a);});
+document.addEventListener('click',function(e){if(!menu.contains(e.target)&&e.target!==mb){menu.classList.remove('aberto');mb.setAttribute('aria-expanded','false');}});
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function ligarBusca(){
+ var input=document.getElementById('busca'),cards=[].slice.call(document.querySelectorAll('.cartao')),
+     cont=document.getElementById('contagem'),vazio=document.getElementById('vazio'),total=cards.length;
+ input.addEventListener('input',function(){
+  var q=norm(input.value.trim()),n=0;
+  cards.forEach(function(c){var ok=!q||norm(c.getAttribute('data-busca')).indexOf(q)>-1;c.classList.toggle('oculto',!ok);if(ok)n++;});
+  cont.textContent=n===total?total+' itens':n+' de '+total+' itens';
+  vazio.style.display=n?'none':'block';
+ });
+}
+ligarBusca();
+
+
+document.querySelectorAll('.cartao').forEach(function(card){
+ var img=card.querySelector('img'),
+     btnExp=card.querySelector('.acoes [data-expandir]'),
+     btnZoom=card.querySelector('[data-zoom]'),
+     btnFechar=card.querySelector('[data-fechar]'),
+     dica=card.querySelector('.dica');
+ function definir(aberto){
+  if(aberto){
+   document.querySelectorAll('.cartao.expandido').forEach(function(o){
+    if(o!==card){o.classList.remove('expandido','zoom');
+     o.querySelector('img').src=o.querySelector('img').getAttribute('data-pequena');
+     o.querySelector('.acoes [data-expandir]').textContent='Expandir';
+     o.querySelector('[data-zoom]').classList.add('oculto');
+     o.querySelector('[data-fechar]').classList.add('oculto');}
+   });
+  }
+  card.classList.toggle('expandido',aberto);
+  if(!aberto)card.classList.remove('zoom');
+  img.src=img.getAttribute(aberto?'data-grande':'data-pequena');
+  btnExp.textContent=aberto?'Recolher':'Expandir';
+  btnZoom.classList.toggle('oculto',!aberto);
+  btnFechar.classList.toggle('oculto',!aberto);
+  btnZoom.textContent='Zoom';
+  dica.textContent=aberto?'Imagem expandida. Use Zoom para aproximar e arraste para navegar.':'Toque na imagem para expandir e ler melhor.';
+  card.querySelectorAll('[data-expandir]').forEach(function(b){b.setAttribute('aria-expanded',aberto);});
+  if(aberto)setTimeout(function(){card.scrollIntoView({behavior:'smooth',block:'start'});},60);
+ }
+ card.querySelectorAll('[data-expandir]').forEach(function(b){
+  b.addEventListener('click',function(){definir(!card.classList.contains('expandido'));});
+ });
+ btnFechar.addEventListener('click',function(){definir(false);});
+ btnZoom.addEventListener('click',function(){
+  var z=card.classList.toggle('zoom');
+  btnZoom.textContent=z?'Sem zoom':'Zoom';
+ });
+});
+
+</script>
+</body>
+</html>
