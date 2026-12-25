@@ -2,9 +2,9 @@
   "autor": "Fernando Sato",
   "data": "25/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "9.7",
-  "versao_anterior": "9.6",
+  "versao": "9.8",
+  "versao_anterior": "9.7",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Correção na Anos Saudades: as colagens dos Anos 50 e Anos 60 estavam com o título desenhado \"ANOS 90 SAUDADES\"; título corrigido para 50 e 60 nas imagens do Drive (mesmos arquivos), cards e páginas das décadas conferidos foto a foto. As outras 6 décadas já estavam certas.",
-  "hora": "08:44"
+  "novidade": "Correções da auditoria completa de 25/12/2026: 38 imagens do Drive (Torres, Em Português, Anos Saudades) liberadas por link; busca/filtro não fica mais fixo gigante no celular em 9 páginas; contagens corrigidas (ADM 47, Walking Dead 30 temporadas, Música 266 com faixas, Paulistão 31, Copa do Brasil tetra, dashboard 43/150/53); fotos do Zumbi e da camisa Kalunga 1990 religadas; 2 links mortos removidos; personagens de Filmes sem truncar; botão das franquias filtra aqui; ícones de Séries com nome; Passeio sem bairro/idades; cache atualizado; duplicadas removidas (20 fotos em 17 filmes + 1 shot); moeda decorativa removida.",
+  "hora": "10:35"
 }

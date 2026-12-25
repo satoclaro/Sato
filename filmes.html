@@ -174,11 +174,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(prefers-reduced-motion:reduce){.icone-selo,.guia-icone,.guia::before,.roleta img{animation:none}.reveal{opacity:1;transform:none}}
 
 /* v1.5 principais personagens */
-.card .pers-strip{display:flex;align-items:center;gap:8px;margin-top:2px}
+.card .pers-strip{display:flex;align-items:center;gap:8px;margin-top:2px;flex-wrap:wrap;min-width:0}
 .pers-fotos{display:flex;flex:none}
 .pers-fotos img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--roxo);background:#000;margin-left:-9px}
 .pers-fotos img:first-child{margin-left:0}
-.pers-nomes{font-size:.76rem;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pers-nomes{font-size:.76rem;color:var(--muted);line-height:1.35;flex:1 1 100%;min-width:0;overflow-wrap:anywhere}
 .pers-nomes b{color:var(--amarelo);font-weight:600}
 .personagens-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px;margin:10px 0}
 @media(max-width:480px){.personagens-grid{grid-template-columns:repeat(2,1fr)}}
@@ -212,7 +212,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .top50-ficha p{margin:0;color:var(--texto)}
 .top50-vazio{display:none;color:var(--muted);padding:8px 2px}
 </style>
-<link rel="stylesheet" href="sprites.css?v=7.9">
+<link rel="stylesheet" href="sprites.css?v=9.8">
 <link rel="preconnect" href="https://drive.google.com">
 </head>
 <body>
@@ -341,9 +341,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="lb-nav"><button class="btn ghost" id="lbPrev" aria-label="Foto anterior">◀ Anterior</button><button class="btn amarelo" id="lightboxFechar">Fechar</button><button class="btn ghost" id="lbNext" aria-label="Próxima foto">Próxima ▶</button></div>
 </figure>
 
-<script src="filmes.js?v=8.8" defer></script>
+<script src="filmes.js?v=9.8" defer></script>
 <a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
-<script src="sprites.js?v=7.9" defer></script>
+<script src="sprites.js?v=9.8" defer></script>
 
 </body>
 </html>

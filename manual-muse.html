@@ -91,8 +91,9 @@ details.indice a{display:block;padding:10px 4px;color:var(--texto);text-decorati
 .meta-linha{color:var(--muted);font-size:.95rem;margin:0 0 10px}.meta-linha strong{color:#e9d5ff}
 .cartao-corpo p{color:var(--muted)}
 </style>
-<link rel="stylesheet" href="sprites.css?v=7.9">
+<link rel="stylesheet" href="sprites.css?v=9.8">
 <link rel="preconnect" href="https://drive.google.com">
+<style>/* v9.8: busca/filtro rola com a pagina no celular */@media(max-width:640px){.ferramentas{position:static}}.dica-tabela{display:none}@media(max-width:640px){.dica-tabela{display:block;color:var(--muted,#cbb8f5);font-size:.85rem;margin:6px 0}}</style>
 </head>
 <body>
 <header class="topo"><div class="topo-interno">
@@ -129,7 +130,7 @@ details.indice a{display:block;padding:10px 4px;color:var(--texto);text-decorati
 
 <h2 class="secao-titulo">Mapa das <span>12 skills</span></h2>
 <p class="secao-sub">A skill 0 configura o seu perfil. Os números 1 a 10 são as skills do material; 11 e 12 são bônus.</p>
-<table class="mapa"><thead><tr><th>#</th><th>Skill</th><th>Gatilho</th><th>Conecte antes</th></tr></thead><tbody><tr><td>0</td><td><a href="#skill-treinar">Treinar o Muse</a></td><td>“vale sempre”</td><td>—</td></tr><tr><td>1</td><td><a href="#skill-salvos">Salvos viram pautas</a></td><td>“pautas dos salvos”</td><td>Instagram</td></tr><tr><td>2</td><td><a href="#skill-carrossel">Carrossel pronto</a></td><td>“carrossel sobre [tema]”</td><td>—</td></tr><tr><td>3</td><td><a href="#skill-raiox">Raio-X dos números</a></td><td>“raio-x do perfil”</td><td>Gerenciador de Negócios (conta profissional)</td></tr><tr><td>4</td><td><a href="#skill-tarefas">Tarefas pelo WhatsApp</a></td><td>“#tarefas”</td><td>WhatsApp, Google Agenda</td></tr><tr><td>5</td><td><a href="#skill-parcerias">Parcerias em planilha</a></td><td>“minhas parcerias”</td><td>Gmail</td></tr><tr><td>6</td><td><a href="#skill-direct">Comentário vira direct</a></td><td>“ative a palavra”</td><td>Mensagens do Instagram (conta profissional)</td></tr><tr><td>7</td><td><a href="#skill-compra">Compra inteligente</a></td><td>“compra inteligente”</td><td>—</td></tr><tr><td>8</td><td><a href="#skill-miniapp">Mini app</a></td><td>“crie um app”</td><td>—</td></tr><tr><td>9</td><td><a href="#skill-aviso">Aviso da manhã</a></td><td>“aviso da manhã”</td><td>WhatsApp</td></tr><tr><td>10</td><td><a href="#skill-reel">Takes viram Reel</a></td><td>“edite o Reel”</td><td>—</td></tr><tr><td>11</td><td><a href="#skill-publico">Raio-X do público fiel</a></td><td>“raio-x do público”</td><td>Instagram (conta profissional)</td></tr><tr><td>12</td><td><a href="#skill-concorrente">Concorrente na lupa</a></td><td>“concorrente na lupa”</td><td>Instagram, WhatsApp</td></tr></tbody></table>
+<p class="dica-tabela">Tabela larga: deslize para o lado para ver todas as colunas →</p><table class="mapa"><thead><tr><th>#</th><th>Skill</th><th>Gatilho</th><th>Conecte antes</th></tr></thead><tbody><tr><td>0</td><td><a href="#skill-treinar">Treinar o Muse</a></td><td>“vale sempre”</td><td>—</td></tr><tr><td>1</td><td><a href="#skill-salvos">Salvos viram pautas</a></td><td>“pautas dos salvos”</td><td>Instagram</td></tr><tr><td>2</td><td><a href="#skill-carrossel">Carrossel pronto</a></td><td>“carrossel sobre [tema]”</td><td>—</td></tr><tr><td>3</td><td><a href="#skill-raiox">Raio-X dos números</a></td><td>“raio-x do perfil”</td><td>Gerenciador de Negócios (conta profissional)</td></tr><tr><td>4</td><td><a href="#skill-tarefas">Tarefas pelo WhatsApp</a></td><td>“#tarefas”</td><td>WhatsApp, Google Agenda</td></tr><tr><td>5</td><td><a href="#skill-parcerias">Parcerias em planilha</a></td><td>“minhas parcerias”</td><td>Gmail</td></tr><tr><td>6</td><td><a href="#skill-direct">Comentário vira direct</a></td><td>“ative a palavra”</td><td>Mensagens do Instagram (conta profissional)</td></tr><tr><td>7</td><td><a href="#skill-compra">Compra inteligente</a></td><td>“compra inteligente”</td><td>—</td></tr><tr><td>8</td><td><a href="#skill-miniapp">Mini app</a></td><td>“crie um app”</td><td>—</td></tr><tr><td>9</td><td><a href="#skill-aviso">Aviso da manhã</a></td><td>“aviso da manhã”</td><td>WhatsApp</td></tr><tr><td>10</td><td><a href="#skill-reel">Takes viram Reel</a></td><td>“edite o Reel”</td><td>—</td></tr><tr><td>11</td><td><a href="#skill-publico">Raio-X do público fiel</a></td><td>“raio-x do público”</td><td>Instagram (conta profissional)</td></tr><tr><td>12</td><td><a href="#skill-concorrente">Concorrente na lupa</a></td><td>“concorrente na lupa”</td><td>Instagram, WhatsApp</td></tr></tbody></table>
 
 <h2 class="secao-titulo">As skills <span>completas</span></h2>
 <p class="secao-sub">Copie o bloco inteiro de cada skill, troque os [COLCHETES] pelos seus dados e cole numa conversa nova do Muse. Uma skill por mensagem.</p>
@@ -693,5 +694,5 @@ try{document.execCommand('copy');feito();}catch(e){}document.body.removeChild(ta
 });});
 })();
 </script>
-<script src="sprites.js?v=7.9" defer></script>
+<script src="sprites.js?v=9.8" defer></script>
 </body></html>

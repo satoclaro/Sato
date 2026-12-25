@@ -48,7 +48,7 @@ input[type=search],input[type=text]{width:100%;background:#171a21;border:1px sol
 footer{text-align:center;color:var(--muted);margin-top:24px;font-size:.92rem}
 @media (prefers-reduced-motion:reduce){.barra i{transition:none}}
 </style>
-<link rel="stylesheet" href="sprites.css?v=7.9">
+<link rel="stylesheet" href="sprites.css?v=9.8">
 </head>
 <body>
 <div class="wrap">
@@ -87,9 +87,9 @@ footer{text-align:center;color:var(--muted);margin-top:24px;font-size:.92rem}
   <h2>📊 O site em números</h2>
   <div class="grade">
     <div class="numero"><b data-conta="274">0</b><span>jogos na Seção Games</span></div>
-    <div class="numero"><b data-conta="30">0</b><span>séries, animes e animações</span></div>
-    <div class="numero"><b data-conta="149">0</b><span>filmes</span></div>
-    <div class="numero"><b data-conta="35">0</b><span>links na seção Links</span></div>
+    <div class="numero"><b data-conta="43">0</b><span>séries, animes e animações</span></div>
+    <div class="numero"><b data-conta="150">0</b><span>filmes</span></div>
+    <div class="numero"><b data-conta="53">0</b><span>links na seção Links</span></div>
   </div>
   <h2 style="margin-top:20px">📈 Crescimento do acervo</h2>
   <div id="grafico"></div>
@@ -195,7 +195,7 @@ document.querySelectorAll('[data-conta]').forEach(el=>{
   const t=setInterval(()=>{n+=passo;if(n>=alvo){n=alvo;clearInterval(t)}el.textContent=n},30);
 });
 // gráfico
-const dados=[["Jogos",274],["Filmes",149],["Links",35],["Séries",30],["Especiais",12]];
+const dados=[["Jogos",274],["Filmes",150],["Links",53],["Séries",43],["Especiais",12]];
 const maior=Math.max(...dados.map(d=>d[1]));
 document.getElementById('grafico').innerHTML=dados.map(([nome,v])=>
  `<div class="barra-linha"><span>${nome}</span><div class="barra"><i data-w="${Math.round(v/maior*100)}"></i></div><b>${v}</b></div>`).join('');
@@ -272,6 +272,6 @@ async function contador(acao,chave){
   online();setInterval(online,45000);
 })();
 </script>
-<script src="sprites.js?v=7.9" defer></script>
+<script src="sprites.js?v=9.8" defer></script>
 </body>
 </html>

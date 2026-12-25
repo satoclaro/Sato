@@ -13,7 +13,7 @@ function burst(x,y){
 }
 /* flutuante sorteado a cada carregamento, atravessa de um lado pro outro */
 function floater(){
-  var el=document.createElement('button');el.type='button';el.className='sp-floater';el.setAttribute('aria-label','Sprite pixel flutuante — toque para pular');
+  var el=document.createElement('div');el.className='sp-floater';el.setAttribute('aria-hidden','true');
   var im=img(rnd(D.floaters),'sp-floater-img','Sprite pixel');im.loading='eager';el.appendChild(im);
   var dir=Math.random()<0.5?1:-1, size=34+Math.random()*16;
   el.style.width=size+'px';el.style.height=size+'px';
@@ -26,7 +26,6 @@ function floater(){
     if((dir>0&&x>innerWidth+100)||(dir<0&&x<-190)){el.remove();setTimeout(floater,reduced?4000:1200);return}
     requestAnimationFrame(step)}
   requestAnimationFrame(step);
-  el.addEventListener('click',function(e){el.classList.remove('sp-jump');void el.offsetWidth;el.classList.add('sp-jump');burst(e.clientX,e.clientY);im.src=rnd(D.floaters)});
 }
 function idle(fn){if('requestIdleCallback' in window)requestIdleCallback(fn,{timeout:2500});else setTimeout(fn,1200)}
 idle(function(){setTimeout(floater,300)});
@@ -60,9 +59,4 @@ function decorate(){
     h.insertBefore(ic,h.firstChild);});
 }
 decorate();
-/* moeda girando fixa discreta no canto, toque = estrela */
-var coin=document.createElement('button');coin.type='button';coin.className='sp-coin';coin.setAttribute('aria-label','Moeda pixel — toque');
-coin.appendChild(img(D.coin,'sp-coin-img','Moeda pixel'));
-coin.addEventListener('click',function(e){burst(e.clientX,e.clientY)});
-document.body.appendChild(coin);
 })();

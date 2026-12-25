@@ -1,3 +1,19 @@
+## v9.8 — 25/12/2026 10:35 — Correções da auditoria completa
+
+Leva única de correções da auditoria de 25/12/2026: imagens de Torres de Games, Em Português e Anos Saudades liberadas para visualização por link no Drive (38 imagens que exigiam login); busca/filtro deixa de ficar fixo gigante no celular (Assistir, Aparelhos, Manual do Muse, Prompts, Séries, Tradutor, Zumbi, Família e Música); contagens corrigidas (ADM 47 páginas, universo Walking Dead 30 temporadas, Música 266 álbuns com faixas, Paulistão 31 e Copa do Brasil tetra 2025 na home, dashboard 43 séries/150 filmes/53 links); foto "Regra nº 1: cardio" do Zumbi e camisa Kalunga 1990 do Corinthians religadas; 2 links mortos removidos mantendo os cards (Assistir e Passeio); personagens de Filmes sem truncar no celular; botão roxo das franquias da Seção Games filtra os jogos aqui mesmo; ícones de Séries com nome da obra; Passeio sem bairro de origem nem faixa de idade das crianças; cache de sprites/decádas atualizado; fotos repetidas removidas da galeria de 17 filmes (20 ocorrências) e shot repetido do Street Fighter Alpha; moeda fixa decorativa removida e sprite flutuante sem capturar toque.
+
+## v9.7 — 25/12/2026 08:44 — Anos Saudades: colagens 50/60
+
+Correção na Anos Saudades: as colagens dos Anos 50 e Anos 60 estavam com o título desenhado "ANOS 90 SAUDADES"; título corrigido para 50 e 60 nas imagens do Drive (mesmos arquivos), cards e páginas das décadas conferidos foto a foto. As outras 6 décadas já estavam certas.
+
+## v9.6 — 25/12/2026 — Anos Saudades: card Quarto anos 80
+
+Card "Quarto anos 80 — NES na TV de tubo" linkando o pin do Pinterest.
+
+## v9.5 — 23/12/2026 — Galeria de Funk: 25 vídeos por página
+
+Galeria de Funk com 25 vídeos por página (10 páginas, 240 vídeos).
+
 ## v9.4 — 23/12/2026 19:40 — Banners na Seção Games
 
 Pedido do Fernando: usar os banners da pasta Banners do Drive dele nos cartões/categorias da Seção Games; ele escolheu banner só nas 4 categorias que têm banner próprio + áreas Jogos Especiais e Top Games. Mapeamento conferido abrindo cada imagem: Arcade = banner-arcade-novo.jpg ("ARCADE — a era dos fliperamas"), Nintendo = banner-nes.jpg ("NES — clássicos em 8-bits"), Super Nintendo = banner-super-nes.jpg ("SUPER NES — a era de ouro dos 16-bits"), Mega Drive = banner-mega-drive.jpg ("MEGA DRIVE — a velocidade dos 16-bits"), Jogos Especiais = banner-games-novo.jpg ("COLEÇÃO RETRO — GAMES, os melhores clássicos"), Top Games = banner-games.jpg ("GAMES — explore o universo dos jogos"). O banner-games-online ("jogue online sem baixar") não entrou porque não combina com nenhuma das duas áreas. As outras 11 categorias ficaram exatamente como estavam, sem banner inventado. Imagens inteiras (contain, 16/9), lazy, links thumbnail do Drive sem duplicar arquivo. games.js?v=9.4.
@@ -6,7 +22,7 @@ Pedido do Fernando: usar os banners da pasta Banners do Drive dele nos cartões/
 
 Séries/Animes/Animações v1.9 com 43 obras: entraram Sintonia (Netflix, em Séries) e Inuyasha (em Animes) no padrão máximo. Central do Brasil já estava em Filmes e não foi repetido. JS pesado fora do HTML (series.js defer), imagens lazy. 318 assets novos únicos em `site/assets/series/v19-fotos` e `v19-gifs` no Google Drive; página só com thumbnails do Drive.
 
-# Site Fernando Sato — v9.2 (23/12/2026 00:13)
+# Site Fernando Sato — v9.8 (25/12/2026 10:35)
 
 Novidade: correção das trilhas sonoras da Seção Games (player tocando no celular via Worker sato-trilhas na Cloudflare, 206/206 conferidas).
 
@@ -244,15 +260,15 @@ Site pessoal de Fernando Sato com Games, Galeria, Timão, Trabalho, Séries, Fil
 - **Timão** — História, Títulos, Fotos e Wallpaper (Sport Club Corinthians Paulista)
 - **Trabalho** — Claro Estoque, Claro Estoque 2, Equipamentos, Tivit e Configurar Aparelhos
 - **Aparelhos** (`aparelhos.html`) — equipamentos de TV, internet fixa e aplicativos na TV, com busca por modelo
-- **Séries** (`series.html`) — Séries/Animes/Animações: 30 obras com guias completos (inclui Tokusatsu: Jaspion, Spectreman, Jiraya, Ultraman, Ultraseven; Super Sentai: Changeman, Maskman) e quiz
-- **Filmes** (`filmes.html`) — 144 filmes com guias completos, maratonas e quiz
+- **Séries** (`series.html`) — Séries/Animes/Animações: 43 obras com guias completos (inclui Tokusatsu: Jaspion, Spectreman, Jiraya, Ultraman, Ultraseven; Super Sentai: Changeman, Maskman) e quiz
+- **Filmes** (`filmes.html`) — 150 filmes com guias completos, maratonas e quiz
 - **Corinthians** (`corinthians.html`) — seção especial v1.2: títulos com campanha, jogos marcantes, ídolos, camisas, escudos, galeria e quiz do Timão
 - **Download** — Games, Trabalho, Fotos e Wallpaper
-- **Links** — todos os 11 links abaixo
+- **Links** — 53 links (a lista abaixo é a antiga, de 11)
 - **ADM** — área restrita por senha
 - **Contato** — formulário que abre o app de e-mail com a mensagem pronta
 
-## Links — seção Links (11)
+## Links — seção Links (lista antiga de 11; hoje são 53 links na página)
 
 1. Site principal — https://sato.gamer.gd/?i=1
 2. Claro Estoque — https://satoclaro.github.io/Claro-Estoque/
@@ -292,7 +308,7 @@ A seção ADM só abre com a senha definida pelo Fernando. A senha não fica esc
 Rodapé estático em todas as páginas:
 
 ```
-Fernando Sato - Versão 4.0 - 16/12/2026 07:07
+Fernando Sato - Versão 9.8 - 25/12/2026 10:35
 ```
 
 Ele fica no final de `index.html` (tag `<footer>`) e também no painel ADM. A cada nova atualização, incremente a versão e atualize a data/hora nos dois lugares.
