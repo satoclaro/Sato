@@ -714,7 +714,7 @@ var iconesNav=document.getElementById('iconesNav');
 if(iconesNav&&iconesNav.parentNode.classList.contains('toolbar')){iconesNav.parentNode.parentNode.insertBefore(iconesNav,iconesNav.parentNode);}
 if(iconesNav){
   iconesNav.innerHTML=OBRAS.map(function(o){
-    return '<button type="button" data-ir-obra="'+o.id+'" title="'+esc(o.titulo)+'" aria-label="Ir para '+esc(o.titulo)+'">'+ICONES[o.id]+'</button>';
+    return '<button type="button" data-ir-obra="'+o.id+'" title="'+esc(o.titulo)+'" aria-label="Ir para '+esc(o.titulo)+'"><span aria-hidden="true">'+ICONES[o.id]+'</span><span class="icone-nome">'+esc(o.titulo)+'</span></button>';
   }).join('');
 }
 document.addEventListener('click',function(ev){
