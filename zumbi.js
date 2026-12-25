@@ -526,7 +526,7 @@ document.getElementById("tlGeral").innerHTML=LINHA.slice().sort(function(a,b){re
  return '<button '+attr+'><b>'+e[0]+'</b>'+e[1]+'<small>'+e[2]+'</small></button>';
 }).join("");
 /* fotos de personagens */
-function slugFoto(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,48)}
+function slugFoto(s){return s.replace(/º/g,"o").replace(/ª/g,"a").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,48)}
 var FOTO_REUSE={"night-living-dead|Ben":"ben.jpg","day-dead|Bub":"bub.jpg","left4dead|Tank":"tank.jpg","left4dead|Witch":"witch.jpg","left4dead2|Tank":"tank.jpg","left4dead2|Witch errante":"witch.jpg","resident-evil3|Nemesis":"nemesis.jpg","last-of-us-game|Clickers":"clicker.jpg"};
 function fotoPers(prefixo,id,nome){
  var r=FOTO_REUSE[id+"|"+nome]; if(r)return r;
