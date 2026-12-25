@@ -2,9 +2,9 @@
   "autor": "Fernando Sato",
   "data": "25/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "9.6",
-  "versao_anterior": "9.5",
+  "versao": "9.7",
+  "versao_anterior": "9.6",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Anos Saudades ganhou o card \"Quarto anos 80 — NES na TV de tubo\", linkando o vídeo original no Pinterest (modificado por IA), a pedido do Fernando. Sem baixar nem hospedar o vídeo.",
-  "hora": "08:31"
+  "novidade": "Correção na Anos Saudades: as colagens dos Anos 50 e Anos 60 estavam com o título desenhado \"ANOS 90 SAUDADES\"; título corrigido para 50 e 60 nas imagens do Drive (mesmos arquivos), cards e páginas das décadas conferidos foto a foto. As outras 6 décadas já estavam certas.",
+  "hora": "08:44"
 }
