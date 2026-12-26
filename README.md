@@ -1,3 +1,5 @@
+## v10.1 — 26/12/2026 00:59 — XXX: Ashli Orion, Bibi Griffo, Heather Vahn, Katie St. Ives, Samantha Saint, Alessandra Marques, Liandra Andrade e Mayara Shelson
+
 ## v10.0 — 26/12/2026 00:44 — XXX: Kira Thorn, Kristen Scott, Natalie Brooks e Rebecca Volpetti
 
 Seção XXX: 4 páginas novas de atrizes (Kira Thorn, Kristen Scott, Natalie Brooks e Rebecca Volpetti), padrão máximo com ficha, história, galeria, quiz e cartões na XXX; Kristen Scott linkada nos rankings (Teens, Petite e Cosplay/Gamer).

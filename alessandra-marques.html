@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Alessandra Marques — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Alessandra Marques: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w900" alt="Alessandra Marques" data-lb="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w1200" data-cap="Retrato próximo sorrindo, argolas e piercing no nariz (foto TMDB)"><figcaption>Retrato próximo sorrindo, argolas e piercing no nariz (foto TMDB) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Alessandra Marques</h1>
+<p class="sub">Paulistana de 1,72 m · dos créditos internacionais de 2005 ao Sexy Hot com a Brasileirinhas</p>
+<p>Alessandra Marques nasceu em São Paulo — as fichas divergem na data (19/02/1971 no BabeWiki × 23/03/1980 no texto Babepedia/Freeones, divergência declarada) — e estreou na indústria adulta em 2005, adulta nas duas versões, depois de ter sido acompanhante, como contou no Papo de Quebrada em 2023. Morena de cabelo preto longo, 1,72 m e tatuagem grande de pavão no abdômen e na coxa, circulou por produções brasileiras e internacionais com vários nomes de crédito (fora do Brasil, Alessandra Marquez), passou por Hard Brazil, As Panteras e UOL Sexo, e em &#x27;Carnated 2017&#x27;, da Brasileirinhas, venceu o Prêmio Sexy Hot 2018 de Melhor Cena de Orgia/Gang Bang. Depois virou criadora de conteúdo (OnlyFans @alessandramarques nas fichas).</p>
+<div class="chips"><span class="chip">🇧🇷 brasileira (São Paulo)</span><span class="chip">🎂 1971 × 1980 (fichas divergem)</span><span class="chip">🎬 2005–2017 + criadora</span><span class="chip">🏆 Sexy Hot 2018</span><span class="chip">🦚 tatuagem de pavão</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>1</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>divergente nas fichas: 19 de fevereiro de 1971 (BabeWiki) × 23 de março de 1980 (texto Babepedia/Freeones reproduzido); sem confirmação primária</dd></div><div><dt>Idade em 26/12/2026</dt><dd>55 ou 46, conforme a ficha de nascimento (divergência declarada)</dd></div><div><dt>Local de nascimento</dt><dd>São Paulo, Brasil (consenso das duas fichas)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Também creditada como</dt><dd>Alessandra Marquez (grafia internacional), Alessandra Marquis, Alessandra Max, Lassandra Marques, Alessandra, Alexandra, Allessandra, Melissa Brasil, Melissa Karen, Priscila (créditos IMDb)</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelo preto longo, olhos castanhos</dd></div><div><dt>Altura</dt><dd>1,72–1,73 m (5&#x27;8&quot; nas fichas)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34C-24-34 nas bases (consenso)</dd></div><div><dt>Anos ativa</dt><dd>2005–2017 nos créditos de estúdio datados; criadora de conteúdo depois (OnlyFans nas fichas), entrevista em 2023 e cenas indexadas recentes sem data de produção confiável</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Reality Kings (ensaio fotográfico), Hard Brazil, As Panteras, UOL Sexo, DP Latinas, Porn Box</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo/criadora de conteúdo; acompanhante antes da indústria, segundo relato dela no Papo de Quebrada (2023)</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/alessandramarques" target="_blank" rel="noopener">OnlyFans @alessandramarques (nas fichas públicas)</a><a class="btn btn-roxo" href="https://www.instagram.com/alessandramarquesoficial/" target="_blank" rel="noopener">Instagram @alessandramarquesoficial (nome de arquivo de foto pública recente; confirmar)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1971 ou 1980–2005</span>São Paulo, antes das câmeras</summary><div class="corpo">Nasceu em São Paulo — nisso as fichas concordam; a data, não: o BabeWiki dá 19 de fevereiro de 1971 e o texto de bases tipo Babepedia/Freeones dá 23 de março de 1980, com a mesma altura e as mesmas medidas. Divergência declarada, sem escolha. Antes da indústria adulta, segundo o relato dela no podcast Papo de Quebrada em 2023, foi acompanhante. Infância e família não têm fonte confiável pública e ficam fora da página.</div></details><details class="era"><summary><span class="anos">2005–2010</span>Estreia adulta e circulação internacional</summary><div class="corpo">Os primeiros créditos datados são de 2005 (&#x27;Exxxtasy Island 2&#x27;, como Alexandra) — aos 34 anos pela ficha de 1971 ou aos 25 pela de 1980; adulta nas duas. Vieram &#x27;100% Vadia&#x27; e &#x27;You&#x27;d Never Know... 3&#x27; (2006), &#x27;Big Wet Brazilian Asses!&#x27; e &#x27;A Boa&#x27; (2007), &#x27;Made in Brazil&#x27;, &#x27;Phat Azz Brazilian Orgy 5&#x27;, &#x27;Brazilian Butt Slam&#x27; e &#x27;Raunchy in Rio&#x27; (2008), &#x27;1 Metro e Meio de Bunda 9&#x27; e &#x27;Funk 2&#x27; (2009) e &#x27;Eu Topo! Por Que Não?&#x27; (2010), com vários nomes de crédito. O ensaio de jeans e lingerie branca com logo Reality Kings e a tatuagem grande de pavão no abdômen e na coxa são dessa fase.</div></details><details class="era"><summary><span class="anos">2011–2018</span>Brasil, Brasileirinhas e o Sexy Hot</summary><div class="corpo">Seguiram &#x27;Brazilian Bootyfest&#x27; e &#x27;Happy Hour&#x27; (2011), &#x27;Latina MILFS&#x27; (2012) e &#x27;Island Paradise&#x27; (2013) nos catálogos, crédito no UOL Sexo em 2016 e a fase brasileira de maior sucesso: em &#x27;Carnated 2017&#x27; (CarnaTED 2017), da Brasileirinhas, ao lado de Sandy Cortez, Patrícia Kimberly, Loupan e Tony Tigrão, venceu o Prêmio Sexy Hot 2018 de Melhor Cena de Orgia/Gang Bang. O PornôCast a descreve como uma das atrizes pornô brasileiras de maior sucesso da década.</div></details><details class="era"><summary><span class="anos">2019–presente</span>Criadora de conteúdo e entrevista</summary><div class="corpo">Depois de 2017 os créditos de estúdio datados rareiam. As fichas apontam OnlyFans @alessandramarques e o Instagram @alessandramarquesoficial aparece em foto pública recente de biquíni verde-amarelo (confirmar). Em fevereiro de 2023 ela foi entrevistada no Papo de Quebrada, contando a decisão de virar acompanhante antes do pornô. Cenas recentes com Ted e Rafael Carvalho circulam indexadas sem data de produção confiável — não viram marco na linha do tempo.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>19/02/1971 ou 23/03/1980</b> — Nasce em São Paulo (data divergente nas fichas)</button><div class="det"></div></div><div class="marco"><button><b>2005</b> — Primeiros créditos datados: &#x27;Exxxtasy Island 2&#x27; (como Alexandra), adulta nas duas fichas de nascimento</button><div class="det"></div></div><div class="marco"><button><b>2006</b> — &#x27;100% Vadia&#x27; e &#x27;You&#x27;d Never Know... 3&#x27; (como Lassandra Marques)</button><div class="det"></div></div><div class="marco"><button><b>2007</b> — &#x27;Big Wet Brazilian Asses!&#x27;, &#x27;A Boa&#x27; e &#x27;Latin Extasy&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2008</b> — &#x27;Made in Brazil&#x27;, &#x27;Phat Azz Brazilian Orgy 5&#x27;, &#x27;Brazilian Butt Slam&#x27;, &#x27;Raunchy in Rio&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2009–2010</b> — &#x27;1 Metro e Meio de Bunda 9&#x27;, &#x27;Funk 2&#x27; e &#x27;Eu Topo! Por Que Não?&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2011–2013</b> — &#x27;Brazilian Bootyfest&#x27;, &#x27;Happy Hour&#x27;, &#x27;Latina MILFS&#x27; e &#x27;Island Paradise&#x27; nos catálogos</button><div class="det"></div></div><div class="marco"><button><b>25/05/2016</b> — Crédito no UOL Sexo (episódio &#x27;Da Lua&#x27;, segundo IMDb)</button><div class="det"></div></div><div class="marco"><button><b>2017</b> — &#x27;Carnated 2017&#x27; (CarnaTED 2017), da Brasileirinhas</button><div class="det"></div></div><div class="marco"><button><b>2018</b> — Vence o Prêmio Sexy Hot de Melhor Cena de Orgia/Gang Bang por &#x27;Carnated 2017&#x27;</button><div class="det"></div></div><div class="marco"><button><b>fev/2023</b> — Entrevista no Papo de Quebrada; OnlyFans @alessandramarques nas fichas</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w1200" data-cap="Retrato próximo sorrindo, argolas e piercing no nariz (foto TMDB)"><figcaption>Retrato próximo sorrindo, argolas e piercing no nariz (foto TMDB)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1rhlEMXfYQZl_tkSw1i698CdMWp7e7U8N&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1rhlEMXfYQZl_tkSw1i698CdMWp7e7U8N&sz=w1200" data-cap="Biquíni verde BRASIL com faixa verde-amarela, tatuagem no abdômen"><figcaption>Biquíni verde BRASIL com faixa verde-amarela, tatuagem no abdômen</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1bZrXfFCKkv72Y0mTFUqaeubsf8QSy6m9&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1bZrXfFCKkv72Y0mTFUqaeubsf8QSy6m9&sz=w1200" data-cap="Top branco, jeans claro e gorro branco no deck, corpo inteiro"><figcaption>Top branco, jeans claro e gorro branco no deck, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=16AN6JuPHwqO1KHiZ_8cNm96XbdmgJsbK&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=16AN6JuPHwqO1KHiZ_8cNm96XbdmgJsbK&sz=w1200" data-cap="Agachada de jeans e salto dourado à beira da piscina"><figcaption>Agachada de jeans e salto dourado à beira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=14SEByKIeYKVDvmT372K1e-eYwtOy8d50&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=14SEByKIeYKVDvmT372K1e-eYwtOy8d50&sz=w1200" data-cap="Jeans e top branco na escada, olhando para trás"><figcaption>Jeans e top branco na escada, olhando para trás</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XTcTctia90xfpa8LODqYKCKB5UuENo7G&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XTcTctia90xfpa8LODqYKCKB5UuENo7G&sz=w1200" data-cap="Jeans e top branco diante da grade do lago"><figcaption>Jeans e top branco diante da grade do lago</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1s9mAq_9tgPE3jDzzrqtiWEdHOZ_YYhRa&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1s9mAq_9tgPE3jDzzrqtiWEdHOZ_YYhRa&sz=w1200" data-cap="Lingerie branca de renda à beira da piscina, tatuagem de pavão visível"><figcaption>Lingerie branca de renda à beira da piscina, tatuagem de pavão visível</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1y0CdWnhyvkZR3s26PsNwSrBvw_lttw-c&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1y0CdWnhyvkZR3s26PsNwSrBvw_lttw-c&sz=w1200" data-cap="De costas em lingerie branca de renda na piscina"><figcaption>De costas em lingerie branca de renda na piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1SSZpdSxrlJQNahVSaN4GXT2lS72tGEpR&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1SSZpdSxrlJQNahVSaN4GXT2lS72tGEpR&sz=w1200" data-cap="Conjunto branco com saia transparente floral, de costas"><figcaption>Conjunto branco com saia transparente floral, de costas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1qipOv2MMW0Mlt-rnQboGGsIkcbguqIhQ&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1qipOv2MMW0Mlt-rnQboGGsIkcbguqIhQ&sz=w1200" data-cap="Lingerie vermelha e botas brancas de perfil, tatuagem na coxa"><figcaption>Lingerie vermelha e botas brancas de perfil, tatuagem na coxa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aeHOhWmBIqWeLyNUIR4EFmFniMP2ic1-&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aeHOhWmBIqWeLyNUIR4EFmFniMP2ic1-&sz=w1200" data-cap="Lingerie vermelha de costas em fundo branco, botas brancas"><figcaption>Lingerie vermelha de costas em fundo branco, botas brancas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Sn7veDJtGRozdZrmgiGywqlQdFjF3Rsm&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Sn7veDJtGRozdZrmgiGywqlQdFjF3Rsm&sz=w1200" data-cap="Lingerie vermelha junto à coluna, botas brancas"><figcaption>Lingerie vermelha junto à coluna, botas brancas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1CURzTbrObMM3fDqNf7ZC7qkBXqjgPX3L&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1CURzTbrObMM3fDqNf7ZC7qkBXqjgPX3L&sz=w1200" data-cap="Lingerie vermelha de frente, piercing no umbigo"><figcaption>Lingerie vermelha de frente, piercing no umbigo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Bl1ZRp4TCrHzr1Pg9IYeZ2JxxYKS-WFq&sz=w600" alt="Alessandra Marques" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Bl1ZRp4TCrHzr1Pg9IYeZ2JxxYKS-WFq&sz=w1200" data-cap="Venda vermelha nos olhos, sorrindo"><figcaption>Venda vermelha nos olhos, sorrindo</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Exxxtasy Island 2</b></div><div class="meta"><span class="ano">2005</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb) — creditada como Alexandra</div></div><div class="filme" data-grupo="Anos 2000"><div><b>100% Vadia</b></div><div class="meta"><span class="ano">2006</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb) — creditada como Alessandra</div></div><div class="filme" data-grupo="Anos 2000"><div><b>You&#x27;d Never Know... 3</b></div><div class="meta"><span class="ano">2006</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb) — creditada como Lassandra Marques</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Wet Brazilian Asses!</b></div><div class="meta"><span class="ano">2007</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>A Boa</b></div><div class="meta"><span class="ano">2007</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Latin Extasy</b></div><div class="meta"><span class="ano">2007</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb) (grafia do título como no IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Made in Brazil</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Phat Azz Brazilian Orgy 5</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Brazilian Butt Slam</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Raunchy in Rio</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado (Répertoire de Québec: 2008; IMDb: 2009 — ano divergente)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Pagode Sexual</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Quero Sexo!</b></div><div class="meta"><span class="ano">2008</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>1 Metro e Meio de Bunda 9</b></div><div class="meta"><span class="ano">2009</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Funk 2</b></div><div class="meta"><span class="ano">2009</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Eu Topo! Por Que Não?</b></div><div class="meta"><span class="ano">2010</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Brazilian Bootyfest</b></div><div class="meta"><span class="ano">2011</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Happy Hour</b></div><div class="meta"><span class="ano">2011</span><br>estúdio não confirmado (crédito Répertoire de Québec, produção brasileira)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Latina MILFS</b></div><div class="meta"><span class="ano">2012</span><br>estúdio não confirmado (crédito Répertoire de Québec)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Island Paradise</b></div><div class="meta"><span class="ano">2013</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb) — creditada como Alessandra Manoues (grafia do IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Carnated 2017 (CarnaTED 2017)</b></div><div class="meta"><span class="ano">2017</span><br>Brasileirinhas (cena vencedora do Sexy Hot 2018)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — Prêmio Sexy Hot — Melhor Cena de Orgia/Gang Bang, por &#x27;Carnated 2017&#x27; (Brasileirinhas), com Sandy Cortez, Patrícia Kimberly, Loupan e Tony Tigrão. VENCEU (lista de ganhadores na Wikipedia; página de Tony Tigrão confirma o ano)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Alessandra?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="ashlii-orion.html"><img src="https://drive.google.com/thumbnail?id=1Un0BBP-KzZSL581XBV4pWGaV-Xjy2e51&sz=w600" alt="Ashli Orion" loading="lazy"><b>Ashli Orion ➜</b></a><a href="bibi-grifo.html"><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w600" alt="Bibi Griffo" loading="lazy"><b>Bibi Griffo ➜</b></a><a href="heather-vahn.html"><img src="https://drive.google.com/thumbnail?id=1a4dCw6qr8qxAqQfkcTFixwuYhsN6ZHP-&sz=w600" alt="Heather Vahn" loading="lazy"><b>Heather Vahn ➜</b></a><a href="katie-st-ives.html"><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w600" alt="Katie St. Ives" loading="lazy"><b>Katie St. Ives ➜</b></a><a href="samantha-saint.html"><img src="https://drive.google.com/thumbnail?id=1qL7AesX4OHG2M2KWjS5lcoJE6cS5UQKx&sz=w600" alt="Samantha Saint" loading="lazy"><b>Samantha Saint ➜</b></a><a href="liandra-andrade.html"><img src="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w600" alt="Liandra Andrade" loading="lazy"><b>Liandra Andrade ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>BabeWiki — Alessandra Marquez (nascimento 19/02/1971 São Paulo, estreia 2005, aliases, 1,72 m, 34C-24-34, tatuagem de pavão, piercings, OnlyFans alessandramarques) — <a href="https://babewiki.com/performer/alessandra-marquez" target="_blank" rel="noopener">https://babewiki.com/performer/alessandra-marquez</a></li><li>Telegraph / Top 20 Best Brazilian Pornstars 2021 — síntese secundária com texto Babepedia/Freeones (nascimento 23/03/1980 São Paulo, 1,73 m, 34C-24-34, Hard Brazil e As Panteras) — <a href="https://telegra.ph/Brasil-Porn-Star-02-12" target="_blank" rel="noopener">https://telegra.ph/Brasil-Porn-Star-02-12</a></li><li>IMDbPro — Alessandra Marquez nm2394090 (38 títulos 2005–2013 com nomes de crédito, UOL Sexo 2016, Hard Brazil, DP Latinas, Porn Box; fusões mainstream rejeitadas) — <a href="https://pro.imdb.com/name/nm2394090/?ref_=tt_pub_cst_4" target="_blank" rel="noopener">https://pro.imdb.com/name/nm2394090/?ref_=tt_pub_cst_4</a></li><li>Répertoire des films classés (Québec) — Alessandra Marques (15 filmes 2008–2013: Island Paradise, Latina MILFS, Happy Hour, Raunchy in Rio etc.) — <a href="https://repertoire.cinema.mcc.gouv.qc.ca/actor/alessandra-marques/" target="_blank" rel="noopener">https://repertoire.cinema.mcc.gouv.qc.ca/actor/alessandra-marques/</a></li><li>Wikipedia PT — Prêmio Sexy Hot (ganhadora Orgia/Gang Bang por Carnated 2017, edição 2018) — <a href="https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Sexy_Hot" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Sexy_Hot</a></li><li>Wikipedia PT — Tony Tigrão (confirma Sexy Hot 2018, Carnated 2017, com Alessandra Marques) — <a href="https://pt.wikipedia.org/wiki/Tony_Tigr%C3%A3o" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Tony_Tigr%C3%A3o</a></li><li>TeIndiquei — CarnaTED 2017 (Brasileirinhas, elenco com Alessandra Marques, Elisa Sanches, Patrícia Kimberly, Sandy Cortez) — <a href="http://www.teindiquei.com.br/filme-detalhes.php?id=1182791" target="_blank" rel="noopener">http://www.teindiquei.com.br/filme-detalhes.php?id=1182791</a></li><li>PornôCast (iHeart) — episódio 11/02/2023 sobre o Papo de Quebrada (maior sucesso da década; acompanhante antes do pornô) — <a href="https://www.iheart.com/podcast/269-pornocast-86955101/" target="_blank" rel="noopener">https://www.iheart.com/podcast/269-pornocast-86955101/</a></li><li>PornôCast (Castbox) — mesmo episódio, descrição idêntica — <a href="https://castbox.fm/channel/id4561811?country=us" target="_blank" rel="noopener">https://castbox.fm/channel/id4561811?country=us</a></li><li>TMDB — retrato de Alessandra Marques (foto-01; nariz com piercing, argolas) — <a href="https://image.tmdb.org/t/p/w500/BiKpCthCerjzee2mI5W1Zlfeyw.jpg" target="_blank" rel="noopener">https://image.tmdb.org/t/p/w500/BiKpCthCerjzee2mI5W1Zlfeyw.jpg</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Alessandra Marques v1.0 · Site v10.1 — 26/12/2026 00:59</footer>
+<div id="lightbox"><img id="lbImg" alt="Alessandra Marques"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "As fichas divergem no nascimento: 19/02/1971 (BabeWiki) × 23/03/1980 (texto Babepedia/Freeones) — mesma cidade, São Paulo, mesma altura e mesmas medidas. A página declara as duas, sem escolher.", "fonte": "https://babewiki.com/performer/alessandra-marquez"}, {"texto": "Estreou adulta em qualquer das fichas: primeiros créditos em 2005, aos 34 anos (ficha 1971) ou aos 25 (ficha 1980).", "fonte": "https://pro.imdb.com/name/nm2394090/?ref_=tt_pub_cst_4"}, {"texto": "Fora do Brasil é creditada como Alessandra Marquez; também aparece como Lassandra Marques, Alessandra Marquis, Alessandra Max, Melissa Brasil e Priscila, entre outros nomes.", "fonte": "https://babewiki.com/performer/alessandra-marquez"}, {"texto": "A marca visual dela é a tatuagem grande de pavão no abdômen e na coxa, com piercing no nariz e no umbigo — é o que confirma a pessoa certa nas fotos da galeria.", "fonte": "https://babewiki.com/performer/alessandra-marquez"}, {"texto": "Venceu o Prêmio Sexy Hot 2018 de Melhor Cena de Orgia/Gang Bang por 'Carnated 2017', da Brasileirinhas, com Sandy Cortez, Patrícia Kimberly, Loupan e Tony Tigrão.", "fonte": "https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Sexy_Hot"}, {"texto": "Antes da indústria pornô, foi acompanhante — ela contou a decisão, emocionada, no podcast Papo de Quebrada em 2023.", "fonte": "https://www.iheart.com/podcast/269-pornocast-86955101/"}, {"texto": "O PornôCast a apresenta como uma das atrizes pornô brasileiras de maior sucesso da última década.", "fonte": "https://www.iheart.com/podcast/269-pornocast-86955101/"}, {"texto": "O catálogo oficial de classificação de Québec (Canadá) lista 15 filmes dela entre 2008 e 2013, incluindo 'Latina MILFS' (2012) e 'Island Paradise' (2013).", "fonte": "https://repertoire.cinema.mcc.gouv.qc.ca/actor/alessandra-marques/"}, {"texto": "Entrou na lista Top 20 Best Brazilian Pornstars (2021) do PornStar Gold, montada com dados de Babepedia, Freeones, IAFD e Pornhub; os exemplos citados são cenas do Hard Brazil e de As Panteras.", "fonte": "https://telegra.ph/Brasil-Porn-Star-02-12"}, {"texto": "As fichas apontam OnlyFans @alessandramarques; foto pública recente de biquíni verde-amarelo traz o Instagram @alessandramarquesoficial no nome do arquivo (confirmar).", "fonte": "https://babewiki.com/performer/alessandra-marquez"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual cidade é Alessandra Marques?", "opcoes": ["Rio de Janeiro", "São Paulo", "Belo Horizonte", "Salvador"], "certa": 1}, {"pergunta": "O que as fichas divergem sobre ela?", "opcoes": ["A nacionalidade", "A altura", "A data de nascimento (1971 × 1980)", "A cor do cabelo"], "certa": 2}, {"pergunta": "Em que ano são os primeiros créditos datados dela?", "opcoes": ["1998", "2005", "2012", "2017"], "certa": 1}, {"pergunta": "Como ela é creditada fora do Brasil?", "opcoes": ["Alessandra Marquez", "Alessandra Maia", "Alexandra Silk", "Alessandra Jane"], "certa": 0}, {"pergunta": "Qual é a tatuagem característica dela?", "opcoes": ["Uma borboleta no ombro", "Um pavão grande no abdômen e na coxa", "Uma estrela no pulso", "Nenhuma tatuagem"], "certa": 1}, {"pergunta": "Por qual filme ela venceu o Prêmio Sexy Hot 2018?", "opcoes": ["Resenha do Brad", "Orgasmos Múltiplos", "Carnated 2017", "Sugar Baby"], "certa": 2}, {"pergunta": "'Carnated 2017' é de qual produtora?", "opcoes": ["Brasileirinhas", "Sexy Hot Produções", "XPlastic", "Brad Montana"], "certa": 0}, {"pergunta": "O que ela fazia antes da indústria pornô, segundo o Papo de Quebrada?", "opcoes": ["Era dançarina de funk", "Era acompanhante", "Era modelo de passarela", "Era apresentadora de TV"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.1">
+<script src="sprites.js?v=10.1" defer></script>
+</body>
+</html>

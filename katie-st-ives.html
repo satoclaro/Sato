@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Katie St. Ives — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Katie St. Ives: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w900" alt="Katie St. Ives" data-lb="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w1200" data-cap="Retrato próximo, cabelo escuro ondulado e brincos de argola"><figcaption>Retrato próximo, cabelo escuro ondulado e brincos de argola · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Katie St. Ives</h1>
+<p class="sub">Americana de Sherman Oaks, 1,55 m · estreia em 2009, das paródias às indicações ao AVN e XBIZ</p>
+<p>Katie St. Ives nasceu em 19 de dezembro de 1988 em Sherman Oaks, na Califórnia, e estreou na indústria adulta em 2009, aos 20 anos, depois de trabalhar como empacotadora, caixa, garçonete e atendente de call center. Petite de 1,55 m, de ascendência cubana, cabelo curto pixie no início — apelido Pixie Princess — e corpo coberto de tatuagens, construiu uma década de carreira entre gonzo e paródias: New Sensations, Elegant Angel, Evil Angel, Jules Jordan, Wicked e as paródias de Axel Braun, onde foi a Kitty Pryde de &#x27;X-Men XXX&#x27; e &#x27;Avengers vs X-Men XXX&#x27;. Indicada ao AVN de Best New Starlet e ao XBIZ de revelação em 2011, seguiu indicada em 2013, 2014 e 2015. A carreira principal termina em 2019, sem despedida formal localizada, com compilações e material de arquivo saindo até 2024–2026.</p>
+<div class="chips"><span class="chip">🌎 americana</span><span class="chip">🎂 19 de dezembro de 1988</span><span class="chip">🎬 2009–2019 (lançamentos até 2026)</span><span class="chip">🏆 AVN + XBIZ revelação 2011</span><span class="chip">🧚 Pixie Princess</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>9</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>19 de dezembro de 1988</dd></div><div><dt>Idade em 26/12/2026</dt><dd>38</dd></div><div><dt>Local de nascimento</dt><dd>Sherman Oaks, Califórnia, EUA</dd></div><div><dt>Nacionalidade</dt><dd>americana (ascendência cubana; mãe cubana e pai meio cubano, meio alemão, segundo as fichas)</dd></div><div><dt>Também creditada como</dt><dd>Lilith Rose, Katie Stives, Katie St Ives, Katie Saint Ives, Kerri, pixieprincessxxx (apelido Pixie Princess)</dd></div><div><dt>Cabelo e olhos</dt><dd>castanho a preto (loiro/curto pixie em fases), olhos verdes nas bases × azuis em fichas secundárias — divergência declarada</dd></div><div><dt>Altura</dt><dd>1,55 m (5&#x27;1&quot;; fichas divergem 1,54–1,55 m)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34C-25-34 nas bases (AllTheBabes: 34-25-35, 34D)</dd></div><div><dt>Anos ativa</dt><dd>2009–2019 na carreira principal (Xbrunch: aposentada); AllTheBabes/BabeWiki dão 2009–presente e há lançamentos/compilações indexados até 2024–2026</dd></div><div><dt>Estúdios</dt><dd>New Sensations, Elegant Angel, Evil Angel, Jules Jordan Video, Digital Sin, Kick Ass Pictures, Lethal Hardcore, JM Productions, Hustler, ATK (Petites/Girlfriends/Premium), Wicked, Vivid/Axel Braun, DreamZone, Adam &amp; Eve, Girlsway, Girlfriends Films, Kink.com, Mile High</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo/criadora de conteúdo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/pixieprincessxxx/" target="_blank" rel="noopener">Instagram @pixieprincessxxx (oficial segundo SirenIndex/Who&#x27;s Dated Who)</a><a class="btn btn-roxo" href="https://x.com/katiestives" target="_blank" rel="noopener">X (Twitter) @katiestives (oficial segundo SirenIndex)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1988–2009</span>Sherman Oaks, antes das câmeras</summary><div class="corpo">Nasceu em 19 de dezembro de 1988 em Sherman Oaks, na Califórnia, a poucos minutos dos estúdios do Vale de San Fernando. De ascendência cubana (mãe cubana, pai meio cubano e meio alemão, segundo as fichas), queria ser cozinheira e trabalhou como empacotadora no Gelson&#x27;s e no Whole Foods, caixa na Target, garçonete no Up in Smoke, em call center e na Case Farms, em Iowa, antes de entrar na indústria. Família e escola não têm fonte confiável pública.</div></details><details class="era"><summary><span class="anos">2009–2011</span>Estreia aos 20 e a era das paródias</summary><div class="corpo">Estreou em 2009, aos 20 anos (o catálogo Xbrunch data uma primeira cena em 26/08/2008, aos 19 — divergência de catalogação, maior de idade nos dois casos). Petite de 1,55 m, cabelo curto pixie no início — daí o apelido Pixie Princess — e corpo coberto de tatuagens, entrou direto no boom das paródias: &#x27;Cheers: A XXX Parody&#x27; (2009, como Marci), &#x27;Bridesmaids XXX&#x27; e &#x27;The Incredible Hulk XXX&#x27; (2011). Em 2011 foi indicada ao AVN de Best New Starlet e ao XBIZ de New Starlet of the Year.</div></details><details class="era"><summary><span class="anos">2012–2015</span>Ritmo industrial e indicações</summary><div class="corpo">O ano mais movimentado no Xbrunch foi 2013, com 31 cenas datadas. Vieram indicações ao AVN em 2013 (&#x27;The Valley&#x27; e &#x27;I Love Big Toys 35&#x27;, segundo síntese secundária) e em 2014 (&#x27;Sperm Receptacles 6&#x27;), além de reconhecimento no nicho trans — Tranny Awards e Transgender Erotica Awards — por trabalhos como &#x27;Next She-Male Idol 5&#x27; e a série &#x27;American She-Male X&#x27;. Nas paródias de Axel Braun foi a Fae #2 de &#x27;Snow White XXX&#x27; (2014, Wicked, indicação ao XBIZ 2015) e a Kitty Pryde de &#x27;X-Men XXX&#x27; (2014) e &#x27;Avengers vs X-Men XXX&#x27; (2015).</div></details><details class="era"><summary><span class="anos">2016–presente</span>Últimos anos e saída silenciosa</summary><div class="corpo">Trabalhou ainda para Kink.com, Girlsway, Girlfriends Films e Mile High, mas o ritmo caiu. A carreira principal termina em 2019, uma década depois da estreia, sem despedida formal localizada — os filmes simplesmente pararam, como resume a síntese biográfica. Fichas divergem: Xbrunch a dá como aposentada (2009–2019), AllTheBabes e BabeWiki como ativa até hoje, e seguem saindo compilações e material de arquivo creditados a ela até 2024–2026.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>19/12/1988</b> — Nasce em Sherman Oaks, Califórnia</button><div class="det"></div></div><div class="marco"><button><b>2009</b> — Estreia aos 20 anos; &#x27;Cheers: A XXX Parody&#x27; (New Sensations) como Marci</button><div class="det"></div></div><div class="marco"><button><b>2010</b> — &#x27;Big Wet Asses 17&#x27; (Elegant Angel), anunciada como primeira cena anal dela; &#x27;Alice&#x27; como The Mouse</button><div class="det"></div></div><div class="marco"><button><b>2011</b> — Indicações ao AVN Best New Starlet e ao XBIZ New Starlet; &#x27;Bridesmaids XXX&#x27; e &#x27;The Incredible Hulk XXX&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2012</b> — &#x27;The Valley&#x27;, &#x27;I Love Big Toys 35&#x27; e &#x27;Next She-Male Idol 5&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2013</b> — Ano mais movimentado no Xbrunch (31 cenas datadas); &#x27;Private Lives&#x27;, &#x27;American She-Male X 3 e 5&#x27;, &#x27;Sperm Receptacles 6&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2014</b> — &#x27;Snow White XXX&#x27; (Wicked) como Fae #2 e &#x27;X-Men XXX&#x27; como Kitty Pryde</button><div class="det"></div></div><div class="marco"><button><b>2015</b> — &#x27;Avengers vs X-Men XXX&#x27; como Kitty Pride/Pryde; indicação ao XBIZ por &#x27;Snow White XXX&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2016</b> — Indicação ao Transgender Erotica Awards (Best Non-TS Performer, segundo síntese secundária)</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — Fim da carreira principal nas sínteses (2009–2019), sem anúncio de aposentadoria localizado</button><div class="det"></div></div><div class="marco"><button><b>2024–2026</b> — Compilações e material de arquivo creditados a ela seguem saindo; presença leve em redes sociais</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w1200" data-cap="Retrato próximo, cabelo escuro ondulado e brincos de argola"><figcaption>Retrato próximo, cabelo escuro ondulado e brincos de argola</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1GHJyDoqUYplzM4X43Fyo3hUMR2fEu8Cb&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1GHJyDoqUYplzM4X43Fyo3hUMR2fEu8Cb&sz=w1200" data-cap="Regata vermelha de renda, cabelo preto longo, sorrindo"><figcaption>Regata vermelha de renda, cabelo preto longo, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15RbAg9GqO_qodBYJNHUyovIzmoCZHplc&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15RbAg9GqO_qodBYJNHUyovIzmoCZHplc&sz=w1200" data-cap="Vestido preto de paetês decotado, sorrindo"><figcaption>Vestido preto de paetês decotado, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=19lgpC1extQBkO9CBzoy1XHpwxer7uaa_&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=19lgpC1extQBkO9CBzoy1XHpwxer7uaa_&sz=w1200" data-cap="Top coral de perfil, olhando por cima do ombro"><figcaption>Top coral de perfil, olhando por cima do ombro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1lpigvVLasJjiv84Sdqc6OArXHmkw9jqt&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1lpigvVLasJjiv84Sdqc6OArXHmkw9jqt&sz=w1200" data-cap="Vestido azul floral, presilha azul no cabelo"><figcaption>Vestido azul floral, presilha azul no cabelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1oah1DmE_RgRJbkjlOgEwlDBS7cCYONYc&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1oah1DmE_RgRJbkjlOgEwlDBS7cCYONYc&sz=w1200" data-cap="Cabelo curto, top roxo e saia rodada, corpo inteiro"><figcaption>Cabelo curto, top roxo e saia rodada, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1C5c-hPCGWWFIOmvieKJAcY7p8DOPTg6E&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1C5c-hPCGWWFIOmvieKJAcY7p8DOPTg6E&sz=w1200" data-cap="Vestido azul floral curto sentada na cadeira"><figcaption>Vestido azul floral curto sentada na cadeira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1CIhQFEpFNXh1sUbrhD3gcraqV-i8UWDu&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1CIhQFEpFNXh1sUbrhD3gcraqV-i8UWDu&sz=w1200" data-cap="Cabelo castanho curto com presilha azul, moletom azul"><figcaption>Cabelo castanho curto com presilha azul, moletom azul</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1dN-Ylb5RXfHum9QqorzRdVvTAmcXFETK&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1dN-Ylb5RXfHum9QqorzRdVvTAmcXFETK&sz=w1200" data-cap="Retrato próximo, cabelo escuro ondulado, sorrindo"><figcaption>Retrato próximo, cabelo escuro ondulado, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XovLevSzRGuwibmrTXqkC9PA4ae9oPev&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XovLevSzRGuwibmrTXqkC9PA4ae9oPev&sz=w1200" data-cap="Cabelo pixie curto, vestido de oncinha e colares de pérola"><figcaption>Cabelo pixie curto, vestido de oncinha e colares de pérola</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1B_wMlTROMiT1FHB4vizokXzWscUO4eh6&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1B_wMlTROMiT1FHB4vizokXzWscUO4eh6&sz=w1200" data-cap="Blusa listrada branca e cinza com cinto preto largo"><figcaption>Blusa listrada branca e cinza com cinto preto largo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1cvq9cJcav21iIV_VZaoO10J9meEoIlyr&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cvq9cJcav21iIV_VZaoO10J9meEoIlyr&sz=w1200" data-cap="Regata vermelha e short jeans em fundo branco, corpo inteiro"><figcaption>Regata vermelha e short jeans em fundo branco, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1nfdKDhn0SyEZX_rbXYCTZj8Bz95ETQsN&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1nfdKDhn0SyEZX_rbXYCTZj8Bz95ETQsN&sz=w1200" data-cap="Lingerie roxa à beira da piscina, corpo inteiro"><figcaption>Lingerie roxa à beira da piscina, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1SaeLZdLkd4eJia6IiwoACqLgNIOqSosv&sz=w600" alt="Katie St. Ives" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1SaeLZdLkd4eJia6IiwoACqLgNIOqSosv&sz=w1200" data-cap="Biquíni azul ao ar livre, sentada"><figcaption>Biquíni azul ao ar livre, sentada</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Cheers: A XXX Parody</b></div><div class="meta"><span class="ano">2009</span><br>New Sensations (como Marci)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Gag Factor 30</b></div><div class="meta"><span class="ano">2009</span><br>JM Productions (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Big Wet Asses 17</b></div><div class="meta"><span class="ano">2010</span><br>Elegant Angel (anunciada como 1ª cena anal dela)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Alice</b></div><div class="meta"><span class="ano">2010</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB, como The Mouse)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Bridesmaids XXX Porn Parody</b></div><div class="meta"><span class="ano">2011</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB, como Helen)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Incredible Hulk XXX: A Porn Parody</b></div><div class="meta"><span class="ano">2011</span><br>Vivid / Axel Braun (pela série; confirmar; como Sally the Intern)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Party Girls</b></div><div class="meta"><span class="ano">2011</span><br>Elegant Angel (pela direção de William H.; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Valley</b></div><div class="meta"><span class="ano">2012</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB, como Tom&#x27;s Secretary)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>I Love Big Toys 35</b></div><div class="meta"><span class="ano">2012</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Next She-Male Idol 5</b></div><div class="meta"><span class="ano">2012</span><br>Evil Angel (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>American She-Male X 3</b></div><div class="meta"><span class="ano">2013</span><br>Evil Angel (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Private Lives</b></div><div class="meta"><span class="ano">2013</span><br>Adam &amp; Eve</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Sperm Receptacles 6</b></div><div class="meta"><span class="ano">2013</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB; cena indicada ao AVN 2014)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Karate Kid XXX: A Dreamzone Parody</b></div><div class="meta"><span class="ano">2013</span><br>DreamZone (como Allie)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Snow White XXX: An Axel Braun Parody</b></div><div class="meta"><span class="ano">2014</span><br>Wicked Pictures (como Fae #2)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>X-Men XXX: An Axel Braun Parody</b></div><div class="meta"><span class="ano">2014</span><br>Vivid / Axel Braun (pela série; confirmar; como Kitty Pryde)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>All in the Family</b></div><div class="meta"><span class="ano">2014</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Being Bad</b></div><div class="meta"><span class="ano">2014</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Avengers vs X-Men XXX: An Axel Braun Parody</b></div><div class="meta"><span class="ano">2015</span><br>Vivid / Axel Braun (pela série; confirmar; como Kitty Pride/Pryde)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>My Wife&#x27;s Hot Friend 27</b></div><div class="meta"><span class="ano">2015</span><br>Naughty America (pela série; confirmar)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2011</b> — AVN Awards — Best New Starlet. indicada (venceu Gracie Glam)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2011</b> — AVN Awards — Best POV Sex Scene. indicada (lista de indicações da agência Spiegler Girls, 29/11/2010; título da cena não nomeado no trecho)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2011</b> — XBIZ Awards — New Starlet of the Year. indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2012</b> — Tranny Awards — Best Scene. indicada (segundo síntese secundária; confirmar em lista oficial)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — AVN Awards — Best Oral Sex Scene, por &#x27;The Valley&#x27;, e Best Solo Sex Scene, por &#x27;I Love Big Toys 35&#x27;. indicadas (segundo síntese secundária; a lista do 30º AVN confirma o nome dela ligado a &#x27;The Valley&#x27;)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — Tranny Awards — Best Non-TS Performer. indicada (segundo síntese secundária; a página do 6º Tranny Awards, cerimônia de 16/02/2014, também a lista na categoria — ano divergente)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2014</b> — AVN Awards — cena de &#x27;Sperm Receptacles 6&#x27;. indicada (lista do 31º AVN; categoria não nomeada no trecho acessível)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2015</b> — XBIZ Awards — Best Scene in a Parody Release, por &#x27;Snow White XXX: An Axel Braun Parody&#x27; (com Ash Hollywood e Alec Knight, segundo síntese). indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — Transgender Erotica Awards — Best Non-TS Performer. indicada (segundo síntese secundária; confirmar em lista oficial)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Katie?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="ashlii-orion.html"><img src="https://drive.google.com/thumbnail?id=1Un0BBP-KzZSL581XBV4pWGaV-Xjy2e51&sz=w600" alt="Ashli Orion" loading="lazy"><b>Ashli Orion ➜</b></a><a href="bibi-grifo.html"><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w600" alt="Bibi Griffo" loading="lazy"><b>Bibi Griffo ➜</b></a><a href="heather-vahn.html"><img src="https://drive.google.com/thumbnail?id=1a4dCw6qr8qxAqQfkcTFixwuYhsN6ZHP-&sz=w600" alt="Heather Vahn" loading="lazy"><b>Heather Vahn ➜</b></a><a href="samantha-saint.html"><img src="https://drive.google.com/thumbnail?id=1qL7AesX4OHG2M2KWjS5lcoJE6cS5UQKx&sz=w600" alt="Samantha Saint" loading="lazy"><b>Samantha Saint ➜</b></a><a href="alessandra-marques.html"><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w600" alt="Alessandra Marques" loading="lazy"><b>Alessandra Marques ➜</b></a><a href="liandra-andrade.html"><img src="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w600" alt="Liandra Andrade" loading="lazy"><b>Liandra Andrade ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>TMDB — Katie St. Ives (nascimento 19/12/1988, Sherman Oaks, estreia aos 20 em 2009, 217 créditos, aliases Lilith Rose/Katie Stives) — <a href="https://www.themoviedb.org/person/128063-katie-st-ives?language=en-US" target="_blank" rel="noopener">https://www.themoviedb.org/person/128063-katie-st-ives?language=en-US</a></li><li>Wikidata Q2011391 — Katie St. Ives (nascida em 19/12/1988, início 2009, 155 cm, 53 kg, IMDb nm3585855) — <a href="https://www.wikidata.org/wiki/Q2011391" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q2011391</a></li><li>Wikimedia Commons — Category:Katie St. Ives (foto nos AVN Awards 2013) — <a href="https://commons.wikimedia.org/wiki/Category:Katie_St._Ives" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/Category:Katie_St._Ives</a></li><li>Xbrunch — Katie St. Ives (159 cenas, ativa 2009–2019 aposentada, 1ª cena datada 26/08/2008, estúdios, altura/medidas) — <a href="https://xbrunch.com/star/816667/katie-st-ives" target="_blank" rel="noopener">https://xbrunch.com/star/816667/katie-st-ives</a></li><li>AllTheBabes — Katie St. Ives (aliases, empregos anteriores, Pixie Princess, AVN/XBIZ 2011, ATK/Hustler) — <a href="https://allthebabes.com/katie-st-ives" target="_blank" rel="noopener">https://allthebabes.com/katie-st-ives</a></li><li>Katie-st-ives.com — síntese biográfica secundária (tatuagens, ~469 títulos, Tranny/TEA, XBIZ 2015, fim em 2019) — <a href="https://katie-st-ives.com/" target="_blank" rel="noopener">https://katie-st-ives.com/</a></li><li>Wikipedia — 28th AVN Awards (indicada Best New Starlet 2011; &#x27;Cheers&#x27; em Best Parody - Comedy) — <a href="https://en.wikipedia.org/wiki/28th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/28th_AVN_Awards</a></li><li>Wikipedia — 30th AVN Awards (nome dela ligado a &#x27;The Valley&#x27; na lista de 2013) — <a href="https://en.wikipedia.org/wiki/30th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/30th_AVN_Awards</a></li><li>Wikipedia — 6th Tranny Awards (indicada Best Non-TS Performer; cerimônia 16/02/2014) — <a href="https://en.wikipedia.org/wiki/6th_Tranny_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/6th_Tranny_Awards</a></li><li>AI News — Spiegler Girls 96 Noms, 29/11/2010 (Katie St. Ives: Best POV Sex Scene e Best New Starlet no AVN 2011) — <a href="https://ainews.xxx/2010/11/29/spiegler-girls-96-noms/" target="_blank" rel="noopener">https://ainews.xxx/2010/11/29/spiegler-girls-96-noms/</a></li><li>BabeWiki — Katie St. Ives (155 cm, olhos verdes, tatuagens detalhadas, aliases) — <a href="https://babewiki.com/performer/katie-st-ives" target="_blank" rel="noopener">https://babewiki.com/performer/katie-st-ives</a></li><li>SirenIndex — Katie St. Ives (redes oficiais @pixieprincessxxx e @katiestives; sem OnlyFans listado) — <a href="https://sirenindex.com/models/katie-st-ives" target="_blank" rel="noopener">https://sirenindex.com/models/katie-st-ives</a></li><li>Wall of Celebrities — biografia (mãe cubana, pai meio cubano/meio alemão, empregos, AVN/XBIZ 2011) — <a href="https://www.wallofcelebrities.com/celebrities/katie-st-ives/biography.html" target="_blank" rel="noopener">https://www.wallofcelebrities.com/celebrities/katie-st-ives/biography.html</a></li><li>Trending Models — Katie St Ives (aliases Katie Stives/Lilith Rose, 5&#x27;1&quot;, 34C-25-34) — <a href="https://trendingmodels.com/profile/katie-st-ives" target="_blank" rel="noopener">https://trendingmodels.com/profile/katie-st-ives</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Katie St. Ives v1.0 · Site v10.1 — 26/12/2026 00:59</footer>
+<div id="lightbox"><img id="lbImg" alt="Katie St. Ives"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Nasceu em 19 de dezembro de 1988 em Sherman Oaks — mesmo dia de aniversário de Nicki Hunter, Jennifer Cool e Kayme Kai, segundo o catálogo Xbrunch.", "fonte": "https://xbrunch.com/star/816667/katie-st-ives"}, {"texto": "Estreou em 2009, aos 20 anos; o Xbrunch data uma primeira cena em 26/08/2008, aos 19 — maior de idade nos dois registros.", "fonte": "https://www.themoviedb.org/person/128063-katie-st-ives?language=en-US"}, {"texto": "O apelido no início da carreira era Pixie Princess, pelo cabelo curto estilo pixie; ficou mesmo depois de deixar o cabelo crescer — e virou o @pixieprincessxxx.", "fonte": "https://allthebabes.com/katie-st-ives"}, {"texto": "Antes da indústria foi empacotadora de supermercado, caixa na Target, garçonete, atendente de call center e trabalhou na Case Farms, em Iowa; queria ser cozinheira.", "fonte": "https://allthebabes.com/katie-st-ives"}, {"texto": "As tatuagens são a assinatura visual: rosa vermelha no ombro, borboleta perto do umbigo, 'LA' no quadril, corações azuis atrás da orelha e um dragão asiático cobrindo a frase antiga nas costas.", "fonte": "https://katie-st-ives.com/"}, {"texto": "Em 2011 foi indicada ao AVN de Best New Starlet e ao XBIZ de New Starlet of the Year, no mesmo ano.", "fonte": "https://en.wikipedia.org/wiki/28th_AVN_Awards"}, {"texto": "Foi a Kitty Pryde das paródias de Axel Braun: 'X-Men XXX' (2014) e 'Avengers vs X-Men XXX' (2015), além da Fae #2 de 'Snow White XXX' (2014).", "fonte": "https://www.themoviedb.org/person/128063-katie-st-ives?language=en-US"}, {"texto": "Os catálogos divergem muito na contagem: cerca de 469 títulos na síntese biográfica, 217 créditos no TMDB, 184 no IMDbPro e 159 cenas indexadas no Xbrunch.", "fonte": "https://katie-st-ives.com/"}, {"texto": "A parceira de cena mais frequente no catálogo Xbrunch é Riley Reid, e 2013 foi o ano mais movimentado, com 31 cenas datadas.", "fonte": "https://xbrunch.com/star/816667/katie-st-ives"}, {"texto": "Gosta de trilha e natação no tempo livre, segundo a biografia do TMDB; a carreira principal terminou em 2019 sem despedida formal localizada.", "fonte": "https://www.themoviedb.org/person/128063-katie-st-ives?language=en-US"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Onde nasceu Katie St. Ives?", "opcoes": ["Miami, Flórida", "Sherman Oaks, Califórnia", "Las Vegas, Nevada", "Austin, Texas"], "certa": 1}, {"pergunta": "Em que ano ela nasceu?", "opcoes": ["1985", "1992", "1988", "1995"], "certa": 2}, {"pergunta": "Com que idade ela estreou, em 2009?", "opcoes": ["18 anos", "20 anos", "24 anos", "27 anos"], "certa": 1}, {"pergunta": "Qual era o apelido dela no início da carreira?", "opcoes": ["Pixie Princess", "Barbie", "Red Fox", "Little Queen"], "certa": 0}, {"pergunta": "Qual destes é um nome alternativo dela nos créditos?", "opcoes": ["Katie Morgan", "Lilith Rose", "Katie Summers", "Katie Kush"], "certa": 1}, {"pergunta": "Em 2011 ela foi indicada a qual prêmio de revelação?", "opcoes": ["AVN Best New Starlet", "AVN Female Performer of the Year", "XBIZ Best Actress", "AVN Hall of Fame"], "certa": 0}, {"pergunta": "Qual personagem ela fez nas paródias de Axel Braun?", "opcoes": ["Tempestade", "Kitty Pryde", "Vampira", "Jean Grey"], "certa": 1}, {"pergunta": "Qual foi o ano mais movimentado dela no catálogo Xbrunch?", "opcoes": ["2009", "2011", "2013", "2019"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.1">
+<script src="sprites.js?v=10.1" defer></script>
+</body>
+</html>

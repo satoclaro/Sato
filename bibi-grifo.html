@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bibi Griffo — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Bibi Griffo: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w900" alt="Bibi Griffo" data-lb="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w1200" data-cap="Retrato sorrindo, top preto de renda e colar de cobra"><figcaption>Retrato sorrindo, top preto de renda e colar de cobra · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Bibi Griffo</h1>
+<p class="sub">Brasileira da Brasileirinhas · estreia em 2018/2019, hoje criadora de conteúdo</p>
+<p>Bibi Griffo — também creditada como Bibi Grifo, Beatriz Griffo, Bia Griffo e Colombiana — nasceu em 1999 no Brasil (Rio de Janeiro segundo o BabeWiki) e entrou na indústria adulta em 2018, aos 19 anos. A fase de estúdio foi curta e concentrada: Brasileirinhas e Brad Montana entre 2019 e 2020, com &#x27;Índias Safadas&#x27;, &#x27;A Casa das Brasileirinhas Temporada 43&#x27;, &#x27;Piscininha Amor&#x27;, &#x27;CarnaFunk 2019&#x27; e &#x27;App do Sexo 2&#x27;, quase tudo dirigido por Gil Bendazon. Morena de cabelo longo, olhos castanhos e tatuagens marcantes nos braços e nas mãos, depois migrou para plataformas próprias (OnlyFans, Privacy e FatalFans como @bibigriffo) e em 2026 apareceu em lançamento do Ted Oficial.</p>
+<div class="chips"><span class="chip">🌎 brasileira</span><span class="chip">🎂 1999</span><span class="chip">🎬 2018–2020 nos estúdios</span><span class="chip">📱 criadora @bibigriffo</span><span class="chip">🇧🇷 Brasileirinhas</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>13</b><span>trabalhos de destaque</span></div><div class="stat"><b>0</b><span>prêmios/indicações localizados</span></div><div class="stat"><b>7</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>1999 (dia/mês das fichas: 1º de janeiro, provável placeholder)</dd></div><div><dt>Idade em 26/12/2026</dt><dd>27</dd></div><div><dt>Local de nascimento</dt><dd>Brasil (Rio de Janeiro segundo BabeWiki; ficha SEO divergente diz Brasília)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira (registros antigos a ligavam à Colômbia, daí o alias Colombiana)</dd></div><div><dt>Também creditada como</dt><dd>Bibi Grifo, Beatriz Griffo, Bia Griffo, Colombiana</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelo preto/castanho escuro longo, olhos castanhos</dd></div><div><dt>Altura</dt><dd>não localizada em fonte confiável (ficha SEO diz 1,68 m, sem confirmação)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>busto 34DD (silicone) segundo BabeWiki; demais medidas sem fonte confiável</dd></div><div><dt>Anos ativa</dt><dd>2018–2020 nos estúdios; criadora de conteúdo depois, lançamento indexado em 2026</dd></div><div><dt>Estúdios</dt><dd>Brasileirinhas, Brad Montana, Ted Oficial</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo, dançarina e criadora de conteúdo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/bibigriffo" target="_blank" rel="noopener">OnlyFans @bibigriffo</a><a class="btn btn-roxo" href="https://privacy.com.br/profile/Bibigrifo" target="_blank" rel="noopener">Privacy @Bibigrifo (link no Telegram público dela)</a><a class="btn btn-roxo" href="https://fatalfans.com/bibigriffo" target="_blank" rel="noopener">FatalFans @bibigriffo</a><a class="btn btn-roxo" href="https://t.me/Bibigriffoo" target="_blank" rel="noopener">Telegram @Bibigriffoo (prévias, linkado nas bios)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1999–2018</span>Brasil, antes das câmeras</summary><div class="corpo">Nasceu em 1999 no Brasil — o BabeWiki dá Rio de Janeiro, fichas secundárias divergem (Brasília numa biografia SEO fraca) e o dia 1º de janeiro repetido nas fichas parece placeholder; só o ano é firme. Infância e família não têm fonte confiável pública e ficam fora.</div></details><details class="era"><summary><span class="anos">2018–2019</span>Estreia adulta e Brasileirinhas</summary><div class="corpo">Entrou na indústria em 2018, aos 19 anos pelo ano de nascimento das fichas, e os primeiros créditos datados são de março de 2019: cena com Elisa Sanches para Brad Montana, &#x27;Piscininha Amor&#x27;, &#x27;CarnaFunk 2019&#x27;, &#x27;Carnaval 2019&#x27;, &#x27;Índias Safadas&#x27;, &#x27;A Casa das Brasileirinhas Temporada 43&#x27; e &#x27;O Jardineiro Tarado&#x27;, quase tudo na Brasileirinhas com direção de Gil Bendazon.</div></details><details class="era"><summary><span class="anos">2020</span>Últimos filmes de estúdio</summary><div class="corpo">Em 2020 saíram &#x27;Fodinhas do Kid 4&#x27;, &#x27;App do Sexo 2&#x27; e &#x27;Um Presente Para o Corno&#x27;. As sínteses fecham a carreira de estúdio em 2020, sem anúncio de aposentadoria localizado.</div></details><details class="era"><summary><span class="anos">2021–presente</span>Criadora de conteúdo e retorno pontual</summary><div class="corpo">Migrou para plataformas próprias (OnlyFans, Privacy e FatalFans como @bibigriffo, com localização declarada entre Rio e São Paulo conforme o índice) e em 2026 apareceu em lançamento indexado do Ted Oficial. Sem prêmios ou indicações localizados nas fontes públicas.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1999</b> — Nasce no Brasil (Rio de Janeiro segundo BabeWiki; dia/mês das fichas parecem placeholder)</button><div class="det"></div></div><div class="marco"><button><b>2018</b> — Entra na indústria adulta, aos 19 anos (BabeWiki)</button><div class="det"></div></div><div class="marco"><button><b>13/03/2019</b> — Cena com Elisa Sanches para Brad Montana</button><div class="det"></div></div><div class="marco"><button><b>mar/2019</b> — &#x27;Piscininha Amor&#x27;, &#x27;CarnaFunk 2019&#x27; e &#x27;Carnaval 2019&#x27; (Brasileirinhas)</button><div class="det"></div></div><div class="marco"><button><b>abr/2019</b> — &#x27;Índias Safadas&#x27; e &#x27;A Casa das Brasileirinhas Temporada 43&#x27;</button><div class="det"></div></div><div class="marco"><button><b>jun/2019</b> — &#x27;O Jardineiro Tarado&#x27; (Brasileirinhas)</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — &#x27;A novata Bibi Grifo&#x27; (Brad Montana, com Vinny Star)</button><div class="det"></div></div><div class="marco"><button><b>2020</b> — &#x27;Fodinhas do Kid 4&#x27;, &#x27;App do Sexo 2&#x27; e &#x27;Um Presente Para o Corno&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2021–2025</b> — Plataformas de criadora (@bibigriffo: OnlyFans, Privacy, FatalFans)</button><div class="det"></div></div><div class="marco"><button><b>15/04/2026</b> — Lançamento indexado no Ted Oficial</button><div class="det"></div></div><div class="marco"><button><b>26/12/2026</b> — Perfis de criadora ativos nos índices públicos</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (7 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w1200" data-cap="Retrato sorrindo, top preto de renda e colar de cobra"><figcaption>Retrato sorrindo, top preto de renda e colar de cobra</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1SrjUq2JjKY1si9ULbhfbK0D6FOrEGzsT&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1SrjUq2JjKY1si9ULbhfbK0D6FOrEGzsT&sz=w1200" data-cap="Retrato próximo ao ar livre, cabelo escuro liso (foto de ficha)"><figcaption>Retrato próximo ao ar livre, cabelo escuro liso (foto de ficha)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1F0l8-gC7w1KpEHECVWcmFWZ1i7gcpMWm&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1F0l8-gC7w1KpEHECVWcmFWZ1i7gcpMWm&sz=w1200" data-cap="Lingerie preta sentada na varanda, salto plataforma"><figcaption>Lingerie preta sentada na varanda, salto plataforma</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1y0Fiffv0eM-A4AFqy9nKUjvHUilBESJd&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1y0Fiffv0eM-A4AFqy9nKUjvHUilBESJd&sz=w1200" data-cap="Camisola vermelha de renda de costas, mesa de sinuca"><figcaption>Camisola vermelha de renda de costas, mesa de sinuca</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1uj_AZrfZ7Iv9HfR_2PCySbx9HNBLaV8o&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1uj_AZrfZ7Iv9HfR_2PCySbx9HNBLaV8o&sz=w1200" data-cap="Selfie de top branco de renda, cabelo longo escuro"><figcaption>Selfie de top branco de renda, cabelo longo escuro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Tn4YTqf6NcAyg700Q8En6k_rYqnf9jOF&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Tn4YTqf6NcAyg700Q8En6k_rYqnf9jOF&sz=w1200" data-cap="Lingerie branca de renda sentada ao ar livre, cabelo curto"><figcaption>Lingerie branca de renda sentada ao ar livre, cabelo curto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13I3gba_3vKklSrrxze6WX8VIEdtDcC0w&sz=w600" alt="Bibi Griffo" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13I3gba_3vKklSrrxze6WX8VIEdtDcC0w&sz=w1200" data-cap="Entrevista em podcast, blusa preta vazada diante do microfone"><figcaption>Entrevista em podcast, blusa preta vazada diante do microfone</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Carnaval 2019</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>CarnaFunk 2019</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Piscininha Amor</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>A novata Bibi Grifo</b></div><div class="meta"><span class="ano">2019</span><br>Brad Montana (cena, com Vinny Star)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Bibi Griffo e Elisa Sanches numa deliciosa orgia</b></div><div class="meta"><span class="ano">2019</span><br>Brad Montana (cena)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Índias Safadas</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>A Casa das Brasileirinhas Temporada 43</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>O Jardineiro Tarado</b></div><div class="meta"><span class="ano">2019</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Fodinhas do Kid 4</b></div><div class="meta"><span class="ano">2020</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>App do Sexo 2</b></div><div class="meta"><span class="ano">2020</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Um Presente Para o Corno</b></div><div class="meta"><span class="ano">2020</span><br>Brasileirinhas (dir. Gil Bendazon)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Cena com Vinny Star (título de catálogo de vídeos)</b></div><div class="meta"><span class="ano">2021</span><br>Vinny Star (ano aproximado pelo catálogo; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Lançamento Ted Oficial / Mansão do Ted</b></div><div class="meta"><span class="ano">2026</span><br>Ted Oficial (indexado em 15/04/2026)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<p>Nenhum prêmio ou indicação confirmado nas fontes consultadas.</p></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Bibi?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="ashlii-orion.html"><img src="https://drive.google.com/thumbnail?id=1Un0BBP-KzZSL581XBV4pWGaV-Xjy2e51&sz=w600" alt="Ashli Orion" loading="lazy"><b>Ashli Orion ➜</b></a><a href="heather-vahn.html"><img src="https://drive.google.com/thumbnail?id=1a4dCw6qr8qxAqQfkcTFixwuYhsN6ZHP-&sz=w600" alt="Heather Vahn" loading="lazy"><b>Heather Vahn ➜</b></a><a href="katie-st-ives.html"><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w600" alt="Katie St. Ives" loading="lazy"><b>Katie St. Ives ➜</b></a><a href="samantha-saint.html"><img src="https://drive.google.com/thumbnail?id=1qL7AesX4OHG2M2KWjS5lcoJE6cS5UQKx&sz=w600" alt="Samantha Saint" loading="lazy"><b>Samantha Saint ➜</b></a><a href="alessandra-marques.html"><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w600" alt="Alessandra Marques" loading="lazy"><b>Alessandra Marques ➜</b></a><a href="liandra-andrade.html"><img src="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w600" alt="Liandra Andrade" loading="lazy"><b>Liandra Andrade ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>BabeWiki — Bibi Griffo (Rio de Janeiro, entrada 2018, aliases Beatriz/Bia Griffo e Colombiana, ativa 2018–2020, tatuagens) — <a href="https://babewiki.com/performer/bibi-griffo" target="_blank" rel="noopener">https://babewiki.com/performer/bibi-griffo</a></li><li>hwceleb — Bibi Griffo (nascimento 1º/01/1999, Brasil, cabelo preto, olhos castanhos; retrato) — <a href="https://hwceleb.com/en/person/bibi-griffo/" target="_blank" rel="noopener">https://hwceleb.com/en/person/bibi-griffo/</a></li><li>bodysize.org — Bibi Griffo (1º/01/1999, Brasil, nacionalidade brasileira) — <a href="https://bodysize.org/en/bibi-griffo/" target="_blank" rel="noopener">https://bodysize.org/en/bibi-griffo/</a></li><li>Release Index — Bibi Griffo (também creditada Bibi Grifo, origem Brasil, carreira 2019–presente, Ted Oficial 2026) — <a href="https://releaseindex.app/performer/bibi-griffo" target="_blank" rel="noopener">https://releaseindex.app/performer/bibi-griffo</a></li><li>TMDB via Nerdspin — Índias Safadas (2019, Brasileirinhas, Bibi Grifo no elenco) — <a href="https://nerdspin.com/db/titles/597363/indias-safadas" target="_blank" rel="noopener">https://nerdspin.com/db/titles/597363/indias-safadas</a></li><li>PureFlix/TMDB — Bibi Griffo (9 títulos Brasileirinhas 2019–2020) — <a href="https://pureflix.online/person/4103973/bibi-griffo" target="_blank" rel="noopener">https://pureflix.online/person/4103973/bibi-griffo</a></li><li>IMDb — A novata Bibi Grifo (2019, Brad Montana) — <a href="https://www.imdb.com/title/tt17541496" target="_blank" rel="noopener">https://www.imdb.com/title/tt17541496</a></li><li>IMDb — Bibi Griffo e Elisa Sanches numa deliciosa orgia (13/03/2019) — <a href="https://www.imdb.com/title/tt17541736" target="_blank" rel="noopener">https://www.imdb.com/title/tt17541736</a></li><li>Telegram público @Bibigriffoo (links oficiais Privacy/OnlyFans declarados) — <a href="https://t.me/Bibigriffoo" target="_blank" rel="noopener">https://t.me/Bibigriffoo</a></li><li>FatalFans — @bibigriffo (atriz e criadora de conteúdos) — <a href="https://fatalfans.com/bibigriffo" target="_blank" rel="noopener">https://fatalfans.com/bibigriffo</a></li><li>OnlyFinds — BIBI GRIFFO @bibigriffo (OnlyFans, Rio de Janeiro declarado) — <a href="https://onlyfinds.com/onlyfans/rio-de-janeiro?page=2" target="_blank" rel="noopener">https://onlyfinds.com/onlyfans/rio-de-janeiro?page=2</a></li><li>Telegraph — Bibi Grifo (Instagram antigo @bibigrifo, modelo/dançarina/atriz adulta; perfil antigo hackeado) — <a href="https://telegra.ph/Bibi-Grifo-05-28" target="_blank" rel="noopener">https://telegra.ph/Bibi-Grifo-05-28</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Bibi Griffo v1.0 · Site v10.1 — 26/12/2026 00:59</footer>
+<div id="lightbox"><img id="lbImg" alt="Bibi Griffo"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "A grafia mais usada nas bases é Bibi Griffo (dois Fs); Bibi Grifo, como o Fernando escreveu, é crédito alternativo da mesma pessoa.", "fonte": "https://releaseindex.app/performer/bibi-griffo"}, {"texto": "Também trabalhou como Beatriz Griffo, Bia Griffo e Colombiana — o apelido Colombiana vem de registros que a identificavam com nacionalidade colombiana, apesar da origem brasileira.", "fonte": "https://babewiki.com/performer/bibi-griffo"}, {"texto": "Nas fichas, nasceu em 1999 no Brasil; o dia 1º de janeiro repetido nas fichas tem cara de data-placeholder, então só o ano é tratado como dado.", "fonte": "https://hwceleb.com/en/person/bibi-griffo/"}, {"texto": "Entrou na indústria em 2018 segundo o BabeWiki; os primeiros créditos datados localizados são de março de 2019.", "fonte": "https://babewiki.com/performer/bibi-griffo"}, {"texto": "A fase de estúdio foi curta e concentrada: Brasileirinhas e Brad Montana entre 2019 e 2020, quase tudo dirigido por Gil Bendazon.", "fonte": "https://pureflix.online/person/4103973/bibi-griffo"}, {"texto": "Tem pelo menos dez tatuagens visíveis, incluindo os textos SOLITARY, No expectations, ROYALTY e STRENGTH — são a marca que confirma a identidade nas fotos.", "fonte": "https://babewiki.com/performer/bibi-griffo"}, {"texto": "Contracenou com Elisa Sanches numa cena de Brad Montana lançada em 13 de março de 2019.", "fonte": "https://www.imdb.com/title/tt17541736"}, {"texto": "Depois dos estúdios, migrou para plataformas de criadora: OnlyFans, Privacy e FatalFans como @bibigriffo.", "fonte": "https://fatalfans.com/bibigriffo"}, {"texto": "O Instagram antigo @bibigrifo foi hackeado quando tinha cerca de 100 mil seguidores, segundo a bio reproduzida em arquivo público.", "fonte": "https://telegra.ph/Bibi-Grifo-05-28"}, {"texto": "Em 2026 voltou a aparecer em lançamento indexado do Ted Oficial (Mansão do Ted), anos depois da fase Brasileirinhas.", "fonte": "https://releaseindex.app/performer/bibi-griffo"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Qual é a grafia mais usada nas bases para o nome dela?", "opcoes": ["Bibi Grifo", "Bibi Griffo", "Bibi Gripho", "Bibi Grifou"], "certa": 1}, {"pergunta": "De qual país ela é?", "opcoes": ["Colômbia", "Argentina", "Brasil", "Portugal"], "certa": 2}, {"pergunta": "Em que ano ela nasceu, segundo as fichas?", "opcoes": ["1995", "1999", "2002", "1990"], "certa": 1}, {"pergunta": "Qual destes é um alias dela?", "opcoes": ["Colombiana", "Bibi Tsunami", "Bibi Babydoll", "Bruna Griphao"], "certa": 0}, {"pergunta": "Qual estúdio marcou a fase principal da carreira dela?", "opcoes": ["Brazzers", "Brasileirinhas", "Digital Playground", "Bang Bros"], "certa": 1}, {"pergunta": "Quem dirigiu quase todos os filmes dela na Brasileirinhas?", "opcoes": ["Kid Bengala", "Brad Montana", "Gil Bendazon", "J. Gaspar"], "certa": 2}, {"pergunta": "Com quem ela contracenou numa cena de Brad Montana em março de 2019?", "opcoes": ["Elisa Sanches", "Pâmela Butt", "Monica Mattos", "Júlia Paes"], "certa": 0}, {"pergunta": "Como ela assina nas plataformas de criadora?", "opcoes": ["@bibigrifooficial", "@bibigriffo", "@biagriffo", "@colombianaoficial"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.1">
+<script src="sprites.js?v=10.1" defer></script>
+</body>
+</html>

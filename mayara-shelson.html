@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mayara Shelson — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Mayara Shelson: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1cEvhaWce3HNY1lPWXWUD_kfyEfUfEkfY&sz=w900" alt="Mayara Shelson" data-lb="https://drive.google.com/thumbnail?id=1cEvhaWce3HNY1lPWXWUD_kfyEfUfEkfY&sz=w1200" data-cap="Retrato próximo, cabelo castanho-escuro e colar de cruz (foto TMDB)"><figcaption>Retrato próximo, cabelo castanho-escuro e colar de cruz (foto TMDB) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Mayara Shelson</h1>
+<p class="sub">Paranaense de Maringá · estreia em 2006, da Brasileirinhas aos DVDs americanos</p>
+<p>Mayara Shelson — sem o &#x27;d&#x27; de &#x27;Sheldon&#x27;, grafia que não aparece em fonte pública nenhuma — nasceu em 24 de dezembro de 1981 em Maringá, no Paraná, e estreou na indústria adulta em 2006, aos 24/25 anos, segundo a biografia secundária disponível. Os créditos datados localizados concentram-se em 2008–2009: &#x27;Fantasias Perversas&#x27; e &#x27;Big Wet Brazilian Asses! 3&#x27; (2008), &#x27;Assault That Ass 13&#x27;, &#x27;Up That Latin Ass&#x27; e &#x27;Cheek Freaks 8&#x27; (2009), além de &#x27;Clássico Brasileiro 10&#x27;, da Brasileirinhas, ao lado de Alexandre Frota. &#x27;Up That Latin Ass&#x27; foi indicado ao AVN 2010 como lançamento étnico latino. A ficha secundária fecha os anos ativa em 2014, sem redes sociais conhecidas — e sem confundir com Mayara Rodrigues, outra brasileira da mesma época.</p>
+<div class="chips"><span class="chip">🇧🇷 brasileira (Maringá, PR)</span><span class="chip">🎂 24 de dezembro de 1981</span><span class="chip">🎬 2006–2014 (créditos datados 2008–2009)</span><span class="chip">🏆 filme indicado ao AVN 2010</span><span class="chip">✏️ Shelson, sem &#x27;d&#x27;</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>6</b><span>trabalhos verificados</span></div><div class="stat"><b>1</b><span>indicação de filme (AVN)</span></div><div class="stat"><b>8</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>24 de dezembro de 1981</dd></div><div><dt>Idade em 26/12/2026</dt><dd>45</dd></div><div><dt>Local de nascimento</dt><dd>Maringá, Paraná, Brasil</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Também creditada como</dt><dd>Fabricia, Maiara, Raissa (TMDB/SearchFlixx); biografia secundária acrescenta Adryana, Mayra Veiga, Mayara Sheslon, Mayara Guimarães e Mayara — confirmar</dd></div><div><dt>Cabelo e olhos</dt><dd>castanho-escuro a castanho-avermelhado, olhos castanhos (ficha secundária)</dd></div><div><dt>Altura</dt><dd>1,68 m (ficha secundária; sem confirmação em base primária acessível)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34C-28-43 (ficha secundária; sem confirmação em base primária acessível)</dd></div><div><dt>Anos ativa</dt><dd>2006–2014 segundo biografia secundária; créditos datados localizados concentram-se em 2008–2009</dd></div><div><dt>Estúdios</dt><dd>WOW Pictures, T.W.M. Network e Platinum Pictures (biografia secundária); Brasileirinhas (Clássico Brasileiro 10, via perfil de Alexandre Frota); Buttman Magazine Choice (série Cheek Freaks, pela série — confirmar)</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo</dd></div></dl>
+
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1981–2006</span>Maringá, antes das câmeras</summary><div class="corpo">Nasceu em 24 de dezembro de 1981 em Maringá, no Paraná. Infância, escola e família não têm fonte confiável pública: a biografia secundária disponível lista esses campos como desconhecidos e preenche o resto com itens genéricos de SEO (hobbies, marcas, patrimônio), que ficam fora da página.</div></details><details class="era"><summary><span class="anos">2006–2007</span>Estreia adulta aos 24/25</summary><div class="corpo">Segundo a biografia secundária, estreou na indústria adulta em 2006, aos 24/25 anos, e trabalhou com WOW Pictures, T.W.M. Network e Platinum Pictures, ao lado de nomes como Anita Ferrari e Alessandra Marques. Não foram localizados títulos datados de 2006–2007 nas fontes abertas — a estreia é declarada como segundo essa fonte, sem título de estreia confirmado.</div></details><details class="era"><summary><span class="anos">2008–2009</span>Os créditos datados: Brasil e EUA</summary><div class="corpo">É o período com créditos verificáveis: &#x27;Fantasias Perversas&#x27; e &#x27;Big Wet Brazilian Asses! 3&#x27; (2008) e, em 2009, &#x27;Assault That Ass 13&#x27;, &#x27;Up That Latin Ass&#x27; e &#x27;Cheek Freaks 8&#x27; (30/09/2009 no IMDb). No Brasil, o perfil de Alexandre Frota registra a colaboração dos dois em &#x27;Clássico Brasileiro 10&#x27;, da Brasileirinhas, no período final da carreira dele no setor (até cerca de 2009).</div></details><details class="era"><summary><span class="anos">2010–presente</span>Saída de cena e arquivo</summary><div class="corpo">A biografia secundária fecha os anos ativa em 2014, sem anúncio de aposentadoria localizado e sem redes sociais conhecidas. Depois disso, o nome segue circulando em galerias, compilações e páginas de arquivo — inclusive com grafia errada (&#x27;Sheldon&#x27;, &#x27;Sheslon&#x27;) e fotos de outras pessoas misturadas, conferidas e descartadas nesta pesquisa.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>24/12/1981</b> — Nasce em Maringá, Paraná</button><div class="det"></div></div><div class="marco"><button><b>1981–2006</b> — Vida pré-carreira sem fonte pública confiável (escola/família desconhecidos nas fichas)</button><div class="det"></div></div><div class="marco"><button><b>2006</b> — Estreia na indústria adulta, aos 24/25 anos, segundo biografia secundária</button><div class="det"></div></div><div class="marco"><button><b>2008</b> — &#x27;Fantasias Perversas&#x27; e &#x27;Big Wet Brazilian Asses! 3&#x27; (créditos TMDB)</button><div class="det"></div></div><div class="marco"><button><b>2009</b> — &#x27;Assault That Ass 13&#x27; e &#x27;Up That Latin Ass&#x27;</button><div class="det"></div></div><div class="marco"><button><b>30/09/2009</b> — &#x27;Cheek Freaks 8&#x27; lançado (data do IMDb)</button><div class="det"></div></div><div class="marco"><button><b>c. 2009</b> — &#x27;Clássico Brasileiro 10&#x27; (Brasileirinhas), com Alexandre Frota — ano exato não confirmado</button><div class="det"></div></div><div class="marco"><button><b>2010</b> — &#x27;Up That Latin Ass&#x27; indicado ao AVN (lançamento étnico latino), segundo o catálogo</button><div class="det"></div></div><div class="marco"><button><b>2014</b> — Fim dos anos ativa segundo a biografia secundária; sem anúncio localizado</button><div class="det"></div></div><div class="marco"><button><b>2015–presente</b> — Nome circula em galerias e arquivo, inclusive com grafia errada &#x27;Sheldon&#x27;</button><div class="det"></div></div><div class="marco"><button><b>26/12/2026</b> — Identidade e grafia conferidas para esta página: Shelson, não Sheldon</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (8 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1cEvhaWce3HNY1lPWXWUD_kfyEfUfEkfY&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cEvhaWce3HNY1lPWXWUD_kfyEfUfEkfY&sz=w1200" data-cap="Retrato próximo, cabelo castanho-escuro e colar de cruz (foto TMDB)"><figcaption>Retrato próximo, cabelo castanho-escuro e colar de cruz (foto TMDB)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1eNfIEH3yHIL9HrsvX3CEQpYTTYMEJEXz&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1eNfIEH3yHIL9HrsvX3CEQpYTTYMEJEXz&sz=w1200" data-cap="Retrato com top de oncinha e colar de cruz"><figcaption>Retrato com top de oncinha e colar de cruz</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1PGDV6rzCQdigc5OKDLSLUvUOsm5RMvi8&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1PGDV6rzCQdigc5OKDLSLUvUOsm5RMvi8&sz=w1200" data-cap="Retrato ao ar livre, cabelo castanho-avermelhado"><figcaption>Retrato ao ar livre, cabelo castanho-avermelhado</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1y-y1OdaircE2mF-_MHGYdMhKnuDZcdM4&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1y-y1OdaircE2mF-_MHGYdMhKnuDZcdM4&sz=w1200" data-cap="Biquíni de oncinha e short jeans à beira da piscina, salto vermelho"><figcaption>Biquíni de oncinha e short jeans à beira da piscina, salto vermelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1vSgRxlDI87wTtmADIkmgmFllFkyxF9E_&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1vSgRxlDI87wTtmADIkmgmFllFkyxF9E_&sz=w1200" data-cap="Biquíni branco de costas diante da banheira"><figcaption>Biquíni branco de costas diante da banheira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1K6aBb6tPzmYJfLIpEON4hIFn6oC90J0A&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1K6aBb6tPzmYJfLIpEON4hIFn6oC90J0A&sz=w1200" data-cap="Fantasia de empregada preta e branca, salto vermelho"><figcaption>Fantasia de empregada preta e branca, salto vermelho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1D-2DogfhDYtpbxM-sCVamJNT92RNVfxp&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1D-2DogfhDYtpbxM-sCVamJNT92RNVfxp&sz=w1200" data-cap="Biquíni de oncinha sentada no sofá branco da piscina"><figcaption>Biquíni de oncinha sentada no sofá branco da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1AK5641DmBdKJ4c0nc1EHR_MLbWNM-1Wd&sz=w600" alt="Mayara Shelson" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AK5641DmBdKJ4c0nc1EHR_MLbWNM-1Wd&sz=w1200" data-cap="Retrato próximo no sofá azul, argola prateada"><figcaption>Retrato próximo no sofá azul, argola prateada</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Fantasias Perversas</b><div class="meta" style="text-align:left">Sinopse do catálogo cita Anita Ferrari no elenco</div></div><div class="meta"><span class="ano">2008</span><br>produção brasileira (crédito TMDB/SearchFlixx; estúdio não confirmado)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Big Wet Brazilian Asses! 3</b></div><div class="meta"><span class="ano">2008</span><br>Elegant Angel (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Assault That Ass 13</b></div><div class="meta"><span class="ano">2009</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB/SearchFlixx)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Up That Latin Ass</b><div class="meta" style="text-align:left">Filme indicado ao AVN 2010 — Best Ethnic-Themed Release, Latin (sinopse do catálogo TMDB)</div></div><div class="meta"><span class="ano">2009</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB/SearchFlixx)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Cheek Freaks 8</b><div class="meta" style="text-align:left">Lançamento 30/09/2009 no IMDb</div></div><div class="meta"><span class="ano">2009</span><br>Buttman Magazine Choice / Jazz Duro (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Clássico Brasileiro 10</b><div class="meta" style="text-align:left">Com Alexandre Frota, segundo o perfil dele; ano exato não localizado</div></div><div class="meta"><span class="ano">c. 2009 (ano não confirmado)</span><br>Brasileirinhas</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2010</b> — AVN Awards — &#x27;Up That Latin Ass&#x27; (2009), filme do elenco dela, indicado a Best Ethnic-Themed Release (Latin), segundo a sinopse do catálogo TMDB. Indicação do filme, não prêmio pessoal; sem confirmação em lista oficial acessível</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação pessoal localizado nas fontes abertas; a biografia secundária registra &#x27;Awards: None&#x27;</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Mayara?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="ashlii-orion.html"><img src="https://drive.google.com/thumbnail?id=1Un0BBP-KzZSL581XBV4pWGaV-Xjy2e51&sz=w600" alt="Ashli Orion" loading="lazy"><b>Ashli Orion ➜</b></a><a href="bibi-grifo.html"><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w600" alt="Bibi Griffo" loading="lazy"><b>Bibi Griffo ➜</b></a><a href="heather-vahn.html"><img src="https://drive.google.com/thumbnail?id=1a4dCw6qr8qxAqQfkcTFixwuYhsN6ZHP-&sz=w600" alt="Heather Vahn" loading="lazy"><b>Heather Vahn ➜</b></a><a href="katie-st-ives.html"><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w600" alt="Katie St. Ives" loading="lazy"><b>Katie St. Ives ➜</b></a><a href="samantha-saint.html"><img src="https://drive.google.com/thumbnail?id=1qL7AesX4OHG2M2KWjS5lcoJE6cS5UQKx&sz=w600" alt="Samantha Saint" loading="lazy"><b>Samantha Saint ➜</b></a><a href="alessandra-marques.html"><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w600" alt="Alessandra Marques" loading="lazy"><b>Alessandra Marques ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>SearchFlixx (dados TMDB) — Mayara Shelson (nascimento 24/12/1981, Maringá, aliases Fabricia/Maiara/Raissa, 4 créditos 2008–2009) — <a href="https://www.searchflixx.com/movies/bio/3354737" target="_blank" rel="noopener">https://www.searchflixx.com/movies/bio/3354737</a></li><li>GlobalZoneToday — biografia secundária (estreia 2006, ativa 2006–2014, estúdios WOW/T.W.M./Platinum, altura/medidas, sem prêmios/redes) — <a href="https://globalzonetoday.com/mayara-shelson/" target="_blank" rel="noopener">https://globalzonetoday.com/mayara-shelson/</a></li><li>Factrail — Alexandre Frota (colaboração com Mayara Shelson em Clássico Brasileiro 10, Brasileirinhas) — <a href="https://factrail.ai/people/alexandre-frota" target="_blank" rel="noopener">https://factrail.ai/people/alexandre-frota</a></li><li>NamesList — Mayara Shelson em Cheek Freaks 8; Mayara Rodrigues em Buttman&#x27;s Anal Divas (pessoas diferentes) — <a href="https://nameslist.org/meaning/baby-name-Mayar" target="_blank" rel="noopener">https://nameslist.org/meaning/baby-name-Mayar</a></li><li>IMDb — Cheek Freaks 8 (lançamento 30/09/2009) — <a href="https://www.imdb.com/title/tt1519270" target="_blank" rel="noopener">https://www.imdb.com/title/tt1519270</a></li><li>IMDb — Up That Latin Ass (lançamento 07/04/2009) — <a href="https://www.imdb.com/title/tt1418287" target="_blank" rel="noopener">https://www.imdb.com/title/tt1418287</a></li><li>TV Guide — Mayara Shelson (ficha de celebridade, sem dados úteis no trecho) — <a href="https://www.tvguide.com/celebrities/mayara-shelson/3030543257/" target="_blank" rel="noopener">https://www.tvguide.com/celebrities/mayara-shelson/3030543257/</a></li><li>TrendingModels — listas por ano 1981/Capricórnio/cabelo preto incluem Mayara Shelson (confirma ano e grafia) — <a href="https://trendingmodels.com/year/1981" target="_blank" rel="noopener">https://trendingmodels.com/year/1981</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Mayara Shelson v1.0 · Site v10.1 — 26/12/2026 00:59</footer>
+<div id="lightbox"><img id="lbImg" alt="Mayara Shelson"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "A grafia certa é Mayara Shelson, sem o 'd': 'Mayara Sheldon' não aparece em nenhuma fonte pública localizada — é erro de grafia que circula em listas e galerias.", "fonte": "https://www.searchflixx.com/movies/bio/3354737"}, {"texto": "Nasceu em 24 de dezembro de 1981, em Maringá (PR) — véspera de Natal, signo de Capricórnio.", "fonte": "https://globalzonetoday.com/mayara-shelson/"}, {"texto": "Não confundir com Mayara Rodrigues, outra brasileira da mesma época e do mesmo circuito (Brasileirinhas/Buttman), nascida em 1979 no Rio.", "fonte": "https://nameslist.org/meaning/baby-name-Mayar"}, {"texto": "Também é creditada só como Fabricia, Maiara e Raissa, segundo a ficha do TMDB reproduzida no SearchFlixx.", "fonte": "https://www.searchflixx.com/movies/bio/3354737"}, {"texto": "Segundo a biografia secundária, estreou em 2006, aos 24/25 anos, e ficou ativa até 2014 — mas os créditos datados localizados são de 2008–2009.", "fonte": "https://globalzonetoday.com/mayara-shelson/"}, {"texto": "Trabalhou com Alexandre Frota em 'Clássico Brasileiro 10', da Brasileirinhas, no período final dele no setor adulto.", "fonte": "https://factrail.ai/people/alexandre-frota"}, {"texto": "'Up That Latin Ass' (2009), filme do elenco dela, foi indicado ao AVN 2010 na categoria de lançamento étnico latino.", "fonte": "https://www.searchflixx.com/movies/bio/3354737"}, {"texto": "Em 'Cheek Freaks 8' (2009), da linha Buttman Magazine Choice de Jazz Duro, a sinopse da série destaca as brasileiras do elenco, entre elas ela e Agatha Cristine.", "fonte": "https://www.nameslist.org/people/May"}, {"texto": "Não tem redes sociais públicas conhecidas: a biografia secundária lista Instagram, Facebook e X como desconhecidos e diz que ela não está ativa em nenhuma.", "fonte": "https://globalzonetoday.com/mayara-shelson/"}, {"texto": "Galerias com o nome dela misturam fotos de outras pessoas (loiras e modelos diferentes foram conferidas e descartadas nesta pesquisa) — foto dela só vale conferida contra o retrato do TMDB.", "fonte": "https://www.searchflixx.com/movies/bio/3354737"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Qual é a grafia certa do nome dela?", "opcoes": ["Mayara Sheldon", "Mayara Shelson", "Mayara Sheslon", "Mayara Shelton"], "certa": 1}, {"pergunta": "Em qual cidade ela nasceu?", "opcoes": ["Curitiba, PR", "Rio de Janeiro, RJ", "Maringá, PR", "São Paulo, SP"], "certa": 2}, {"pergunta": "Em que ano ela nasceu?", "opcoes": ["1979", "1981", "1985", "1990"], "certa": 1}, {"pergunta": "Segundo a biografia secundária, em que ano ela estreou?", "opcoes": ["1999", "2002", "2006", "2012"], "certa": 2}, {"pergunta": "Com qual ator brasileiro ela fez 'Clássico Brasileiro 10'?", "opcoes": ["Kid Bengala", "Alexandre Frota", "Mr. Catra", "Faustão"], "certa": 1}, {"pergunta": "Qual filme do elenco dela foi indicado ao AVN 2010?", "opcoes": ["Cheek Freaks 8", "Fantasias Perversas", "Up That Latin Ass", "Assault That Ass 13"], "certa": 2}, {"pergunta": "Qual destes é um nome alternativo dela nos créditos?", "opcoes": ["Fabricia", "Miragi", "Babalu", "Pâmela Butt"], "certa": 0}, {"pergunta": "Com quem ela não deve ser confundida?", "opcoes": ["Anita Ferrari", "Mayara Rodrigues", "Agatha Cristine", "Alessandra Marques"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.1">
+<script src="sprites.js?v=10.1" defer></script>
+</body>
+</html>

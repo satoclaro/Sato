@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Liandra Andrade — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Liandra Andrade: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w900" alt="Liandra Andrade" data-lb="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w1200" data-cap="Retrato sorrindo, top preto e branco com tachas, sofá zebra (Legal Porno, 2020)"><figcaption>Retrato sorrindo, top preto e branco com tachas, sofá zebra (Legal Porno, 2020) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Liandra Andrade</h1>
+<p class="sub">Paulistana de 1,65 m · Reality Kings, Bang Bros como Analine e Legal Porno</p>
+<p>Liandra Andrade nasceu em 1º de abril de 1992 em São Paulo. Morena de cabelo preto, 1,65 m e medidas 34D-24-38 na ficha pública, ficou conhecida pelos ensaios da Reality Kings — conjunto fitness rosa e biquíni branco na piscina — e também foi creditada como Analine, nome com que fez ensaio de lingerie para a Bang Bros. O trabalho datado mais recente localizado é a cena AB028 da Legal Porno, de 19 de junho de 2020, com Erik Klein e Vinny Star. É uma carreira curta e mal documentada: só quatro trabalhos são documentáveis nas fontes abertas, sem prêmios localizados e sem rede oficial confirmada — as biografias que a pintam como atriz convencional premiada não têm fonte primária.</p>
+<div class="chips"><span class="chip">🇧🇷 brasileira (São Paulo)</span><span class="chip">🎂 1º de abril de 1992</span><span class="chip">🎬 anos 2010–2020</span><span class="chip">🎭 também Analine</span><span class="chip">🏋️ Reality Kings</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>4</b><span>trabalhos documentados</span></div><div class="stat"><b>0</b><span>prêmios/indicações localizados</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>1º de abril de 1992</dd></div><div><dt>Idade em 26/12/2026</dt><dd>34</dd></div><div><dt>Local de nascimento</dt><dd>São Paulo, Brasil (Trending Models e biografias secundárias convergem)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Também creditada como</dt><dd>Analine, Lyandra Andrade (Trending Models); &#x27;Lia&#x27;/&#x27;Andrade Lima&#x27; só nas biografias SEO, sem confirmação</dd></div><div><dt>Cabelo e olhos</dt><dd>preto, olhos castanhos</dd></div><div><dt>Altura</dt><dd>1,65 m (5&#x27;5&quot;)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34D-24-38</dd></div><div><dt>Anos ativa</dt><dd>cenas documentadas de meados dos anos 2010 a 2020 (Reality Kings/Bang Bros sem data fechada nas fontes abertas; Legal Porno em 19/06/2020); &#x27;estreia 2015&#x27; só nas biografias SEO, sem confirmação</dd></div><div><dt>Estúdios</dt><dd>Reality Kings, Bang Bros (como Analine), Legal Porno/AnalVids (AB028)</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://assuperlistas.com/2026/10/10/mulheres-brasileiras-com-os-seios-mais-bonitos/" target="_blank" rel="noopener">@Liandra_Andrade citado em lista brasileira de 2026 (não confirmado como oficial; confirmar)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1992–2010</span>São Paulo, antes das câmeras</summary><div class="corpo">Nasceu em 1º de abril de 1992 em São Paulo, segundo a ficha do Trending Models (base de atrizes adultas, atualizada em 28/07/2019) e as biografias secundárias que a copiam. Infância, escola e família não têm fonte confiável pública: as biografias SEO inventam faculdade de artes cênicas, filmes convencionais (&#x27;Echoes of the Past&#x27;, &#x27;City of Dreams&#x27;), Vogue/Elle e patrimônio — tudo fora da página.</div></details><details class="era"><summary><span class="anos">anos 2010</span>Reality Kings: fitness rosa e biquíni branco</summary><div class="corpo">Os ensaios mais difundidos dela são da Reality Kings: conjunto fitness rosa em interior moderno e biquíni branco à beira de piscina de casa de tijolos — uma dessas fotos já circulava arquivada em setembro de 2014, o que situa essa fase em meados dos anos 2010, aos 22+ anos. Os títulos/datas exatos dessas cenas não aparecem nas fontes abertas consultadas: divergência/escassez declarada, sem título inventado.</div></details><details class="era"><summary><span class="anos">anos 2010</span>Como Analine, na Bang Bros</summary><div class="corpo">Também foi creditada como Analine (e Lyandra Andrade, segundo o Trending Models). Com esse nome aparece em ensaio de lingerie branca em escadaria moderna com marca Bang Bros e no pôster de performer do ThePornDB/StashDB (&#x27;analine-world&#x27;). É a mesma mulher dos ensaios Reality Kings — mesmo rosto e tatuagens no peito, abdômen e coxa, conferidos visualmente foto a foto.</div></details><details class="era"><summary><span class="anos">2020–presente</span>Legal Porno em 2020 e o rastro some</summary><div class="corpo">O trabalho datado mais recente localizado é a cena Legal Porno/AnalVids AB028, lançada em 19/06/2020, aos 28 anos, com Erik Klein e Vinny Star — registrada no IMDb e nos pacotes de fotos da Legal Porno. Depois disso não foi localizada cena nova nem rede oficial confirmada; as biografias SEO seguem republicando a mesma ficha sem fato novo. Sem anúncio de aposentadoria localizado.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>01/04/1992</b> — Nasce em São Paulo, Brasil</button><div class="det"></div></div><div class="marco"><button><b>01/04/2010</b> — Completa 18 anos</button><div class="det"></div></div><div class="marco"><button><b>set/2014</b> — Foto de divulgação Reality Kings (biquíni branco) já arquivada na web; fase Reality Kings em meados dos anos 2010</button><div class="det"></div></div><div class="marco"><button><b>anos 2010</b> — Ensaios Reality Kings (fitness rosa) e Bang Bros como Analine (lingerie branca)</button><div class="det"></div></div><div class="marco"><button><b>2015</b> — &#x27;Estreia em 2015&#x27; alegada só pelas biografias SEO — sem confirmação em base de cenas</button><div class="det"></div></div><div class="marco"><button><b>28/07/2019</b> — Ficha do Trending Models atualizada (nascimento, aliases Analine/Lyandra, medidas)</button><div class="det"></div></div><div class="marco"><button><b>19/06/2020</b> — Cena Legal Porno AB028 com Erik Klein e Vinny Star, aos 28 anos</button><div class="det"></div></div><div class="marco"><button><b>2023</b> — Biografias SEO republicam a ficha como &#x27;modelo e atriz convencional&#x27; com filmes/prêmios sem fonte</button><div class="det"></div></div><div class="marco"><button><b>2026</b> — Sem cena nova nem rede oficial confirmada localizada; pesquisa de 26/12/2026</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=193QQzt5n2_-tBzFAZycGtw1AJq1Fd5bs&sz=w1200" data-cap="Retrato sorrindo, top preto e branco com tachas, sofá zebra (Legal Porno, 2020)"><figcaption>Retrato sorrindo, top preto e branco com tachas, sofá zebra (Legal Porno, 2020)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17HRsIoJz2Q06tvArpRGt3juc5rGSd33Y&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17HRsIoJz2Q06tvArpRGt3juc5rGSd33Y&sz=w1200" data-cap="Lingerie branca rendada ao ar livre, retrato de corpo inteiro (pôster Analine/ThePornDB)"><figcaption>Lingerie branca rendada ao ar livre, retrato de corpo inteiro (pôster Analine/ThePornDB)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=12Lfcpx9ssh3m88u6Z65OEXVhW1BmJ73e&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12Lfcpx9ssh3m88u6Z65OEXVhW1BmJ73e&sz=w1200" data-cap="Conjunto fitness rosa sentada no balcão (Reality Kings)"><figcaption>Conjunto fitness rosa sentada no balcão (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1cdZ8-n0rj5ejGmm6Ah1arJfpzWCBARia&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cdZ8-n0rj5ejGmm6Ah1arJfpzWCBARia&sz=w1200" data-cap="Conjunto fitness rosa agachada olhando para a câmera (Reality Kings)"><figcaption>Conjunto fitness rosa agachada olhando para a câmera (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ARAhfKNGRKgUt9pEJlJ8AjOq7ChkmACh&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ARAhfKNGRKgUt9pEJlJ8AjOq7ChkmACh&sz=w1200" data-cap="Conjunto fitness rosa sentada na cadeira branca (Reality Kings)"><figcaption>Conjunto fitness rosa sentada na cadeira branca (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aZl5i1C-SH2ISP2l85q6Xh1TzFJpvWUh&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aZl5i1C-SH2ISP2l85q6Xh1TzFJpvWUh&sz=w1200" data-cap="Conjunto fitness rosa, alongamento em pé de perfil (Reality Kings)"><figcaption>Conjunto fitness rosa, alongamento em pé de perfil (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1thGfQnp-QVE1TiIjJijZrmc4UIQbGdhC&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1thGfQnp-QVE1TiIjJijZrmc4UIQbGdhC&sz=w1200" data-cap="Conjunto fitness rosa, braços erguidos em alongamento (Reality Kings)"><figcaption>Conjunto fitness rosa, braços erguidos em alongamento (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1i8YHHTx3YfArhBE-p4P2dny_KRt8JqCp&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1i8YHHTx3YfArhBE-p4P2dny_KRt8JqCp&sz=w1200" data-cap="Conjunto fitness rosa inclinada para a frente (Reality Kings)"><figcaption>Conjunto fitness rosa inclinada para a frente (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1EcHOH82hQvUINEBrgVsC_USCY-YH4Sw4&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1EcHOH82hQvUINEBrgVsC_USCY-YH4Sw4&sz=w1200" data-cap="Conjunto fitness rosa de costas sobre o banco (Reality Kings)"><figcaption>Conjunto fitness rosa de costas sobre o banco (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ctzutCNI_st60oodmtijAiJxdq9b9znR&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ctzutCNI_st60oodmtijAiJxdq9b9znR&sz=w1200" data-cap="Biquíni branco à beira da piscina, mão no cabelo (Reality Kings)"><figcaption>Biquíni branco à beira da piscina, mão no cabelo (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1cqUyml0_QI8WUkfUWZEVeh9X7lex0AMq&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1cqUyml0_QI8WUkfUWZEVeh9X7lex0AMq&sz=w1200" data-cap="Biquíni branco e salto plataforma junto à piscina (Reality Kings)"><figcaption>Biquíni branco e salto plataforma junto à piscina (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1W0IsHM0HkH8NOPM2rWyIDCR3zQwxnHSW&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1W0IsHM0HkH8NOPM2rWyIDCR3zQwxnHSW&sz=w1200" data-cap="Biquíni branco de costas junto à piscina (Reality Kings)"><figcaption>Biquíni branco de costas junto à piscina (Reality Kings)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1VNEwLBIMp8w-UTh95dG33tuf94uHliix&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1VNEwLBIMp8w-UTh95dG33tuf94uHliix&sz=w1200" data-cap="Lingerie branca na escadaria moderna (Bang Bros, como Analine)"><figcaption>Lingerie branca na escadaria moderna (Bang Bros, como Analine)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1uOEZu4VLyajlvv2XuEE-Neh_vN7DxG5p&sz=w600" alt="Liandra Andrade" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1uOEZu4VLyajlvv2XuEE-Neh_vN7DxG5p&sz=w1200" data-cap="Conjunto fitness rosa de costas apoiada no balcão (Reality Kings)"><figcaption>Conjunto fitness rosa de costas apoiada no balcão (Reality Kings)</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Cena Reality Kings — conjunto fitness rosa (título não localizado nas fontes abertas)</b><div class="meta" style="text-align:left">ensaio de divulgação amplamente republicado; confirmar título/data</div></div><div class="meta"><span class="ano">anos 2010</span><br>Reality Kings</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cena Reality Kings — biquíni branco na piscina (título não localizado nas fontes abertas)</b><div class="meta" style="text-align:left">foto de divulgação arquivada em 28/09/2014; confirmar título/data de lançamento</div></div><div class="meta"><span class="ano">2014</span><br>Reality Kings</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cena Bang Bros como Analine — lingerie branca na escadaria (título não localizado nas fontes abertas)</b><div class="meta" style="text-align:left">crédito Analine; confirmar título/data</div></div><div class="meta"><span class="ano">anos 2010</span><br>Bang Bros</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Liandra Andrade getting her big brazilian ass DP&#x27;ed by Erik Klein &amp; Vinny Star AB028</b><div class="meta" style="text-align:left">lançada em 19/06/2020 (IMDb)</div></div><div class="meta"><span class="ano">2020</span><br>Legal Porno / AnalVids</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<p>Nenhum prêmio ou indicação confirmado nas fontes consultadas.</p></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Liandra?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="ashlii-orion.html"><img src="https://drive.google.com/thumbnail?id=1Un0BBP-KzZSL581XBV4pWGaV-Xjy2e51&sz=w600" alt="Ashli Orion" loading="lazy"><b>Ashli Orion ➜</b></a><a href="bibi-grifo.html"><img src="https://drive.google.com/thumbnail?id=1QsC_klrQgQF-1MFp6RcU6l3gydEVqXKR&sz=w600" alt="Bibi Griffo" loading="lazy"><b>Bibi Griffo ➜</b></a><a href="heather-vahn.html"><img src="https://drive.google.com/thumbnail?id=1a4dCw6qr8qxAqQfkcTFixwuYhsN6ZHP-&sz=w600" alt="Heather Vahn" loading="lazy"><b>Heather Vahn ➜</b></a><a href="katie-st-ives.html"><img src="https://drive.google.com/thumbnail?id=16MPRKE1myHxYHuQCpywA9igyRRTKbF9U&sz=w600" alt="Katie St. Ives" loading="lazy"><b>Katie St. Ives ➜</b></a><a href="samantha-saint.html"><img src="https://drive.google.com/thumbnail?id=1qL7AesX4OHG2M2KWjS5lcoJE6cS5UQKx&sz=w600" alt="Samantha Saint" loading="lazy"><b>Samantha Saint ➜</b></a><a href="alessandra-marques.html"><img src="https://drive.google.com/thumbnail?id=1t3QLJCb86y_sm1UmrgPWZz9jQ-BpEhHu&sz=w600" alt="Alessandra Marques" loading="lazy"><b>Alessandra Marques ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Trending Models — Liandra Andrade (nascimento 01/04/1992, São Paulo, aliases Analine/Lyandra Andrade, 1,65 m, 34D-24-38; atualizado 28/07/2019) — <a href="https://trendingmodels.com/profile/liandra-andrade" target="_blank" rel="noopener">https://trendingmodels.com/profile/liandra-andrade</a></li><li>IMDb — cena Legal Porno AB028 (lançamento 19/06/2020, Erik Klein e Vinny Star) — <a href="https://www.imdb.com/title/tt32767461" target="_blank" rel="noopener">https://www.imdb.com/title/tt32767461</a></li><li>Porn2Pics — galeria Liandra Andrade (ensaios Reality Kings e Bang Bros) — <a href="https://porn2pics.com/de/pornostar/liandra-andrade" target="_blank" rel="noopener">https://porn2pics.com/de/pornostar/liandra-andrade</a></li><li>ThePornDB/StashDB — pôster Analine — <a href="https://cdn.theporndb.net/performer/68/5f/41/9b3166f70512a5f7b94ab7120502408/poster/analine-world-from-stashdb.jpg" target="_blank" rel="noopener">https://cdn.theporndb.net/performer/68/5f/41/9b3166f70512a5f7b94ab7120502408/poster/analine-world-from-stashdb.jpg</a></li><li>AgeBiography — biografia SEO (ficha copiada + filmes/prêmios sem fonte primária; usada só como exemplo do que rejeitar) — <a href="https://agebiography.com/liandra-andrade-biography/" target="_blank" rel="noopener">https://agebiography.com/liandra-andrade-biography/</a></li><li>Celebritate — biografia SEO idem (publicada 04/08/2023) — <a href="https://celebritate.com/celebrity/liandra-andrade/" target="_blank" rel="noopener">https://celebritate.com/celebrity/liandra-andrade/</a></li><li>Wikipedia Miss Goiás — Liandra Andrade Schmidt 2007 (outra pessoa; desambiguação) — <a href="https://en.wikipedia.org/wiki/Miss_Goi%C3%A1s" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Miss_Goi%C3%A1s</a></li><li>As Super Listas — cita @Liandra_Andrade (rede não confirmada) — <a href="https://assuperlistas.com/2026/10/10/mulheres-brasileiras-com-os-seios-mais-bonitos/" target="_blank" rel="noopener">https://assuperlistas.com/2026/10/10/mulheres-brasileiras-com-os-seios-mais-bonitos/</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Liandra Andrade v1.0 · Site v10.1 — 26/12/2026 00:59</footer>
+<div id="lightbox"><img id="lbImg" alt="Liandra Andrade"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Nasceu em 1º de abril de 1992 em São Paulo — Áries, ano do Macaco nas fichas.", "fonte": "https://trendingmodels.com/profile/liandra-andrade"}, {"texto": "Também é creditada como Analine e Lyandra Andrade, segundo o Trending Models.", "fonte": "https://trendingmodels.com/profile/liandra-andrade"}, {"texto": "A ficha pública dá 1,65 m, medidas 34D-24-38, cabelo preto e olhos castanhos.", "fonte": "https://trendingmodels.com/profile/liandra-andrade"}, {"texto": "Os ensaios mais conhecidos são da Reality Kings: conjunto fitness rosa e biquíni branco na piscina.", "fonte": "https://porn2pics.com/de/pornostar/liandra-andrade"}, {"texto": "Como Analine, fez ensaio de lingerie branca para a Bang Bros e tem pôster de performer no ThePornDB/StashDB.", "fonte": "https://cdn.theporndb.net/performer/68/5f/41/9b3166f70512a5f7b94ab7120502408/poster/analine-world-from-stashdb.jpg"}, {"texto": "A cena datada mais recente localizada é a AB028 da Legal Porno, de 19/06/2020, com Erik Klein e Vinny Star.", "fonte": "https://www.imdb.com/title/tt32767461"}, {"texto": "Não tem artigo na Wikipedia nem ficha localizada em TMDB/IAFD/Babepedia nas buscas — o rastro é de bases de cenas e fotos.", "fonte": "https://trendingmodels.com/profile/liandra-andrade"}, {"texto": "As biografias SEO transformaram a ficha dela numa 'atriz convencional' com filmes e prêmios inventados — nada disso tem fonte primária.", "fonte": "https://agebiography.com/liandra-andrade-biography/"}, {"texto": "Não confundir com Liandra Andrade Schmidt, Miss Goiás 2007 (Top 15 no Miss Brasil), nem com Lívia Andrade, apresentadora.", "fonte": "https://en.wikipedia.org/wiki/Miss_Goi%C3%A1s"}, {"texto": "Uma lista brasileira de 2026 cita o @Liandra_Andrade entre modelos brasileiras — rede não confirmada como oficial dela.", "fonte": "https://assuperlistas.com/2026/10/10/mulheres-brasileiras-com-os-seios-mais-bonitos/"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual cidade é Liandra Andrade?", "opcoes": ["Rio de Janeiro", "São Paulo", "Goiânia", "Salvador"], "certa": 1}, {"pergunta": "Em que ano ela nasceu?", "opcoes": ["1988", "1995", "1992", "1999"], "certa": 2}, {"pergunta": "Qual destes é um nome alternativo dela nos créditos?", "opcoes": ["Analine", "Lívia Andrade", "Liandra Schmidt", "Andrade Lima (confirmado)"], "certa": 0}, {"pergunta": "Qual ensaio dela é o mais difundido?", "opcoes": ["Vestido de gala", "Conjunto fitness rosa (Reality Kings)", "Uniforme de enfermeira", "Fantasia de coelhinha"], "certa": 1}, {"pergunta": "Como Analine, ela fez ensaio para qual estúdio?", "opcoes": ["Brazzers", "Bang Bros", "Digital Playground", "Penthouse"], "certa": 1}, {"pergunta": "A cena AB028, de 2020, é de qual estúdio?", "opcoes": ["Legal Porno", "Evil Angel", "Tushy", "Jules Jordan"], "certa": 0}, {"pergunta": "Quantos trabalhos dela são documentáveis nas fontes abertas?", "opcoes": ["Cerca de 200", "Cerca de 50", "Quatro", "Nenhum"], "certa": 2}, {"pergunta": "Quem NÃO é ela?", "opcoes": ["Analine", "Lyandra Andrade", "Liandra Andrade Schmidt, Miss Goiás 2007", "A modelo do fitness rosa"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.1">
+<script src="sprites.js?v=10.1" defer></script>
+</body>
+</html>
