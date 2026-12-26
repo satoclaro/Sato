@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dick Drainers — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial · Franquia de Dick Drainers: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+.fontes li,.ficha dd,.chip{overflow-wrap:anywhere;word-break:break-word}</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1ZUuxgz4HPCxkcIz5KZOrxkZ7UPhSYyOi&sz=w900" alt="Dick Drainers" data-lb="https://drive.google.com/thumbnail?id=1ZUuxgz4HPCxkcIz5KZOrxkZ7UPhSYyOi&sz=w1200" data-cap="Emma Starletto em still promocional rosa de &#x27;Pretty Big Booty Dreams&#x27; (2023)"><figcaption>Emma Starletto em still promocional rosa de &#x27;Pretty Big Booty Dreams&#x27; (2023) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">🏢 FRANQUIA</span>
+<h1>Dick Drainers</h1>
+<p class="sub">Site adulto independente de Branden Richards · desde 2018, vinhetas taboo/kinky/hardcore</p>
+<p>A Dick Drainers (DickDrainers.com) é um site adulto americano de assinatura criado e estrelado por Branden Richards, performer, produtor e dono da marca. O boilerplate oficial diz que, desde 2018, ela produz conteúdo taboo, kinky e hardcore com centenas de modelos, em vinhetas curtas de fantasia com historinha e atrizes convidadas — entre elas Angel Youngs, que assinou ali o primeiro contrato profissional em 2020, Blake Blossom, Emma Starletto, Aria Banks e Liz Jordan. Além do site, vende cenas e bastidores no OnlyFans (DickdrainersX.com). Não confundir com os filmes homônimos antigos de 2002 e 2016, sem ligação comprovada com a marca atual.</p>
+<div class="chips"><span class="chip">🌎 americana (Miami/LA nos releases)</span><span class="chip">🎬 desde 2018</span><span class="chip">👤 de Branden Richards</span><span class="chip">🔥 taboo · kinky · hardcore</span><span class="chip">📱 site + OnlyFans</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>12</b><span>atrizes notáveis citadas</span></div><div class="stat"><b>0</b><span>prêmios da marca localizados</span></div><div class="stat"><b>9</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nome</dt><dd>Dick Drainers (site: DickDrainers.com)</dd></div><div><dt>Tipo</dt><dd>estúdio/site adulto de assinatura (paysite) independente</dd></div><div><dt>Desde</dt><dd>2018 (declarado); domínio visto online desde ago/2017</dd></div><div><dt>Dono/produtor</dt><dd>Branden Richards — performer, produtor, talento principal e dono do site</dd></div><div><dt>Base nos releases</dt><dd>Los Angeles (início de 2020) → Miami (a partir de meados de 2020); sede formal não confirmada</dd></div><div><dt>Rede/grupo</dt><dd>nenhuma rede-mãe localizada; marca independente</dd></div><div><dt>Estilo declarado</dt><dd>Taboo, Kinky e Hardcore; vinhetas de fantasia com historinha</dd></div><div><dt>Catálogo (divulgação)</dt><dd>&#x27;milhares de vídeos e photo sets&#x27; e &#x27;centenas de modelos&#x27; (números da própria marca, não auditados)</dd></div><div><dt>Canais</dt><dd>dickdrainers.com · OnlyFans DickdrainersX.com · X @DickDrainersXXX · linktr.ee/Dickdrainers</dd></div><div><dt>Prêmios</dt><dd>nenhum prêmio/indicação da marca localizado até 26/12/2026</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://dickdrainers.com" target="_blank" rel="noopener">Site oficial — dickdrainers.com</a><a class="btn btn-roxo" href="https://x.com/DickDrainersXXX" target="_blank" rel="noopener">X (Twitter) @DickDrainersXXX</a><a class="btn btn-roxo" href="https://dickdrainersx.com" target="_blank" rel="noopener">OnlyFans via DickdrainersX.com</a><a class="btn btn-roxo" href="https://linktr.ee/Dickdrainers" target="_blank" rel="noopener">Linktree @Dickdrainers</a><a class="btn btn-roxo" href="https://x.com/BRichXXX" target="_blank" rel="noopener">X (Twitter) de Branden Richards @BRichXXX</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2017–2019</span>Domínio no ar e estreia declarada</summary><div class="corpo">O domínio dickdrainers.com já aparecia online em agosto de 2017, e o boilerplate oficial da marca afirma operação desde 2018, com conteúdo taboo, kinky e hardcore e centenas de modelos ao longo dos anos. O OnlyFans da marca consta ativo desde agosto de 2018 em estatísticas secundárias. É a fase de construção do catálogo próprio, fora das grandes redes: sem rede-mãe localizada, a Dick Drainers nasceu como marca independente de assinatura. Uma fonte fraca situa em 2019 a estreia interracial de Violet Myers na casa — dado a confirmar antes de cravar.</div></details><details class="era"><summary><span class="anos">2020</span>2020: o ano dos releases</summary><div class="corpo">Em 2020 a marca passou a aparecer com frequência na imprensa do setor. A XBIZ noticiou Alexis Andrews (janeiro), Emma Starletto abrindo o ano em vinheta de fantasia, April Dawn como candidata a clipe de rap (março), a estreia de Paige Owens (junho, já com dateline de Miami) e o retorno de Aria Banks (dezembro). Em setembro, Angel Youngs — que procurou Branden Richards por admirar o trabalho — assinou um contrato exclusivo de três cenas, o primeiro contrato profissional dela; em outubro foi a vez de Blake Blossom, ainda no primeiro ano de carreira. No mesmo ano, a MEL Magazine identificou Branden como performer, produtor e dono do DickDrainers.com, falando sobre como regras de plataformas afetam sites como o dele.</div></details><details class="era"><summary><span class="anos">2021–2022</span>Miami e o elenco rotativo</summary><div class="corpo">Com os releases saindo de Miami, a fórmula se manteve: Branden Richards como parceiro e produtor recorrente, atrizes convidadas em vinhetas com historinha curta e um representante, Richard D. Rainer, explicando o enredo nas notas à imprensa. Bella Jane estrelou em março de 2021, Roxie Sinner apareceu em cena noticiada pela XBIZ em julho de 2021, Liz Jordan retornou em &#x27;Anal Nightmare&#x27; em abril de 2022 e a AVN anunciou uma cena de Crystal Chase em novembro de 2022. Várias dessas atrizes seguiram para contratos e prêmios em estúdios maiores — a Dick Drainers funcionou, para algumas, como porta de entrada profissional.</div></details><details class="era"><summary><span class="anos">2023–presente</span>Site + OnlyFans e o retorno de Emma</summary><div class="corpo">Em março de 2023, Emma Starletto voltou à marca três anos depois da cena anterior, em &#x27;Pretty Big Booty Dreams&#x27;, e o release trouxe o boilerplate oficial que resume a casa: desde 2018, conteúdo taboo, kinky e hardcore com centenas de modelos, milhares de vídeos e photo sets no site, e cenas exclusivas, bastidores e prévias no OnlyFans (DickdrainersX.com), com clip stores e redes reunidos no Linktree. Não foram localizados releases confiáveis de lançamentos posteriores nesta pesquisa, nem prêmios da marca — lacunas registradas na página em vez de preenchidas com chute.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>ago/2017</b> — Domínio dickdrainers.com já visto online (Netcraft, Mojohost/EUA)</button><div class="det"></div></div><div class="marco"><button><b>2018</b> — Ano declarado de início da marca (&#x27;Since 2018&#x27;, boilerplate oficial); OnlyFans ativo desde ago/2018 (estatística secundária)</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — Violet Myers teria feito a estreia interracial na marca (fonte fraca, confirmar)</button><div class="det"></div></div><div class="marco"><button><b>03/01/2020</b> — XBIZ noticia cena de Alexis Andrews</button><div class="det"></div></div><div class="marco"><button><b>07/01/2020</b> — Emma Starletto abre o ano da marca em vinheta de fantasia (XBIZ)</button><div class="det"></div></div><div class="marco"><button><b>09/03/2020</b> — April Dawn retorna em &#x27;Music Video Audition&#x27; (XBIZ)</button><div class="det"></div></div><div class="marco"><button><b>29/06/2020</b> — Paige Owens estreia na DickDrainers (XBIZ, Miami)</button><div class="det"></div></div><div class="marco"><button><b>set/2020</b> — Angel Youngs assina contrato exclusivo de 3 cenas até fim de outubro</button><div class="det"></div></div><div class="marco"><button><b>out/2020</b> — Blake Blossom estrela release da marca (EMM Network)</button><div class="det"></div></div><div class="marco"><button><b>2020</b> — MEL Magazine identifica Branden Richards como dono do DickDrainers.com</button><div class="det"></div></div><div class="marco"><button><b>30/12/2020</b> — Aria Banks retorna à marca (XBIZ, Miami)</button><div class="det"></div></div><div class="marco"><button><b>05/03/2021</b> — Bella Jane estrela cena da marca (XBIZ, Miami)</button><div class="det"></div></div><div class="marco"><button><b>01/07/2021</b> — XBIZ noticia cena de Roxie Sinner com Branden Richards (via secundária)</button><div class="det"></div></div><div class="marco"><button><b>15/04/2022</b> — Liz Jordan retorna em &#x27;Anal Nightmare&#x27; (XBIZ, Miami)</button><div class="det"></div></div><div class="marco"><button><b>23/11/2022</b> — AVN anuncia cena de Crystal Chase (via secundária)</button><div class="det"></div></div><div class="marco"><button><b>mar/2023</b> — Emma Starletto volta após 3 anos em &#x27;Pretty Big Booty Dreams&#x27;; boilerplate oficial &#x27;desde 2018&#x27;</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (9 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1ZUuxgz4HPCxkcIz5KZOrxkZ7UPhSYyOi&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ZUuxgz4HPCxkcIz5KZOrxkZ7UPhSYyOi&sz=w1200" data-cap="Emma Starletto em still promocional rosa de &#x27;Pretty Big Booty Dreams&#x27; (2023)"><figcaption>Emma Starletto em still promocional rosa de &#x27;Pretty Big Booty Dreams&#x27; (2023)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17J-JEQ3R1Gycv1Z1GIEQBVEb5Pc17qW2&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17J-JEQ3R1Gycv1Z1GIEQBVEb5Pc17qW2&sz=w1200" data-cap="Blake Blossom em still promocional com marca DickDrainers (2020)"><figcaption>Blake Blossom em still promocional com marca DickDrainers (2020)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17Go_UGB3K-eOsPyVsm5clZAzp3sC8Z9N&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17Go_UGB3K-eOsPyVsm5clZAzp3sC8Z9N&sz=w1200" data-cap="Angel Youngs de biquíni azul em still promocional DickDrainers (2020)"><figcaption>Angel Youngs de biquíni azul em still promocional DickDrainers (2020)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1GfLPdbl6PgBlXnLxx5snkeS5B1cgjQMQ&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1GfLPdbl6PgBlXnLxx5snkeS5B1cgjQMQ&sz=w1200" data-cap="Angel Youngs de biquíni azul em varanda, still com marca DickDrainers.com"><figcaption>Angel Youngs de biquíni azul em varanda, still com marca DickDrainers.com</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1wbf8fcc-1Pzj5v22phoUC6yRsZFeuIP3&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1wbf8fcc-1Pzj5v22phoUC6yRsZFeuIP3&sz=w1200" data-cap="Retrato promocional de Aria Banks, que retornou à DickDrainers em 2020"><figcaption>Retrato promocional de Aria Banks, que retornou à DickDrainers em 2020</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13ZqE5zEqba2liS1uAgT6Q7S0PRloilVE&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13ZqE5zEqba2liS1uAgT6Q7S0PRloilVE&sz=w1200" data-cap="Retrato promocional de Liz Jordan, de &#x27;Anal Nightmare&#x27; (2022)"><figcaption>Retrato promocional de Liz Jordan, de &#x27;Anal Nightmare&#x27; (2022)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Qrq-jaV-DG3VCo9Jy_yer1XynI6Z0FQt&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Qrq-jaV-DG3VCo9Jy_yer1XynI6Z0FQt&sz=w1200" data-cap="Roxie Sinner de vestido marrom em foto promocional"><figcaption>Roxie Sinner de vestido marrom em foto promocional</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1amKNlqnDblIA6EQTTT8UaF_CvUXj5wEK&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1amKNlqnDblIA6EQTTT8UaF_CvUXj5wEK&sz=w1200" data-cap="Violet Myers no tapete vermelho do XBIZ Awards"><figcaption>Violet Myers no tapete vermelho do XBIZ Awards</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1R2gbagR3MAtGhY9mPsLzE6-BkbSvbN0N&sz=w600" alt="Dick Drainers" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1R2gbagR3MAtGhY9mPsLzE6-BkbSvbN0N&sz=w1200" data-cap="Paige Owens em selfie de regata branca no carro"><figcaption>Paige Owens em selfie de regata branca no carro</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Séries e submarcas</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Lançamentos documentados">Lançamentos documentados</button><button class="filtro" data-filtro="Séries e submarcas">Séries e submarcas</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Séries e submarcas"><div><b>DickDrainers.com — site principal de assinatura</b><div class="meta" style="text-align:left">catálogo próprio; números de divulgação não auditados</div></div><div class="meta"><span class="ano">2018–presente</span><br>Dick Drainers (Branden Richards)</div></div><div class="filme" data-grupo="Séries e submarcas"><div><b>DickdrainersX — OnlyFans @dickdrainers</b><div class="meta" style="text-align:left">cenas exclusivas, bastidores e prévias</div></div><div class="meta"><span class="ano">2018–presente</span><br>Dick Drainers</div></div><div class="filme" data-grupo="Séries e submarcas"><div><b>Fantasy vignettes — vinhetas de fantasia com historinha</b><div class="meta" style="text-align:left">formato recorrente nos releases da XBIZ</div></div><div class="meta"><span class="ano">2020–</span><br>Dick Drainers</div></div><div class="filme" data-grupo="Séries e submarcas"><div><b>Taboo / Kinky / Hardcore — posicionamento declarado</b><div class="meta" style="text-align:left">autodescrição oficial, não submarcas separadas</div></div><div class="meta"><span class="ano">2018–presente</span><br>Dick Drainers</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Cena de Alexis Andrews (XBIZ)</b><div class="meta" style="text-align:left">03/01/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Vinheta de fantasia com Emma Starletto (XBIZ)</b><div class="meta" style="text-align:left">07/01/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Music Video Audition — April Dawn (XBIZ)</b><div class="meta" style="text-align:left">09/03/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Estreia de Paige Owens (XBIZ)</b><div class="meta" style="text-align:left">29/06/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Showcase de Angel Youngs — contrato de 3 cenas (EMM)</b><div class="meta" style="text-align:left">set–out/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Release com Blake Blossom (EMM)</b><div class="meta" style="text-align:left">out/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Retorno de Aria Banks (XBIZ)</b><div class="meta" style="text-align:left">30/12/2020</div></div><div class="meta"><span class="ano">2020</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Cena de Bella Jane (XBIZ)</b><div class="meta" style="text-align:left">05/03/2021</div></div><div class="meta"><span class="ano">2021</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Cena de Roxie Sinner com Branden Richards (XBIZ via secundária)</b><div class="meta" style="text-align:left">01/07/2021</div></div><div class="meta"><span class="ano">2021</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Anal Nightmare — Liz Jordan (XBIZ)</b><div class="meta" style="text-align:left">15/04/2022</div></div><div class="meta"><span class="ano">2022</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Cena de Crystal Chase (AVN via secundária)</b><div class="meta" style="text-align:left">23/11/2022</div></div><div class="meta"><span class="ano">2022</span><br>DickDrainers.com</div></div><div class="filme" data-grupo="Lançamentos documentados"><div><b>Pretty Big Booty Dreams — Emma Starletto (Adult Industry News)</b><div class="meta" style="text-align:left">mar/2023, retorno após 3 anos</div></div><div class="meta"><span class="ano">2023</span><br>DickDrainers.com</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação da marca Dick Drainers foi localizado nas fontes consultadas até 26/12/2026. Prêmios de atrizes que passaram pela casa são de outros estúdios.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Dick?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="dixie-lynn.html"><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w600" alt="Dixie Lynn" loading="lazy"><b>Dixie Lynn ➜</b></a><a href="katie-diamonds.html"><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w600" alt="Katie Diamonds" loading="lazy"><b>Katie Diamonds ➜</b></a><a href="naomi-russell.html"><img src="https://drive.google.com/thumbnail?id=1E6iKz5VGrI7LjZsMGehqJuxHaNJdx6wk&sz=w600" alt="Naomi Russell" loading="lazy"><b>Naomi Russell ➜</b></a><a href="sera-ryder.html"><img src="https://drive.google.com/thumbnail?id=1wg_SzPKDKQywUmYM8Burgi7ieNKPZBth&sz=w600" alt="Sera Ryder" loading="lazy"><b>Sera Ryder ➜</b></a><a href="shaiden-rogue.html"><img src="https://drive.google.com/thumbnail?id=1to-azGrxwo4S1Qu471EohW8Z30Op28HJ&sz=w600" alt="Shaiden Rogue" loading="lazy"><b>Shaiden Rogue ➜</b></a><a href="raven-bay.html"><img src="https://drive.google.com/thumbnail?id=1fwK-7fSbZiRhA-_UCi86SRnWxHiSPsNn&sz=w600" alt="Raven Bay" loading="lazy"><b>Raven Bay ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Adult Industry News — Emma Starletto retorna (mar/2023); boilerplate oficial &#x27;Since 2018&#x27;, OnlyFans e Linktree — <a href="https://ainews.xxx/2023/03/16/living-doll-emma-starletto-returns-to-dick-drainers-for-round-2/" target="_blank" rel="noopener">https://ainews.xxx/2023/03/16/living-doll-emma-starletto-returns-to-dick-drainers-for-round-2/</a></li><li>MEL Magazine (2020) — Branden Richards, performer, produtor e dono do DickDrainers.com — <a href="https://melmagazine.com/en-us/story/why-trumps-twitter-meltdown-could-change-the-face-of-porn" target="_blank" rel="noopener">https://melmagazine.com/en-us/story/why-trumps-twitter-meltdown-could-change-the-face-of-porn</a></li><li>EMM Network — Blake Blossom no DickDrainers (out/2020); Branden produtor e @DickDrainersXXX — <a href="https://emmnetwork.com/blake-blossom-is-breathtaking-in-latest-dickdrainers-release/" target="_blank" rel="noopener">https://emmnetwork.com/blake-blossom-is-breathtaking-in-latest-dickdrainers-release/</a></li><li>EMM Network — Angel Youngs, contrato exclusivo de 3 cenas até fim de out/2020; rep Richard D. Rainer — <a href="https://emmnetwork.com/dickdrainers-showcases-18-year-old-angel-youngs/" target="_blank" rel="noopener">https://emmnetwork.com/dickdrainers-showcases-18-year-old-angel-youngs/</a></li><li>XBIZ via Muck Rack — Emma Starletto abre 2020 (07/01/2020) e Paige Owens estreia (29/06/2020) — <a href="https://muckrack.com/nicole-montero/articles" target="_blank" rel="noopener">https://muckrack.com/nicole-montero/articles</a></li><li>XBIZ via Muck Rack — Alexis Andrews (03/01/2020) — <a href="https://muckrack.com/ela-darling/articles" target="_blank" rel="noopener">https://muckrack.com/ela-darling/articles</a></li><li>XBIZ via Muck Rack — April Dawn &#x27;Music Video Audition&#x27; (09/03/2020) — <a href="https://muckrack.com/dena-sissy-slave/articles" target="_blank" rel="noopener">https://muckrack.com/dena-sissy-slave/articles</a></li><li>XBIZ via Muck Rack — Aria Banks retorna (30/12/2020, Miami) — <a href="https://muckrack.com/sylvia-chrystall/articles" target="_blank" rel="noopener">https://muckrack.com/sylvia-chrystall/articles</a></li><li>XBIZ via Muck Rack — Bella Jane (05/03/2021, Miami) — <a href="https://muckrack.com/sabrina-deep/articles" target="_blank" rel="noopener">https://muckrack.com/sabrina-deep/articles</a></li><li>XBIZ via Muck Rack — Liz Jordan &#x27;Anal Nightmare&#x27; (15/04/2022, Miami); Branden talento principal — <a href="https://muckrack.com/adam-christopher-1/articles" target="_blank" rel="noopener">https://muckrack.com/adam-christopher-1/articles</a></li><li>Netcraft — dickdrainers.com visto desde ago/2017 (hospedagem Mojohost, EUA) — <a href="https://trends.netcraft.com/topsites?s=1A28E750822012CB401D08954318" target="_blank" rel="noopener">https://trends.netcraft.com/topsites?s=1A28E750822012CB401D08954318</a></li><li>Fanstats — OnlyFans @dickdrainers ativo desde ago/2018 (fonte secundária de estatísticas) — <a href="https://fanstats.com/dickdrainers" target="_blank" rel="noopener">https://fanstats.com/dickdrainers</a></li><li>IMDb — &#x27;Dick Drainers&#x27; (2002), título homônimo antigo, sem ligação comprovada com o site atual — <a href="https://www.imdb.com/title/tt0389923" target="_blank" rel="noopener">https://www.imdb.com/title/tt0389923</a></li><li>IMDb — &#x27;Dick Drainers&#x27; (10/02/2016), título homônimo, sem ligação comprovada com o site atual — <a href="https://www.imdb.com/title/tt14101358" target="_blank" rel="noopener">https://www.imdb.com/title/tt14101358</a></li><li>Angel Youngs (site de carreira) — primeiro contrato profissional com a DickDrainers em 2020 — <a href="https://angelyoungs-x.com/" target="_blank" rel="noopener">https://angelyoungs-x.com/</a></li><li>Pornstars.bio — Angel Youngs: contrato oferecido por Branden Richards em set/2020 (secundária, cita XBIZ) — <a href="https://pornstars.bio/angel-youngs-uncovered-the-stunning-rise-of-a-vixen-angel/" target="_blank" rel="noopener">https://pornstars.bio/angel-youngs-uncovered-the-stunning-rise-of-a-vixen-angel/</a></li><li>Pornstars.bio — Roxie Sinner: XBIZ noticiou cena DickDrainers em 01/07/2021 (secundária) — <a href="https://pornstars.bio/the-roxie-sinner-effect-beauty-bold-moves-and-a-career-that-keeps-getting-hotter/" target="_blank" rel="noopener">https://pornstars.bio/the-roxie-sinner-effect-beauty-bold-moves-and-a-career-that-keeps-getting-hotter/</a></li><li>Crystal Chase (carreira) — AVN anunciou cena DickDrainers em 23/11/2022 (secundária) — <a href="https://crystalchaseweb.com/career/" target="_blank" rel="noopener">https://crystalchaseweb.com/career/</a></li><li>WikiBioStars — Violet Myers: estreia interracial na DickDrainers em 2019 (fonte fraca, confirmar) — <a href="https://wikibiostars.in/violet-myers-wiki-age-height-ethnicity-parents-husband-net-worth-biography-more/" target="_blank" rel="noopener">https://wikibiostars.in/violet-myers-wiki-age-height-ethnicity-parents-husband-net-worth-biography-more/</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial · Franquia Dick Drainers v1.0 · Site v9.9 — 26/12/2026 00:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Dick Drainers"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "O dono é também o rosto da marca: Branden Richards produz, estrela as cenas e assina as aspas dos releases como produtor/talento principal.", "fonte": "https://melmagazine.com/en-us/story/why-trumps-twitter-meltdown-could-change-the-face-of-porn"}, {"texto": "Em 2020, Branden falou à MEL Magazine sobre a Seção 230 e como regras de plataformas afetam a divulgação e a renda de sites como o dele.", "fonte": "https://melmagazine.com/en-us/story/why-trumps-twitter-meltdown-could-change-the-face-of-porn"}, {"texto": "Angel Youngs contou que já admirava o trabalho, procurou Branden e recebeu contrato em setembro de 2020 — o primeiro contrato profissional dela.", "fonte": "https://pornstars.bio/angel-youngs-uncovered-the-stunning-rise-of-a-vixen-angel/"}, {"texto": "O contrato da Angel Youngs era de exclusividade por 3 cenas, válido até o fim de outubro de 2020.", "fonte": "https://emmnetwork.com/dickdrainers-showcases-18-year-old-angel-youngs/"}, {"texto": "Emma Starletto voltou em 2023, três anos depois da cena anterior, e o release promete 'mais Emma a caminho'.", "fonte": "https://ainews.xxx/2023/03/16/living-doll-emma-starletto-returns-to-dick-drainers-for-round-2/"}, {"texto": "O boilerplate oficial resume a marca em três palavras: Taboo, Kinky e Hardcore — e fala em centenas de modelos desde 2018.", "fonte": "https://ainews.xxx/2023/03/16/living-doll-emma-starletto-returns-to-dick-drainers-for-round-2/"}, {"texto": "Os releases mudam de dateline: Los Angeles no começo de 2020 e Miami a partir de meados de 2020.", "fonte": "https://muckrack.com/sylvia-chrystall/articles"}, {"texto": "Um representante chamado Richard D. Rainer assina as explicações das historinhas nos releases de 2020–2021.", "fonte": "https://emmnetwork.com/dickdrainers-showcases-18-year-old-angel-youngs/"}, {"texto": "Existem filmes antigos chamados 'Dick Drainers' (2002 e 2016) sem ligação comprovada com o site atual — homônimos que confundem a busca.", "fonte": "https://www.imdb.com/title/tt0389923"}, {"texto": "A marca vende também fora do site: OnlyFans (DickdrainersX.com), clip stores e Pornhub reunidos no Linktree oficial.", "fonte": "https://ainews.xxx/2023/03/16/living-doll-emma-starletto-returns-to-dick-drainers-for-round-2/"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Quem é o dono, produtor e talento principal da Dick Drainers?", "opcoes": ["Branden Richards", "Richard D. Rainer", "Manuel Ferrara", "Ricky Johnson"], "certa": 0}, {"pergunta": "Desde que ano a marca declara operar, no boilerplate oficial?", "opcoes": ["2002", "2012", "2018", "2023"], "certa": 2}, {"pergunta": "Quais três palavras resumem o posicionamento oficial da marca?", "opcoes": ["Romance, Drama e Comédia", "Taboo, Kinky e Hardcore", "VR, 4K e 8K", "Solo, Casal e Grupo"], "certa": 1}, {"pergunta": "Qual atriz assinou o primeiro contrato profissional na Dick Drainers, em 2020?", "opcoes": ["Blake Blossom", "Emma Starletto", "Angel Youngs", "Liz Jordan"], "certa": 2}, {"pergunta": "Como era o contrato da Angel Youngs com a marca?", "opcoes": ["Exclusiva por 3 cenas até o fim de outubro de 2020", "Contrato vitalício", "Um ano de exclusividade total", "Sem contrato, cena avulsa"], "certa": 0}, {"pergunta": "Qual atriz voltou à marca em 2023, três anos depois da cena anterior?", "opcoes": ["Aria Banks", "Emma Starletto", "Paige Owens", "Bella Jane"], "certa": 1}, {"pergunta": "Além do site, onde a marca vende cenas exclusivas e bastidores?", "opcoes": ["OnlyFans (DickdrainersX.com)", "Cinema", "DVD em bancas", "TV a cabo"], "certa": 0}, {"pergunta": "O que são os 'Dick Drainers' de 2002 e 2016 no IMDb?", "opcoes": ["A fundação da marca", "Filmes homônimos antigos, sem ligação comprovada com o site atual", "Séries da marca", "Prêmios da marca"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=9.9">
+<script src="sprites.js?v=9.9" defer></script>
+</body>
+</html>

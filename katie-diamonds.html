@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Katie Diamonds — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Katie Diamonds: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w900" alt="Katie Diamonds" data-lb="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w1200" data-cap="Selfie sorrindo com top de oncinha"><figcaption>Selfie sorrindo com top de oncinha · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Katie Diamonds</h1>
+<p class="sub">Loira americana de 1,78 m · criadora independente de Las Vegas desde 2018</p>
+<p>Katie Diamonds nasceu em 14 de setembro de 1993 nos Estados Unidos e construiu a carreira do jeito novo: plataforma própria primeiro, estúdio depois. Com perfil no OnlyFans desde janeiro de 2018 e base divulgada em Las Vegas, a loira de olhos azuis e 1,78 m se firmou no nicho PAWG trabalhando para marcas especializadas como PAWGED, Will Tile XXX, Taboo Dream Studios e Plumper Pass — sem contrato exclusivo, sem prêmios, negociando cena a cena e vendendo direto para o fã como @KatiesBooty.</p>
+<div class="chips"><span class="chip">🌎 americana</span><span class="chip">🎂 14 de setembro de 1993</span><span class="chip">🎬 2018–presente</span><span class="chip">📏 1,78 m</span><span class="chip">📍 Las Vegas</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>14</b><span>trabalhos de destaque</span></div><div class="stat"><b>0</b><span>prêmios/indicações</span></div><div class="stat"><b>10</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>14 de setembro de 1993</dd></div><div><dt>Idade em 26/12/2026</dt><dd>33</dd></div><div><dt>Local de nascimento</dt><dd>Estados Unidos (cidade não confirmada)</dd></div><div><dt>Nacionalidade</dt><dd>americana</dd></div><div><dt>Base divulgada</dt><dd>Las Vegas, Nevada</dd></div><div><dt>Cabelo e olhos</dt><dd>loiro, olhos azuis</dd></div><div><dt>Altura</dt><dd>1,77–1,78 m (5&#x27;10&quot;)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>36D natural</dd></div><div><dt>Anos ativa</dt><dd>2018–presente (fichas divergem: 2018/2019/2020)</dd></div><div><dt>Estúdios</dt><dd>canal próprio, PAWGED, Will Tile XXX, Taboo Dream Studios, Plumper Pass, GirlfriendsPOV</dd></div><div><dt>Ocupações</dt><dd>atriz adulta e criadora de conteúdo (OnlyFans, ManyVids, Fansly, Twitch)</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://allmylinks.com/katiediamonds" target="_blank" rel="noopener">AllMyLinks oficial @katiediamonds</a><a class="btn btn-roxo" href="https://x.com/KatiesBooty" target="_blank" rel="noopener">X (Twitter) @KatiesBooty</a><a class="btn btn-roxo" href="https://www.instagram.com/KatieDiamonds93/" target="_blank" rel="noopener">Instagram @KatieDiamonds93</a><a class="btn btn-roxo" href="https://www.tiktok.com/@katiediamonds" target="_blank" rel="noopener">TikTok @katiediamonds</a><a class="btn btn-roxo" href="https://onlyfans.com/katiediamonds222" target="_blank" rel="noopener">OnlyFans gratuito @katiediamonds222</a><a class="btn btn-roxo" href="https://onlyfans.com/katiediamonds111" target="_blank" rel="noopener">OnlyFans @katiediamonds111</a><a class="btn btn-roxo" href="https://katiediamonds.manyvids.com" target="_blank" rel="noopener">ManyVids katiediamonds</a><a class="btn btn-roxo" href="https://fansly.com/KATIEDIAMONDS" target="_blank" rel="noopener">Fansly KATIEDIAMONDS</a><a class="btn btn-roxo" href="https://www.twitch.tv/katiediamonds" target="_blank" rel="noopener">Twitch katiediamonds</a><a class="btn btn-roxo" href="https://www.youtube.com/channel/UC8Yta83mzgeZrPf9rDlBLWw" target="_blank" rel="noopener">YouTube (canal divulgado no AllMyLinks)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1993–2017</span>Origem pouco documentada</summary><div class="corpo">Katie Diamonds nasceu em 14 de setembro de 1993 nos Estados Unidos, segundo os catálogos que a listam (Xbrunch, AllTheBabes e a ficha TMDB via RedChair, onde ela aparece como &#x27;Katie Diamond&#x27;, também conhecida como Katie Diamonds). Cidade de nascimento, infância, escola e família não têm fonte confiável pública — um site fraco de biografias cita Vermont com dados claramente inventados (altura e medidas que contradizem todas as fichas), e esse material foi descartado. O que se sabe da vida adulta é o que ela mesma divulga: base em Las Vegas, Nevada, nos perfis de criadora.</div></details><details class="era"><summary><span class="anos">2018–2019</span>Estreia como criadora independente</summary><div class="corpo">A carreira dela nasce na era das plataformas: o perfil gratuito do OnlyFans (@katiediamonds222) consta desde janeiro de 2018, e o catálogo do Xbrunch lista a primeira cena datada em 14 de março de 2018, aos 24 anos, com 2019 como ano mais cheio (12 cenas indexadas). Boa parte da produção inicial saiu pelo canal próprio, muitas vezes ao lado de Danja Angel, sua parceira de cena mais frequente nos catálogos. As fichas divergem no ano de estreia — 2018, 2019 ou 2020 conforme a fonte — porque cada uma conta de um jeito: plataforma própria, catálogo de cenas ou estúdio.</div></details><details class="era"><summary><span class="anos">2020–2024</span>Nicho PAWG e estúdios especializados</summary><div class="corpo">Loira alta (1,77–1,78 m), de olhos azuis e ficha pública 36D natural, ela se firmou no nicho PAWG/BBW leve, trabalhando para marcas especializadas em vez dos grandes estúdios: PAWGED (cinco cenas indexadas, incluindo &#x27;Kozy with Katie&#x27;, &#x27;Diggin in Diamonds&#x27; e &#x27;Behind The Booty&#x27;, de 2023), Will Tile XXX (&#x27;Breeding&#x27;, 2023), Taboo Dream Studios (&#x27;PAWG Perfection 2&#x27;, 2023; &#x27;Pawged 11&#x27;, 2024) e coletâneas como &#x27;BBC 4 Me 3&#x27; (2024). Não há registro de contrato exclusivo, agência ou prêmios — é o perfil clássico da criadora que negocia cena a cena.</div></details><details class="era"><summary><span class="anos">2022–presente</span>Marca própria: KatiesBooty</summary><div class="corpo">Em paralelo às cenas de estúdio, ela construiu a marca direta com o fã: X como @KatiesBooty, Instagram @KatieDiamonds93, TikTok, Twitch, YouTube, ManyVids, Fansly e duas páginas de OnlyFans (uma paga, @katiediamonds111, e a gratuita @katiediamonds222), tudo reunido no AllMyLinks oficial. Em 2022 gravou uma entrevista longa de 46 minutos com Jonathan Jordan, e em junho de 2025 foi atração de um evento adulto no metaverso Decentraland (Cathouse Club).</div></details><details class="era"><summary><span class="anos">2025–2026</span>Ativa em 2026, sem aposentadoria</summary><div class="corpo">Os catálogos seguem listando lançamentos recentes: o Release Index registra cena nova na Plumper Pass em 30 de outubro de 2026 (&#x27;Maid to Order: Deep and Hard&#x27;, com Oliver Faze) e crédito na GirlfriendsPOV, e o Xbrunch marca o status como ativa, com retorno após cerca de dois anos e meio de pausa nos lançamentos de estúdio. Não há confirmação de aposentadoria nem de agenda futura — como em boa parte das criadoras independentes, o ritmo aparece nos lançamentos, não em comunicados.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>14/09/1993</b> — Nasce nos Estados Unidos (cidade não confirmada)</button><div class="det"></div></div><div class="marco"><button><b>jan/2018</b> — Perfil @katiediamonds222 no OnlyFans</button><div class="det"></div></div><div class="marco"><button><b>14/03/2018</b> — Primeira cena datada no catálogo Xbrunch, aos 24 anos</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — Ano mais cheio nos catálogos (12 cenas); parceria frequente com Danja Angel</button><div class="det"></div></div><div class="marco"><button><b>2022</b> — Entrevista de 46 min com Jonathan Jordan; cena PAWGED de destaque</button><div class="det"></div></div><div class="marco"><button><b>2023</b> — &#x27;Breeding&#x27; (Will Tile XXX), três cenas PAWGED e &#x27;PAWG Perfection 2&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2024</b> — &#x27;Pawged 11&#x27; e &#x27;BBC 4 Me 3&#x27;</button><div class="det"></div></div><div class="marco"><button><b>15/06/2025</b> — Atração do Cathouse Club no Decentraland</button><div class="det"></div></div><div class="marco"><button><b>30/10/2026</b> — &#x27;Maid to Order: Deep and Hard&#x27; na Plumper Pass</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (10 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w1200" data-cap="Selfie sorrindo com top de oncinha"><figcaption>Selfie sorrindo com top de oncinha</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1_2jOnxnyTvknPSoM_PC9DbTI4kg5isET&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1_2jOnxnyTvknPSoM_PC9DbTI4kg5isET&sz=w1200" data-cap="Vestido azul com recorte no decote, retrato de estúdio"><figcaption>Vestido azul com recorte no decote, retrato de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1gcmggmrxnIWt7fmVt5OVTY9T6WVKSUKo&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1gcmggmrxnIWt7fmVt5OVTY9T6WVKSUKo&sz=w1200" data-cap="Retrato próximo olhando por cima do ombro"><figcaption>Retrato próximo olhando por cima do ombro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1dA8_ubB411jSgWgJAc_oGXuIbn7JPzJl&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1dA8_ubB411jSgWgJAc_oGXuIbn7JPzJl&sz=w1200" data-cap="Lingerie preta com cinta-liga na cozinha"><figcaption>Lingerie preta com cinta-liga na cozinha</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1YF4H-KzBfRrtxqxgTVpJZePGo_hUcGAI&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1YF4H-KzBfRrtxqxgTVpJZePGo_hUcGAI&sz=w1200" data-cap="Body rosa de renda em ensaio de estúdio"><figcaption>Body rosa de renda em ensaio de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18MP5i2K1XK-Dlo6VdpmWZzEYyjnYrw-q&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18MP5i2K1XK-Dlo6VdpmWZzEYyjnYrw-q&sz=w1200" data-cap="Cartaz de &#x27;Breeding&#x27; (Will Tile XXX), vestido rosa"><figcaption>Cartaz de &#x27;Breeding&#x27; (Will Tile XXX), vestido rosa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1xXQr2NNVUSMYQm_MbwZxbJPsXhSWkR0m&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1xXQr2NNVUSMYQm_MbwZxbJPsXhSWkR0m&sz=w1200" data-cap="Vestido branco curto em ambiente interno"><figcaption>Vestido branco curto em ambiente interno</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1RqPHG6cYOL5rwKAUU7Rr-EmKFMQBv2_p&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RqPHG6cYOL5rwKAUU7Rr-EmKFMQBv2_p&sz=w1200" data-cap="Conjunto azul-turquesa de costas"><figcaption>Conjunto azul-turquesa de costas</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1TjD4fNtDoNwEl5aZyGxsbOP2e_wjzMPx&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1TjD4fNtDoNwEl5aZyGxsbOP2e_wjzMPx&sz=w1200" data-cap="Lingerie vermelha e salto vermelho, de costas no sofá"><figcaption>Lingerie vermelha e salto vermelho, de costas no sofá</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Od1ASOThU7jlxkrlvNLw9t_rdB2_l8eo&sz=w600" alt="Katie Diamonds" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Od1ASOThU7jlxkrlvNLw9t_rdB2_l8eo&sz=w1200" data-cap="Short jeans em cena externa da PAWGED"><figcaption>Short jeans em cena externa da PAWGED</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Danja Mr Pete Threesome (com Danja Angel)</b></div><div class="meta"><span class="ano">2019</span><br>Katie Diamonds (canal próprio)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Threesome W Charles Dera &amp; Danja Angel</b></div><div class="meta"><span class="ano">2019</span><br>Katie Diamonds (canal próprio)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Katie Diamonds Interview (com Jonathan Jordan)</b></div><div class="meta"><span class="ano">2022</span><br>Jonathan Jordan XXX</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Phat Ass White Girl Katie Diamonds Gets Dicked Down</b></div><div class="meta"><span class="ano">2022</span><br>PAWGED</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Breeding – Katie Diamonds</b></div><div class="meta"><span class="ano">2023</span><br>Will Tile XXX</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Kozy with Katie</b></div><div class="meta"><span class="ano">2023</span><br>PAWGED</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Diggin in Diamonds</b></div><div class="meta"><span class="ano">2023</span><br>PAWGED</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Behind The Booty: Katie Diamonds</b></div><div class="meta"><span class="ano">2023</span><br>PAWGED</div></div><div class="filme" data-grupo="Anos 2020"><div><b>PAWG Perfection 2</b></div><div class="meta"><span class="ano">2023</span><br>Taboo Dream Studios</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Only BBC 3 (material de arquivo)</b></div><div class="meta"><span class="ano">2023</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Just POV 3</b></div><div class="meta"><span class="ano">2023</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Pawged 11</b></div><div class="meta"><span class="ano">2024</span><br>PAWGED / Taboo Dream Studios</div></div><div class="filme" data-grupo="Anos 2020"><div><b>BBC 4 Me 3</b></div><div class="meta"><span class="ano">2024</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Maid to Order: Deep and Hard (com Oliver Faze)</b></div><div class="meta"><span class="ano">2026</span><br>Plumper Pass</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação documentado nas fontes abertas até 26/12/2026; sem ficha localizada em Wikipedia, IAFD, AVN ou XBIZ.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Katie?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="dixie-lynn.html"><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w600" alt="Dixie Lynn" loading="lazy"><b>Dixie Lynn ➜</b></a><a href="naomi-russell.html"><img src="https://drive.google.com/thumbnail?id=1E6iKz5VGrI7LjZsMGehqJuxHaNJdx6wk&sz=w600" alt="Naomi Russell" loading="lazy"><b>Naomi Russell ➜</b></a><a href="sera-ryder.html"><img src="https://drive.google.com/thumbnail?id=1wg_SzPKDKQywUmYM8Burgi7ieNKPZBth&sz=w600" alt="Sera Ryder" loading="lazy"><b>Sera Ryder ➜</b></a><a href="shaiden-rogue.html"><img src="https://drive.google.com/thumbnail?id=1to-azGrxwo4S1Qu471EohW8Z30Op28HJ&sz=w600" alt="Shaiden Rogue" loading="lazy"><b>Shaiden Rogue ➜</b></a><a href="raven-bay.html"><img src="https://drive.google.com/thumbnail?id=1fwK-7fSbZiRhA-_UCi86SRnWxHiSPsNn&sz=w600" alt="Raven Bay" loading="lazy"><b>Raven Bay ➜</b></a><a href="bangbros.html"><img src="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w600" alt="BangBros" loading="lazy"><b>BangBros ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Xbrunch — perfil (nascimento, altura, cenas, estúdios) — <a href="https://xbrunch.com/star/280811/katie-diamonds" target="_blank" rel="noopener">https://xbrunch.com/star/280811/katie-diamonds</a></li><li>AllTheBabes — ficha (nascimento, altura, 36D, ativa 2020–) — <a href="https://allthebabes.com/katie-diamonds" target="_blank" rel="noopener">https://allthebabes.com/katie-diamonds</a></li><li>RedChair/TMDB — Katie Diamond, também conhecida como Katie Diamonds (5 títulos) — <a href="https://redchair.me/people/4426758" target="_blank" rel="noopener">https://redchair.me/people/4426758</a></li><li>TMDB — coleção Pawged — <a href="https://www.themoviedb.org/collection/1266855-pawged-collection?language=en-US" target="_blank" rel="noopener">https://www.themoviedb.org/collection/1266855-pawged-collection?language=en-US</a></li><li>AllMyLinks oficial @katiediamonds (redes) — <a href="https://allmylinks.com/katiediamonds" target="_blank" rel="noopener">https://allmylinks.com/katiediamonds</a></li><li>BabeWiki — perfil de criadora independente — <a href="https://babewiki.com/performer/katie-diamonds" target="_blank" rel="noopener">https://babewiki.com/performer/katie-diamonds</a></li><li>Release Index — lançamentos (Plumper Pass, GirlfriendsPOV) — <a href="https://releaseindex.app/performer/katie-diamonds" target="_blank" rel="noopener">https://releaseindex.app/performer/katie-diamonds</a></li><li>Thronly — cenas PAWGED — <a href="https://thronly.com/studios/pawged" target="_blank" rel="noopener">https://thronly.com/studios/pawged</a></li><li>KnockOffs — cenas de 2019 com Danja Angel — <a href="https://knockoffs.io/?performers=%5B%22Danja+Angel%22%2C%22Katie+Diamonds%22%5D" target="_blank" rel="noopener">https://knockoffs.io/?performers=%5B%22Danja+Angel%22%2C%22Katie+Diamonds%22%5D</a></li><li>LoveKeila — OnlyFans @katiediamonds222 desde jan/2018, Las Vegas — <a href="https://lovekeila.com/models/katiediamonds222/" target="_blank" rel="noopener">https://lovekeila.com/models/katiediamonds222/</a></li><li>RatedCreators — OnlyFans @katiediamonds222 — <a href="https://ratedcreators.com/creators/katiediamonds222" target="_blank" rel="noopener">https://ratedcreators.com/creators/katiediamonds222</a></li><li>Decentraland — evento Cathouse com Katie Diamonds (15/06/2025) — <a href="https://decentraland.org/events/event/?id=b5cb6c50-45fc-4d0d-a2b4-46f922e46b4b" target="_blank" rel="noopener">https://decentraland.org/events/event/?id=b5cb6c50-45fc-4d0d-a2b4-46f922e46b4b</a></li><li>Critifan — BBC 4 Me 3 (2024), elenco — <a href="https://www.critifan.com/movies/1357983" target="_blank" rel="noopener">https://www.critifan.com/movies/1357983</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Katie Diamonds v1.0 · Site v9.9 — 26/12/2026 00:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Katie Diamonds"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Não confundir com Katy Diamond, criadora ruiva mais jovem de nome quase igual — são pessoas diferentes, e a própria imprensa de nicho alerta para a confusão.", "fonte": "https://fullyadult.com/32828/"}, {"texto": "Também não é Katie Diamond (sem s), a designer de joias, nem Katie McNeil Diamond, produtora musical — homônimas que poluem as buscas.", "fonte": "https://en.wikipedia.org/wiki/Katie_McNeil_Diamond"}, {"texto": "O '93' do Instagram @KatieDiamonds93 bate com o ano de nascimento das fichas: 1993.", "fonte": "https://allmylinks.com/katiediamonds"}, {"texto": "Com 1,78 m, ela está entre as performers mais altas dos catálogos — o Xbrunch estima mais alta que 96% das fichas com altura registrada.", "fonte": "https://xbrunch.com/star/280811/katie-diamonds"}, {"texto": "A parceira de cena mais frequente dela nos catálogos é Danja Angel.", "fonte": "https://xbrunch.com/star/280811/katie-diamonds"}, {"texto": "Ela mantém duas páginas de OnlyFans: a gratuita @katiediamonds222 (desde 2018) e a paga @katiediamonds111.", "fonte": "https://allmylinks.com/katiediamonds"}, {"texto": "No X, a marca dela é o bumbum: o perfil oficial é @KatiesBooty.", "fonte": "https://allmylinks.com/katiediamonds"}, {"texto": "Em junho de 2025, foi atração de um evento adulto dentro do metaverso Decentraland.", "fonte": "https://decentraland.org/events/event/?id=b5cb6c50-45fc-4d0d-a2b4-46f922e46b4b"}, {"texto": "Não tem página na Wikipedia, nem ficha localizada no IAFD, AVN ou XBIZ — a carreira dela vive nas plataformas e nos catálogos de cenas.", "fonte": "https://babewiki.com/performer/katie-diamonds"}, {"texto": "As fichas divergem no ano de estreia (2018, 2019 ou 2020) porque cada fonte conta de um jeito: plataforma própria, catálogo ou estúdio.", "fonte": "https://allthebabes.com/katie-diamonds"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano Katie Diamonds nasceu?", "opcoes": ["1989", "1993", "1997", "2001"], "certa": 1}, {"pergunta": "Qual é a altura dela nas fichas?", "opcoes": ["1,60 m", "1,68 m", "1,78 m", "1,85 m"], "certa": 2}, {"pergunta": "Em que cidade ela divulga ter base?", "opcoes": ["Miami", "Las Vegas", "Los Angeles", "Nova York"], "certa": 1}, {"pergunta": "Qual é o perfil dela no X (Twitter)?", "opcoes": ["@KatieDiamonds93", "@KatiesBooty", "@katiediamonds222", "@KatyDiamond"], "certa": 1}, {"pergunta": "Desde quando consta o perfil gratuito dela no OnlyFans?", "opcoes": ["2015", "2018", "2021", "2024"], "certa": 1}, {"pergunta": "Quem é a parceira de cena mais frequente dela nos catálogos?", "opcoes": ["Danja Angel", "Eliza Rae", "Misty Renn", "Oliver Faze"], "certa": 0}, {"pergunta": "Como se chama a cena dela na Will Tile XXX, de 2023?", "opcoes": ["Kozy with Katie", "Breeding", "Maid to Order", "Just POV 3"], "certa": 1}, {"pergunta": "Qual cena dela saiu na Plumper Pass em outubro de 2026?", "opcoes": ["Diggin in Diamonds", "Pawged 11", "Maid to Order: Deep and Hard", "BBC 4 Me 3"], "certa": 2}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=9.9">
+<script src="sprites.js?v=9.9" defer></script>
+</body>
+</html>

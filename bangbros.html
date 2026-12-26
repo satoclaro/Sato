@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BangBros — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial · Franquia de BangBros: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+.fontes li,.ficha dd,.chip{overflow-wrap:anywhere;word-break:break-word}</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w900" alt="BangBros" data-lb="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w1200" data-cap="Logo clássico BangBros.com em fundo preto, com a vanzinha alada entre BANG e BROS"><figcaption>Logo clássico BangBros.com em fundo preto, com a vanzinha alada entre BANG e BROS · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">🏢 FRANQUIA</span>
+<h1>BangBros</h1>
+<p class="sub">A rede de Miami que inventou o reality adulto da van · Bang Bus, Ass Parade e dezenas de canais desde 2000</p>
+<p>A Bang Bros (estilizado BangBros) é um estúdio e rede adulta americana sediada em Miami, fundada em 2000 por Kristopher Hinson, então estudante universitário. Ficou famosa pelo Bang Bus (2001), formato reality encenado em uma van que virou o mais imitado do gênero, e cresceu para dezenas de canais por nicho sob uma única assinatura — 60 sites em 2018, 55 canais nas contagens independentes de 2026. Venceu 9 AVN e 5 XBIZ, comprou a Girls Gone Wild (2014), foi vendida ao grupo tcheco WGCZ (2017), apagou o banco de dados do PornWikiLeaks para proteger performers (2019) e até ofereceu US$ 10 milhões pelos naming rights da arena do Miami Heat.</p>
+<div class="chips"><span class="chip">🌎 Miami, Flórida (EUA)</span><span class="chip">🎂 fundada em 2000</span><span class="chip">🚐 Bang Bus desde 2001</span><span class="chip">🏆 9 AVN + 5 XBIZ</span><span class="chip">📺 dezenas de canais</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>15</b><span>séries/submarcas de destaque</span></div><div class="stat"><b>14</b><span>prêmios do setor (AVN/XBIZ)</span></div><div class="stat"><b>8</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nome</dt><dd>Bang Bros (estilizado BangBros)</dd></div><div><dt>Fundação</dt><dd>2000, por Kristopher Hinson (fontes secundárias citam Penn Davis/Ox Ideas)</dd></div><div><dt>Sede</dt><dd>Miami, Flórida, EUA</dd></div><div><dt>Site principal</dt><dd>BangBros.com, lançado em 01/03/2002</dd></div><div><dt>Série-símbolo</dt><dd>Bang Bus (2001)</dd></div><div><dt>Rede</dt><dd>60 websites em 2018; 55 canais nas contagens independentes de dez/2026</dd></div><div><dt>Dona (histórico)</dt><dd>WGCZ Holding (grupo tcheco do XVideos), comprou em 2017</dd></div><div><dt>Situação atual</dt><dd>rodapé do site oficial cita marcas Sonesta Limited S.R.O. licenciadas à Aylo Premium Ltd. (dez/2026); transição sem anúncio público localizado</dd></div><div><dt>Estilo</dt><dd>reality/gonzo encenado com humor, estética pro-am e canais por nicho</dd></div><div><dt>Aquisições</dt><dd>Girls Gone Wild (2014); PornWikiLeaks comprado e apagado (2019)</dd></div><div><dt>Atrizes que passaram</dt><dd>Abella Danger (estreia, 2014), Mia Khalifa (2014–2015), Arietta Adams</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.bangbros.com/" target="_blank" rel="noopener">Site oficial (18+) — página inicial</a><a class="btn btn-roxo" href="https://www.instagram.com/bangbros/" target="_blank" rel="noopener">Instagram oficial @bangbros</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2000–2005</span>Um estudante, uma van, um formato</summary><div class="corpo">Kristopher Hinson funda a empresa em 2000 ainda estudante da University of Florida. Em 2001 estreia o Bang Bus: abordagem encenada em uma van pelas ruas de Miami, com performers profissionais e estética de vídeo amador. O BangBros.com lança em março de 2002 e o formato vira o mais imitado do reality adulto. Em 2005, um tropeço de bastidor: acordo de US$ 650 mil com a FTC por e-mails de afiliados sem o rótulo exigido por lei.</div></details><details class="era"><summary><span class="anos">2006–2013</span>Era de ouro dos prêmios</summary><div class="corpo">O BangBus vence o AVN quase todo ano — série amadora, gonzo, pro-am — e em 2010 o BangBros.com leva Best Adult Website. A rede se organiza em canais por nicho (Ass Parade, Monsters of Cock, Big Tits Round Asses, MILF Lessons...) e testa a versão em espanhol Culioneros, produzida na Colômbia entre 2011 e 2013. O XBIZ reconhece a máquina comercial: programa de afiliados, site do ano e série gonzo do ano.</div></details><details class="era"><summary><span class="anos">2014–2016</span>Compras e estrelas</summary><div class="corpo">Em 2014 a Bang Bros compra a Girls Gone Wild, franquia amadora clássica recém-saída da falência. No mesmo ano, dois nomes que marcariam a década passam pela casa: Abella Danger estreia em Miami em julho, e Mia Khalifa faz ali sua breve e explosiva carreira de 2014–2015. O BangBus segue vencendo: AVN em 2014 e 2016, XBIZ em 2015.</div></details><details class="era"><summary><span class="anos">2017–2022</span>Venda para a Europa e gestos públicos</summary><div class="corpo">Em 2017 a rede é comprada pela WGCZ Holding, grupo tcheco dono do XVideos — que no ano seguinte compra também a Penthouse. Em 2019 a empresa faz dois movimentos que furam a bolha: compra o PornWikiLeaks e destrói o banco de dados que expunha performers, e oferece US$ 10 milhões pelos naming rights da arena do Miami Heat (&#x27;Bang Bros Center&#x27;), oferta reapresentada em 2022 após o colapso da FTX.</div></details><details class="era"><summary><span class="anos">2023–presente</span>A rede hoje</summary><div class="corpo">Contagens independentes de dezembro de 2026 listam 55 canais sob uma assinatura, uma cena nova por dia e Bang Bus/Ass Parade como os maiores arquivos, cerca de mil cenas cada. O rodapé do site oficial passou a citar marcas da Sonesta Limited S.R.O. licenciadas à Aylo Premium Ltd. — sem anúncio público que explique a transição, ponto registrado como lacuna nesta página. O formato, esse, continua o mesmo de 2001: encenação, humor e a van.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>2000</b> — Fundação</button><div class="det">Kristopher Hinson, então estudante da University of Florida, funda a empresa que viraria a Bang Bros (fontes secundárias citam também Penn Davis e a Ox Ideas).</div></div><div class="marco"><button><b>2001</b> — Nasce o Bang Bus</button><div class="det">A série da van em Miami estreia e vira o formato-símbolo da marca; contagens de 2026 apontam a cena mais antiga do catálogo em setembro/2001.</div></div><div class="marco"><button><b>01/03/2002</b> — Lançamento do BangBros.com</button><div class="det">Data de lançamento registrada para o site principal da rede.</div></div><div class="marco"><button><b>2005</b> — Acordo com a FTC</button><div class="det">A BangBros.com Inc. paga US$ 650 mil em acordo por e-mails promocionais de afiliados sem o rótulo exigido pela lei americana (CAN-SPAM/Adult Labeling Rule).</div></div><div class="marco"><button><b>2006–2010</b> — Era de ouro dos prêmios</button><div class="det">BangBus vence AVN quase todo ano e o site leva Best Adult Website em 2010.</div></div><div class="marco"><button><b>2011–2013</b> — Culioneros na Colômbia</button><div class="det">Versão em espanhol produzida na Colômbia; as cenas catalogadas vão de 2011 a 2013.</div></div><div class="marco"><button><b>2014</b> — Compra a Girls Gone Wild</button><div class="det">Aquisição da franquia amadora clássica, após a falência dela em 2013.</div></div><div class="marco"><button><b>jul/2014</b> — Estreia de Abella Danger</button><div class="det">A miamense Abella Danger estreia na Bang Bros antes de se mudar para Los Angeles e virar um dos maiores nomes da indústria.</div></div><div class="marco"><button><b>out/2014</b> — Mia Khalifa</button><div class="det">A breve carreira de Mia Khalifa (2014–2015) é feita na Bang Bros e a torna, em semanas, um dos nomes mais buscados do setor.</div></div><div class="marco"><button><b>2017</b> — Venda para a WGCZ Holding</button><div class="det">O grupo tcheco dono do XVideos compra a rede e seus sites.</div></div><div class="marco"><button><b>2018</b> — 60 sites na rede; Penthouse no mesmo grupo</button><div class="det">A rede é descrita com 60 websites; a WGCZ compra também a Penthouse em leilão de falência por US$ 11,2 milhões.</div></div><div class="marco"><button><b>2019</b> — Compra e apaga o PornWikiLeaks</button><div class="det">A empresa compra o site que expunha dados pessoais de performers e destrói o banco de dados.</div></div><div class="marco"><button><b>2019</b> — Vende Camster e Naked.com</button><div class="det">Os sites de webcam da rede são vendidos.</div></div><div class="marco"><button><b>set/2019</b> — Proposta pela arena do Miami Heat</button><div class="det">Oferta de US$ 10 milhões pelos naming rights, com o nome sugerido &#x27;Bang Bros Center (BBC)&#x27;.</div></div><div class="marco"><button><b>nov/2022</b> — Reapresenta a proposta da arena</button><div class="det">Após o colapso da FTX, então patrocinadora, a oferta é reenviada; a arena acabou como Kaseya Center.</div></div><div class="marco"><button><b>2026</b> — Rede ativa, 55 canais</button><div class="det">Contagens independentes de dez/2026 listam 55 canais e lançamento diário; o rodapé do site oficial cita marcas da Sonesta Limited S.R.O. licenciadas à Aylo Premium Ltd.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (8 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w1200" data-cap="Logo clássico BangBros.com em fundo preto, com a vanzinha alada entre BANG e BROS"><figcaption>Logo clássico BangBros.com em fundo preto, com a vanzinha alada entre BANG e BROS</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ynFES4wCehxsNzNzhcRnaFM6dBYd8xFp&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ynFES4wCehxsNzNzhcRnaFM6dBYd8xFp&sz=w1200" data-cap="Logo BangBros.com em fundo branco (arquivo do Wikimedia Commons)"><figcaption>Logo BangBros.com em fundo branco (arquivo do Wikimedia Commons)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Z4Vynth1If_0ULJUOxGezULzSJgG5c59&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Z4Vynth1If_0ULJUOxGezULzSJgG5c59&sz=w1200" data-cap="Capa promocional do DVD &#x27;The World Famous Bang Bus 12&#x27;, performer vestida de jaqueta jeans"><figcaption>Capa promocional do DVD &#x27;The World Famous Bang Bus 12&#x27;, performer vestida de jaqueta jeans</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1pnd3V-MMfCnpsLIuv3pf_2-YtBPs2LTv&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1pnd3V-MMfCnpsLIuv3pf_2-YtBPs2LTv&sz=w1200" data-cap="Capa promocional do DVD &#x27;Bang Bus 50&#x27;, performer de regata branca"><figcaption>Capa promocional do DVD &#x27;Bang Bus 50&#x27;, performer de regata branca</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1j0RDnAwHytUqY5XLvFS4Mq4WE8UPWiX9&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1j0RDnAwHytUqY5XLvFS4Mq4WE8UPWiX9&sz=w1200" data-cap="Montagem da imprensa esportiva de 2019: arena do Miami Heat com o logo Bang Bros, na época da proposta de naming rights"><figcaption>Montagem da imprensa esportiva de 2019: arena do Miami Heat com o logo Bang Bros, na época da proposta de naming rights</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1NeOf3gNVF8CS8pzZNkOdn7S4wop0kXVW&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1NeOf3gNVF8CS8pzZNkOdn7S4wop0kXVW&sz=w1200" data-cap="Comunicado promocional da proposta de naming rights da arena do Miami Heat (2019), com foto aérea da arena"><figcaption>Comunicado promocional da proposta de naming rights da arena do Miami Heat (2019), com foto aérea da arena</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1WFwwa9c71IjSWF31ZWXowUuo1aimZkHJ&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WFwwa9c71IjSWF31ZWXowUuo1aimZkHJ&sz=w1200" data-cap="Logo da Culioneros, a versão em espanhol produzida na Colômbia"><figcaption>Logo da Culioneros, a versão em espanhol produzida na Colômbia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1kFy10O_9sYuHEmCPq0ITK1H9pdxQ7vrH&sz=w600" alt="BangBros" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1kFy10O_9sYuHEmCPq0ITK1H9pdxQ7vrH&sz=w1200" data-cap="Logo da Girls Gone Wild, franquia comprada pela Bang Bros em 2014"><figcaption>Logo da Girls Gone Wild, franquia comprada pela Bang Bros em 2014</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Séries e submarcas</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Aquisição">Aquisição</button><button class="filtro" data-filtro="Carro-chefe">Carro-chefe</button><button class="filtro" data-filtro="Internacional">Internacional</button><button class="filtro" data-filtro="Nicho">Nicho</button><button class="filtro" data-filtro="Reality">Reality</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Carro-chefe"><div><b>Bang Bus (BangBus)</b><div class="meta" style="text-align:left">Série reality que construiu a marca: abordagem encenada em uma van em Miami; a mais premiada da rede (AVN/XBIZ).</div></div><div class="meta"><span class="ano">2001</span><br>BangBros</div></div><div class="filme" data-grupo="Carro-chefe"><div><b>Ass Parade</b><div class="meta" style="text-align:left">Um dos dois sites-símbolo da ascensão da rede, ao lado do BangBus; entre os maiores canais em número de cenas nas contagens de 2026.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>Monsters of Cock</b><div class="meta" style="text-align:left">Canal de nicho de longa duração, entre os três maiores da rede nas contagens independentes de 2026.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>Big Tits Round Asses</b><div class="meta" style="text-align:left">XBIZ de Gonzo Series of the Year em 2010.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>MILF Lessons</b><div class="meta" style="text-align:left">Linha dedicada a performers mais experientes, clássica do catálogo da rede.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>TugJobs</b><div class="meta" style="text-align:left">Canal de nicho antigo, com centenas de cenas arquivadas nas contagens de 2026.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Reality"><div><b>Public Bang</b><div class="meta" style="text-align:left">Variação do formato reality em locações externas, citada entre as séries clássicas da rede.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>Brown Bunnies</b><div class="meta" style="text-align:left">Linha de elenco negro, citada entre as séries de destaque e indicadas ao XBIZ em 2019 (fonte secundária).</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>Big Mouthfuls</b><div class="meta" style="text-align:left">Canal de nicho com centenas de cenas arquivadas nas contagens de 2026.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Nicho"><div><b>Magical Feet</b><div class="meta" style="text-align:left">Linha de fetiche de pés, exemplo da estratégia de canais por nicho.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Reality"><div><b>BangBros 18</b><div class="meta" style="text-align:left">Linha de estreantes (performers adultas), indicada ao AVN 2025 segundo fonte secundária.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Reality"><div><b>My Dirty Maid</b><div class="meta" style="text-align:left">Formato de encenação doméstica com roteiro cômico, típico da fase atual da rede.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Reality"><div><b>Bang POV</b><div class="meta" style="text-align:left">Linha em primeira pessoa (POV) da rede.</div></div><div class="meta"><span class="ano">s/d nas fontes</span><br>BangBros</div></div><div class="filme" data-grupo="Internacional"><div><b>Culioneros</b><div class="meta" style="text-align:left">Serviço em espanhol produzido na Colômbia, com versões locais dos formatos da casa; sem cenas novas desde 2013 nas contagens de 2026.</div></div><div class="meta"><span class="ano">2011–2013 (cenas)</span><br>BangBros</div></div><div class="filme" data-grupo="Aquisição"><div><b>Girls Gone Wild</b><div class="meta" style="text-align:left">Franquia amadora clássica comprada pela Bang Bros em 2014, após a falência da empresa original em 2013.</div></div><div class="meta"><span class="ano">2014 (aquisição)</span><br>BangBros</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2006</b> — AVN Award — Best Amateur Release: BangBus 6. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2006</b> — AVN Award — Best Amateur Series: BangBus. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2007</b> — AVN Award — Best Amateur Release: BangBus 9. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2008</b> — AVN Award — Best Gonzo Series: BangBus. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2009</b> — AVN Award — Best Pro Am Series: BangBus. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2010</b> — AVN Award — Best Pro Am Release: BangBus 24. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2010</b> — AVN Award — Best Adult Website: BangBros.com. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2010</b> — XBIZ Award — Gonzo Series of the Year: Big Tits Round Asses. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2011</b> — XBIZ Award — Studio Affiliate Program of the Year. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2012</b> — XBIZ Award — Amateur Release of the Year. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2013</b> — XBIZ Award — Adult Site of the Year. venceu (também indicada a Studio of the Year)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2014</b> — AVN Award — Best Pro Am Series: BangBus. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2015</b> — XBIZ Award — Gonzo Series of the Year: Bang Bus. venceu</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2016</b> — AVN Award — Best Amateur/ProAm Series: BangBus. venceu</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece BangBros?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="dixie-lynn.html"><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w600" alt="Dixie Lynn" loading="lazy"><b>Dixie Lynn ➜</b></a><a href="katie-diamonds.html"><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w600" alt="Katie Diamonds" loading="lazy"><b>Katie Diamonds ➜</b></a><a href="naomi-russell.html"><img src="https://drive.google.com/thumbnail?id=1E6iKz5VGrI7LjZsMGehqJuxHaNJdx6wk&sz=w600" alt="Naomi Russell" loading="lazy"><b>Naomi Russell ➜</b></a><a href="sera-ryder.html"><img src="https://drive.google.com/thumbnail?id=1wg_SzPKDKQywUmYM8Burgi7ieNKPZBth&sz=w600" alt="Sera Ryder" loading="lazy"><b>Sera Ryder ➜</b></a><a href="shaiden-rogue.html"><img src="https://drive.google.com/thumbnail?id=1to-azGrxwo4S1Qu471EohW8Z30Op28HJ&sz=w600" alt="Shaiden Rogue" loading="lazy"><b>Shaiden Rogue ➜</b></a><a href="raven-bay.html"><img src="https://drive.google.com/thumbnail?id=1fwK-7fSbZiRhA-_UCi86SRnWxHiSPsNn&sz=w600" alt="Raven Bay" loading="lazy"><b>Raven Bay ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipedia EN — Bang Bros (história, rede, prêmios, aquisições) — <a href="https://en.wikipedia.org/wiki/Bang_Bros" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Bang_Bros</a></li><li>FTC — FTC Cracks Down on Illegal X-rated Spam (2005, acordo de US$ 650 mil) — <a href="https://www.ftc.gov/news-events/news/press-releases/2005/07/ftc-cracks-down-illegal-x-rated-spam" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2005/07/ftc-cracks-down-illegal-x-rated-spam</a></li><li>Sports Illustrated — nova proposta pelos naming rights da arena do Miami Heat (2022) — <a href="https://www.si.com/nba/heat/miami-news/porn-site-once-again-submit-bid-to-miami-heat-for-stadium-naming-rights" target="_blank" rel="noopener">https://www.si.com/nba/heat/miami-news/porn-site-once-again-submit-bid-to-miami-heat-for-stadium-naming-rights</a></li><li>theScore — proposta de US$ 10 milhões pela arena do Miami Heat (2019) — <a href="https://www.thescore.com/news/1831179" target="_blank" rel="noopener">https://www.thescore.com/news/1831179</a></li><li>Wikipedia EN — Girls Gone Wild (venda para a Bang Bros em 2014) — <a href="https://en.wikipedia.org/wiki/Girls_Gone_Wild_(franchise)" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Girls_Gone_Wild_(franchise)</a></li><li>Wikipedia EN — Penthouse (compra pela WGCZ em 2018 por US$ 11,2 milhões) — <a href="https://en.wikipedia.org/wiki/Penthouse_(magazine)" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Penthouse_(magazine)</a></li><li>Wikipedia EN — Abella Danger (estreia na Bang Bros em julho/2014) — <a href="https://en.wikipedia.org/wiki/Abella_Danger" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Abella_Danger</a></li><li>Guia independente da rede — lista de séries/canais (atualizado dez/2026) — <a href="https://bangbros.porn/series/" target="_blank" rel="noopener">https://bangbros.porn/series/</a></li><li>Review independente 2026 — canais, ritmo de lançamento e rodapé atual do site oficial — <a href="https://owlpornsites.com/premium-porn/bangbros/" target="_blank" rel="noopener">https://owlpornsites.com/premium-porn/bangbros/</a></li><li>Review independente 2026 — marcas Sonesta/Aylo no rodapé do site oficial — <a href="https://lustsanctuary.com/premium-studios/what-is-bangbros/" target="_blank" rel="noopener">https://lustsanctuary.com/premium-studios/what-is-bangbros/</a></li><li>TheFreeDictionary/enciclopédia — fundação em 2000 por Kristopher Hinson — <a href="https://encyclopedia.thefreedictionary.com/Bang+Bus" target="_blank" rel="noopener">https://encyclopedia.thefreedictionary.com/Bang+Bus</a></li><li>Socialveins — Instagram @bangbros, bio &#x27;The Official BangBros Instagram&#x27; — <a href="https://socialveins.com/influencer/instagram/bangbros" target="_blank" rel="noopener">https://socialveins.com/influencer/instagram/bangbros</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial · Franquia BangBros v1.0 · Site v9.9 — 26/12/2026 00:19</footer>
+<div id="lightbox"><img id="lbImg" alt="BangBros"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Em 2019 a Bang Bros comprou o PornWikiLeaks — site que publicava nomes reais e dados pessoais de performers — e apagou todo o banco de dados para proteger os trabalhadores do setor.", "fonte": "https://en.wikipedia.org/wiki/Bang_Bros"}, {"texto": "A empresa ofereceu US$ 10 milhões pelos naming rights da arena do Miami Heat em 2019, sugerindo o nome 'Bang Bros Center (BBC)', e reapresentou a oferta em 2022 após o colapso da FTX.", "fonte": "https://www.si.com/nba/heat/miami-news/porn-site-once-again-submit-bid-to-miami-heat-for-stadium-naming-rights"}, {"texto": "O fundador, Kristopher Hinson, era estudante da University of Florida quando criou a empresa em 2000 — e largou a faculdade pelo negócio, segundo as fontes biográficas.", "fonte": "https://encyclopedia.thefreedictionary.com/Bang+Bus"}, {"texto": "Em 2005 a empresa pagou US$ 650 mil em acordo com a FTC americana por e-mails de afiliados sem o rótulo 'sexually explicit' exigido por lei.", "fonte": "https://www.ftc.gov/news-events/news/press-releases/2005/07/ftc-cracks-down-illegal-x-rated-spam"}, {"texto": "A Bang Bros comprou a clássica Girls Gone Wild em 2014, um ano depois da falência da franquia.", "fonte": "https://en.wikipedia.org/wiki/Girls_Gone_Wild_(franchise)"}, {"texto": "Abella Danger, um dos maiores nomes da indústria nos anos 2010, estreou na Bang Bros em julho de 2014, na sua cidade, Miami.", "fonte": "https://en.wikipedia.org/wiki/Abella_Danger"}, {"texto": "A rede teve uma versão em espanhol produzida na Colômbia, a Culioneros, com formatos locais inspirados no Bang Bus.", "fonte": "https://en.wikipedia.org/wiki/Bang_Bros"}, {"texto": "O grupo que comprou a Bang Bros em 2017, a WGCZ, comprou no ano seguinte também a Penthouse, por US$ 11,2 milhões em leilão de falência.", "fonte": "https://en.wikipedia.org/wiki/Penthouse_(magazine)"}, {"texto": "O logo clássico traz uma vanzinha com asas de morcego entre 'BANG' e 'BROS' — referência direta ao Bang Bus.", "fonte": "https://en.wikipedia.org/wiki/Bang_Bros"}, {"texto": "Contagens independentes de dezembro de 2026 listam 55 canais e uma cena nova por dia, com Bang Bus e Ass Parade como os maiores, cerca de mil cenas cada.", "fonte": "https://owlpornsites.com/premium-porn/bangbros/"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano a Bang Bros foi fundada?", "opcoes": ["1995", "2000", "2005", "2010"], "certa": 1}, {"pergunta": "Qual série, de 2001, construiu a marca?", "opcoes": ["Ass Parade", "MILF Lessons", "Bang Bus", "Public Bang"], "certa": 2}, {"pergunta": "Em que cidade fica a sede da Bang Bros?", "opcoes": ["Los Angeles", "Las Vegas", "Miami", "Nova York"], "certa": 2}, {"pergunta": "Qual franquia clássica a Bang Bros comprou em 2014?", "opcoes": ["Girls Gone Wild", "Penthouse", "Playboy", "Hustler"], "certa": 0}, {"pergunta": "Qual grupo tcheco comprou a rede em 2017?", "opcoes": ["Aylo", "WGCZ Holding", "FriendFinder", "Gamma"], "certa": 1}, {"pergunta": "O que a empresa fez ao comprar o PornWikiLeaks em 2019?", "opcoes": ["Relançou o site", "Vendeu os dados", "Apagou o banco de dados", "Virou rede social"], "certa": 2}, {"pergunta": "Quanto ela ofereceu pelos naming rights da arena do Miami Heat?", "opcoes": ["US$ 1 milhão", "US$ 5 milhões", "US$ 10 milhões", "US$ 100 milhões"], "certa": 2}, {"pergunta": "Qual atriz estreou na Bang Bros em julho de 2014, em Miami?", "opcoes": ["Abella Danger", "Riley Reid", "Angela White", "Lana Rhoades"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=9.9">
+<script src="sprites.js?v=9.9" defer></script>
+</body>
+</html>

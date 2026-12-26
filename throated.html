@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Throated — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial · Franquia de Throated: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+.fontes li,.ficha dd,.chip{overflow-wrap:anywhere;word-break:break-word}</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1rqcHWcwVaGzft5o0c6d6lwCrizYLc7vF&sz=w900" alt="Throated" data-lb="https://drive.google.com/thumbnail?id=1rqcHWcwVaGzft5o0c6d6lwCrizYLc7vF&sz=w1200" data-cap="Logo Throated em cinza e rosa sobre fundo preto"><figcaption>Logo Throated em cinza e rosa sobre fundo preto · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">🏢 FRANQUIA</span>
+<h1>Throated</h1>
+<p class="sub">Canal especialista em deepthroat da rede Blowpass (ecossistema Gamma) · AVN de Melhor Cena Oral em 2023</p>
+<p>Throated é a marca especialista em cenas orais/deepthroat da rede Blowpass — não é da TeamSkeet nem da MYLF. O site throated.com (domínio registrado em 2003) é operado pela Gamma Billing, e a Gamma Films lista a Blowpass entre suas afiliações. Uma assinatura desbloqueia os canais irmãos (Mommy Blows Best, 1000 Facials, Only Teen Blowjobs, Immoral Live e outros, conforme a lista). A consagração veio no AVN 2023, com a vitória de Laney Grey e Mick Blue em Best Oral Sex Scene, seguida de indicações de série e de cena em 2026 e 2027. Fundação e fundador não têm confirmação primária pública e ficam declarados como lacuna.</p>
+<div class="chips"><span class="chip">🎬 rede Blowpass</span><span class="chip">🏢 Gamma Billing/Gamma</span><span class="chip">🏆 AVN 2023 — cena oral</span><span class="chip">🌐 domínio desde 2003</span><span class="chip">🔞 adulto consensual</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>8</b><span>séries/submarcas listadas</span></div><div class="stat"><b>6</b><span>prêmios/indicações AVN</span></div><div class="stat"><b>9</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Grafia oficial</dt><dd>Throated (release de 2026 grafou &#x27;Thoated&#x27; por erro)</dd></div><div><dt>Tipo</dt><dd>canal/marca adulta de nicho (sexo oral/deepthroat, muito POV)</dd></div><div><dt>Rede</dt><dd>Blowpass — login único com os canais irmãos</dd></div><div><dt>Operação</dt><dd>Gamma Billing (Santa Clarita, Califórnia); Blowpass citada como afiliação da Gamma Films</dd></div><div><dt>Não confundir</dt><dd>não é TeamSkeet nem MYLF (Paper Street Media/Reptyle)</dd></div><div><dt>Domínio</dt><dd>throated.com registrado em 03/12/2003 (não prova fundação)</dd></div><div><dt>Fundação</dt><dd>sem confirmação primária pública (fontes divergem: 2005 × 2018 para a rede)</dd></div><div><dt>Séries irmãs</dt><dd>Mommy Blows Best, 1000 Facials, Only Teen Blowjobs, Immoral Live, Blow Bangs/OnlyBlowjob (listas divergem)</dd></div><div><dt>Catálogo (review 2026)</dt><dd>1.019 vídeos e 994 galerias no canal (sem auditoria independente)</dd></div><div><dt>Atrizes notáveis</dt><dd>Laney Grey, Blake Blossom, Millie Morgan, Lilly Bell, Vanna Bardot, Adriana Chechik, Mia Malkova, Karma Rx, Alexia Anders</dd></div><div><dt>Maior prêmio</dt><dd>AVN 2023 — Best Oral Sex Scene (Laney Grey &amp; Mick Blue)</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://throated.com" target="_blank" rel="noopener">Site oficial — Throated</a><a class="btn btn-roxo" href="https://blowpass.com" target="_blank" rel="noopener">Rede — Blowpass</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2003–anos 2010</span>Um domínio antigo, uma origem nebulosa</summary><div class="corpo">O domínio throated.com foi registrado em 3 de dezembro de 2003, mas isso não prova que a marca atual nasceu ali: domínios mudam de dono e de uso. As fontes secundárias divergem sobre a rede Blowpass — notas de diretório falam em alguma forma desde 2005, um review único diz lançamento em 2018 — e não há comunicado primário de fundação acessível. Um cartão promocional antigo da Throated anunciava &#x27;The Deepthroat Challenge&#x27; e o selo &#x27;now shot in Full HD 1080&#x27;, sinal da era da transição para alta definição. Fundação, fundador e data oficial de estreia ficam como lacuna declarada, sem invenção.</div></details><details class="era"><summary><span class="anos">anos 2010–2021</span>O canal especialista da Blowpass</summary><div class="corpo">A Throated se consolidou como o canal de nicho único da rede Blowpass: cenas adultas consensuais centradas em sexo oral/deepthroat, muito em POV, com atrizes reconhecíveis e atualizações semanais segundo reviews de 2026. A lógica comercial é a do pacote: assinar um canal desbloqueia os irmãos — Mommy Blows Best (maduras), 1000 Facials, Only Teen Blowjobs (nome de marketing, elenco adulto), Immoral Live e, conforme a lista, Blow Bangs ou OnlyBlowjob. Não é TeamSkeet, não é MYLF (essas são da Paper Street Media/Reptyle): o site é operado pela Gamma Billing, de Santa Clarita, e a Gamma Films cita a Blowpass entre suas afiliações.</div></details><details class="era"><summary><span class="anos">2022–2023</span>O AVN de Laney Grey</summary><div class="corpo">Em 20 de maio de 2022 saiu &#x27;Laney Grey Deepthroats All Day&#x27;, cena POV da Throated com Mick Blue. Na cerimônia do 40º AVN Awards, em 7 de janeiro de 2023, ela venceu Best Oral Sex Scene — o primeiro prêmio entregue naquela noite, segundo a cobertura — e foi o primeiro AVN da carreira de Laney Grey. É o troféu que ancora a reputação da marca: prova de que o canal de nicho compete na categoria oral contra estúdios generalistas.</div></details><details class="era"><summary><span class="anos">2025–2026</span>Três marcas na mesma categoria</summary><div class="corpo">Nas indicações ao 43º AVN Awards (anunciadas em 21/11/2025, cerimônia em 24/01/2026), a Blowpass emplacou três marcas em Best Oral Movie or Series — Throated, Mommy Blows Best e Only Teen Blowjobs — além de duas cenas da Throated em Best Oral Sex Scene: Blake Blossom com Nade Nasty e Millie Morgan com Victor Ray. Nenhuma venceu (a série premiada foi Swallowed), mas a presença tripla mostra a estratégia de rede funcionando também na temporada de prêmios. Em dezembro de 2025, release da Gamma Films reforçou publicamente o vínculo da Blowpass com o grupo Gamma.</div></details><details class="era"><summary><span class="anos">2026–presente</span>Rumo ao AVN 2027</summary><div class="corpo">Reviews de 2026 descrevem catálogo com mais de mil vídeos e cerca de 994 galerias só no canal Throated, atualizações semanais e acesso à rede incluído — números de review, sem auditoria independente. Nas indicações ao 44º AVN Awards (anunciadas em novembro de 2026, cerimônia em 23/01/2027), a Throated voltou a Best Oral Movie/Series/Line, de novo ao lado de Mommy Blows Best e Only Teen Blowjobs, e a cena &#x27;Lilly&#x27;s Liquid Throat&#x27;, de Lilly Bell com Nade Nasty, disputa Best Oral Sex Scene. Resultado pendente na data desta pesquisa.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>03/12/2003</b> — Registro do domínio throated.com (Tucows) — não prova fundação da marca atual</button><div class="det"></div></div><div class="marco"><button><b>2005/2018</b> — Origens divergentes da rede Blowpass nas fontes secundárias (2005 em notas de diretório × lançamento em 2018 em review único) — sem confirmação primária</button><div class="det"></div></div><div class="marco"><button><b>20/05/2022</b> — Lançamento de &#x27;Laney Grey Deepthroats All Day&#x27; (registro IMDb)</button><div class="det"></div></div><div class="marco"><button><b>07/01/2023</b> — Vitória no AVN de Best Oral Sex Scene com Laney Grey &amp; Mick Blue</button><div class="det"></div></div><div class="marco"><button><b>21/11/2025</b> — Indicações ao AVN 2026 anunciadas: série Throated + cenas de Blake Blossom e Millie Morgan</button><div class="det"></div></div><div class="marco"><button><b>02/12/2025</b> — Release da Gamma Films cita Blowpass entre afiliações/parceiros do grupo</button><div class="det"></div></div><div class="marco"><button><b>24/01/2026</b> — Cerimônia do 43º AVN Awards (indicações da Throated não venceram)</button><div class="det"></div></div><div class="marco"><button><b>19/11/2026</b> — Indicações ao AVN 2027: Throated na categoria de série oral e cena de Lilly Bell</button><div class="det"></div></div><div class="marco"><button><b>23/01/2027</b> — Cerimônia do 44º AVN Awards (futura na data da pesquisa)</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (9 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1rqcHWcwVaGzft5o0c6d6lwCrizYLc7vF&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1rqcHWcwVaGzft5o0c6d6lwCrizYLc7vF&sz=w1200" data-cap="Logo Throated em cinza e rosa sobre fundo preto"><figcaption>Logo Throated em cinza e rosa sobre fundo preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1X3ytbeABq6Fwzje25mTV6vcjyAtf7zPU&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1X3ytbeABq6Fwzje25mTV6vcjyAtf7zPU&sz=w1200" data-cap="Cartão promocional antigo Throated — The Deepthroat Challenge, Full HD 1080"><figcaption>Cartão promocional antigo Throated — The Deepthroat Challenge, Full HD 1080</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=17Jw57cJSBm3uokodZ7kaqsQH5IDVSDBq&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=17Jw57cJSBm3uokodZ7kaqsQH5IDVSDBq&sz=w1200" data-cap="Logo Blowpass branco e rosa sobre fundo preto"><figcaption>Logo Blowpass branco e rosa sobre fundo preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1a9e9OBujv6_P2IBOnBnFq_dufRgeBhAn&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1a9e9OBujv6_P2IBOnBnFq_dufRgeBhAn&sz=w1200" data-cap="Logo Blowpass em cinza escuro com pirulito rosa"><figcaption>Logo Blowpass em cinza escuro com pirulito rosa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Uytp1Z4lWXGEujlxEzHQXLYCMV5jiVpk&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Uytp1Z4lWXGEujlxEzHQXLYCMV5jiVpk&sz=w1200" data-cap="Logo da série irmã Mommy Blows Best em roxo e branco"><figcaption>Logo da série irmã Mommy Blows Best em roxo e branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Ofu3fKiMntH2QdFwGyNpvEim6R1UYz9S&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Ofu3fKiMntH2QdFwGyNpvEim6R1UYz9S&sz=w1200" data-cap="Logo da série irmã 1000 Facials em rosa e cinza"><figcaption>Logo da série irmã 1000 Facials em rosa e cinza</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1kSi4kpt6zzcSK8YlngyRhDmJUqGn30Lo&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1kSi4kpt6zzcSK8YlngyRhDmJUqGn30Lo&sz=w1200" data-cap="Laney Grey, vencedora do AVN 2023 por cena da Throated (retrato)"><figcaption>Laney Grey, vencedora do AVN 2023 por cena da Throated (retrato)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ML2i_ewlkZDLS5FfPKy6XUsVALhE4OYG&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ML2i_ewlkZDLS5FfPKy6XUsVALhE4OYG&sz=w1200" data-cap="Blake Blossom no tapete vermelho do AVN Awards 2025"><figcaption>Blake Blossom no tapete vermelho do AVN Awards 2025</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1NMTQ-FW0dEQziG5Mj8aVGeWhf_cWxvVA&sz=w600" alt="Throated" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1NMTQ-FW0dEQziG5Mj8aVGeWhf_cWxvVA&sz=w1200" data-cap="Millie Morgan, indicada ao AVN 2026 por cena da Throated (retrato)"><figcaption>Millie Morgan, indicada ao AVN 2026 por cena da Throated (retrato)</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Séries e submarcas</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Divergente nas listas">Divergente nas listas</button><button class="filtro" data-filtro="Rede Blowpass">Rede Blowpass</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Rede Blowpass"><div><b>Throated</b><div class="meta" style="text-align:left">Marca principal desta página; indicada ao AVN 2026 e 2027 como série oral</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — canal especialista em deepthroat/POV oral</div></div><div class="filme" data-grupo="Rede Blowpass"><div><b>Blowpass</b><div class="meta" style="text-align:left">Uma assinatura desbloqueia os canais irmãos</div></div><div class="meta"><span class="ano">ativa</span><br>Hub da rede (login único para os canais)</div></div><div class="filme" data-grupo="Rede Blowpass"><div><b>Mommy Blows Best</b><div class="meta" style="text-align:left">Indicada ao AVN 2026 e 2027 na categoria de série oral</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — canal de atrizes maduras/MILF</div></div><div class="filme" data-grupo="Rede Blowpass"><div><b>1000 Facials</b></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — canal temático próprio</div></div><div class="filme" data-grupo="Rede Blowpass"><div><b>Only Teen Blowjobs</b><div class="meta" style="text-align:left">Indicada ao AVN 2026 e 2027 na categoria de série oral</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — nome de marketing; elenco adulto (18+)</div></div><div class="filme" data-grupo="Rede Blowpass"><div><b>Immoral Live</b><div class="meta" style="text-align:left">Presente nas listas de 5-6 sites da rede</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — canal ao vivo/câmera</div></div><div class="filme" data-grupo="Divergente nas listas"><div><b>Blow Bangs</b><div class="meta" style="text-align:left">Citada por uma review; outra lista traz OnlyBlowjob no lugar</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — cenas em grupo</div></div><div class="filme" data-grupo="Divergente nas listas"><div><b>OnlyBlowjob</b><div class="meta" style="text-align:left">Citada por uma review; outra lista traz Blow Bangs/Immoral Live</div></div><div class="meta"><span class="ano">ativa</span><br>Blowpass — canal POV</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2023</b> — AVN Awards (40ª edição) — Best Oral Sex Scene: &#x27;Laney Grey Deepthroats All Day&#x27; (Throated/Blowpass), Laney Grey &amp; Mick Blue. VENCEDORA</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2026</b> — AVN Awards (43ª edição) — Best Oral Movie or Series: Throated (Blowpass). Indicada; vencedora foi Swallowed</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2026</b> — AVN Awards — Best Oral Sex Scene: &#x27;Blake Blossom Dirty Blowjob&#x27; (Throated/Blowpass), Blake Blossom &amp; Nade Nasty. Indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2026</b> — AVN Awards — Best Oral Sex Scene: &#x27;Sucking Cock Is My Favourite Activity&#x27; (Throated/Blowpass), Millie Morgan &amp; Victor Ray. Indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2027</b> — AVN Awards (44ª edição, cerimônia em 23/01/2027) — Best Oral Movie/Series/Line: Throated. Indicada (resultado pendente em 26/12/2026)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2027</b> — AVN Awards — Best Oral Sex Scene: &#x27;Lilly&#x27;s Liquid Throat&#x27; (Throated/Blowpass), Lilly Bell &amp; Nade Nasty. Indicada (resultado pendente)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Throated?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="dixie-lynn.html"><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w600" alt="Dixie Lynn" loading="lazy"><b>Dixie Lynn ➜</b></a><a href="katie-diamonds.html"><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w600" alt="Katie Diamonds" loading="lazy"><b>Katie Diamonds ➜</b></a><a href="naomi-russell.html"><img src="https://drive.google.com/thumbnail?id=1E6iKz5VGrI7LjZsMGehqJuxHaNJdx6wk&sz=w600" alt="Naomi Russell" loading="lazy"><b>Naomi Russell ➜</b></a><a href="sera-ryder.html"><img src="https://drive.google.com/thumbnail?id=1wg_SzPKDKQywUmYM8Burgi7ieNKPZBth&sz=w600" alt="Sera Ryder" loading="lazy"><b>Sera Ryder ➜</b></a><a href="shaiden-rogue.html"><img src="https://drive.google.com/thumbnail?id=1to-azGrxwo4S1Qu471EohW8Z30Op28HJ&sz=w600" alt="Shaiden Rogue" loading="lazy"><b>Shaiden Rogue ➜</b></a><a href="raven-bay.html"><img src="https://drive.google.com/thumbnail?id=1fwK-7fSbZiRhA-_UCi86SRnWxHiSPsNn&sz=w600" alt="Raven Bay" loading="lazy"><b>Raven Bay ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>PornLocker — review Throated (catálogo, rede, atrizes) — <a href="https://pornlocker.wtf/site/throated" target="_blank" rel="noopener">https://pornlocker.wtf/site/throated</a></li><li>ThePornMaster — Blowpass e canais da rede — <a href="https://thepornmaster.com/reviews/blowpass" target="_blank" rel="noopener">https://thepornmaster.com/reviews/blowpass</a></li><li>ThePornMaster — Throated, especialista da Blowpass — <a href="https://thepornmaster.com/reviews/throated" target="_blank" rel="noopener">https://thepornmaster.com/reviews/throated</a></li><li>NSFW Scout — BlowPass (5 sites; histórico não verificado) — <a href="https://nsfwscout.com/reviews/blowpass-review" target="_blank" rel="noopener">https://nsfwscout.com/reviews/blowpass-review</a></li><li>MalwareTips — throated.com: Gamma Billing, domínio 03/12/2003 — <a href="https://tools.malwaretips.com/url-scan/throated.com" target="_blank" rel="noopener">https://tools.malwaretips.com/url-scan/throated.com</a></li><li>PCrisk — throated.com operado pela Gamma Billing — <a href="https://scanner.pcrisk.com/scan-results/throated.com" target="_blank" rel="noopener">https://scanner.pcrisk.com/scan-results/throated.com</a></li><li>Gamma Films / AINews — afiliação com Blowpass (dez/2025) — <a href="https://ainews.xxx/2025/12/02/gamma-films-celebrates-101-total-nominations-for-the-2026-xma-awards/" target="_blank" rel="noopener">https://ainews.xxx/2025/12/02/gamma-films-celebrates-101-total-nominations-for-the-2026-xma-awards/</a></li><li>Wikipedia EN — 40th AVN Awards (vitória Laney Grey/Mick Blue) — <a href="https://en.wikipedia.org/wiki/40th_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/40th_AVN_Awards</a></li><li>Hollywood Times — AVN 2023, prêmio da cena Throated/Blowpass — <a href="https://hollywoodtimes.net/2023-avn-awards-show-dazzles-return-las-vegas/" target="_blank" rel="noopener">https://hollywoodtimes.net/2023-avn-awards-show-dazzles-return-las-vegas/</a></li><li>Wikipedia EN — 43rd AVN Awards (indicações 2026) — <a href="https://en.wikipedia.org/wiki/43rd_AVN_Awards" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/43rd_AVN_Awards</a></li><li>PulseNSFW — Lilly Bell, indicação AVN 2027 por cena Throated — <a href="https://www.pulsensfw.com/story/lilly-bell-2027-awards-haul" target="_blank" rel="noopener">https://www.pulsensfw.com/story/lilly-bell-2027-awards-haul</a></li><li>AINews — Lilly Bell, indicações AVN 2027 (grafia &#x27;Thoated&#x27; no release) — <a href="https://ainews.xxx/2026/12/03/mike-droplilly-bell-scores-major-avn-noms/" target="_blank" rel="noopener">https://ainews.xxx/2026/12/03/mike-droplilly-bell-scores-major-avn-noms/</a></li><li>F&#x27;nAround — lista AVN 2027: Throated em Best Oral Movie/Series/Line — <a href="https://www.fnaround.com/fests/the-oscars-of-sin-city-avn-takes-over-vegas-with-the-sex-expo-the-gayvns-the-o-awards-and-90-ways-to-win-a-trophy" target="_blank" rel="noopener">https://www.fnaround.com/fests/the-oscars-of-sin-city-avn-takes-over-vegas-with-the-sex-expo-the-gayvns-the-o-awards-and-90-ways-to-win-a-trophy</a></li><li>IMDb — Laney Grey Deepthroats All Day (20/05/2022) — <a href="https://www.imdb.com/title/tt25830818" target="_blank" rel="noopener">https://www.imdb.com/title/tt25830818</a></li><li>Throbbs — BlowPass sob guarda-chuva Gamma (lançamento 2018, fonte única) — <a href="https://www.throbbs.reviews/throbbs-reviews/review/blow-pass" target="_blank" rel="noopener">https://www.throbbs.reviews/throbbs-reviews/review/blow-pass</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial · Franquia Throated v1.0 · Site v9.9 — 26/12/2026 00:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Throated"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Não é da TeamSkeet nem da MYLF: a Throated é o canal especialista em deepthroat da rede Blowpass, ligada ao ecossistema Gamma (site operado pela Gamma Billing, Santa Clarita, Califórnia).", "fonte": "https://tools.malwaretips.com/url-scan/throated.com"}, {"texto": "Assinar a Throated desbloqueia a rede Blowpass inteira — as listas divergem entre 5 e 6 sites irmãos (Mommy Blows Best, 1000 Facials, Only Teen Blowjobs, Immoral Live, Blow Bangs/OnlyBlowjob).", "fonte": "https://pornlocker.wtf/site/throated"}, {"texto": "O logo da Blowpass troca a letra O por um pirulito rosa e branco; o da Throated usa uma boca estilizada no lugar do O.", "fonte": "https://thepornmaster.com/reviews/blowpass"}, {"texto": "A cena premiada de Laney Grey com Mick Blue foi o primeiro prêmio entregue na noite do AVN 2023, segundo a cobertura da cerimônia.", "fonte": "https://hollywoodtimes.net/2023-avn-awards-show-dazzles-return-las-vegas/"}, {"texto": "Em 2026 a Blowpass colocou três marcas na mesma categoria do AVN (Throated, Mommy Blows Best e Only Teen Blowjobs) — e ainda duas cenas da Throated na categoria de cena.", "fonte": "https://en.wikipedia.org/wiki/43rd_AVN_Awards"}, {"texto": "Um release de dezembro de 2026 grafou a marca como 'Thoated' ao anunciar a indicação de Lilly Bell — erro de assessoria, a grafia oficial é Throated.", "fonte": "https://ainews.xxx/2026/12/03/mike-droplilly-bell-scores-major-avn-noms/"}, {"texto": "O domínio throated.com foi registrado em 3 de dezembro de 2003 — mais de duas décadas antes das indicações recentes ao AVN.", "fonte": "https://tools.malwaretips.com/url-scan/throated.com"}, {"texto": "Reviews de 2026 contam mais de mil vídeos e cerca de 994 galerias de fotos só no canal Throated (número de review, sem auditoria independente).", "fonte": "https://pornlocker.wtf/site/throated"}, {"texto": "A Gamma Films, divisão de produção da Gamma Entertainment, lista a Blowpass entre suas afiliações e parceiros colaboradores em release oficial de dezembro de 2025.", "fonte": "https://ainews.xxx/2025/12/02/gamma-films-celebrates-101-total-nominations-for-the-2026-xma-awards/"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "A Throated pertence a qual rede?", "opcoes": ["TeamSkeet", "MYLF", "Blowpass", "Brazzers"], "certa": 2}, {"pergunta": "Quem opera o site throated.com?", "opcoes": ["Paper Street Media", "Gamma Billing", "Aylo", "Bang Bros"], "certa": 1}, {"pergunta": "Qual cena da Throated venceu o AVN de Melhor Cena Oral em 2023?", "opcoes": ["Lilly's Liquid Throat", "Blake Blossom Dirty Blowjob", "Laney Grey Deepthroats All Day", "Sucking Cock Is My Favourite Activity"], "certa": 2}, {"pergunta": "Com quem Laney Grey dividiu o prêmio do AVN 2023?", "opcoes": ["Nade Nasty", "Mick Blue", "Victor Ray", "Jax Slayher"], "certa": 1}, {"pergunta": "Qual destas é uma série irmã da Throated na Blowpass?", "opcoes": ["Mommy Blows Best", "Family Strokes", "Innocent High", "Oye Loca"], "certa": 0}, {"pergunta": "Em que ano o domínio throated.com foi registrado?", "opcoes": ["1998", "2003", "2010", "2018"], "certa": 1}, {"pergunta": "Quantas marcas da Blowpass foram indicadas juntas a Best Oral Movie or Series no AVN 2026?", "opcoes": ["Uma", "Duas", "Três", "Cinco"], "certa": 2}, {"pergunta": "Qual atriz disputa o AVN 2027 de Melhor Cena Oral com uma cena da Throated?", "opcoes": ["Lilly Bell", "Laney Grey", "Mia Malkova", "Karma Rx"], "certa": 0}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=9.9">
+<script src="sprites.js?v=9.9" defer></script>
+</body>
+</html>

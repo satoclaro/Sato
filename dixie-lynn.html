@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dixie Lynn — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Dixie Lynn: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w900" alt="Dixie Lynn" data-lb="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w1200" data-cap="Retrato sorrindo de top branco, cabelo loiro ondulado"><figcaption>Retrato sorrindo de top branco, cabelo loiro ondulado · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Dixie Lynn</h1>
+<p class="sub">Loira sardenta do Tennessee · atriz desde 2019, das sardas premiadas ao VR</p>
+<p>Dixie Lynn nasceu em 23 de abril de 2001 nos Estados Unidos (Tennessee nas bases de dados; cidade divergente) e estreou na indústria adulta em 2019, aos 18 anos, depois de trabalhar em fast-food (KFC e Krystal). Loira de olhos azuis e sardas marcantes — venceu Most Fantastic Freckles no Spank Bank Technical Awards 2020 — construiu carreira de bookings repetidos: Mike Adriano Media, DickDrainers, Jules Jordan, Evil Angel, Tushy, Deeper, Girlsway, Brazzers e Girlfriends Films, com papel de atuação como Raver em &#x27;Wasteland Ultra&#x27; (2022). Desde 2025 os lançamentos novos são majoritariamente em VR (VRhythm e FAP VR), sem anúncio de aposentadoria.</p>
+<div class="chips"><span class="chip">🌎 americana</span><span class="chip">🎂 23 de abril de 2001</span><span class="chip">🎬 2019–presente</span><span class="chip">✨ sardas premiadas (2020)</span><span class="chip">🥽 fase VR desde 2025</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>4</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>23 de abril de 2001</dd></div><div><dt>Idade em 26/12/2026</dt><dd>25</dd></div><div><dt>Local de nascimento</dt><dd>Tennessee, EUA (divergente: Nashville nas bases × Mississippi na imprensa de 2020, criada no centro-sul do Tennessee)</dd></div><div><dt>Nacionalidade</dt><dd>americana</dd></div><div><dt>Cabelo e olhos</dt><dd>loiro (morango em algumas fichas), olhos azuis, sardas</dd></div><div><dt>Altura</dt><dd>1,57 m segundo IAFD via síntese (fichas divergem: 1,55–1,60 m)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>32C-26-36 segundo IAFD via síntese (fichas divergem)</dd></div><div><dt>Anos ativa</dt><dd>2019–presente (IAFD ainda imprime 2019–2024; lançamentos indexados até 2026)</dd></div><div><dt>Estúdios</dt><dd>Mike Adriano Media (TrueAnal/AllAnal/Swallowed), DickDrainers, Jules Jordan Video, Evil Angel, Tushy/Tushy Raw, Deeper, Girlsway, Girlfriends Films, Hustler, Penthouse, Team Skeet/BFFs, MOFOS, Reality Kings, Brazzers, Bang Bros, Lethal Hardcore, Digital Playground, WankzVR, VRhythm, FAP VR</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo/criadora de conteúdo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://allmylinks.com/dixielynn" target="_blank" rel="noopener">AllMyLinks (hub oficial divulgado) @dixielynn</a><a class="btn btn-roxo" href="https://x.com/xxxdixielynn" target="_blank" rel="noopener">X (Twitter) @xxxdixielynn</a><a class="btn btn-roxo" href="https://www.instagram.com/dixielynnx/" target="_blank" rel="noopener">Instagram @dixielynnx</a><a class="btn btn-roxo" href="https://onlyfans.com/dixielynnxxx" target="_blank" rel="noopener">OnlyFans @dixielynnxxx</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2001–2019</span>Tennessee e o balcão de fast-food</summary><div class="corpo">Nasceu em 23 de abril de 2001. As bases (TMDB/IMDb via secundárias) dão Tennessee/Nashville; a imprensa da indústria em 2020, citando representantes, dizia nascida no Mississippi e criada no centro-sul do Tennessee — divergência declarada, sem escolha. Antes do filme adulto trabalhou em fast-food, primeiro no KFC e depois no Krystal. Quem a incentivou foi uma ex-namorada que já estava na indústria, Anna Mae. Infância, escola e família não têm fonte confiável pública e ficam fora.</div></details><details class="era"><summary><span class="anos">2019–2020</span>Estreia aos 18 e contratos rápidos</summary><div class="corpo">Assinou com a AMA Modeling no verão de 2019 e a primeira cena indexada é de 16/08/2019, aos 18 anos. Em outubro saiu &#x27;Home Run Hotties&#x27; (BFFs) e em 29/12/2019 &#x27;Dixie&#x27;s First Anal&#x27; (TrueAnal). Em janeiro de 2020 a AMA anunciou exclusividade anal de 5 cenas com a Mike Adriano Media. Em julho de 2020 venceu Most Fantastic Freckles no Spank Bank Technical Awards e assinou contrato de 5 meses/5 vídeos com a DickDrainers. Estreou na WankzVR e, em dezembro, a AVN publicou seu perfil Fresh Faces (via síntese secundária).</div></details><details class="era"><summary><span class="anos">2021–2024</span>Estúdios grandes e papel de atuação</summary><div class="corpo">A lista de estúdios alargou: Evil Angel, Jules Jordan Video (&#x27;Ripe 9&#x27;, título que ela mesma indica para começar), Tushy, Deeper, Girlsway, Girlfriends Films, Hustler, Penthouse, Team Skeet, Reality Kings e Brazzers. Em 2022 interpretou Raver no longa adulto em 4 partes &#x27;Wasteland Ultra&#x27;, da Digital Playground (direção de Lea Lexis). Em janeiro de 2023 voltou à DickDrainers, estúdio com quem mais trabalhou, dizendo amar poder mostrar as sardas e ficar natural em cena.</div></details><details class="era"><summary><span class="anos">2025–presente</span>A fase VR</summary><div class="corpo">Desde 2024/2025 os lançamentos novos rareiam nos estúdios tradicionais e passam a ser majoritariamente VR, por VRhythm e FAP VR, com TeamSkeet x Lethal Hardcore e DickDrainers ainda presentes. O título indexado mais recente citado nas fontes é &#x27;Late Night Lo-fi Beats&#x27; (FAP VR, 30/06/2026). Não há anúncio de aposentadoria; o campo de anos ativa do IAFD (2019–2024) está desatualizado frente aos lançamentos.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>23/04/2001</b> — Nasce nos EUA (Tennessee nas bases; Nashville × Mississippi divergente)</button><div class="det"></div></div><div class="marco"><button><b>verão/2019</b> — Assina com a AMA Modeling</button><div class="det"></div></div><div class="marco"><button><b>16/08/2019</b> — Primeira cena indexada, aos 18 anos</button><div class="det"></div></div><div class="marco"><button><b>out/2019</b> — &#x27;Home Run Hotties&#x27; (BFFs) com Athena May e Lola Leda</button><div class="det"></div></div><div class="marco"><button><b>29/12/2019</b> — &#x27;Dixie&#x27;s First Anal&#x27; (TrueAnal)</button><div class="det"></div></div><div class="marco"><button><b>jan/2020</b> — Exclusividade de 5 cenas com Mike Adriano Media anunciada pela AMA</button><div class="det"></div></div><div class="marco"><button><b>01/07/2020</b> — Vence Most Fantastic Freckles (Spank Bank Technical Awards)</button><div class="det"></div></div><div class="marco"><button><b>jul/2020</b> — Contrato de 5 meses/5 vídeos com a DickDrainers</button><div class="det"></div></div><div class="marco"><button><b>set/2020</b> — Estreia na WankzVR com &#x27;Dickin&#x27; Dixie&#x27; (XBIZ via Muck Rack)</button><div class="det"></div></div><div class="marco"><button><b>17/12/2020</b> — Perfil Fresh Faces na AVN (via síntese secundária)</button><div class="det"></div></div><div class="marco"><button><b>2021</b> — Indicação AVN Hottest Newcomer segundo fonte secundária</button><div class="det"></div></div><div class="marco"><button><b>2022</b> — Raver em &#x27;Wasteland Ultra&#x27; (Digital Playground); cenas Brazzers e Girlfriends Films</button><div class="det"></div></div><div class="marco"><button><b>jan/2023</b> — Retorna à DickDrainers para nova cena</button><div class="det"></div></div><div class="marco"><button><b>2024</b> — Créditos Tushy Raw V67 e ShopLyfter 18 (TMDB)</button><div class="det"></div></div><div class="marco"><button><b>2025–2026</b> — Fase VR: VRhythm e FAP VR; último indexado citado em 30/06/2026</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1wgtyoSZrtHV48R7j7VHghtPwBH0Fxdzq&sz=w1200" data-cap="Retrato sorrindo de top branco, cabelo loiro ondulado"><figcaption>Retrato sorrindo de top branco, cabelo loiro ondulado</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Cp4GvBaBciomAJUkFgRmt_trYrHua8Lp&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Cp4GvBaBciomAJUkFgRmt_trYrHua8Lp&sz=w1200" data-cap="Retrato próximo com sardas e colar delicado"><figcaption>Retrato próximo com sardas e colar delicado</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=18hbDiji88jUC1yZrpXlAlf33INg4pVnR&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=18hbDiji88jUC1yZrpXlAlf33INg4pVnR&sz=w1200" data-cap="Blusa rosa canelada em ambiente interno"><figcaption>Blusa rosa canelada em ambiente interno</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1AcGEDwcp03CARkSbrltvu-mY55LDIxPN&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AcGEDwcp03CARkSbrltvu-mY55LDIxPN&sz=w1200" data-cap="Retrato de estúdio com argolas e sardas (foto TMDB)"><figcaption>Retrato de estúdio com argolas e sardas (foto TMDB)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=19X4RRlQpJqcHhWBfCXAeJL2A3kHn1LFw&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=19X4RRlQpJqcHhWBfCXAeJL2A3kHn1LFw&sz=w1200" data-cap="Vestido branco justo, corpo inteiro"><figcaption>Vestido branco justo, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Pog7GBJ8nlh-OF7lBsOU6ER6HjflSPz_&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Pog7GBJ8nlh-OF7lBsOU6ER6HjflSPz_&sz=w1200" data-cap="Vestido vermelho de alças, sorrindo"><figcaption>Vestido vermelho de alças, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1PV6SY1ZvgMRnfSl4Jqdlwx9bHLoU4Gbn&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1PV6SY1ZvgMRnfSl4Jqdlwx9bHLoU4Gbn&sz=w1200" data-cap="Blusa rosa e short jeans ajoelhada na cama"><figcaption>Blusa rosa e short jeans ajoelhada na cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iMLGP0ZNDwah1f13WkCKF5Lm_wUTAuq9&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iMLGP0ZNDwah1f13WkCKF5Lm_wUTAuq9&sz=w1200" data-cap="Camiseta rosé amarrada e short jeans escuro"><figcaption>Camiseta rosé amarrada e short jeans escuro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11kl2SRz1eyAc6GF4DxWR7CLtXqrCo5z7&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11kl2SRz1eyAc6GF4DxWR7CLtXqrCo5z7&sz=w1200" data-cap="Vestido vermelho curto de costas, salto preto"><figcaption>Vestido vermelho curto de costas, salto preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1jyH0GX7z5zgccVI_RYbm6naCoEXg-mC7&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1jyH0GX7z5zgccVI_RYbm6naCoEXg-mC7&sz=w1200" data-cap="Top lilás e short jeans, olhar por cima do ombro"><figcaption>Top lilás e short jeans, olhar por cima do ombro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15Af8QIBpjwnQzx2DTbjc5pThaDpip6wW&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15Af8QIBpjwnQzx2DTbjc5pThaDpip6wW&sz=w1200" data-cap="Biquíni colorido ajoelhada em ambiente interno"><figcaption>Biquíni colorido ajoelhada em ambiente interno</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1CgxophCeC29lf7eCpCWDJLPZLxqa7qkk&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1CgxophCeC29lf7eCpCWDJLPZLxqa7qkk&sz=w1200" data-cap="Conjunto vermelho ajoelhada de perfil"><figcaption>Conjunto vermelho ajoelhada de perfil</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Km8N-0zWla_zzdjZ7rK1Mzaq76uLgp2J&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Km8N-0zWla_zzdjZ7rK1Mzaq76uLgp2J&sz=w1200" data-cap="Top branco de mangas listradas e short roxo"><figcaption>Top branco de mangas listradas e short roxo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1WXUK8w_gxxJ2W1Gv824V4U3a8EDmasAD&sz=w600" alt="Dixie Lynn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1WXUK8w_gxxJ2W1Gv824V4U3a8EDmasAD&sz=w1200" data-cap="Lingerie rosa pink em quarto"><figcaption>Lingerie rosa pink em quarto</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Home Run Hotties (BFFs, com Athena May e Lola Leda)</b></div><div class="meta"><span class="ano">2019</span><br>Team Skeet / BFFs</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Dixie&#x27;s First Anal</b></div><div class="meta"><span class="ano">2019</span><br>TrueAnal (Mike Adriano Media)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Swallowed 34</b></div><div class="meta"><span class="ano">2019</span><br>Mike Adriano Media (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Ripe 9</b></div><div class="meta"><span class="ano">2020</span><br>Jules Jordan Video</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Swallowed 39</b></div><div class="meta"><span class="ano">2020</span><br>Mike Adriano Media (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>All Anal Affairs 2</b></div><div class="meta"><span class="ano">2020</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Cheer Squad Sleepovers 34: Tryouts</b></div><div class="meta"><span class="ano">2020</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Barely Legal 180: Roommates</b></div><div class="meta"><span class="ano">2020</span><br>Hustler (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Moms Lick Teens 27</b></div><div class="meta"><span class="ano">2020</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Dickin&#x27; Dixie (estreia WankzVR)</b></div><div class="meta"><span class="ano">2020</span><br>WankzVR</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Secret Lesbian Diaries 10</b></div><div class="meta"><span class="ano">2021</span><br>Girlfriends Films (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Swallowed 42</b></div><div class="meta"><span class="ano">2021</span><br>Mike Adriano Media (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Anal Brats 9</b></div><div class="meta"><span class="ano">2021</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Wasteland Ultra (como Raver)</b></div><div class="meta"><span class="ano">2022</span><br>Digital Playground</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Girl Scout Nookies 18</b></div><div class="meta"><span class="ano">2022</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Wet for the Nurse</b></div><div class="meta"><span class="ano">2023</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Pervy Doctor 4</b></div><div class="meta"><span class="ano">2023</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Tushy Raw V67</b></div><div class="meta"><span class="ano">2024</span><br>Tushy Raw (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>ShopLyfter 18</b></div><div class="meta"><span class="ano">2024</span><br>ShopLyfter (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Late Night Lo-fi Beats</b></div><div class="meta"><span class="ano">2026</span><br>FAP VR</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2020</b> — Spank Bank Technical Awards — Most Fantastic Freckles. VENCEU (anunciado em 01/07/2020, via síntese secundária)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2020</b> — Spank Bank Technical Awards — Most Adorable Sexual Deviant. indicada (via síntese secundária)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2020</b> — Spank Bank Technical Awards — Sloppy Head Savant of the Year. indicada (via síntese secundária; site de fã diz &#x27;venceu&#x27; — divergência declarada)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2021</b> — AVN Awards — Hottest Newcomer (Fan Award). indicada segundo fonte secundária; sem confirmação em lista oficial acessível</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Dixie?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="katie-diamonds.html"><img src="https://drive.google.com/thumbnail?id=1ssq46ziyVDq2bSSMzX03XbFOP4DEU6qd&sz=w600" alt="Katie Diamonds" loading="lazy"><b>Katie Diamonds ➜</b></a><a href="naomi-russell.html"><img src="https://drive.google.com/thumbnail?id=1E6iKz5VGrI7LjZsMGehqJuxHaNJdx6wk&sz=w600" alt="Naomi Russell" loading="lazy"><b>Naomi Russell ➜</b></a><a href="sera-ryder.html"><img src="https://drive.google.com/thumbnail?id=1wg_SzPKDKQywUmYM8Burgi7ieNKPZBth&sz=w600" alt="Sera Ryder" loading="lazy"><b>Sera Ryder ➜</b></a><a href="shaiden-rogue.html"><img src="https://drive.google.com/thumbnail?id=1to-azGrxwo4S1Qu471EohW8Z30Op28HJ&sz=w600" alt="Shaiden Rogue" loading="lazy"><b>Shaiden Rogue ➜</b></a><a href="raven-bay.html"><img src="https://drive.google.com/thumbnail?id=1fwK-7fSbZiRhA-_UCi86SRnWxHiSPsNn&sz=w600" alt="Raven Bay" loading="lazy"><b>Raven Bay ➜</b></a><a href="bangbros.html"><img src="https://drive.google.com/thumbnail?id=1WlQlG6109KOTw_29VVjkXvU-4ZNu5KzZ&sz=w600" alt="BangBros" loading="lazy"><b>BangBros ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>TMDB — Dixie Lynn (nascimento 23/04/2001, Tennessee, 85 créditos) — <a href="https://www.themoviedb.org/person/2535854-dixie-lynn?language=en-US" target="_blank" rel="noopener">https://www.themoviedb.org/person/2535854-dixie-lynn?language=en-US</a></li><li>Wikidata Q135551072 — Dixie Lynn (nascida 2001; sem artigo Wikipedia) — <a href="https://www.wikidata.org/wiki/Q135551072" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q135551072</a></li><li>DixieLynnWeb — Biography (síntese secundária com divergências declaradas) — <a href="https://dixielynnweb.com/biography/" target="_blank" rel="noopener">https://dixielynnweb.com/biography/</a></li><li>DixieLynnWeb — Career (contratos, estúdios, VR) — <a href="https://dixielynnweb.com/career/" target="_blank" rel="noopener">https://dixielynnweb.com/career/</a></li><li>DixieLynnWeb — Filmography (contagens por catálogo) — <a href="https://dixielynnweb.com/filmography/" target="_blank" rel="noopener">https://dixielynnweb.com/filmography/</a></li><li>DixieLynnWeb — FAQ (prêmio, redes, altura IAFD) — <a href="https://dixielynnweb.com/faq/" target="_blank" rel="noopener">https://dixielynnweb.com/faq/</a></li><li>Throbbs Reviews — Dixie Lynn (AVN Hottest Newcomer 2021, estúdios, X) — <a href="https://www.throbbs.reviews/throbbs-reviews/review/dixie-lynn" target="_blank" rel="noopener">https://www.throbbs.reviews/throbbs-reviews/review/dixie-lynn</a></li><li>AllTheBabes — Dixie Lynn (IAFD 238 cenas, nascimento) — <a href="https://allthebabes.com/dixie-lynn" target="_blank" rel="noopener">https://allthebabes.com/dixie-lynn</a></li><li>Xbrunch — Dixie Lynn (213 cenas 2019–2026, estúdios recentes) — <a href="https://xbrunch.com/star/853143/dixie-lynn" target="_blank" rel="noopener">https://xbrunch.com/star/853143/dixie-lynn</a></li><li>Muck Rack / XBIZ — Dixie Lynn Makes WankzVR Debut (índice) — <a href="https://muckrack.com/christopher-jeffrey/articles" target="_blank" rel="noopener">https://muckrack.com/christopher-jeffrey/articles</a></li><li>Adult Industry News — Kendra James / Girlfriends Films com Dixie Lynn (2022) — <a href="https://ainews.xxx/2022/07/26/kendra-james-stars-in-latest-girlfriends-films-vod-release/" target="_blank" rel="noopener">https://ainews.xxx/2022/07/26/kendra-james-stars-in-latest-girlfriends-films-vod-release/</a></li><li>Adult Industry News — Brazzers Damion Dayski com Dixie Lynn (2022) — <a href="https://ainews.xxx/2022/07/05/brazzers-contract-star-damion-dayski-introduces-seven-new-scenes/" target="_blank" rel="noopener">https://ainews.xxx/2022/07/05/brazzers-contract-star-damion-dayski-introduces-seven-new-scenes/</a></li><li>AllMyLinks — Dixie Lynn (hub oficial divulgado) — <a href="https://allmylinks.com/dixielynn" target="_blank" rel="noopener">https://allmylinks.com/dixielynn</a></li><li>IMDb — Ripe 9 (crédito) — <a href="https://www.imdb.com/title/tt28450982" target="_blank" rel="noopener">https://www.imdb.com/title/tt28450982</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Dixie Lynn v1.0 · Site v9.9 — 26/12/2026 00:19</footer>
+<div id="lightbox"><img id="lbImg" alt="Dixie Lynn"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Antes do filme adulto trabalhou em fast-food, primeiro no KFC e depois no Krystal, no Tennessee.", "fonte": "https://dixielynnweb.com/biography/"}, {"texto": "Quem a incentivou a entrar foi uma ex-namorada que já trabalhava na indústria, Anna Mae.", "fonte": "https://dixielynnweb.com/biography/"}, {"texto": "As sardas viraram marca registrada: venceu Most Fantastic Freckles no Spank Bank Technical Awards 2020 e diz gostar de mantê-las visíveis e ficar natural em cena.", "fonte": "https://dixielynnweb.com/faq/"}, {"texto": "Em julho de 2020 assinou contrato de 5 meses/5 vídeos com a DickDrainers; o produtor Branden Richards a chamou de 'performer fenomenal e fofa demais'.", "fonte": "https://dixielynnweb.com/biography/"}, {"texto": "Em janeiro de 2020 a AMA Modeling anunciou exclusividade anal de 5 cenas com a Mike Adriano Media, até 19 de abril.", "fonte": "https://dixielynnweb.com/career/"}, {"texto": "A AVN publicou perfil Fresh Faces dela em 17/12/2020, fotografado por J. Ellis Cox (via síntese secundária).", "fonte": "https://dixielynnweb.com/biography/"}, {"texto": "Interpretou Raver no longa adulto em 4 partes 'Wasteland Ultra' (2022), da Digital Playground, direção de Lea Lexis.", "fonte": "https://dixielynnweb.com/career/"}, {"texto": "Perguntada por onde começar a ver o trabalho dela, indicou 'Dixie's First Anal' e 'Ripe 9' (Jules Jordan Video).", "fonte": "https://dixielynnweb.com/filmography/"}, {"texto": "Os catálogos divergem na contagem: 242 cenas (Scenedex), 234 títulos IAFD com compilações, 85 créditos TMDB — unidades diferentes.", "fonte": "https://dixielynnweb.com/filmography/"}, {"texto": "Desde 2025 os lançamentos novos são majoritariamente VR (VRhythm e FAP VR); o título indexado mais recente citado é 'Late Night Lo-fi Beats' (30/06/2026). Sem anúncio de aposentadoria.", "fonte": "https://dixielynnweb.com/career/"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Em que ano Dixie Lynn nasceu?", "opcoes": ["1999", "2001", "2003", "1997"], "certa": 1}, {"pergunta": "De qual estado americano ela é?", "opcoes": ["Texas", "Flórida", "Tennessee", "Califórnia"], "certa": 2}, {"pergunta": "Onde ela trabalhava antes do filme adulto?", "opcoes": ["Fast-food (KFC e Krystal)", "Banco", "Salão de beleza", "Escritório"], "certa": 0}, {"pergunta": "Qual prêmio ela venceu em 2020?", "opcoes": ["Best New Starlet", "Most Fantastic Freckles", "Performer of the Year", "Best Actress"], "certa": 1}, {"pergunta": "Com qual agência ela assinou em 2019?", "opcoes": ["Hussie Models", "AMA Modeling", "Motley Models", "OC Modeling"], "certa": 1}, {"pergunta": "Qual personagem ela interpretou em 'Wasteland Ultra' (2022)?", "opcoes": ["Raver", "Claire", "Rosie", "Harley"], "certa": 0}, {"pergunta": "Qual título ela mesma indica para quem quer começar a ver seu trabalho, junto de 'Dixie's First Anal'?", "opcoes": ["Ripe 9", "Swallowed 34", "ShopLyfter 18", "Tushy Raw V67"], "certa": 0}, {"pergunta": "Desde 2025, os lançamentos novos dela são majoritariamente de que tipo?", "opcoes": ["Longas de atuação", "VR (realidade virtual)", "Cam ao vivo", "Clipes musicais"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=9.9">
+<script src="sprites.js?v=9.9" defer></script>
+</body>
+</html>
