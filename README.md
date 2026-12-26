@@ -1,3 +1,7 @@
+## v11.1 — 26/12/2026 03:30 — XXX: Zerella Skies
+
+Seção XXX: página nova da Zerella Skies, padrão máximo com ficha, 4 eras, 20 trabalhos/plataformas, 10 curiosidades com fonte, linha do tempo com 11 marcos, galeria com 14 fotos sem nudez explícita no Drive, quiz de 8 perguntas e cartão na XXX (89 cartões: 82 atrizes + 5 franquias + rankings + funk). Indicações Urban X 2022/2023 e AVN Fan Award 2024 declaradas sem vitória inventada; ela não está nas listas de rankings.
+
 ## v11.0 — 26/12/2026 03:27 — XXX: Reality Kings (5ª franquia)
 
 Seção XXX: página especial de franquia da Reality Kings, padrão máximo — rede de Miami Beach fundada em 2000 pela RTA/RK Netmedia, comprada pela Manwin em setembro de 2012 (depois MindGeek, hoje Aylo). 18 séries/submarcas listadas (RK Prime, Mike in Brazil — série da Popira —, Mike's Apartment, MILF Hunter, Big Naturals, CFNM Secret, We Live Together, Cum Fiesta e outras), 9 prêmios/indicações (7 vitórias AVN/XRCO entre 2009 e 2026), controvérsias públicas de 2010–2011 e da dona Aylo tratadas com fonte, 10 imagens limpas conferidas no Drive (logos, RKTV, Gina Valentina e Abella Danger em tapete vermelho, Miami Beach), 10 curiosidades, linha do tempo com 12 marcos, quiz de 10 perguntas, veja-também cruzado com Popira e as outras franquias e cartão na XXX com filtro Franquias (88 cartões: 81 atrizes + 5 franquias + rankings + funk). Lacunas declaradas: fundadores divergem entre fontes; contagens de cenas são de review/catálogo dez/2026.
