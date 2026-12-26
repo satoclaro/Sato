@@ -1,3 +1,7 @@
+## v10.8 — 26/12/2026 03:17 — XXX: Loira da Laje
+
+Seção XXX: página nova da Loira da Laje (Fernanda Abraão), padrão máximo com ficha, 4 eras, 15 trabalhos/plataformas, 10 curiosidades com fonte, linha do tempo, galeria com 13 fotos sem nudez explícita no Drive, quiz de 8 perguntas e cartão na XXX (86 cartões: 80 atrizes + 4 franquias + rankings + funk). Potira não entrou: nome ambíguo entre 3 candidatas, aguardando reconhecimento pelas fotos.
+
 ## v10.7 — 26/12/2026 03:11 — XXX: Rankings direto + drop down no fim
 
 Seção XXX: clicar em Rankings na xxx.html (botão de filtro ou cartão) abre xxx-rankings.html direto, sem cair na tela de filtro com 1 de 85 páginas. No fim da página de rankings, antes do botão Voltar ao site, menu drop down com as 25 listas troca de lista na hora e rola pro começo dela, sincronizado com as abas do topo. Subtítulo da xxx.html corrigido: 79 páginas de atrizes + 4 franquias + rankings + funk (85 no total).

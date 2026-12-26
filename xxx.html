@@ -46,14 +46,14 @@
   </div>
   <div id="xxxConteudo" hidden>
     <h1>🔞 Seção XXX</h1>
-    <p class="sub">79 páginas de atrizes + 4 franquias + rankings + galeria de funk (85 páginas no total). Página separada pra principal continuar leve.</p>
+    <p class="sub">80 páginas de atrizes + 4 franquias + rankings + galeria de funk (86 páginas no total). Página separada pra principal continuar leve.</p>
     <input id="xxxBusca" class="xxx-busca" type="search" placeholder="🔎 Buscar atriz, rankings ou funk..." aria-label="Buscar na Seção XXX">
     <div id="xxxFiltros" class="xxx-filtros"></div>
     <p id="xxxContador" class="xxx-contador"></p>
     <div id="xxxGrade" class="xxx-grade"></div>
   </div>
 </main>
-<p class="rodape">Fernando Sato - Versão 10.7 - 26/12/2026 03:11</p>
+<p class="rodape">Fernando Sato - Versão 10.8 - 26/12/2026 03:17</p>
 <script>
 // Trava: a grade (xxx.js, com os dados) só é carregada com sessão ADM ativa.
 // Sem sessão, nenhum nome/foto é montado nem baixado.
@@ -61,7 +61,7 @@
   if(sessionStorage.getItem("sato_adm")==="1"){
     document.getElementById("xxxConteudo").hidden = false;
     var s = document.createElement("script");
-    s.src = "xxx.js?v=10.7";
+    s.src = "xxx.js?v=10.8";
     document.body.appendChild(s);
   } else {
     document.getElementById("xxxTrava").hidden = false;
