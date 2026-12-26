@@ -1,0 +1,34 @@
+/* Detalhe do filme/trabalho — componente compartilhado da seção XXX.
+   Uso: cada item .filme ganha data-detalhe="id" e a página traz
+   <script type="application/json" id="detalhe-filme-data">{"itens":{...}}</script>
+   Serve para atrizes (filme/cena/plataforma) e franquias (série/lançamento).
+   Capas só limpas; verso com nudez fica fora ou vira recorte limpo declarado. */
+.filme[data-detalhe]{cursor:pointer}
+.filme[data-detalhe]:focus-visible{outline:3px solid var(--amarelo,#facc15);outline-offset:2px}
+.filme .toque-detalhe{display:block;margin-top:6px;color:var(--amarelo,#facc15);font-size:.82rem;font-weight:800}
+#detalheFilme{position:fixed;inset:0;z-index:90;display:none;background:rgba(5,2,12,.94);padding:12px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#detalheFilme.on{display:block}
+#detalheFilme .df-caixa{max-width:640px;margin:0 auto;background:var(--cartao,#1e0f3d);border:1px solid var(--roxo,#a855f7);border-radius:18px;padding:18px 16px 20px;color:var(--texto,#f7f2ff);box-shadow:0 18px 44px rgba(0,0,0,.55)}
+#detalheFilme .df-topo{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+#detalheFilme h3{margin:0;color:var(--amarelo,#facc15);font-size:1.25rem;line-height:1.25;overflow-wrap:anywhere}
+#detalheFilme .df-fechar{flex:0 0 auto;background:var(--amarelo,#facc15);color:#241433;border:0;border-radius:12px;font-weight:900;padding:11px 14px;min-height:46px;cursor:pointer;font-size:.95rem}
+#detalheFilme .df-tipo{display:inline-block;background:var(--roxo2,#7e22ce);color:#fff;border-radius:999px;padding:3px 11px;font-size:.78rem;font-weight:800;letter-spacing:.05em;margin:8px 0 4px}
+#detalheFilme .df-capas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+#detalheFilme .df-capas.uma{grid-template-columns:minmax(0,300px);justify-content:center}
+#detalheFilme figure{margin:0;text-align:center}
+#detalheFilme figure img{width:100%;max-height:420px;object-fit:contain;background:#160a2b;border-radius:14px;border:2px solid var(--borda,#4c2a85);display:block}
+#detalheFilme figcaption{color:var(--muted,#d8c9f5);font-size:.82rem;margin-top:5px}
+#detalheFilme .df-sem-capa{border:1px dashed var(--borda,#4c2a85);border-radius:14px;padding:14px;color:var(--muted,#d8c9f5);text-align:center;margin:12px 0}
+#detalheFilme dl{display:grid;grid-template-columns:1fr;gap:0;margin:10px 0}
+#detalheFilme dl div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--borda,#4c2a85)}
+#detalheFilme dt{color:var(--muted,#d8c9f5);flex:0 0 auto}
+#detalheFilme dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+#detalheFilme .df-cena{background:var(--cartao2,#2a1450);border:1px solid var(--roxo,#a855f7);border-left:5px solid var(--amarelo,#facc15);border-radius:14px;padding:13px 15px;margin:12px 0}
+#detalheFilme .df-cena b{color:var(--amarelo,#facc15)}
+#detalheFilme .df-parte{border-top:2px solid var(--borda,#4c2a85);margin-top:16px;padding-top:14px}
+#detalheFilme .df-parte h4{margin:0;color:#fff;font-size:1.08rem;overflow-wrap:anywhere}
+#detalheFilme .df-lacuna{color:var(--muted,#d8c9f5);font-size:.9rem;margin:8px 0}
+#detalheFilme .df-fonte{font-size:.85rem;color:var(--muted,#d8c9f5);word-break:break-word}
+#detalheFilme .df-fonte a{color:var(--amarelo,#facc15)}
+#detalheFilme .df-voltar{width:100%;margin-top:14px;background:var(--amarelo,#facc15);color:#241433;border:0;border-radius:12px;font-weight:900;padding:13px;min-height:50px;cursor:pointer;font-size:1rem}
+@media(max-width:430px){#detalheFilme{padding:8px}#detalheFilme .df-caixa{padding:15px 13px 17px}}
