@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Logan Sinns — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Logan Sinns: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1XoK_qEx89ONiAmxZrUga3Ju8Jkhy1o-D&sz=w900" alt="Logan Sinns" data-lb="https://drive.google.com/thumbnail?id=1XoK_qEx89ONiAmxZrUga3Ju8Jkhy1o-D&sz=w1200" data-cap="Retrato próximo, cabelo castanho longo"><figcaption>Retrato próximo, cabelo castanho longo · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Logan Sinns</h1>
+<p class="sub">Nome de cena da atriz americana Logan Lace · 1,65 m, ativa desde 2013, nichos taboo e de gestante</p>
+<p>Logan Sinns não é um ator masculino: é um dos nomes de cena da atriz adulta americana Logan Lace, nascida em 23 de outubro de 1991 (uma ficha diverge e diz 21 de outubro). Ela estreou em 2013, aos 21 anos — a primeira cena datada no catálogo Xbrunch é de 13 de setembro de 2013 — e construiu a carreira fora dos grandes estúdios, em sites de nicho como Taboo Diaries, Taboo Fantasy, Facial Abuse, Gloryhole Secrets, Nookies e Club Tug, além de DVDs da Desperate Pleasures e da Blazed Studios. Ficou conhecida também por cenas de gestante, como em &#x27;Pregnant &amp; Pounded 3&#x27; (2015). Em 2019 anunciou aposentadoria após revelar publicamente um diagnóstico de HPV-2; em 2021 anunciou o retorno com novo perfil @misslacexxx e OnlyFans. Não há prêmio pessoal registrado: a única indicação ligada a um trabalho dela é a do filme &#x27;Pregnant Taboo Fantasies 2&#x27; (2020) ao AVN 2021 de Best Niche Movie.</p>
+<div class="chips"><span class="chip">🌎 americana</span><span class="chip">🎂 23 de outubro de 1991</span><span class="chip">🎬 ativa desde 2013</span><span class="chip">🏷️ também creditada como Logan Lace</span><span class="chip">🔁 retorno em 2021 (@misslacexxx)</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>1</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Altura</dt><dd>1,65 m (5 ft 5 in, consenso; GlamFap e hwceleb dizem 1,62 m — divergência declarada)</dd></div><div><dt>Anos ativa</dt><dd>2013–presente nas fichas, com pausa/aposentadoria anunciada em 2019 e retorno anunciado em 2021; catálogo Xbrunch lista 45 cenas entre 2013 e 2026 (contagem de catálogo, não filmografia completa)</dd></div><div><dt>Cabelo e olhos</dt><dd>castanho, olhos castanhos</dd></div><div><dt>Estúdios</dt><dd>Desperate Pleasures, Blazed Studios, Taboo Diaries, Taboo Fantasy, Facial Abuse, Gloryhole Secrets, Nookies, Club Tug, GirlsGoneGyno, Ginarys Kinky Adventures, FamilyLust</dd></div><div><dt>Idade em 26/12/2026</dt><dd>35</dd></div><div><dt>Local de nascimento</dt><dd>Estados Unidos (AllTheBabes e fichas biográficas dizem Nova York, Nova York; outras só dizem EUA — divergência declarada)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>32C-28-32 (Xbrunch/AllTheBabes/GlamFap)</dd></div><div><dt>Nacionalidade</dt><dd>americana</dd></div><div><dt>Nascimento</dt><dd>23 de outubro de 1991 (consenso das fichas; hwceleb diverge: 21 de outubro de 1991)</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo fetichista e criadora de conteúdo (OnlyFans desde 2021)</dd></div><div><dt>Também creditada como</dt><dd>Logan Lace (nome principal nas fichas), Little Logan, Liliana, Samantha B; &#x27;Logan Sinns&#x27; é o crédito usado em cenas como as da Facial Abuse/FaceFucking e em &#x27;Taboo Family Affairs 4&#x27; (2014)</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://x.com/misslacexxx" target="_blank" rel="noopener">X (Twitter) @misslacexxx (perfil do retorno anunciado em 2021; confirmar se segue ativo)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1991–2014</span>Estreia aos 21 e os primeiros créditos</summary><div class="corpo">Nasceu em 23 de outubro de 1991 nos Estados Unidos. Entrou na indústria adulta em 2013, aos 21 anos — a primeira cena datada no Xbrunch é de 13 de setembro de 2013, e um post do fotógrafo J.W. Ties no DeviantArt, de agosto de 2013, já a apresentava como nova integrante da rede JWTies. Em 2014 aparece creditada como Logan Sinns em &#x27;Taboo Family Affairs 4&#x27; e como Logan Lace em &#x27;Footjob Virgins&#x27; e &#x27;The Family Way&#x27;, ano mais movimentado dela no catálogo Xbrunch (9 cenas datadas).</div></details><details class="era"><summary><span class="anos">2015–2018</span>Nicho taboo, gestante e Facial Abuse</summary><div class="corpo">Em 2015 ganhou visibilidade com cenas para a FacialAbuse.com (creditada como Logan Sinns) e com o nicho de gestante: &#x27;Pregnant &amp; Pounded 3&#x27; a anuncia aos 8 meses de gravidez, e ela também está em &#x27;9 Months of Naughtiness&#x27; e &#x27;Taboo U 2&#x27;, todos de 2015. Seguiram-se os DVDs &#x27;Taboo Family Affairs 6&#x27; (2015), &#x27;Taboo Family Fantasies 2&#x27; (2016) e &#x27;Taboo Family Affairs 11&#x27; (2018), da Blazed Studios, e muitas cenas web de taboo familiar e de óculos/colegial para Nookies, Club Tug e Gloryhole Secrets.</div></details><details class="era"><summary><span class="anos">2019–2020</span>Aposentadoria anunciada e compilação indicada ao AVN</summary><div class="corpo">Em 2019, segundo a síntese do AllTheBabes, ela anunciou no Twitter que havia contraído HPV-2 e que estava se aposentando. Mesmo assim, cenas dela seguiram sendo lançadas: &#x27;Pregnant Taboo Fantasies 2&#x27; (2020), coletânea de cenas de gestante da Desperate Pleasures com ela no elenco, foi indicada ao AVN 2021 na categoria Best Niche Movie — indicação do filme, não um prêmio pessoal dela.</div></details><details class="era"><summary><span class="anos">2021–presente</span>Retorno como criadora de conteúdo</summary><div class="corpo">Em 2021 anunciou o retorno a partir de um novo perfil, @misslacexxx, e abriu OnlyFans; em 2022 atualizou o perfil no SexyJobs, reforçando a volta. As fichas atuais a listam como ativa, com cenas datadas até 2024–2026 no Xbrunch, e a tatuagem com o nome &#x27;Logan&#x27; no peito aparece coberta por flores desde 2023, segundo o AllTheBabes.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>23/10/1991</b> — Nasce nos Estados Unidos (fichas dizem Nova York; uma diverge e dá 21/10)</button><div class="det"></div></div><div class="marco"><button><b>ago/2013</b> — Apresentada como nova modelo da rede JWTies (post de J.W. Ties no DeviantArt)</button><div class="det"></div></div><div class="marco"><button><b>13/09/2013</b> — Primeira cena datada no catálogo Xbrunch, aos 21 anos</button><div class="det"></div></div><div class="marco"><button><b>2014</b> — &#x27;Taboo Family Affairs 4&#x27; (como Logan Sinns), &#x27;Footjob Virgins&#x27; e &#x27;The Family Way&#x27;; ano mais movimentado no catálogo</button><div class="det"></div></div><div class="marco"><button><b>2015</b> — Cenas Facial Abuse como Logan Sinns; &#x27;Pregnant &amp; Pounded 3&#x27;, &#x27;9 Months of Naughtiness&#x27;, &#x27;Taboo U 2&#x27; e &#x27;Taboo Family Affairs 6&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2016</b> — &#x27;Taboo Family Fantasies 2&#x27; (Blazed Studios)</button><div class="det"></div></div><div class="marco"><button><b>2018</b> — &#x27;Taboo Family Affairs 11&#x27; (Blazed Studios)</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — Anuncia aposentadoria após revelar diagnóstico de HPV-2 (síntese AllTheBabes)</button><div class="det"></div></div><div class="marco"><button><b>2020–2021</b> — &#x27;Pregnant Taboo Fantasies 2&#x27; é indicado ao AVN 2021 de Best Niche Movie</button><div class="det"></div></div><div class="marco"><button><b>2021</b> — Anuncia retorno com @misslacexxx e abre OnlyFans</button><div class="det"></div></div><div class="marco"><button><b>2023–presente</b> — Tatuagem &#x27;Logan&#x27; do peito coberta com flores (2023); fichas a listam ativa, com cenas até 2024–2026 no catálogo</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1XoK_qEx89ONiAmxZrUga3Ju8Jkhy1o-D&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XoK_qEx89ONiAmxZrUga3Ju8Jkhy1o-D&sz=w1200" data-cap="Retrato próximo, cabelo castanho longo"><figcaption>Retrato próximo, cabelo castanho longo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=199LKNGjT8mw0rJILrjLHq7_F5qbOsAw1&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=199LKNGjT8mw0rJILrjLHq7_F5qbOsAw1&sz=w1200" data-cap="Retrato diante de fundo vermelho, tatuagem &#x27;Logan&#x27; no peito"><figcaption>Retrato diante de fundo vermelho, tatuagem &#x27;Logan&#x27; no peito</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1PiIhunbvWMO4QP4junovVvdPlm21EFr3&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1PiIhunbvWMO4QP4junovVvdPlm21EFr3&sz=w1200" data-cap="Retrato sorrindo, cabelo castanho"><figcaption>Retrato sorrindo, cabelo castanho</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1grOkWoPQnJBBenkpNvAjGaA9pDE22Hph&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1grOkWoPQnJBBenkpNvAjGaA9pDE22Hph&sz=w1200" data-cap="Vestido preto sentada no sofá de couro, tatuagem do peito já coberta com flores"><figcaption>Vestido preto sentada no sofá de couro, tatuagem do peito já coberta com flores</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1GMf46GTiqnfMzHV-xN1ncaf3QBo50S-g&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1GMf46GTiqnfMzHV-xN1ncaf3QBo50S-g&sz=w1200" data-cap="Lingerie preta rendada sentada no sofá preto"><figcaption>Lingerie preta rendada sentada no sofá preto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aAC7vZwcQFlUqh81XOUgIzpToIa1Ndpq&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aAC7vZwcQFlUqh81XOUgIzpToIa1Ndpq&sz=w1200" data-cap="Top laranja e short rosa no sofá colorido, ao lado de parceira loira"><figcaption>Top laranja e short rosa no sofá colorido, ao lado de parceira loira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1RKPai12RvUldf2mnM7F_dtHsSVS_7r7G&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RKPai12RvUldf2mnM7F_dtHsSVS_7r7G&sz=w1200" data-cap="Top laranja e short rosa sentada no sofá colorido, de frente"><figcaption>Top laranja e short rosa sentada no sofá colorido, de frente</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XyAJVwvQiis-fHLB2afCdzQTPVg2Nq2_&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XyAJVwvQiis-fHLB2afCdzQTPVg2Nq2_&sz=w1200" data-cap="Óculos grandes, camisa branca e meias até o joelho no sofá colorido"><figcaption>Óculos grandes, camisa branca e meias até o joelho no sofá colorido</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1D_4GLpIA8rFuh3Y4o4_EwGXQS9PZUdcg&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1D_4GLpIA8rFuh3Y4o4_EwGXQS9PZUdcg&sz=w1200" data-cap="Vestido amarelo de líder de torcida, de perfil no quarto"><figcaption>Vestido amarelo de líder de torcida, de perfil no quarto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1H0MzUDExx9Mwqnc0l968CiDZd9Y7nAAv&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1H0MzUDExx9Mwqnc0l968CiDZd9Y7nAAv&sz=w1200" data-cap="Vestido amarelo ao lado de parceiro sem camisa"><figcaption>Vestido amarelo ao lado de parceiro sem camisa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1iiv0ZLaA06kIQ5er_3mae-oUdOyMktqA&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1iiv0ZLaA06kIQ5er_3mae-oUdOyMktqA&sz=w1200" data-cap="Top laranja e short rosa sentada no sofá colorido"><figcaption>Top laranja e short rosa sentada no sofá colorido</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1--mOSUOiU9ph3G1PN1S05zDcfRQ_qC6_&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1--mOSUOiU9ph3G1PN1S05zDcfRQ_qC6_&sz=w1200" data-cap="Rindo e cobrindo o rosto no sofá colorido"><figcaption>Rindo e cobrindo o rosto no sofá colorido</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1S6U0XBDh1P7t8O35g2VsHmzCDExk_sAQ&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1S6U0XBDh1P7t8O35g2VsHmzCDExk_sAQ&sz=w1200" data-cap="Expressão de surpresa no sofá colorido, top laranja"><figcaption>Expressão de surpresa no sofá colorido, top laranja</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=16Lag5KMaejCBR_gXo0RzmWj5JUCS85vL&sz=w600" alt="Logan Sinns" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=16Lag5KMaejCBR_gXo0RzmWj5JUCS85vL&sz=w1200" data-cap="Óculos e camisa branca olhando para o parceiro no sofá"><figcaption>Óculos e camisa branca olhando para o parceiro no sofá</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button><button class="filtro" data-filtro="Cenas web">Cenas web</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Taboo Family Affairs 4</b></div><div class="meta"><span class="ano">2014</span><br>Blazed Studios (série; crédito como Logan Sinns no IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Footjob Virgins</b></div><div class="meta"><span class="ano">2014</span><br>Desperate Pleasures</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Family Way</b></div><div class="meta"><span class="ano">2014</span><br>estúdio não confirmado nas fontes abertas (elenco com Sadie Holmes)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Logan Lace Big Shaft Into Tight Hole</b></div><div class="meta"><span class="ano">2014</span><br>estúdio não confirmado nas fontes abertas (crédito IMDb)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Taboo U 2</b></div><div class="meta"><span class="ano">2015</span><br>Desperate Pleasures (direção de J.W. Ties)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Jerky Girls of America</b></div><div class="meta"><span class="ano">2015</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>9 Months of Naughtiness</b></div><div class="meta"><span class="ano">2015</span><br>direção de J.W. Ties (estúdio não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Taboo Family Affairs 6</b></div><div class="meta"><span class="ano">2015</span><br>Blazed Studios (direção de Mark Blaze)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Pregnant &amp; Pounded 3</b></div><div class="meta"><span class="ano">2015</span><br>Desperate Pleasures</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Taboo Family Fantasies 2</b></div><div class="meta"><span class="ano">2016</span><br>Blazed Studios (direção de Mark Blaze)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Logan Lace Big Ass Massage</b></div><div class="meta"><span class="ano">2016</span><br>cena web (listagem datada de 07/09/2016; estúdio não confirmado)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Taboo Family Affairs 11</b></div><div class="meta"><span class="ano">2018</span><br>Blazed Studios (direção de Mark Blaze)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Pregnant Taboo Fantasies 2</b></div><div class="meta"><span class="ano">2020</span><br>Desperate Pleasures (coletânea; indicada ao AVN 2021 de Best Niche Movie)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Lezdom Orgasms Sessions</b></div><div class="meta"><span class="ano">2023</span><br>cena com Miss Brat Perversions (listagem datada de 24/03/2023)</div></div><div class="filme" data-grupo="Cenas web"><div><b>Daddy&#x27;s Not Home</b></div><div class="meta"><span class="ano">s/d</span><br>Taboo Diaries (crédito como Logan Sinns; ano não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Cenas web"><div><b>It&#x27;s For The Baby Grandpa</b></div><div class="meta"><span class="ano">s/d</span><br>Taboo Diaries (ano não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Cenas web"><div><b>My Sister Got Me Pregnant Just Like I Wanted</b></div><div class="meta"><span class="ano">s/d</span><br>Taboo Diaries, com Sadie Holmes (ano não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Cenas web"><div><b>Daddy Its For The Baby</b></div><div class="meta"><span class="ano">s/d</span><br>Taboo Diaries (ano não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Cenas web"><div><b>Grandpa Loves Me Pregnant</b></div><div class="meta"><span class="ano">s/d</span><br>Taboo Diaries (ano não confirmado nas fontes abertas)</div></div><div class="filme" data-grupo="Cenas web"><div><b>Fatherhood Privileges</b></div><div class="meta"><span class="ano">s/d</span><br>FamilyLust (ano não confirmado nas fontes abertas)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2021</b> — AVN Awards — Best Niche Movie, por &#x27;Pregnant Taboo Fantasies 2&#x27; (2020), coletânea da Desperate Pleasures com Logan Lace no elenco. indicada (indicação do filme; nenhum prêmio ou indicação pessoal dela foi encontrado nas fontes abertas)</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Logan?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="callie-klein.html"><img src="https://drive.google.com/thumbnail?id=1d6UIhgPytLem9PoP5m1vtHCH15S71wFt&sz=w600" alt="Callie Klein" loading="lazy"><b>Callie Klein ➜</b></a><a href="violet-monroe.html"><img src="https://drive.google.com/thumbnail?id=1IxUBVlCXWtGe-8kdPrn5OG6i_Ey4MAUd&sz=w600" alt="Violet Monroe" loading="lazy"><b>Violet Monroe ➜</b></a><a href="velicity-von.html"><img src="https://drive.google.com/thumbnail?id=17OYZc1UZy7V34hSNhOuxuZZ-_2emrzDw&sz=w600" alt="Velicity Von" loading="lazy"><b>Velicity Von ➜</b></a><a href="cameron-canada.html"><img src="https://drive.google.com/thumbnail?id=1Di7li5CqCZLywpW20oW1zxpRR7tvbOdY&sz=w600" alt="Cameron Canada" loading="lazy"><b>Cameron Canada ➜</b></a><a href="joyce-oliveira.html"><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w600" alt="Joyce Oliveira" loading="lazy"><b>Joyce Oliveira ➜</b></a><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Xbrunch — Logan Lace (aliases Liliana/Logan Sinns/Samantha B, nascimento 23/10/1991, ativa desde 2013, primeira cena datada 13/09/2013 aos 21, 45 cenas no catálogo, altura/medidas/tatuagens, estúdios mais frequentes) — <a href="https://xbrunch.com/star/779630/logan-lace" target="_blank" rel="noopener">https://xbrunch.com/star/779630/logan-lace</a></li><li>AllTheBabes — Logan Lace (aliases Little Logan/Logan Sinns, nascimento em Nova York, estreia 2013 aos 21, FacialAbuse por volta de 2015, aposentadoria 2019 por HPV-2, retorno 2021 @misslacexxx + OnlyFans, tatuagens) — <a href="https://allthebabes.com/logan-lace" target="_blank" rel="noopener">https://allthebabes.com/logan-lace</a></li><li>GlamFap — Logan Lace (também conhecida como Logan Sinns, 11 galerias de Nookies/Club Tug/Gloryhole Secrets, altura 1,62 m divergente, medidas 32C-28-32) — <a href="https://glamfap.com/pornstar/logan-lace/" target="_blank" rel="noopener">https://glamfap.com/pornstar/logan-lace/</a></li><li>IMDb — Taboo Family Affairs 4 (2014, crédito como Logan Sinns) — <a href="https://www.imdb.com/title/tt4981252" target="_blank" rel="noopener">https://www.imdb.com/title/tt4981252</a></li><li>DeviantArt/JWTies — &#x27;Logan Lace Such A Tease&#x27; (10/08/2013, apresentação dela na rede JWTies) — <a href="https://www.deviantart.com/jwties/art/Logan-Lace-Such-A-Tease-392198242" target="_blank" rel="noopener">https://www.deviantart.com/jwties/art/Logan-Lace-Such-A-Tease-392198242</a></li><li>Kinorium — Taboo U 2 (2015, Desperate Pleasures, direção J.W. Ties, Logan Lace no elenco) — <a href="https://en.kinorium.com/12162463/" target="_blank" rel="noopener">https://en.kinorium.com/12162463/</a></li><li>Kinorium — The Family Way (2014, Logan Lace e Sadie Holmes no elenco) — <a href="https://en.kinorium.com/11017426/" target="_blank" rel="noopener">https://en.kinorium.com/11017426/</a></li><li>Kinorium — Jerky Girls of America (2015, Logan Lace no elenco) — <a href="https://en.kinorium.com/2587372/" target="_blank" rel="noopener">https://en.kinorium.com/2587372/</a></li><li>Kinorium — 9 Months of Naughtiness (2015, direção J.W. Ties, Logan Lace no elenco) — <a href="https://en.kinorium.com/11044222/" target="_blank" rel="noopener">https://en.kinorium.com/11044222/</a></li><li>Neuporno — Taboo Family Affairs 6 (2015, Blazed Studios, direção Mark Blaze, Logan Lace no elenco) — <a href="https://www.neuporno.com/video/taboo-family-affairs-6/" target="_blank" rel="noopener">https://www.neuporno.com/video/taboo-family-affairs-6/</a></li><li>TheCinova — Pregnant &amp; Pounded 3 (2015, Desperate Pleasures, Logan Lace aos 8 meses na sinopse) — <a href="https://thecinova.com/movie/pregnant-and-pounded-3-389094" target="_blank" rel="noopener">https://thecinova.com/movie/pregnant-and-pounded-3-389094</a></li><li>TheCinova — Taboo Family Affairs 11 (2018, Blazed Studios, direção Mark Blaze, Logan Lace no elenco) — <a href="https://thecinova.com/movie/taboo-family-affairs-11-1462701" target="_blank" rel="noopener">https://thecinova.com/movie/taboo-family-affairs-11-1462701</a></li><li>PerformerPedia — Pregnant Taboo Fantasies 2 (2020, Desperate Pleasures, indicada ao AVN 2021 de Best Niche Movie, Logan Lace no elenco) — <a href="https://www.performerpedia.com/en/vod/54488/pregnant-taboo-fantasies-2" target="_blank" rel="noopener">https://www.performerpedia.com/en/vod/54488/pregnant-taboo-fantasies-2</a></li><li>GlobalZoneToday — Logan Lace (nascimento 23/10/1991 nos EUA, ativa desde 2013, aliases Little Logan Lace/Logan Sinns, prêmios: nenhum, altura 1,65 m) — <a href="https://globalzonetoday.com/logan-lace/" target="_blank" rel="noopener">https://globalzonetoday.com/logan-lace/</a></li><li>hwceleb — Logan Lace (diverge: nascimento 21/10/1991 e altura 1,62 m) — <a href="https://hwceleb.com/en/person/logan-lace/" target="_blank" rel="noopener">https://hwceleb.com/en/person/logan-lace/</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Logan Sinns v1.0 · Site v10.2 — 26/12/2026 01:24</footer>
+<div id="lightbox"><img id="lbImg" alt="Logan Sinns"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "https://xbrunch.com/star/779630/logan-lace", "texto": "Logan Sinns não é um ator: é um nome de cena da atriz Logan Lace, ao lado de Little Logan, Liliana e Samantha B."}, {"fonte": "https://xbrunch.com/star/779630/logan-lace", "texto": "Nasceu em 23 de outubro de 1991 e estreou em 2013, aos 21 anos; a primeira cena datada no catálogo é de 13 de setembro de 2013."}, {"fonte": "https://www.deviantart.com/jwties/art/Logan-Lace-Such-A-Tease-392198242", "texto": "Em agosto de 2013 o fotógrafo J.W. Ties a apresentou no DeviantArt como nova integrante da rede JWTies, dizendo que ela tinha chegado cerca de um mês antes."}, {"fonte": "https://www.imdb.com/title/tt4981252", "texto": "O crédito 'Logan Sinns' aparece no IMDb em 'Taboo Family Affairs 4' (2014), enquanto os demais DVDs a creditam como Logan Lace."}, {"fonte": "https://allthebabes.com/logan-lace", "texto": "Ela ganhou atenção com cenas da FacialAbuse.com por volta de 2015, já como modelo fetichista e atriz."}, {"fonte": "https://thecinova.com/movie/pregnant-and-pounded-3-389094", "texto": "O nicho de gestante é uma marca da carreira dela: 'Pregnant & Pounded 3' (2015) a anuncia aos 8 meses de gravidez."}, {"fonte": "https://allthebabes.com/logan-lace", "texto": "Tem tatuagens bem reconhecíveis: o nome 'Logan' no peito (coberto com flores desde 2023), 'Chloe Amara' no braço direito e uma rosa grande na parte inferior esquerda da barriga, além de piercing no umbigo."}, {"fonte": "https://allthebabes.com/logan-lace", "texto": "Em 2019 anunciou no Twitter que havia contraído HPV-2 e estava se aposentando; em 2021 anunciou o retorno com o perfil @misslacexxx e abriu OnlyFans."}, {"fonte": "https://www.performerpedia.com/en/vod/54488/pregnant-taboo-fantasies-2", "texto": "A coletânea 'Pregnant Taboo Fantasies 2' (2020), com ela no elenco, foi indicada ao AVN 2021 de Best Niche Movie — a única indicação ligada a um trabalho dela nas fontes abertas."}, {"fonte": "https://glamfap.com/pornstar/logan-lace/", "texto": "As fichas divergem em detalhes: altura de 1,65 m na maioria e 1,62 m no GlamFap/hwceleb, e nascimento em Nova York em algumas fichas e só 'Estados Unidos' em outras."}]</script>
+<script type="application/json" id="quiz-data">[{"certa": 0, "opcoes": ["Logan Lace", "Samantha Saint", "Sadie Holmes", "Alyssa Hart"], "pergunta": "Logan Sinns é um nome de cena de qual atriz?"}, {"certa": 1, "opcoes": ["1985", "1991", "1996", "2000"], "pergunta": "Em que ano Logan Lace nasceu?"}, {"certa": 2, "opcoes": ["18", "19", "21", "25"], "pergunta": "Com quantos anos ela estreou na indústria adulta, em 2013?"}, {"certa": 2, "opcoes": ["Footjob Virgins", "Taboo U 2", "Taboo Family Affairs 4", "Pregnant & Pounded 3"], "pergunta": "Em qual filme de 2014 ela é creditada como Logan Sinns no IMDb?"}, {"certa": 0, "opcoes": ["Cenas de gestante", "Cenas de cosplay", "Cenas em piscina", "Cenas de massagem"], "pergunta": "Qual nicho virou uma marca da carreira dela, com 'Pregnant & Pounded 3' (2015)?"}, {"certa": 1, "opcoes": ["Contrato exclusivo com um grande estúdio", "Aposentadoria após revelar diagnóstico de HPV-2", "Mudança para a Europa", "Um prêmio no AVN"], "pergunta": "O que ela anunciou em 2019, segundo a síntese do AllTheBabes?"}, {"certa": 1, "opcoes": ["@loganlaceofficial", "@misslacexxx", "@logansinns", "@littlelogan"], "pergunta": "Com qual perfil ela anunciou o retorno em 2021?"}, {"certa": 2, "opcoes": ["Taboo Family Affairs 11", "9 Months of Naughtiness", "Pregnant Taboo Fantasies 2", "Jerky Girls of America"], "pergunta": "Qual trabalho com ela no elenco foi indicado ao AVN 2021 de Best Niche Movie?"}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.2">
+<script src="sprites.js?v=10.2" defer></script>
+</body>
+</html>

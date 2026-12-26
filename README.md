@@ -1,3 +1,7 @@
+## v10.2 — 26/12/2026 01:24 — XXX: Logan Sinns, Callie Klein e Violet Monroe
+
+Seção XXX: 3 páginas novas (Logan Sinns — nome de cena da atriz Logan Lace —, Callie Klein e Violet Monroe, pedida como Violeta Monroe), padrão máximo com ficha, história, galeria, quiz e cartões na XXX (74 cartões).
+
 ## v10.1 — 26/12/2026 00:59 — XXX: Ashli Orion, Bibi Griffo, Heather Vahn, Katie St. Ives, Samantha Saint, Alessandra Marques, Liandra Andrade e Mayara Shelson
 
 ## v10.0 — 26/12/2026 00:44 — XXX: Kira Thorn, Kristen Scott, Natalie Brooks e Rebecca Volpetti
