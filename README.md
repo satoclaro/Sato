@@ -1,3 +1,7 @@
+## v11.2 — 26/12/2026 03:52 — XXX: franquias Swallowed e Brazzers
+
+Seção XXX: páginas novas das franquias Swallowed (Mike Adriano/Your Paysite Partner desde 2016, AVN Melhor Série Oral 2022/2023, 7 séries/sites, 12 imagens) e Brazzers (Montreal desde 2004, hoje Aylo, 20 séries/submarcas, 11 imagens), padrão máximo com história, séries, prêmios, curiosidades com fonte, linha do tempo, galeria sem nudez explícita no Drive, quiz e cartões na XXX (91 cartões: 82 atrizes + 7 franquias + rankings + funk). Zerella Skies linkada nas duas (estreou nas marcas em maio/2022).
+
 ## v11.1 — 26/12/2026 03:30 — XXX: Zerella Skies
 
 Seção XXX: página nova da Zerella Skies, padrão máximo com ficha, 4 eras, 20 trabalhos/plataformas, 10 curiosidades com fonte, linha do tempo com 11 marcos, galeria com 14 fotos sem nudez explícita no Drive, quiz de 8 perguntas e cartão na XXX (89 cartões: 82 atrizes + 5 franquias + rankings + funk). Indicações Urban X 2022/2023 e AVN Fan Award 2024 declaradas sem vitória inventada; ela não está nas listas de rankings.
