@@ -1,3 +1,7 @@
+## v10.0 — 26/12/2026 00:44 — XXX: Kira Thorn, Kristen Scott, Natalie Brooks e Rebecca Volpetti
+
+Seção XXX: 4 páginas novas de atrizes (Kira Thorn, Kristen Scott, Natalie Brooks e Rebecca Volpetti), padrão máximo com ficha, história, galeria, quiz e cartões na XXX; Kristen Scott linkada nos rankings (Teens, Petite e Cosplay/Gamer).
+
 ## v9.9 — 26/12/2026 00:19 — XXX: 6 atrizes + 4 franquias
 
 Seção XXX: 6 páginas novas de atrizes (Dixie Lynn, Katie Diamonds, Naomi Russell, Sera Ryder, Shaiden Rogue e Raven Bay) e 4 páginas de franquia (BangBros, Amateur Allure, Dick Drainers e Throated), padrão máximo com ficha, história, galeria, quiz e cartões na XXX. Brandi Bar e Liliana ficaram pendentes por identidade não confirmada; Latina Abuse, Facial Abuse e BlackPayBack ficaram fora por denúncias públicas de consentimento na rede D&E Media; GagAbuse não foi identificada como franquia verificável.

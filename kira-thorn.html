@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kira Thorn — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Kira Thorn: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1IwyYmEKMAQXF5GxWJJgzbhD9cbUTUhNt&sz=w900" alt="Kira Thorn" data-lb="https://drive.google.com/thumbnail?id=1IwyYmEKMAQXF5GxWJJgzbhD9cbUTUhNt&sz=w1200" data-cap="Retrato próximo, cabelo castanho-avermelhado (foto TMDB)"><figcaption>Retrato próximo, cabelo castanho-avermelhado (foto TMDB) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Kira Thorn</h1>
+<p class="sub">Russa de 1,60 m · estreia em 2016, dos estúdios europeus às indicações ao AVN</p>
+<p>Kira Thorn nasceu em 9 de junho de 1995 na Rússia (cidade divergente nas fichas: Moscou × São Petersburgo, sem confirmação) e estreou na indústria adulta em 2016, aos 21 anos — segundo biografias secundárias, o primeiro ensaio foi para a DDF. Petite de 1,60 m, cabelo entre loiro e castanho-avermelhado, construiu a carreira entre a Europa e os EUA: Legal Porno/Gonzo, Evil Angel (com Rocco Siffredi em &#x27;Teens vs. MILFs 7&#x27;), Reality Kings, Blacked, Analized, Nubiles e LetsDoeIt. Em 2019 foi indicada a dois AVN de cena filmada fora dos EUA. As sínteses dão carreira de estúdio até 2022, mas há lançamentos indexados e material de arquivo até 2024–2026, sem anúncio de aposentadoria localizado.</p>
+<div class="chips"><span class="chip">🌎 russa</span><span class="chip">🎂 9 de junho de 1995</span><span class="chip">🎬 2016–2022 (lançamentos até 2026)</span><span class="chip">🏆 2 indicações ao AVN 2019</span><span class="chip">🇪🇺 Europa + EUA</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>4</b><span>prêmios/indicações</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nascimento</dt><dd>9 de junho de 1995</dd></div><div><dt>Idade em 26/12/2026</dt><dd>31</dd></div><div><dt>Local de nascimento</dt><dd>Rússia (cidade divergente nas fichas secundárias: Moscou × São Petersburgo; bases dão só o país)</dd></div><div><dt>Nacionalidade</dt><dd>russa</dd></div><div><dt>Também creditada como</dt><dd>Kira Thorne, Kira Torn, Zoya Glotka (Kita Thorn = erro de grafia)</dd></div><div><dt>Cabelo e olhos</dt><dd>loiro a castanho-avermelhado (varia por fase/ficha), olhos castanhos/esverdeados (hazel nas fichas)</dd></div><div><dt>Altura</dt><dd>1,60 m (consenso das fichas)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34A-23-34 nas bases (fichas divergem: 34AA-23-34 a 34-25-35)</dd></div><div><dt>Anos ativa</dt><dd>2016–2022 nas sínteses de carreira de estúdio; lançamentos indexados/material de arquivo até 2024–2026</dd></div><div><dt>Estúdios</dt><dd>DDF, Legal Porno/Gonzo, Evil Angel/Rocco Siffredi, Reality Kings, Blacked, Analized, Nubiles, LetsDoeIt, Penthouse, Karups, Private, Viv Thomas, Wicked, X-Art, Sperm Mania, Premium Bukkake, iStripper</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo/criadora de conteúdo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/kirathornonly" target="_blank" rel="noopener">OnlyFans @kirathornonly (nas fichas públicas)</a><a class="btn btn-roxo" href="https://www.instagram.com/_realkirathorn/" target="_blank" rel="noopener">Instagram @_realkirathorn (segundo biografia secundária; confirmar)</a><a class="btn btn-roxo" href="https://x.com/me_KiraThorn" target="_blank" rel="noopener">X (Twitter) @me_KiraThorn (segundo biografia secundária; confirmar)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">1995–2016</span>Rússia, antes das câmeras</summary><div class="corpo">Nasceu em 9 de junho de 1995 na Rússia. As bases (TMDB, Wikidata, Xbrunch) dão só o país; fichas secundárias divergem entre Moscou e São Petersburgo — divergência declarada, sem escolha. Infância, escola e família não têm fonte confiável pública: biografias SEO inventam universidade e patrimônio, e isso fica fora da página.</div></details><details class="era"><summary><span class="anos">2016–2017</span>Estreia aos 21 e explosão europeia</summary><div class="corpo">Estreou em 2016, aos 21 anos. O Eurobabeindex já registra créditos dela em outubro de 2016, o Scenedex data a estreia em 30/10/2016 e o Xbrunch a primeira cena datada em 05/11/2016. Segundo biografias secundárias, o primeiro ensaio foi para a DDF, seguido de Legal Porno, Penthouse e Karups. 2017 foi o ano mais movimentado nos catálogos (71 títulos no Scenedex, 27 cenas datadas no Xbrunch), com &#x27;Teens vs MILFs 6&#x27;, &#x27;Punish Me 3&#x27; e &#x27;Make Me Squirt&#x27;.</div></details><details class="era"><summary><span class="anos">2018–2020</span>Evil Angel, AVN e os estúdios americanos</summary><div class="corpo">Em 2018 saiu &#x27;Teens vs. MILFs 7&#x27; (Rocco Siffredi/Evil Angel) e &#x27;Tight Ass Teens 2&#x27; (Colette) — as duas cenas foram indicadas ao AVN 2019 nas categorias de cena filmada fora dos EUA. Vieram ainda &#x27;Filthy DPs&#x27; (Evil Angel), &#x27;Blacked Raw V18&#x27; (2019), &#x27;Fucking with Friends&#x27; (Reality Kings), &#x27;Backdoor Beauties 6&#x27; e &#x27;Anal Fantasies 7&#x27; (Analized/Girlfriends Films, 2020). Sínteses secundárias atribuem a ela Spank Bank Awards em 2019 e 2020, sem confirmação em lista oficial acessível.</div></details><details class="era"><summary><span class="anos">2021–presente</span>Ritmo menor e material de arquivo</summary><div class="corpo">Depois de 2020 os lançamentos novos rareiam nos catálogos (5–8 títulos/ano no Scenedex em 2020–2022). As sínteses fecham a carreira de estúdio em 2022 e uma biografia secundária fala em aposentadoria nesse ano, mas não há anúncio dela localizado — e seguem saindo compilações e material de arquivo creditado a ela até 2024–2026, além de presença em plataforma de criadora (OnlyFans @kirathornonly nas fichas).</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>09/06/1995</b> — Nasce na Rússia (cidade divergente nas fichas)</button><div class="det"></div></div><div class="marco"><button><b>out/2016</b> — Primeiros créditos registrados (Eurobabeindex); estreia datada em 30/10/2016 (Scenedex), aos 21 anos</button><div class="det"></div></div><div class="marco"><button><b>2016</b> — Primeiro ensaio para a DDF, segundo biografias secundárias; &#x27;Wanderlust 3&#x27; no TMDB</button><div class="det"></div></div><div class="marco"><button><b>2017</b> — Ano mais movimentado: &#x27;Teens vs MILFs 6&#x27;, &#x27;Punish Me 3&#x27;, &#x27;Make Me Squirt&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2018</b> — &#x27;Teens vs. MILFs 7&#x27; (Evil Angel) e &#x27;Tight Ass Teens 2&#x27; (Colette)</button><div class="det"></div></div><div class="marco"><button><b>jan/2019</b> — Duas indicações ao AVN 2019 (cenas filmadas fora dos EUA)</button><div class="det"></div></div><div class="marco"><button><b>2019</b> — &#x27;Blacked Raw V18&#x27; e Spank Bank Awards segundo síntese secundária</button><div class="det"></div></div><div class="marco"><button><b>2020</b> — &#x27;Anal Fantasies 7&#x27; (Analized), &#x27;Fucking with Friends 12&#x27;, &#x27;Backdoor Beauties 6&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2021</b> — &#x27;Mortal Sin: Circus of Perversion&#x27; (TMDB); ritmo de lançamentos cai</button><div class="det"></div></div><div class="marco"><button><b>2022</b> — Fim da carreira de estúdio nas sínteses; &#x27;Proxy&#x27;s DP Nation&#x27; e &#x27;Anal Destruction 10&#x27;</button><div class="det"></div></div><div class="marco"><button><b>2024–2026</b> — Compilações e material de arquivo creditados a ela seguem saindo; sem anúncio de aposentadoria localizado</button><div class="det"></div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1IwyYmEKMAQXF5GxWJJgzbhD9cbUTUhNt&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1IwyYmEKMAQXF5GxWJJgzbhD9cbUTUhNt&sz=w1200" data-cap="Retrato próximo, cabelo castanho-avermelhado (foto TMDB)"><figcaption>Retrato próximo, cabelo castanho-avermelhado (foto TMDB)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1KPd6j_qQtM230XG9OexvEVZwxJaRAuLd&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1KPd6j_qQtM230XG9OexvEVZwxJaRAuLd&sz=w1200" data-cap="Retrato loiro com orquídeas roxas ao fundo"><figcaption>Retrato loiro com orquídeas roxas ao fundo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1OVSaYJBTSHca5nuOZjjio3oasyf_RU1t&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1OVSaYJBTSHca5nuOZjjio3oasyf_RU1t&sz=w1200" data-cap="Top rosa e short turquesa, sorrindo"><figcaption>Top rosa e short turquesa, sorrindo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1n4zpDBbkg92yb0Dr0nFI4InxzCUXdEif&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1n4zpDBbkg92yb0Dr0nFI4InxzCUXdEif&sz=w1200" data-cap="Regata cinza e short jeans de bandeira, de costas ao ar livre"><figcaption>Regata cinza e short jeans de bandeira, de costas ao ar livre</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1naMW3VHluHhBfQF-YWj_U_Q0m_fZqJVL&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1naMW3VHluHhBfQF-YWj_U_Q0m_fZqJVL&sz=w1200" data-cap="Vestido vermelho com renda preta, mãos na cintura"><figcaption>Vestido vermelho com renda preta, mãos na cintura</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-Pzc0OADeICReej4FlyOromigJUzSdNF&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-Pzc0OADeICReej4FlyOromigJUzSdNF&sz=w1200" data-cap="Vestido coral justo de perfil, gargantilha preta"><figcaption>Vestido coral justo de perfil, gargantilha preta</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13JnguYG5wYjvDAkEK8s44zozJYqMx6MT&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13JnguYG5wYjvDAkEK8s44zozJYqMx6MT&sz=w1200" data-cap="Vestido coral curto sentada no sofá, salto branco"><figcaption>Vestido coral curto sentada no sofá, salto branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=10OdS10PrsdTjkki8IsLf3ZN4qlXJxZiy&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=10OdS10PrsdTjkki8IsLf3ZN4qlXJxZiy&sz=w1200" data-cap="Vestido branco decotado na porta, mão no cabelo"><figcaption>Vestido branco decotado na porta, mão no cabelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1KCurIhOX-a3ZgyVBM8fE9VsCpKqywU3N&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1KCurIhOX-a3ZgyVBM8fE9VsCpKqywU3N&sz=w1200" data-cap="Top preto de alças diante de biombo de madeira"><figcaption>Top preto de alças diante de biombo de madeira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=13kNYwCTEvmH44rL8v4HTOQqjPDx1WvW-&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=13kNYwCTEvmH44rL8v4HTOQqjPDx1WvW-&sz=w1200" data-cap="Blusa branca curta e short jeans claro"><figcaption>Blusa branca curta e short jeans claro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1MtP__u8boVVcXY78khIJaVTpKTe4D8f9&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1MtP__u8boVVcXY78khIJaVTpKTe4D8f9&sz=w1200" data-cap="Regata cinza ao ar livre, retrato próximo"><figcaption>Regata cinza ao ar livre, retrato próximo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11EgyL4VOWNMt9EuXoJ-GBPEdzwEA47zd&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11EgyL4VOWNMt9EuXoJ-GBPEdzwEA47zd&sz=w1200" data-cap="Retrato loiro platina em fundo branco"><figcaption>Retrato loiro platina em fundo branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1tuvlE-Hm7si4PoaRyZ1bUIQrHTnPU3Le&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1tuvlE-Hm7si4PoaRyZ1bUIQrHTnPU3Le&sz=w1200" data-cap="Top preto brilhante decotado, retrato de estúdio"><figcaption>Top preto brilhante decotado, retrato de estúdio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1tsM8IzLNjQ1ocj_RHoq07jbFKpMmPiZq&sz=w600" alt="Kira Thorn" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1tsM8IzLNjQ1ocj_RHoq07jbFKpMmPiZq&sz=w1200" data-cap="Conjunto listrado bege de gola alta, corpo inteiro"><figcaption>Conjunto listrado bege de gola alta, corpo inteiro</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Wanderlust 3</b></div><div class="meta"><span class="ano">2016</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Make Me Squirt</b></div><div class="meta"><span class="ano">2017</span><br>Doghouse Digital (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Teens vs MILFs 6</b></div><div class="meta"><span class="ano">2017</span><br>Rocco Siffredi / Evil Angel (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Punish Me 3</b></div><div class="meta"><span class="ano">2017</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>FantASStic DP 10</b></div><div class="meta"><span class="ano">2017</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Naughty Students</b></div><div class="meta"><span class="ano">2017</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Teens vs MILFs 7</b></div><div class="meta"><span class="ano">2018</span><br>Rocco Siffredi / Evil Angel</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Tight Ass Teens 2</b></div><div class="meta"><span class="ano">2018</span><br>Colette / Adult Source (cena indicada ao AVN 2019)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Filthy DPs</b></div><div class="meta"><span class="ano">2018</span><br>Evil Angel (direção de Proxy Paige)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Foot Art 8</b></div><div class="meta"><span class="ano">2018</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Blacked Raw V18</b></div><div class="meta"><span class="ano">2019</span><br>Blacked / Blacked Raw</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Fucking with Friends 10</b></div><div class="meta"><span class="ano">2019</span><br>Reality Kings (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Backdoor Beauties 6</b></div><div class="meta"><span class="ano">2020</span><br>Babes (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Fucking with Friends 12</b></div><div class="meta"><span class="ano">2020</span><br>Reality Kings</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Rocco&#x27;s Intimate Castings 40</b></div><div class="meta"><span class="ano">2020</span><br>Rocco Siffredi / Evil Angel (pela série; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Cherished Angels 2</b></div><div class="meta"><span class="ano">2020</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Anal Fantasies 7</b></div><div class="meta"><span class="ano">2020</span><br>Analized / Girlfriends Films</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Mortal Sin: Circus of Perversion</b></div><div class="meta"><span class="ano">2021</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Proxy&#x27;s DP Nation</b></div><div class="meta"><span class="ano">2022</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Anal Destruction 10</b></div><div class="meta"><span class="ano">2022</span><br>estúdio não confirmado nas fontes abertas (crédito TMDB)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — AVN Awards — Best Foreign-Shot Anal Sex Scene, por &#x27;Tight Ass Teens 2&#x27; (Colette/Adult Source), com Angelo Godshack. indicada (lista de indicados reproduzida em preview da época)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — AVN Awards — Best Foreign-Shot Group Sex Scene, por &#x27;Teens vs. MILFs 7&#x27; (Rocco Siffredi/Evil Angel). indicada (lista de indicados reproduzida em preview da época)</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Spank Bank Awards — European Enchantress of the Year e Gangbanged Girl of the Year. VENCEU segundo síntese secundária (texto copiado de bases tipo Babepedia/Freeones); sem confirmação em lista oficial acessível</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2020</b> — Spank Bank Awards — Two Hot Dogs in a Hallway (Double Anal Performer of the Year). VENCEU segundo a mesma síntese secundária; sem confirmação em lista oficial acessível</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Kira?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="kristen-scott.html"><img src="https://drive.google.com/thumbnail?id=18HuqFTZ-W6o1UteZUATv80pgJSOaFTb7&sz=w600" alt="Kristen Scott" loading="lazy"><b>Kristen Scott ➜</b></a><a href="natalie-brooks.html"><img src="https://drive.google.com/thumbnail?id=1FALpH-r9uAqdWvJmAjiBOcmyeh6lw3ir&sz=w600" alt="Natalie Brooks" loading="lazy"><b>Natalie Brooks ➜</b></a><a href="rebecca-volpetti.html"><img src="https://drive.google.com/thumbnail?id=1J9CV44A9HOzgAsQZkpm2QO4xOYllHlFC&sz=w600" alt="Rebecca Volpetti" loading="lazy"><b>Rebecca Volpetti ➜</b></a><a href="velicity-von.html"><img src="https://drive.google.com/thumbnail?id=17OYZc1UZy7V34hSNhOuxuZZ-_2emrzDw&sz=w600" alt="Velicity Von" loading="lazy"><b>Velicity Von ➜</b></a><a href="cameron-canada.html"><img src="https://drive.google.com/thumbnail?id=1Di7li5CqCZLywpW20oW1zxpRR7tvbOdY&sz=w600" alt="Cameron Canada" loading="lazy"><b>Cameron Canada ➜</b></a><a href="joyce-oliveira.html"><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w600" alt="Joyce Oliveira" loading="lazy"><b>Joyce Oliveira ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>TMDB — Kira Thorn (nascimento 09/06/1995, Rússia, 55 créditos, aliases Kira Torn/Thorne) — <a href="http://www.themoviedb.org/person/1874177" target="_blank" rel="noopener">http://www.themoviedb.org/person/1874177</a></li><li>Wikidata Q132526742 — Kira Thorn (atriz russa nascida em 1995; sem artigo Wikipedia) — <a href="https://www.wikidata.org/wiki/Q132526742" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Q132526742</a></li><li>Xbrunch — Kira Thorn (82 cenas 2016–2026, estreia datada 05/11/2016, estúdios, altura/medidas) — <a href="https://xbrunch.com/star/588081/kira-thorn" target="_blank" rel="noopener">https://xbrunch.com/star/588081/kira-thorn</a></li><li>AllTheBabes — Kira Thorn (ativa 2016–2022, estúdios Reality Kings/Wicked/X-Art/Private/Viv Thomas) — <a href="https://allthebabes.com/kira-thorn" target="_blank" rel="noopener">https://allthebabes.com/kira-thorn</a></li><li>Scenedex — Kira Thorn (205 títulos, estreia 30/10/2016 aos 21, títulos por ano) — <a href="https://scenedex.org/en/vs?a=kira-thorn&amp;b=rocco-sardo" target="_blank" rel="noopener">https://scenedex.org/en/vs?a=kira-thorn&amp;b=rocco-sardo</a></li><li>Door Flies Open — preview AVN 2019 (indicadas: Tight Ass Teens 2 e Teens vs. MILFs 7) — <a href="https://doorfliesopen.com/2019/01/22/your-2019-avn-awards-preview-acting-categories/" target="_blank" rel="noopener">https://doorfliesopen.com/2019/01/22/your-2019-avn-awards-preview-acting-categories/</a></li><li>Telegraph / Top Russian Porn Stars — síntese secundária (Spank Bank 2019/2020, medidas; texto de bases) — <a href="https://telegra.ph/Top-Russian-Porn-Stars-02-12" target="_blank" rel="noopener">https://telegra.ph/Top-Russian-Porn-Stars-02-12</a></li><li>BabeWiki — Kira Thorn (aliases, Legal Porno/Gonzo, OnlyFans kirathornonly) — <a href="https://babewiki.com/performer/kira-thorn" target="_blank" rel="noopener">https://babewiki.com/performer/kira-thorn</a></li><li>BollywoodDadi — biografia secundária (primeiro ensaio DDF; Legal Porno, Penthouse, Karups) — <a href="https://english.bollywooddadi.com/kira-thorn-biography-age-images-height-net-worth" target="_blank" rel="noopener">https://english.bollywooddadi.com/kira-thorn-biography-age-images-height-net-worth</a></li><li>TheCityCeleb — biografia secundária (Nubiles/LetsDoeIt, aposentadoria 2022, redes @_realkirathorn/@me_KiraThorn) — <a href="https://www.thecityceleb.com/biography/celebrity/actress/kira-thorn-biography-films-age-net-worth-siblings-parents-height-tv-series-partner/" target="_blank" rel="noopener">https://www.thecityceleb.com/biography/celebrity/actress/kira-thorn-biography-films-age-net-worth-siblings-parents-height-tv-series-partner/</a></li><li>Eurobabeindex — changelog 2016-10 (créditos já em out/2016: DP Fanatics, Brutal Dildos) — <a href="https://www.usbabeindex.com/sbandoindex/eurobabe_log2016-10.html" target="_blank" rel="noopener">https://www.usbabeindex.com/sbandoindex/eurobabe_log2016-10.html</a></li><li>Eurobabeindex — changelog 2018-03 (Teens VS MILFS 7, Evil Angel) — <a href="https://www.usbabeindex.com/sbandoindex/eurobabe_log2018-03.html" target="_blank" rel="noopener">https://www.usbabeindex.com/sbandoindex/eurobabe_log2018-03.html</a></li><li>EMM Network — Anal Fantasies 7 (Analized/Girlfriends Films, com Layla Price, August Taylor e Lexi Lore) — <a href="https://emmnetwork.com/tag/emmnetwork-com/" target="_blank" rel="noopener">https://emmnetwork.com/tag/emmnetwork-com/</a></li><li>Trending Models — Kira Thorn (aliases incl. Kita Thorn/Zoya Glotka, altura) — <a href="https://trendingmodels.com/profile/kira-thorn" target="_blank" rel="noopener">https://trendingmodels.com/profile/kira-thorn</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Kira Thorn v1.0 · Site v10.0 — 26/12/2026 00:44</footer>
+<div id="lightbox"><img id="lbImg" alt="Kira Thorn"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"texto": "Nasceu em 9 de junho de 1995 na Rússia — mesmo dia de aniversário de Belle Knox e Samantha Strong, segundo o catálogo Xbrunch.", "fonte": "https://xbrunch.com/star/588081/kira-thorn"}, {"texto": "Estreou em 2016, aos 21 anos; a primeira cena datada do catálogo Xbrunch é de 5 de novembro de 2016, e 2017 foi o ano mais movimentado (27 cenas datadas).", "fonte": "https://xbrunch.com/star/588081/kira-thorn"}, {"texto": "Também é creditada como Kira Thorne, Kira Torn e Zoya Glotka; 'Kita Thorn' aparece como erro de grafia de estúdio.", "fonte": "https://xbrunch.com/star/588081/kira-thorn"}, {"texto": "Segundo biografias secundárias, o primeiro ensaio foi para a DDF; depois vieram Legal Porno, Penthouse e Karups, entre outros.", "fonte": "https://english.bollywooddadi.com/kira-thorn-biography-age-images-height-net-worth"}, {"texto": "Em 2019 foi indicada a dois AVN de cena filmada fora dos EUA: 'Tight Ass Teens 2' e 'Teens vs. MILFs 7', esta com Rocco Siffredi.", "fonte": "https://doorfliesopen.com/2019/01/22/your-2019-avn-awards-preview-acting-categories/"}, {"texto": "Trabalhou com estúdios europeus e americanos: Legal Porno/Gonzo, Evil Angel, Reality Kings, Blacked, Analized, Nubiles, LetsDoeIt, Private e Viv Thomas, entre outros.", "fonte": "https://allthebabes.com/kira-thorn"}, {"texto": "Os catálogos divergem muito na contagem: 205 títulos no Scenedex, 82 cenas no Xbrunch e 55 créditos no TMDB — unidades e coberturas diferentes.", "fonte": "https://scenedex.org/en/vs?a=kira-thorn&b=rocco-sardo"}, {"texto": "A parceira de cena mais frequente no catálogo Xbrunch é Gina Gerson.", "fonte": "https://xbrunch.com/star/588081/kira-thorn"}, {"texto": "Não tem artigo na Wikipedia — só o item Wikidata Q132526742, sem sitelinks, criado em 2025.", "fonte": "https://www.wikidata.org/wiki/Q132526742"}, {"texto": "As fichas divergem sobre o fim da carreira: 2016–2022 nas sínteses, mas há lançamentos indexados e material de arquivo até 2024–2026, sem anúncio de aposentadoria localizado.", "fonte": "https://allthebabes.com/kira-thorn"}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual país é Kira Thorn?", "opcoes": ["Ucrânia", "Rússia", "Polônia", "República Tcheca"], "certa": 1}, {"pergunta": "Em que ano ela nasceu?", "opcoes": ["1992", "1998", "1995", "2000"], "certa": 2}, {"pergunta": "Com que idade ela estreou, em 2016?", "opcoes": ["18 anos", "21 anos", "25 anos", "19 anos"], "certa": 1}, {"pergunta": "Qual destes é um nome alternativo dela nos créditos?", "opcoes": ["Zoya Glotka", "Kira Noir", "Kira Queen", "Kyra Banx"], "certa": 0}, {"pergunta": "Segundo biografias secundárias, para qual estúdio foi o primeiro ensaio dela?", "opcoes": ["Brazzers", "DDF", "Digital Playground", "Bang Bros"], "certa": 1}, {"pergunta": "Quantas indicações ao AVN 2019 ela teve?", "opcoes": ["Nenhuma", "Uma", "Duas", "Cinco"], "certa": 2}, {"pergunta": "'Teens vs. MILFs 7' (2018) é de qual estúdio/diretor?", "opcoes": ["Rocco Siffredi / Evil Angel", "Jules Jordan Video", "Tushy", "Girlsway"], "certa": 0}, {"pergunta": "Qual foi o ano mais movimentado da carreira dela nos catálogos?", "opcoes": ["2016", "2017", "2020", "2022"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.0">
+<script src="sprites.js?v=10.0" defer></script>
+</body>
+</html>
