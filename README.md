@@ -1,3 +1,7 @@
+## v10.6 — 26/12/2026 02:57 — XXX: Kau Martini
+
+Seção XXX: página nova da Kau Martini (@kaumartini, pedida como Kauani Martini e confirmada pelo Fernando pelas fotos), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (85 cartões); busca por "Kauani Martini" também encontra o cartão.
+
 ## v10.5 — 26/12/2026 02:51 — XXX: 8 brasileiras
 
 Seção XXX: 8 páginas novas padrão máximo — Rubiane Damasceno, Valentina Ferraz, Ani Rocha, Mulher Jaca, Mulher Melão, Nicole Bahls, Stephanie Silveira e Renata Banhara (84 cartões); Mulher Melão linkada nos rankings (Criadoras #16).
