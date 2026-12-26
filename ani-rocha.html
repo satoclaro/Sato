@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ani Rocha — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Ani Rocha: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w900" alt="Ani Rocha" data-lb="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w1200" data-cap="Lingerie vermelha de renda com rosas, foto de perfil do OnlyFans"><figcaption>Lingerie vermelha de renda com rosas, foto de perfil do OnlyFans · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Ani Rocha</h1>
+<p class="sub">Piauiense de Teresina · influencer, DJ e dançarina · criadora sensual no OnlyFans (@aanirocha), sem pornografia declarada</p>
+<p>Ani Rocha é uma influencer brasileira nascida em Teresina (PI) em 1999, também DJ e dançarina. Começou nas redes em 2019, ainda em Teresina, com moda sensual, beleza, dança e estilo de vida, e depois se mudou para o Rio de Janeiro (fontes citam Rio e Niterói). No OnlyFans, onde usa o @aanirocha, ela mesma descreve o material como sensual, mas não pornográfico — ensaios com peças íntimas e roupas de banho. Não é atriz de estúdio: não há filmografia de produtoras documentada, e catálogos estrangeiros que a rotulam como &#x27;porn&#x27; divergem da descrição dela e da imprensa brasileira. A página registra o que é verificável e declara as divergências.</p>
+<div class="chips"><span class="chip">🌎 brasileira (Teresina, PI)</span><span class="chip">🎂 nascida em 1999</span><span class="chip">🎬 influencer desde 2019</span><span class="chip">🔥 morena, tatuada</span><span class="chip">🎧 DJ e dançarina</span><span class="chip">📸 OnlyFans @aanirocha</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>6</b><span>trabalhos de destaque</span></div><div class="stat"><b>935</b><span>posts no OnlyFans (catálogo)</span></div><div class="stat"><b>7</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nome público</dt><dd>Ani Rocha; nas redes e no OnlyFans, @aanirocha (conta reserva citada em 2021: @aanirocha2)</dd></div><div><dt>Nascimento</dt><dd>1999, em Teresina, Piauí (dia/mês não localizados em fonte confiável)</dd></div><div><dt>Idade em 26/12/2026</dt><dd>26 ou 27 anos (só o ano de nascimento é público)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Base</dt><dd>mudou-se para o estado do Rio de Janeiro; Remessa Online cita Niterói, matéria de 2021 cita Rio de Janeiro — divergência declarada</dd></div><div><dt>Profissões</dt><dd>influencer, modelo sensual, DJ e dançarina</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelos castanhos longos (com mechas claras em várias fotos), olhos castanhos; tatuagens visíveis nos braços/mãos</dd></div><div><dt>Estreia pública</dt><dd>2019, como influencer no Instagram, ainda morando em Teresina (aos ~20 anos; maioridade confirmada pelo ano de nascimento, 1999)</dd></div><div><dt>OnlyFans</dt><dd>@aanirocha, assinatura de US$ 12/mês nas fontes de 2024–2026; entrada na plataforma catalogada em março de 2021 por um agregador</dd></div><div><dt>Tipo de conteúdo</dt><dd>ensaios sensuais com lingerie e roupa de banho; ela declara &#x27;material sensual, mas não pornográfico&#x27;</dd></div><div><dt>Agência</dt><dd>onlyU, segundo a Remessa Online (2024), para gestão do OnlyFans</dd></div><div><dt>Prêmios</dt><dd>nenhum prêmio documentado nas fontes consultadas</dd></div><div><dt>Redes oficiais</dt><dd>Instagram e X @aanirocha e OnlyFans @aanirocha, citados por fontes públicas</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/aanirocha/" target="_blank" rel="noopener">Instagram @aanirocha</a><a class="btn btn-roxo" href="https://twitter.com/aanirocha" target="_blank" rel="noopener">X @aanirocha</a><a class="btn btn-roxo" href="https://onlyfans.com/aanirocha" target="_blank" rel="noopener">OnlyFans @aanirocha</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2019–2020</span>Começo em Teresina</summary><div class="corpo">Ani começa como influencer em 2019, ainda em Teresina, postando fotos e vídeos do dia a dia, dança e moda sensual no Instagram. O crescimento rápido de seguidores é o que as matérias da época registram; vídeos de dança de funk com o nome dela circulam no YouTube desde esse período.</div></details><details class="era"><summary><span class="anos">2021</span>Mudança para o Rio e OnlyFans</summary><div class="corpo">Em julho de 2021, uma matéria já a apresenta morando no Rio de Janeiro e crescendo no Instagram (@aanirocha e @aanirocha2), destacando que ela adora dançar e que não esconde a cicatriz de um acidente sofrido aos 16 anos. Um catálogo de criadoras marca a entrada dela no OnlyFans em março de 2021.</div></details><details class="era"><summary><span class="anos">2022–2024</span>Consolidação como criadora</summary><div class="corpo">A Remessa Online situa a mudança para o Rio em 2022 para seguir a carreira de influencer (a data diverge da matéria de 2021) e, em fevereiro de 2024, registra 132 mil seguidores no Instagram, mais de 48 mil no X, assinatura de US$ 12 no OnlyFans e agenciamento pela onlyU. O conteúdo é descrito como ensaios sensuais, sem pornografia.</div></details><details class="era"><summary><span class="anos">2025–hoje</span>Catálogo grande, perfil discreto</summary><div class="corpo">Agregadores de 2026 contam cerca de 935 posts, 1.200 imagens e 85 vídeos no OnlyFans, com curtidas na casa de 7–8 mil — números de catálogo, não oficiais. Não há entrevista recente, prêmio ou trabalho de estúdio documentado; a presença pública segue nas redes e na plataforma de assinatura.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>1999</b> — Nasce em Teresina, Piauí</button><div class="det">Ano e cidade registrados pela Remessa Online; dia/mês não localizados.</div></div><div class="marco"><button><b>~2015</b> — Acidente aos 16 anos</button><div class="det">Deixou uma cicatriz que ela afirma não esconder (matéria de 2021). Ano calculado a partir da idade citada.</div></div><div class="marco"><button><b>2019</b> — Começa como influencer</button><div class="det">Instagram, ainda em Teresina: dia a dia, dança e moda sensual.</div></div><div class="marco"><button><b>03/2021</b> — Entrada no OnlyFans</button><div class="det">Data catalogada por agregador de criadoras; perfil @aanirocha.</div></div><div class="marco"><button><b>07/2021</b> — Matéria a apresenta no Rio</button><div class="det">JornalWebDigital: nascida em Teresina, morando no Rio, crescendo no Instagram.</div></div><div class="marco"><button><b>2022</b> — Mudança para o Rio (outra fonte)</button><div class="det">Remessa Online situa a mudança em 2022 — diverge da matéria de 2021.</div></div><div class="marco"><button><b>02/2024</b> — 132 mil no Instagram</button><div class="det">Remessa Online registra seguidores, US$ 12 de assinatura e agência onlyU.</div></div><div class="marco"><button><b>2024</b> — Base citada em Niterói</button><div class="det">A mesma fonte cita Niterói (RJ) como moradia atual.</div></div><div class="marco"><button><b>2025</b> — Perfil segue ativo</button><div class="det">Matéria atualizada em fevereiro de 2025 mantém os dados centrais.</div></div><div class="marco"><button><b>2026</b> — Acervo catalogado</button><div class="det">Agregadores contam ~935 posts no OnlyFans; sem prêmio ou estúdio documentado.</div></div><div class="marco"><button><b>hoje</b> — Criadora, não atriz de estúdio</button><div class="det">Presença nas redes e na assinatura; conteúdo declarado sensual, não pornográfico.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (7 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w1200" data-cap="Lingerie vermelha de renda com rosas, foto de perfil do OnlyFans"><figcaption>Lingerie vermelha de renda com rosas, foto de perfil do OnlyFans</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1TCBiKB-NJJHSDhichx-pOaY_DMZShe1F&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1TCBiKB-NJJHSDhichx-pOaY_DMZShe1F&sz=w1200" data-cap="Lingerie azul-clara de renda, ajoelhada na cama diante da janela"><figcaption>Lingerie azul-clara de renda, ajoelhada na cama diante da janela</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1oLx6VrFXk13qgqF7yqxHPXp-ppOX8bhq&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1oLx6VrFXk13qgqF7yqxHPXp-ppOX8bhq&sz=w1200" data-cap="Biquíni laranja na praia, de costas olhando para a câmera"><figcaption>Biquíni laranja na praia, de costas olhando para a câmera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=15Yxk6F_9zfaIVO4lLvqHY-XTo8HHsTVm&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=15Yxk6F_9zfaIVO4lLvqHY-XTo8HHsTVm&sz=w1200" data-cap="Biquíni rosa em espreguiçadeira, área externa com vegetação"><figcaption>Biquíni rosa em espreguiçadeira, área externa com vegetação</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1E7OGssRkcyBTziofJEfPVQnNVjQdEqfO&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1E7OGssRkcyBTziofJEfPVQnNVjQdEqfO&sz=w1200" data-cap="Top estampado e legging preta na areia, apoiada em poste de madeira"><figcaption>Top estampado e legging preta na areia, apoiada em poste de madeira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=10w7GLf4FysWKWE_vKTn3A2dvEeXOJ5ov&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=10w7GLf4FysWKWE_vKTn3A2dvEeXOJ5ov&sz=w1200" data-cap="Top preto brilhante e gargantilha em ambiente de festa"><figcaption>Top preto brilhante e gargantilha em ambiente de festa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1dcaRbfc6Us-IL1U7k8Rh8JkaxbcFJfll&sz=w600" alt="Ani Rocha" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1dcaRbfc6Us-IL1U7k8Rh8JkaxbcFJfll&sz=w1200" data-cap="Retrato de perfil em luz de janela, top preto"><figcaption>Retrato de perfil em luz de janela, top preto</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Plataforma de assinatura">Plataforma de assinatura</button><button class="filtro" data-filtro="Redes sociais">Redes sociais</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Redes sociais"><div><b>Conteúdo de influencer no Instagram</b><div class="meta" style="text-align:left">estreia como influencer, ainda em Teresina; moda sensual, beleza, dança e lifestyle</div></div><div class="meta"><span class="ano">2019</span><br>Instagram (@aanirocha)</div></div><div class="filme" data-grupo="Plataforma de assinatura"><div><b>Perfil no OnlyFans</b><div class="meta" style="text-align:left">entrada catalogada em março de 2021 por agregador; ensaios sensuais declarados não pornográficos</div></div><div class="meta"><span class="ano">2021</span><br>OnlyFans (@aanirocha)</div></div><div class="filme" data-grupo="Redes sociais"><div><b>Conta reserva no Instagram</b><div class="meta" style="text-align:left">conta reserva citada na matéria de julho de 2021</div></div><div class="meta"><span class="ano">2021</span><br>Instagram (@aanirocha2)</div></div><div class="filme" data-grupo="Redes sociais"><div><b>Perfil no X</b><div class="meta" style="text-align:left">mais de 48 mil seguidores registrados em fevereiro de 2024</div></div><div class="meta"><span class="ano">2024</span><br>X (@aanirocha)</div></div><div class="filme" data-grupo="Plataforma de assinatura"><div><b>Gestão profissional do OnlyFans</b><div class="meta" style="text-align:left">agenciamento do OnlyFans citado pela Remessa Online</div></div><div class="meta"><span class="ano">2024</span><br>onlyU (agência)</div></div><div class="filme" data-grupo="Plataforma de assinatura"><div><b>Acervo acumulado na plataforma</b><div class="meta" style="text-align:left">catálogo agregado: ~935 posts, 1.200 imagens, 85 vídeos (números de terceiros, não oficiais)</div></div><div class="meta"><span class="ano">2026</span><br>OnlyFans (@aanirocha)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação foi localizado nas fontes consultadas — declarado, sem inventar.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Ani?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="rubiane-damasceno.html"><img src="https://drive.google.com/thumbnail?id=1iHoBHrcekVS_cOhevLkrC_T-aeaJIf71&sz=w600" alt="Rubiane Damasceno" loading="lazy"><b>Rubiane Damasceno ➜</b></a><a href="valentina-ferraz.html"><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w600" alt="Valentina Ferraz" loading="lazy"><b>Valentina Ferraz ➜</b></a><a href="mulher-jaca.html"><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w600" alt="Mulher Jaca" loading="lazy"><b>Mulher Jaca ➜</b></a><a href="mulher-melao.html"><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w600" alt="Mulher Melão" loading="lazy"><b>Mulher Melão ➜</b></a><a href="nicole-bahls.html"><img src="https://drive.google.com/thumbnail?id=1Vi-5PDCpf5dq0W1x9p6uS4SEG3xcbJSR&sz=w600" alt="Nicole Bahls" loading="lazy"><b>Nicole Bahls ➜</b></a><a href="stephanie-silveira.html"><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w600" alt="Stephanie Silveira" loading="lazy"><b>Stephanie Silveira ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Remessa Online — Ani Rocha OnlyFans (nascimento 1999 em Teresina, início em 2019, mudança, US$ 12, onlyU, redes @aanirocha; 29/02/2024, atualizado 06/02/2025) — <a href="https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/" target="_blank" rel="noopener">https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/</a></li><li>JornalWebDigital — Influencer Ani Rocha, de Teresina (julho/2021: Rio, @aanirocha/@aanirocha2, dança, cicatriz do acidente aos 16) — <a href="http://jornalwebdigital.blogspot.com/2021/07/influencer-ani-rocha-de-teresina.html" target="_blank" rel="noopener">http://jornalwebdigital.blogspot.com/2021/07/influencer-ani-rocha-de-teresina.html</a></li><li>OnlyFinder — perfil @aanirocha (bio dela: sensual, não pornográfico; ~935 posts/1.200 imagens/85 vídeos em catálogo) — <a href="https://www.onlyfinder.fans/profile/aanirocha" target="_blank" rel="noopener">https://www.onlyfinder.fans/profile/aanirocha</a></li><li>OnlyPedia — Ani Rocha (preço e contagens divergentes de agregador, atualizado 25/11/2026) — <a href="https://www.onlypedia.com/profile/ani-rocha/" target="_blank" rel="noopener">https://www.onlypedia.com/profile/ani-rocha/</a></li><li>AllTheBabes — Ani Rocha (catálogo estrangeiro: Teresina, ativa desde 2020, entrada no OnlyFans em mar/2021; rótulo &#x27;porn&#x27; diverge das fontes brasileiras) — <a href="https://allthebabes.com/ani-rocha" target="_blank" rel="noopener">https://allthebabes.com/ani-rocha</a></li><li>Listal — Ani Rocha (ficha e fotos, país Brasil) — <a href="https://www.listal.com/ani-rocha" target="_blank" rel="noopener">https://www.listal.com/ani-rocha</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Ani Rocha v1.0 · Site v10.5 — 26/12/2026 02:51</footer>
+<div id="lightbox"><img id="lbImg" alt="Ani Rocha"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "http://jornalwebdigital.blogspot.com/2021/07/influencer-ani-rocha-de-teresina.html", "texto": "Aos 16 anos ela sofreu um acidente que deixou uma cicatriz — e, segundo a matéria de 2021, faz questão de não escondê-la: diz que faz parte da história dela."}, {"fonte": "https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/", "texto": "Ela é DJ e dançarina além de influencer; a dança, inclusive funk, é marca dos vídeos dela desde o começo."}, {"fonte": "https://www.onlyfinder.fans/profile/aanirocha", "texto": "Na bio do OnlyFans ela avisa: 'É material sensual, mas não pornográfico. Por favor sejam respeitosos.'"}, {"fonte": "https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/", "texto": "A imprensa brasileira descreve o OnlyFans dela como ensaios com peças íntimas e roupas de banho, sem pornografia — diferente de catálogos estrangeiros que a rotulam como atriz pornô."}, {"fonte": "https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/", "texto": "Segundo a Remessa Online, ela tem estilo de vida saudável e não come carne."}, {"fonte": "https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/", "texto": "A assinatura do OnlyFans custa US$ 12/mês nas fontes de 2024 a 2026 — o preço se manteve."}, {"fonte": "https://www.remessaonline.com.br/blog/ani-rocha-onlyfans/", "texto": "Em fevereiro de 2024 ela tinha 132 mil seguidores no Instagram e mais de 48 mil no X; estimativas de ganho da época eram especulativas e a própria fonte avisa isso."}, {"fonte": "https://www.onlyfinder.fans/profile/aanirocha", "texto": "Agregadores contam ~935 posts e 1.200 imagens no OnlyFans dela, volume acima da média da plataforma — mas são números de terceiros, que divergem entre si."}, {"fonte": "http://jornalwebdigital.blogspot.com/2021/07/influencer-ani-rocha-de-teresina.html", "texto": "Em 2021 ela mantinha também a conta reserva @aanirocha2 no Instagram, prática comum de quem vive de rede social."}, {"fonte": "https://www.listal.com/ani-rocha", "texto": "Ela tem ficha no Listal como personalidade brasileira, com fotos de praia e ensaio — sem filmografia, porque a carreira é de criadora, não de estúdio."}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "De qual cidade a Ani Rocha é?", "opcoes": ["Fortaleza (CE)", "Teresina (PI)", "São Luís (MA)", "Natal (RN)"], "certa": 1}, {"pergunta": "Em que ano ela nasceu?", "opcoes": ["1995", "1997", "1999", "2001"], "certa": 2}, {"pergunta": "Além de influencer, o que mais ela é?", "opcoes": ["DJ e dançarina", "Cantora sertaneja", "Atriz de novela", "Jogadora de futebol"], "certa": 0}, {"pergunta": "Como ela descreve o conteúdo do OnlyFans dela?", "opcoes": ["Filmes de estúdio", "Sensual, mas não pornográfico", "Só bastidores de show", "Aulas de dança"], "certa": 1}, {"pergunta": "Qual é o @ dela nas redes e no OnlyFans?", "opcoes": ["@anirocha.oficial", "@aanirocha", "@ani.rocha.pi", "@rochaani"], "certa": 1}, {"pergunta": "Em que ano ela começou como influencer?", "opcoes": ["2015", "2017", "2019", "2022"], "certa": 2}, {"pergunta": "O que ela faz questão de não esconder?", "opcoes": ["Uma tatuagem", "A cicatriz de um acidente aos 16 anos", "O sotaque piauiense", "A idade"], "certa": 1}, {"pergunta": "Quanto custa a assinatura do OnlyFans dela nas fontes?", "opcoes": ["US$ 5", "US$ 12", "US$ 25", "Grátis"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.5">
+<script src="sprites.js?v=10.5" defer></script>
+</body>
+</html>

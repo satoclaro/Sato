@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stephanie Silveira — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Stephanie Silveira: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w900" alt="Stephanie Silveira" data-lb="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w1200" data-cap="Biquíni azul-claro e boné, taça na mão, em deck de praia"><figcaption>Biquíni azul-claro e boné, taça na mão, em deck de praia · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Stephanie Silveira</h1>
+<p class="sub">Baiana de Salvador criada na Suíça · Musa do Bahia, Miss Bumbum Portugal 2019 e criadora independente no Privacy e no OnlyFans</p>
+<p>Stephanie Silveira é uma modelo e criadora de conteúdo adulto brasileira, natural de Salvador (Bahia), criada na Suíça e moradora do Rio de Janeiro segundo a própria página de links. Começou como dançarina de forró e pagofunk, ganhou visibilidade como Musa do Bahia/Musa do Brasileirão em 2017 e 2018, representou o Senegal no concurso Musa da Copa do Mundo 2018 e venceu o Miss Bumbum Portugal em 2019, ano em que também desfilou pela Acadêmicos do Tucuruvi no Carnaval de São Paulo e foi capa da revista Spicy Fire. Sem carreira em estúdios tradicionais, ela migrou para o conteúdo independente por assinatura: em junho de 2022 já somava mais de 80 posts no Privacy e 1,4 milhão de seguidores no Instagram, e em 2024 recebeu da Privacy o troféu de R$ 500 mil de faturamento na plataforma. A data de nascimento diverge entre fontes — catálogos adultos apontam 20 de setembro de 1989, mas matérias de 2018 a 2022 indicam idades menores —, porém a maioridade é certa: ela já era adulta e figura pública em concursos de musas em 2017/2018, com 23 anos declarados em 2018.</p>
+<div class="chips"><span class="chip">🌎 brasileira (Salvador, Bahia)</span><span class="chip">🇨🇭 criada na Suíça, mora no Rio</span><span class="chip">🏆 Miss Bumbum Portugal 2019</span><span class="chip">⚽ Musa do Bahia 2017/2018</span><span class="chip">💃 ex-dançarina de forró e pagofunk</span><span class="chip">📱 Privacy e OnlyFans, independente</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>11</b><span>trabalhos de destaque</span></div><div class="stat"><b>194</b><span>posts no OnlyFans (nov/2026)</span></div><div class="stat"><b>13</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Altura</dt><dd>1,65 m nos catálogos adultos; um site de fãs não oficial aponta 1,67 m — dado de catálogo, não confirmado por ela</dd></div><div><dt>Anos ativa</dt><dd>2017–hoje como figura pública; conteúdo adulto independente por assinatura pelo menos desde 2022 (Privacy documentado em junho de 2022)</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelos castanhos/escuros longos (com mechas claras em fases recentes), olhos castanhos; várias tatuagens visíveis e piercing no umbigo</dd></div><div><dt>Estreia pública</dt><dd>dançarina de forró e depois pagofunk; visibilidade nacional como Musa do Bahia/Musa do Brasileirão em 2017</dd></div><div><dt>Idiomas</dt><dd>diz falar 5 idiomas na página de links; fontes de 2019 destacam alemão fluente, aprendido na Suíça</dd></div><div><dt>Medidas</dt><dd>36-25-44 nos catálogos adultos (polegadas); em 2017, a imprensa dos concursos citou 112 cm de quadril e, em 2019, 120 cm — números de divulgação, divergentes</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Nascimento</dt><dd>Salvador, Bahia. A data diverge: catálogos adultos (AllTheBabes, BabeWiki) apontam 20 de setembro de 1989, mas o OFuxico a listou com 23 anos em maio de 2018 e a divulgação da Privacy falou em 26 anos em junho de 2022 — idades incompatíveis com 1989. Maioridade confirmada em qualquer versão</dd></div><div><dt>Nome</dt><dd>Stephanie Silveira — grafia consistente em todas as fontes; apelido público Jujuba</dd></div><div><dt>Onde vive</dt><dd>Rio de Janeiro, segundo a própria página de links; criada na Suíça e com passagem longa por lá</dd></div><div><dt>Outros nomes/handles</dt><dd>@stephaniesilveiira (Instagram, Privacy e OnlyFans); @Missbumbumster (X); um blog antigo cita o OnlyFans como &#x27;stefenix&#x27;, handle não confirmado hoje</dd></div><div><dt>Plataformas</dt><dd>Privacy e OnlyFans, como criadora independente, sem vínculo documentado com estúdios adultos tradicionais</dd></div><div><dt>Prêmios</dt><dd>Miss Bumbum Portugal 2019; troféu da Privacy por R$ 500 mil de faturamento (2024). Nenhum prêmio da indústria adulta (AVN/XBIZ etc.) documentado</dd></div><div><dt>Redes oficiais</dt><dd>Instagram @stephaniesilveiira (indicado como oficial pela assessoria), X @Missbumbumster, Privacy e OnlyFans @stephaniesilveiira, página de links link.me/stephaniesilveira</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/stephaniesilveiira/" target="_blank" rel="noopener">Instagram @stephaniesilveiira</a><a class="btn btn-roxo" href="https://x.com/Missbumbumster" target="_blank" rel="noopener">X @Missbumbumster</a><a class="btn btn-roxo" href="https://privacy.com.br/@stephaniesilveiira" target="_blank" rel="noopener">Privacy @stephaniesilveiira</a><a class="btn btn-roxo" href="https://onlyfans.com/stephaniesilveiira" target="_blank" rel="noopener">OnlyFans @stephaniesilveiira</a><a class="btn btn-roxo" href="https://link.me/stephaniesilveira" target="_blank" rel="noopener">Página de links (Linkme)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">antes de 2017</span>Dança e vida na Suíça</summary><div class="corpo">Natural de Salvador, Stephanie foi criada na Suíça — onde aprendeu alemão fluente e, segundo a própria página de links, fala hoje 5 idiomas — e trabalhou como dançarina de forró, migrando depois para o pagofunk. É a fase menos documentada da trajetória: as fontes repetem esse resumo sem datas, grupos ou casas de show nomeadas, então qualquer detalhe além disso seria invenção.</div></details><details class="era"><summary><span class="anos">2017–2019</span>Musas, concursos e Carnaval</summary><div class="corpo">A virada pública vem com os concursos de musas: representante do Esporte Clube Bahia no Musa do Brasileirão 2017, presença como Musa do Bahia também em 2018 e candidata a Musa do Brasil 2017, quando a imprensa registrou 112 cm de quadril. Em 2018, representou o Senegal no Musa da Copa do Mundo, listada com 23 anos. Em 2019, o ano mais cheio: desfilou pela Acadêmicos do Tucuruvi no Carnaval de São Paulo, venceu o Miss Bumbum Portugal e representou Portugal na primeira edição do Miss Bumbum World, no México, além de ser capa da edição 14 da revista Spicy Fire, em outubro.</div></details><details class="era"><summary><span class="anos">2020–2022</span>Influenciadora e entrada nas plataformas</summary><div class="corpo">Morando no Rio de Janeiro, ela converte a fama dos concursos em audiência digital. Em junho de 2022, a divulgação da Privacy já a apresentava com 1,4 milhão de seguidores no Instagram, mais de 80 posts na plataforma e assinatura de R$ 100 por mês, vendendo fotos sensuais da rotina. No mesmo ano, participou do episódio 172 do podcast Prosa Guiada, já apresentada como modelo e criadora de conteúdos adultos. Segundo ela mesma contou depois, o caminho foi orgânico: começou com fotos sensuais no Instagram e os seguidores pediram a entrada no Privacy.</div></details><details class="era"><summary><span class="anos">2023–hoje</span>Criadora independente consolidada</summary><div class="corpo">Sem estúdio por trás, Stephanie mantém o negócio nos próprios perfis de Privacy e OnlyFans, com colaborações e conteúdo solo. Em maio de 2024, a Privacy publicou entrevista comemorando o troféu de R$ 500 mil de faturamento dela na plataforma — &#x27;foi tudo acontecendo muito rápido&#x27;, disse ela. Levantamentos de novembro de 2026 contam 194 posts no OnlyFans (117 fotos e 109 vídeos, com divergência entre fontes de contagem). Ela segue ativa nas redes, com a imagem cada vez mais ligada a viagens: a página de links lista mais de 20 países visitados.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>antes de 2017</b> — Dançarina de forró e pagofunk</button><div class="det">Natural de Salvador e criada na Suíça, onde aprendeu alemão fluente; fase sem datas documentadas.</div></div><div class="marco"><button><b>2017</b> — Musa do Bahia no Musa do Brasileirão</button><div class="det">Representante do Esporte Clube Bahia; também candidata a Musa do Brasil 2017, com 112 cm de quadril citados pela imprensa.</div></div><div class="marco"><button><b>2018</b> — Musa do Senegal na Copa do Mundo</button><div class="det">Candidata a Musa da Copa do Mundo 2018 representando o Senegal, listada com 23 anos.</div></div><div class="marco"><button><b>2019</b> — Carnaval de São Paulo pela Tucuruvi</button><div class="det">Desfile pela Acadêmicos do Tucuruvi, segundo a assessoria dela.</div></div><div class="marco"><button><b>2019</b> — Miss Bumbum Portugal e Miss Bumbum World</button><div class="det">Vence o título português e representa Portugal na 1ª edição mundial, no México.</div></div><div class="marco"><button><b>10/2019</b> — Capa da revista Spicy Fire</button><div class="det">Ensaio de capa da edição 14 da revista.</div></div><div class="marco"><button><b>06/2022</b> — Privacy em alta e 1,4 milhão no Instagram</button><div class="det">Mais de 80 posts na plataforma e assinatura de R$ 100/mês na divulgação da época.</div></div><div class="marco"><button><b>2022</b> — Prosa Guiada #172</button><div class="det">Episódio de podcast já como modelo e criadora de conteúdos adultos.</div></div><div class="marco"><button><b>05/2024</b> — Troféu de R$ 500 mil no Privacy</button><div class="det">Entrevista oficial da plataforma comemorando o faturamento acumulado dela.</div></div><div class="marco"><button><b>11/2026</b> — 194 posts contados no OnlyFans</button><div class="det">Levantamento externo de novembro de 2026; contagens divergem entre fontes.</div></div><div class="marco"><button><b>2026</b> — Segue ativa como criadora independente</button><div class="det">Assessoria divulga nova fase no Privacy e o Instagram @stephaniesilveiira como oficial.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (13 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w1200" data-cap="Biquíni azul-claro e boné, taça na mão, em deck de praia"><figcaption>Biquíni azul-claro e boné, taça na mão, em deck de praia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1tL-PT3PzN7xhYL8p2TFI08ZJXOdNa-Cd&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1tL-PT3PzN7xhYL8p2TFI08ZJXOdNa-Cd&sz=w1200" data-cap="Biquíni azul-claro e boné na praia, tatuagens à mostra"><figcaption>Biquíni azul-claro e boné na praia, tatuagens à mostra</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ip49e-iRqkl-qFanMCzho61buNA16Y5U&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ip49e-iRqkl-qFanMCzho61buNA16Y5U&sz=w1200" data-cap="Biquíni preto no chuveiro externo, à beira da água"><figcaption>Biquíni preto no chuveiro externo, à beira da água</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=11lLuiJCCRSQgptASc-r_KiweAN-19-ii&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=11lLuiJCCRSQgptASc-r_KiweAN-19-ii&sz=w1200" data-cap="Fantasia de colegial e óculos, sentada na hidromassagem"><figcaption>Fantasia de colegial e óculos, sentada na hidromassagem</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1pZO1ELgXuAER-C7kBTvEecerCPZ5P8fX&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1pZO1ELgXuAER-C7kBTvEecerCPZ5P8fX&sz=w1200" data-cap="Lingerie preta de renda na porta da varanda, à noite"><figcaption>Lingerie preta de renda na porta da varanda, à noite</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1RTQ34iEW2CfmnEczTZwRKChB7lHKd7a_&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1RTQ34iEW2CfmnEczTZwRKChB7lHKd7a_&sz=w1200" data-cap="Lingerie preta de costas, sentada em quarto de hotel"><figcaption>Lingerie preta de costas, sentada em quarto de hotel</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=19GLgbfJe4RVDYmzK2PdEMcMlOJKaB1_m&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=19GLgbfJe4RVDYmzK2PdEMcMlOJKaB1_m&sz=w1200" data-cap="Biquíni verde e amarelo em praia movimentada"><figcaption>Biquíni verde e amarelo em praia movimentada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ZM0Wa1cOehO0AtgET0KYimP137qigCNZ&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ZM0Wa1cOehO0AtgET0KYimP137qigCNZ&sz=w1200" data-cap="Vestido branco justo em frente a cortina clara"><figcaption>Vestido branco justo em frente a cortina clara</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1TpiVKjUWuSjYUnROXfbWgp7sn-XQ9fVv&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1TpiVKjUWuSjYUnROXfbWgp7sn-XQ9fVv&sz=w1200" data-cap="Lingerie rosa e pirulito em cama com ursinhos de pelúcia"><figcaption>Lingerie rosa e pirulito em cama com ursinhos de pelúcia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Xsrm95TUn15CP1q069G6FOlsVoE36Jo2&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Xsrm95TUn15CP1q069G6FOlsVoE36Jo2&sz=w1200" data-cap="Lingerie rosa deitada na cama, ensaio assinado com o nome dela"><figcaption>Lingerie rosa deitada na cama, ensaio assinado com o nome dela</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1fdfNHadVX3YWXvGLN6Cisvgdgc8LMaLM&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1fdfNHadVX3YWXvGLN6Cisvgdgc8LMaLM&sz=w1200" data-cap="De costas na areia à noite, saia rosa e cabelo longo"><figcaption>De costas na areia à noite, saia rosa e cabelo longo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1xFy35l9F_WAd4ptglGHmDfxNzheRadQr&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1xFy35l9F_WAd4ptglGHmDfxNzheRadQr&sz=w1200" data-cap="Macacão vermelho de renda decotado, foto de rua"><figcaption>Macacão vermelho de renda decotado, foto de rua</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1zGdUxYKynzLsjs5-LjXfc2PMKTBB1nT2&sz=w600" alt="Stephanie Silveira" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1zGdUxYKynzLsjs5-LjXfc2PMKTBB1nT2&sz=w1200" data-cap="Vestido preto curto e sandália amarrada, sentada em cadeira"><figcaption>Vestido preto curto e sandália amarrada, sentada em cadeira</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Dançarina de forró e pagofunk</b><div class="meta" style="text-align:left">fase de dançarina, sem datas ou grupos documentados nas fontes</div></div><div class="meta"><span class="ano">antes de 2017</span><br>shows de forró e pagofunk</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Musa do Bahia / Musa do Brasileirão 2017</b><div class="meta" style="text-align:left">representante do Esporte Clube Bahia</div></div><div class="meta"><span class="ano">2017</span><br>Musa do Brasileirão</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Musa do Brasil 2017</b><div class="meta" style="text-align:left">candidata como Musa da Bahia; imprensa citou 112 cm de quadril</div></div><div class="meta"><span class="ano">2017</span><br>Musa do Brasil</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Musa da Copa do Mundo 2018 (Senegal)</b><div class="meta" style="text-align:left">representou o Senegal; listada com 23 anos pelo OFuxico</div></div><div class="meta"><span class="ano">2018</span><br>Musa da Copa do Mundo</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Carnaval de São Paulo 2019</b><div class="meta" style="text-align:left">desfile no Carnaval de São Paulo, segundo a assessoria dela</div></div><div class="meta"><span class="ano">2019</span><br>Acadêmicos do Tucuruvi</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Miss Bumbum Portugal 2019</b><div class="meta" style="text-align:left">título principal da carreira de concursos</div></div><div class="meta"><span class="ano">2019</span><br>Miss Bumbum</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Miss Bumbum World 2019</b><div class="meta" style="text-align:left">representou Portugal na 1ª edição; vencedora foi Suzy Cortez</div></div><div class="meta"><span class="ano">2019</span><br>Miss Bumbum World (México)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Revista Spicy Fire nº 14 (capa)</b><div class="meta" style="text-align:left">ensaio de capa da edição 14, outubro de 2019</div></div><div class="meta"><span class="ano">2019</span><br>Spicy Fire</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Perfil no Privacy (@stephaniesilveiira)</b><div class="meta" style="text-align:left">mais de 80 posts em junho de 2022; assinatura então de R$ 100/mês</div></div><div class="meta"><span class="ano">2022</span><br>Privacy</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Prosa Guiada #172</b><div class="meta" style="text-align:left">episódio 172, apresentado como modelo e criadora de conteúdos adultos</div></div><div class="meta"><span class="ano">2022</span><br>Prosa Guiada (podcast)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Troféu de R$ 500 mil de faturamento no Privacy</b><div class="meta" style="text-align:left">entrevista oficial da plataforma sobre o troféu de faturamento</div></div><div class="meta"><span class="ano">2024</span><br>Privacy</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Miss Bumbum Portugal — título vencido em 2019, confirmado pela Privacy, pela assessoria dela e por catálogos; no mesmo ano representou Portugal no Miss Bumbum World, no México, sem vencer a edição mundial.</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2024</b> — Troféu da Privacy por R$ 500 mil de faturamento na plataforma, entregue e divulgado pela própria Privacy em entrevista de maio de 2024 — reconhecimento comercial, não prêmio artístico.</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação da indústria adulta (AVN, XBIZ, Sexy Hot etc.) foi localizado nas fontes consultadas — declarado, sem inventar. A carreira dela é de criadora independente, fora do circuito de estúdios.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Stephanie?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="rubiane-damasceno.html"><img src="https://drive.google.com/thumbnail?id=1iHoBHrcekVS_cOhevLkrC_T-aeaJIf71&sz=w600" alt="Rubiane Damasceno" loading="lazy"><b>Rubiane Damasceno ➜</b></a><a href="valentina-ferraz.html"><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w600" alt="Valentina Ferraz" loading="lazy"><b>Valentina Ferraz ➜</b></a><a href="ani-rocha.html"><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w600" alt="Ani Rocha" loading="lazy"><b>Ani Rocha ➜</b></a><a href="mulher-jaca.html"><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w600" alt="Mulher Jaca" loading="lazy"><b>Mulher Jaca ➜</b></a><a href="mulher-melao.html"><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w600" alt="Mulher Melão" loading="lazy"><b>Mulher Melão ➜</b></a><a href="nicole-bahls.html"><img src="https://drive.google.com/thumbnail?id=1Vi-5PDCpf5dq0W1x9p6uS4SEG3xcbJSR&sz=w600" alt="Nicole Bahls" loading="lazy"><b>Nicole Bahls ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Privacy (blog oficial) — entrevista do troféu de R$ 500 mil, trajetória e Suíça (10/05/2024) — <a href="https://blog.privacy.com.br/stephanie-silveira-sobre-ter-faturado-mais-de-500-mil-na-privacy-foi-tudo-acontecendo-muito-rapido/" target="_blank" rel="noopener">https://blog.privacy.com.br/stephanie-silveira-sobre-ter-faturado-mais-de-500-mil-na-privacy-foi-tudo-acontecendo-muito-rapido/</a></li><li>Lineup/Privacy — divulgação de junho de 2022: 26 anos, 1,4 milhão no Instagram, mais de 80 posts — <a href="https://blog.lineup-br.com/2022/06/influenciadora-stephanie-silveira-posta.html" target="_blank" rel="noopener">https://blog.lineup-br.com/2022/06/influenciadora-stephanie-silveira-posta.html</a></li><li>Sylvio Assessoria — trajetória, Musa do Bahia 2017/2018, Tucuruvi 2019 e Instagram oficial — <a href="https://sylvioassessoria.blogspot.com/2026/11/stephanie-silveira-beleza-carisma-e-uma.html" target="_blank" rel="noopener">https://sylvioassessoria.blogspot.com/2026/11/stephanie-silveira-beleza-carisma-e-uma.html</a></li><li>Sylvio Assessoria — fase Privacy, X @Missbumbumster e fotos de Lorenzo Silveira — <a href="https://sylvioassessoria.blogspot.com/2026/05/stephanie-silveira-aposta-no-privacy.html" target="_blank" rel="noopener">https://sylvioassessoria.blogspot.com/2026/05/stephanie-silveira-aposta-no-privacy.html</a></li><li>OFuxico — candidatas a Musa da Copa do Mundo 2018: Senegal, Stephanie Silveira, 23 anos — <a href="https://ofuxico.com.br/noticias/conheca-as-32-candidatas-ao-titulo-de-musa-da-copa-do-mundo/" target="_blank" rel="noopener">https://ofuxico.com.br/noticias/conheca-as-32-candidatas-ao-titulo-de-musa-da-copa-do-mundo/</a></li><li>Soul Brasil Magazine — Miss Bumbum World 2019: Stephanie representa Portugal, Musa do Brasileirão 2017 — <a href="https://soulbrasil.com/1o-miss-bumbum-world-acontece-em-setembro-no-mexico/" target="_blank" rel="noopener">https://soulbrasil.com/1o-miss-bumbum-world-acontece-em-setembro-no-mexico/</a></li><li>Lista 10 — candidatas e vencedora do Miss Bumbum World 2019; alemão fluente — <a href="https://lista10.org/adulto/10-candidatas-e-a-vencedora-da-primeira-edicao-do-miss-bumbum-world-2019/" target="_blank" rel="noopener">https://lista10.org/adulto/10-candidatas-e-a-vencedora-da-primeira-edicao-do-miss-bumbum-world-2019/</a></li><li>Spicy Fire — catálogo de revistas: edição 14, outubro de 2019, capa Stephanie — <a href="http://www.spicyfire.com.br/revistas.php" target="_blank" rel="noopener">http://www.spicyfire.com.br/revistas.php</a></li><li>Linkme — página de links dela: Salvador, criada na Suíça, mora no Rio, 5 idiomas — <a href="https://link.me/stephaniesilveira" target="_blank" rel="noopener">https://link.me/stephaniesilveira</a></li><li>AllTheBabes — catálogo adulto: nascimento 20/09/1989 (divergente), 1,65 m, medidas, apelido Jujuba — <a href="https://allthebabes.com/stephanie-silveira" target="_blank" rel="noopener">https://allthebabes.com/stephanie-silveira</a></li><li>BabeWiki — criadora independente, sem estúdios, Privacy e OnlyFans — <a href="https://babewiki.com/performer/stephanie-silveira" target="_blank" rel="noopener">https://babewiki.com/performer/stephanie-silveira</a></li><li>Fan Reviews — levantamento do OnlyFans em novembro de 2026: 194 posts (contagens divergentes) — <a href="https://fan.reviews/creator/adult-content-model/stephaniesilveiira/" target="_blank" rel="noopener">https://fan.reviews/creator/adult-content-model/stephaniesilveiira/</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Stephanie Silveira v1.0 · Site v10.5 — 26/12/2026 02:51</footer>
+<div id="lightbox"><img id="lbImg" alt="Stephanie Silveira"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "https://link.me/stephaniesilveira", "texto": "Na própria página de links ela se apresenta como nascida em Salvador, criada na Suíça, moradora do Rio de Janeiro e falante de 5 idiomas, com mais de 20 países visitados listados um a um."}, {"fonte": "https://ofuxico.com.br/noticias/conheca-as-32-candidatas-ao-titulo-de-musa-da-copa-do-mundo/", "texto": "A idade dela não fecha entre as fontes: o OFuxico a listou com 23 anos em maio de 2018, a divulgação da Privacy falou em 26 anos em 2022, mas catálogos adultos registram nascimento em 20 de setembro de 1989. Alguém está errando — ou arredondando a favor dela."}, {"fonte": "https://blog.privacy.com.br/stephanie-silveira-sobre-ter-faturado-mais-de-500-mil-na-privacy-foi-tudo-acontecendo-muito-rapido/", "texto": "Ela entrou no Privacy a pedido do público: contou que começou com fotos sensuais no Instagram e os seguidores ficaram pedindo para ela entrar na plataforma. Em 2024, recebeu o troféu de R$ 500 mil de faturamento."}, {"fonte": "https://blog.privacy.com.br/stephanie-silveira-sobre-ter-faturado-mais-de-500-mil-na-privacy-foi-tudo-acontecendo-muito-rapido/", "texto": "O lugar favorito dela no mundo é a Suíça, onde morou — 'é bem chique', disse à Privacy. Também elogiou Dubai pelo tratamento que recebe por lá."}, {"fonte": "https://lista10.org/adulto/10-candidatas-e-a-vencedora-da-primeira-edicao-do-miss-bumbum-world-2019/", "texto": "No Miss Bumbum World 2019, quase todas as 'estrangeiras' eram brasileiras representando outros países: a baiana Stephanie defendeu Portugal, e a vencedora foi a brasileira Suzy Cortez, pelo Brasil."}, {"fonte": "https://soulbrasil.com/1o-miss-bumbum-world-acontece-em-setembro-no-mexico/", "texto": "As medidas de divulgação cresceram com a fama: 112 cm de quadril citados em 2017 viraram 'impressionantes 120 cm' na cobertura do Miss Bumbum World em 2019."}, {"fonte": "https://sylvioassessoria.blogspot.com/2026/11/stephanie-silveira-beleza-carisma-e-uma.html", "texto": "Em 2019 ela também desfilou no Carnaval de São Paulo pela Acadêmicos do Tucuruvi — a mesma escola do bairro do Fernando, na Zona Norte paulistana."}, {"fonte": "http://www.spicyfire.com.br/revistas.php", "texto": "Antes das plataformas, ela foi capa de revista: a edição 14 da Spicy Fire, de outubro de 2019, trouxe ensaio de capa dela, anunciado como retorno 'com muito mais páginas' a pedido dos leitores."}, {"fonte": "https://fan.reviews/creator/adult-content-model/stephaniesilveiira/", "texto": "Nem a contagem do OnlyFans fecha: um levantamento de novembro de 2026 fala em 194 posts (117 fotos e 109 vídeos), enquanto o título da mesma página anuncia 571 vídeos e 346 fotos. Total honesto de acervo, só dentro da conta dela."}, {"fonte": "https://babewiki.com/performer/stephanie-silveira", "texto": "Ela se descreve como criadora 'amadora' e independente, sem estúdio nem agência por trás — o negócio inteiro nasceu da audiência que ela já tinha dos concursos de musas e do Instagram."}]</script>
+<script type="application/json" id="quiz-data">[{"certa": 1, "opcoes": ["Recife", "Salvador", "Fortaleza", "Rio de Janeiro"], "pergunta": "De qual cidade brasileira é a Stephanie Silveira?"}, {"certa": 2, "opcoes": ["Alemanha", "Portugal", "Suíça", "Áustria"], "pergunta": "Em qual país ela foi criada, aprendendo alemão fluente?"}, {"certa": 1, "opcoes": ["Vitória", "Bahia", "Flamengo", "Corinthians"], "pergunta": "Qual time ela representou como musa em 2017?"}, {"certa": 2, "opcoes": ["Miss Bumbum Brasil", "Musa da Copa do Mundo", "Miss Bumbum Portugal", "Miss Bumbum World"], "pergunta": "Qual título ela venceu em 2019?"}, {"certa": 1, "opcoes": ["Portugal", "Senegal", "Brasil", "Suíça"], "pergunta": "Qual país ela representou no Musa da Copa do Mundo 2018?"}, {"certa": 1, "opcoes": ["Vai-Vai", "Acadêmicos do Tucuruvi", "Rosas de Ouro", "Mancha Verde"], "pergunta": "Por qual escola de samba ela desfilou no Carnaval de São Paulo em 2019?"}, {"certa": 2, "opcoes": ["Contratada por um estúdio", "Venceu um concurso da plataforma", "Seguidores do Instagram pediram", "Indicação de outra criadora famosa"], "pergunta": "Como ela entrou no Privacy, segundo ela mesma?"}, {"certa": 1, "opcoes": ["R$ 100 mil de faturamento", "R$ 500 mil de faturamento", "1 milhão de assinantes", "Criadora do ano"], "pergunta": "Qual troféu ela recebeu do Privacy em 2024?"}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.5">
+<script src="sprites.js?v=10.5" defer></script>
+</body>
+</html>

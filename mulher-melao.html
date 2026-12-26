@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mulher Melão — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Mulher Melão: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w900" alt="Mulher Melão" data-lb="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w1200" data-cap="Fantasia vermelha de musa em frente ao escudo da Grande Rio"><figcaption>Fantasia vermelha de musa em frente ao escudo da Grande Rio · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Mulher Melão</h1>
+<p class="sub">Renata Frisson, de Balneário Camboriú · mulher-fruta do funk desde 2008, capa de Playboy e Sexy, hoje diretora de musas do Salgueiro</p>
+<p>Mulher Melão é o nome de cena de Renata Frisson, cantora, dançarina, atriz e criadora de conteúdo adulto nascida em Balneário Camboriú (SC). Ela surgiu logo depois do Carnaval de 2008, quando desfilou como sereia num carro alegórico da Vila Isabel, e virou uma das mulheres-fruta mais duradouras do funk carioca: foi dançarina do MC Frank, emplacou o hit &#x27;Você Quer?&#x27; em 2011 com a ajuda do Pânico na TV, posou para a Playboy (2011) e para a Sexy (2013, 2016 e 2017) e passou por programas como The Noite. Em abril de 2021 entrou para o OnlyFans e afirmou ter ficado milionária em poucos meses. O Carnaval continua sendo a outra casa dela: musa da Mangueira em 2023, da Grande Rio em 2024 e 2025 e, para 2026, diretora de musas do Salgueiro.</p>
+<div class="chips"><span class="chip">🍈 mulher-fruta do funk</span><span class="chip">🎂 22 de novembro (1984/1986, diverge)</span><span class="chip">🎭 Carnaval desde 2008</span><span class="chip">🎤 hit &#x27;Você Quer?&#x27; (2011)</span><span class="chip">📸 Playboy 2011 · Sexy 2013/2016/2017</span><span class="chip">👑 diretora de musas do Salgueiro</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>18</b><span>anos de carreira pública</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Altura</dt><dd>cerca de 1,63 m (valor mais citado; algumas fontes dizem 1,60 m)</dd></div><div><dt>Anos ativa</dt><dd>2008–presente</dd></div><div><dt>Estreia pública</dt><dd>Carnaval de 2008, como sereia em carro alegórico da Vila Isabel; no mesmo ano foi princesa da Gaviões da Fiel (SP) e rainha de bateria da Lins Imperial (RJ)</dd></div><div><dt>Idade em 26/12/2026</dt><dd>42 anos pela data de 1984, ou 40 pela de 1986 — maioridade confirmada nas duas versões (estreou em 2008, já adulta)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira</dd></div><div><dt>Nascimento</dt><dd>22 de novembro, em Balneário Camboriú (SC) — o ano diverge: a Wikipédia, citando o TSE, registra 1984; boa parte da imprensa e dos catálogos registra 1986 (em março de 2025 o Portal LeoDias a tratava como tendo 38 anos, o que aponta 1986)</dd></div><div><dt>Nome de cena</dt><dd>Mulher Melão; nome artístico Renata Frisson (grafia confirmada na imprensa e na Wikipédia)</dd></div><div><dt>Nome de nascimento</dt><dd>Cristina Célia Antunes Batista, divulgado publicamente por ela e registrado na Wikipédia</dd></div><div><dt>Origem do apelido</dt><dd>dado pelo radialista Tino Júnior, em referência aos seios fartos, na época das mulheres-fruta do funk</dd></div><div><dt>Prêmios</dt><dd>nenhum prêmio artístico documentado nas fontes consultadas</dd></div><div><dt>Redes oficiais</dt><dd>Instagram @mulhermelao (citado pela imprensa; há também o perfil reserva @mulhermelaoreserva) e página oficial fans.mulhermelao.com.br; OnlyFans desde abril de 2021</dd></div><div><dt>Revistas</dt><dd>Playboy, edição especial de setembro de 2011; Sexy em fevereiro de 2013, junho de 2016 (ensaio em Heliópolis) e junho de 2017</dd></div><div><dt>Áreas</dt><dd>funk carioca (cantora e dançarina), Carnaval (musa/rainha de bateria/diretora de musas), TV, ensaios sensuais em revistas e conteúdo adulto por assinatura</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/mulhermelao/" target="_blank" rel="noopener">Instagram @mulhermelao</a><a class="btn btn-roxo" href="https://fans.mulhermelao.com.br/" target="_blank" rel="noopener">Página oficial (fãs)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2008–2010</span>A sereia da Vila Isabel vira mulher-fruta</summary><div class="corpo">Cristina Célia, estudante de Direito e modelo em Santa Catarina, larga tudo e vai para o Rio de Janeiro. No Carnaval de 2008 desfila como sereia num carro alegórico da Vila Isabel e chama a atenção da mídia; o radialista Tino Júnior batiza a personagem de Mulher Melão. No mesmo ano ela é escolhida princesa da Gaviões da Fiel, em São Paulo, e rainha de bateria da Lins Imperial, no Rio. Entre 2008 e 2009 trabalha como dançarina do MC Frank, no auge do fenômeno das mulheres-fruta. Em 2010 faz uma participação especial na novela Passione, da Globo, como atendente de escritório contracenando com Reynaldo Gianecchini, e se candidata a deputada estadual pelo PHS no Rio — não se elege, com cerca de 1.631 votos.</div></details><details class="era"><summary><span class="anos">2011–2015</span>O hit &#x27;Você Quer?&#x27; e as capas de revista</summary><div class="corpo">Em 1º de janeiro de 2011 ela lança &#x27;Você Quer?&#x27;, funk escrito por ela com o MC Decão e produção do DJ Dedé. A música explode depois de tocar no Pânico na TV, em abril de 2011, e repercute até fora do Brasil: foi dançada por atores de Velozes e Furiosos e citada por Ashton Kutcher no Twitter. Em setembro de 2011 ela estrela a edição especial da Playboy, com ensaio inspirado no hit. Seguem participações em programas de TV (Cante se Puder, Agora é Tarde), a primeira capa da Sexy, em fevereiro de 2013, e em 2015 o quadro &#x27;Meninas do Dan&#x27;, do The Noite com Danilo Gentili, ao lado de Geisy Arruda, Inês Brasil e Dona Irene, além de um papel em Os Suburbanos, do Multishow.</div></details><details class="era"><summary><span class="anos">2016–2020</span>Novos singles, novas Sexy e o Instagram apagado</summary><div class="corpo">Ela volta às revistas: Sexy de junho de 2016, com ensaio fotografado na comunidade de Heliópolis, em São Paulo, e Sexy de junho de 2017, anunciada na época como despedida dos ensaios nus. Na música, lança singles pela Universal Music e de forma independente: &#x27;Destruidora&#x27; (2016), &#x27;Novinho de 23&#x27; e &#x27;Ele Fica Louco&#x27; (2017), &#x27;360 Graus&#x27; e &#x27;Se Mete Comigo&#x27; (2018). Em 26 de dezembro de 2017, apaga todas as fotos do Instagram, que tinha mais de 1 milhão de seguidores, dizendo que queria focar na carreira de cantora. Em 2018 é sondada para A Fazenda, mas nega os rumores.</div></details><details class="era"><summary><span class="anos">2021–hoje</span>OnlyFans milionário e o retorno ao Carnaval</summary><div class="corpo">Em abril de 2021 ela entra para o OnlyFans e, cinco meses depois, afirma em entrevista que já estava milionária graças à plataforma, onde diz produzir conteúdo diariamente para um público em grande parte estrangeiro. Em 2022 abre uma segunda conta, o &#x27;Divã da Melão&#x27;, de conselhos, e reduz as próteses de silicone de 500 ml para 360 ml. Depois de anos longe da Sapucaí, volta como musa da Mangueira em 2023, desfila como musa da Grande Rio em 2024 e 2025 e, para o Carnaval de 2026, assume um posto novo: diretora de musas do Salgueiro, responsável por selecionar e preparar o time de musas da escola.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>22/11/1984 ou 1986</b> — Nasce em Balneário Camboriú (SC)</button><div class="det">Cristina Célia Antunes Batista; o ano diverge entre a Wikipédia/TSE (1984) e boa parte da imprensa (1986).</div></div><div class="marco"><button><b>2008</b> — Estreia no Carnaval do Rio</button><div class="det">Sereia em carro alegórico da Vila Isabel; princesa da Gaviões da Fiel e rainha de bateria da Lins Imperial no mesmo ano.</div></div><div class="marco"><button><b>2008–2009</b> — Dançarina do MC Frank</button><div class="det">Fase das mulheres-fruta do funk carioca.</div></div><div class="marco"><button><b>2010</b> — Novela e candidatura</button><div class="det">Participação em Passione (Globo) e candidatura a deputada estadual pelo PHS-RJ, sem se eleger.</div></div><div class="marco"><button><b>2011</b> — Hit &#x27;Você Quer?&#x27; e capa da Playboy</button><div class="det">A música explode no Pânico na TV; em setembro, edição especial da Playboy.</div></div><div class="marco"><button><b>2013</b> — Primeira capa da Sexy</button><div class="det">Edição de fevereiro da revista.</div></div><div class="marco"><button><b>2015</b> — Meninas do Dan, no The Noite</button><div class="det">Quadro fixo do programa de Danilo Gentili no SBT.</div></div><div class="marco"><button><b>2016–2017</b> — Mais duas capas da Sexy</button><div class="det">Junho de 2016, com ensaio em Heliópolis, e junho de 2017.</div></div><div class="marco"><button><b>2021</b> — Entra para o OnlyFans</button><div class="det">Em abril; meses depois afirma ter ficado milionária com a plataforma.</div></div><div class="marco"><button><b>2023–2025</b> — Retorno ao Carnaval como musa</button><div class="det">Mangueira em 2023; Grande Rio em 2024 e 2025.</div></div><div class="marco"><button><b>2026</b> — Diretora de musas do Salgueiro</button><div class="det">Passa a selecionar e preparar o time de musas da escola.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w1200" data-cap="Fantasia vermelha de musa em frente ao escudo da Grande Rio"><figcaption>Fantasia vermelha de musa em frente ao escudo da Grande Rio</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1sUuDoXqOt8Wvk9wCWZf1TD07LrzgFsHi&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1sUuDoXqOt8Wvk9wCWZf1TD07LrzgFsHi&sz=w1200" data-cap="Cocar laranja e pintura corporal, pose noturna na Avenida Salvador de Sá"><figcaption>Cocar laranja e pintura corporal, pose noturna na Avenida Salvador de Sá</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1m7oDb0QleyC0AbehbWKsyZDnfLDAd4na&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1m7oDb0QleyC0AbehbWKsyZDnfLDAd4na&sz=w1200" data-cap="Maiô verde e vermelho da Grande Rio com viseira, em frente a ônibus"><figcaption>Maiô verde e vermelho da Grande Rio com viseira, em frente a ônibus</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Zy7MPaydVtKA8xePShXm6hPEor0XiIec&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Zy7MPaydVtKA8xePShXm6hPEor0XiIec&sz=w1200" data-cap="Corpo pintado no ensaio técnico da Mangueira, Sapucaí 2023"><figcaption>Corpo pintado no ensaio técnico da Mangueira, Sapucaí 2023</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1_GLNqnGtGfTO12aYSsH7HB-KzgHWHJny&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1_GLNqnGtGfTO12aYSsH7HB-KzgHWHJny&sz=w1200" data-cap="De perfil, braços erguidos, pintura corporal da Mangueira 2023"><figcaption>De perfil, braços erguidos, pintura corporal da Mangueira 2023</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LNKLiOT7osusz-GmmkyDm7kfZFsMbWTD&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LNKLiOT7osusz-GmmkyDm7kfZFsMbWTD&sz=w1200" data-cap="Sorrindo na avenida com a pintura vermelha e verde da Mangueira"><figcaption>Sorrindo na avenida com a pintura vermelha e verde da Mangueira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Nikvinw9dxYVz9MuxO65795z2jqs3dtI&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Nikvinw9dxYVz9MuxO65795z2jqs3dtI&sz=w1200" data-cap="De costas, acenando na Sapucaí com pintura corporal e salto plataforma"><figcaption>De costas, acenando na Sapucaí com pintura corporal e salto plataforma</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1hYvNvnJFE4HTttRF7QqrXSglD-pOT6U8&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1hYvNvnJFE4HTttRF7QqrXSglD-pOT6U8&sz=w1200" data-cap="Close sorrindo, brincos verdes de esmeralda, ensaio da Mangueira"><figcaption>Close sorrindo, brincos verdes de esmeralda, ensaio da Mangueira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1XohmiL3XXjp4VMI10nQ1oWCIdYCgS097&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1XohmiL3XXjp4VMI10nQ1oWCIdYCgS097&sz=w1200" data-cap="Retoque de maquiagem nos bastidores do ensaio técnico 2023"><figcaption>Retoque de maquiagem nos bastidores do ensaio técnico 2023</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=10-Dsk6QR8J5_QbMcSptAtUyNbc9ITmpa&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=10-Dsk6QR8J5_QbMcSptAtUyNbc9ITmpa&sz=w1200" data-cap="Vestido vermelho de renda no lançamento da Sexy de junho de 2016"><figcaption>Vestido vermelho de renda no lançamento da Sexy de junho de 2016</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1rmxLxrKN2J0YLWjeGqOJaUrzN4aLDgC3&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1rmxLxrKN2J0YLWjeGqOJaUrzN4aLDgC3&sz=w1200" data-cap="Pose de perfil em frente ao banner da capa da Sexy 2016"><figcaption>Pose de perfil em frente ao banner da capa da Sexy 2016</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=168KMsSu_cxnAHBuylt1adpAJbEtEVlhw&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=168KMsSu_cxnAHBuylt1adpAJbEtEVlhw&sz=w1200" data-cap="Segurando a revista Sexy aberta na festa de lançamento"><figcaption>Segurando a revista Sexy aberta na festa de lançamento</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1wSV-jZgmiiDyPIokze2AkDaxdAgEAgYj&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1wSV-jZgmiiDyPIokze2AkDaxdAgEAgYj&sz=w1200" data-cap="Chegando de carro vermelho ao lançamento da Sexy, 2016"><figcaption>Chegando de carro vermelho ao lançamento da Sexy, 2016</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1DVjtr-HNTHt_qoxEQ5uxclYLNyQuv9FV&sz=w600" alt="Mulher Melão" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1DVjtr-HNTHt_qoxEQ5uxclYLNyQuv9FV&sz=w1200" data-cap="Lingerie rosa sentada entre caixas de grife, ensaio para redes sociais"><figcaption>Lingerie rosa sentada entre caixas de grife, ensaio para redes sociais</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2000">Anos 2000</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2000"><div><b>Desfile da Vila Isabel</b><div class="meta" style="text-align:left">estreia pública, como sereia em carro alegórico</div></div><div class="meta"><span class="ano">2008</span><br>Vila Isabel (Carnaval RJ)</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Dançarina do MC Frank</b><div class="meta" style="text-align:left">dançarina do funkeiro entre 2008 e 2009</div></div><div class="meta"><span class="ano">2008</span><br>MC Frank</div></div><div class="filme" data-grupo="Anos 2000"><div><b>Princesa da Gaviões e rainha da Lins Imperial</b><div class="meta" style="text-align:left">princesa em São Paulo e rainha de bateria no Rio, no mesmo ano</div></div><div class="meta"><span class="ano">2008</span><br>Gaviões da Fiel / Lins Imperial</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Passione (novela)</b><div class="meta" style="text-align:left">participação especial como atendente de escritório, com Reynaldo Gianecchini</div></div><div class="meta"><span class="ano">2010</span><br>Rede Globo</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Candidatura a deputada estadual</b><div class="meta" style="text-align:left">não eleita; cerca de 1.631 votos (0,02%)</div></div><div class="meta"><span class="ano">2010</span><br>PHS-RJ</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Single &#x27;Você Quer?&#x27;</b><div class="meta" style="text-align:left">hit propagado pelo Pânico na TV; composição dela com MC Decão</div></div><div class="meta"><span class="ano">2011</span><br>Furacão 2000</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Capa e ensaio da Playboy</b><div class="meta" style="text-align:left">edição especial de setembro, ensaio inspirado no hit</div></div><div class="meta"><span class="ano">2011</span><br>Playboy Brasil</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Cante se Puder</b><div class="meta" style="text-align:left">participante da Equipe Vermelha</div></div><div class="meta"><span class="ano">2012</span><br>SBT</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Capa da Sexy (fevereiro)</b><div class="meta" style="text-align:left">primeira capa dela na Sexy, edição de fevereiro</div></div><div class="meta"><span class="ano">2013</span><br>Revista Sexy</div></div><div class="filme" data-grupo="Anos 2010"><div><b>The Noite — Meninas do Dan</b><div class="meta" style="text-align:left">quadro fixo com Geisy Arruda, Inês Brasil e Dona Irene</div></div><div class="meta"><span class="ano">2015</span><br>SBT</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Os Suburbanos</b><div class="meta" style="text-align:left">papel de Cavala</div></div><div class="meta"><span class="ano">2015</span><br>Multishow</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Single &#x27;Destruidora&#x27;</b></div><div class="meta"><span class="ano">2016</span><br>Universal Music</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Capa da Sexy (junho)</b><div class="meta" style="text-align:left">ensaio fotografado na comunidade de Heliópolis (SP)</div></div><div class="meta"><span class="ano">2016</span><br>Revista Sexy</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Capa da Sexy (junho)</b><div class="meta" style="text-align:left">edição de junho, anunciada como despedida dos ensaios nus</div></div><div class="meta"><span class="ano">2017</span><br>Revista Sexy</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Singles &#x27;Novinho de 23&#x27; e &#x27;Ele Fica Louco&#x27;</b><div class="meta" style="text-align:left">dois singles no mesmo ano, um deles com DJ Anderson França</div></div><div class="meta"><span class="ano">2017</span><br>Independente</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Singles &#x27;360 Graus&#x27; e &#x27;Se Mete Comigo&#x27;</b><div class="meta" style="text-align:left">&#x27;Se Mete Comigo&#x27; é parceria com Darthdake</div></div><div class="meta"><span class="ano">2018</span><br>Universal Music / Independente</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Conteúdo adulto por assinatura</b><div class="meta" style="text-align:left">estreia em abril; afirmou ter ficado milionária em cinco meses</div></div><div class="meta"><span class="ano">2021</span><br>OnlyFans</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Musa da Mangueira</b><div class="meta" style="text-align:left">retorno à Sapucaí depois de anos sem desfilar</div></div><div class="meta"><span class="ano">2023</span><br>Mangueira (Carnaval RJ)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Musa da Grande Rio</b><div class="meta" style="text-align:left">musa da escola em 2024 e novamente em 2025</div></div><div class="meta"><span class="ano">2024</span><br>Grande Rio (Carnaval RJ)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Diretora de musas do Salgueiro</b><div class="meta" style="text-align:left">seleciona e prepara o time de musas da escola</div></div><div class="meta"><span class="ano">2026</span><br>Salgueiro (Carnaval RJ)</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio artístico ou indicação documentado nas fontes consultadas — declarado, sem inventar. Os marcos dela são de popularidade: hit nacional em 2011, capas de Playboy e Sexy e postos de destaque no Carnaval.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Mulher?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="rubiane-damasceno.html"><img src="https://drive.google.com/thumbnail?id=1iHoBHrcekVS_cOhevLkrC_T-aeaJIf71&sz=w600" alt="Rubiane Damasceno" loading="lazy"><b>Rubiane Damasceno ➜</b></a><a href="valentina-ferraz.html"><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w600" alt="Valentina Ferraz" loading="lazy"><b>Valentina Ferraz ➜</b></a><a href="ani-rocha.html"><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w600" alt="Ani Rocha" loading="lazy"><b>Ani Rocha ➜</b></a><a href="mulher-jaca.html"><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w600" alt="Mulher Jaca" loading="lazy"><b>Mulher Jaca ➜</b></a><a href="nicole-bahls.html"><img src="https://drive.google.com/thumbnail?id=1Vi-5PDCpf5dq0W1x9p6uS4SEG3xcbJSR&sz=w600" alt="Nicole Bahls" loading="lazy"><b>Nicole Bahls ➜</b></a><a href="stephanie-silveira.html"><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w600" alt="Stephanie Silveira" loading="lazy"><b>Stephanie Silveira ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipédia — Renata Frisson (nome de nascimento, nascimento 22/11/1984 via TSE, trajetória, TV e singles) — <a href="https://pt.wikipedia.org/wiki/Renata_Frisson" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Renata_Frisson</a></li><li>Wikipédia — Mulher-fruta (dançarina do MC Frank 2008–2009, apelido dado por Tino Júnior, candidatura de 2010) — <a href="http://pt.wikipedia.org/wiki/Mulher-fruta" target="_blank" rel="noopener">http://pt.wikipedia.org/wiki/Mulher-fruta</a></li><li>Wikipédia — Você Quer? (lançamento em 01/01/2011, composição e repercussão no Pânico) — <a href="https://pt.wikipedia.org/wiki/Voc%C3%AA_Quer%3F" target="_blank" rel="noopener">https://pt.wikipedia.org/wiki/Voc%C3%AA_Quer%3F</a></li><li>Portal LeoDias — musa da Grande Rio no Carnaval 2025 e trajetória desde 2008 — <a href="https://portalleodias.com/carnaval/renata-frisson-conhecida-como-mulher-melao-conta-como-cuida-do-corpo-para-o-carnaval" target="_blank" rel="noopener">https://portalleodias.com/carnaval/renata-frisson-conhecida-como-mulher-melao-conta-como-cuida-do-corpo-para-o-carnaval</a></li><li>Portal LeoDias — anunciada coordenadora/diretora de musas do Salgueiro para 2026 — <a href="https://portalleodias.com/carnaval/salgueiro-gera-climao-ao-anunciar-melao-como-coordenadora-de-musas-mas-ela-desconversa" target="_blank" rel="noopener">https://portalleodias.com/carnaval/salgueiro-gera-climao-ao-anunciar-melao-como-coordenadora-de-musas-mas-ela-desconversa</a></li><li>OFuxico — ensaio técnico da Mangueira 2023, corpo pintado e brincos de R$ 127 mil — <a href="https://ofuxico.com.br/carnaval/carnaval-2023-mulher-melao-reforca-o-tapa-sexo-e-ensaia-com-o-corpo-pintado/" target="_blank" rel="noopener">https://ofuxico.com.br/carnaval/carnaval-2023-mulher-melao-reforca-o-tapa-sexo-e-ensaia-com-o-corpo-pintado/</a></li><li>OFuxico — lançamento da Sexy de junho de 2016 — <a href="https://ofuxico.com.br/galerias/de-vestido-mega-transparente-mulher-melao-lanca-sua-sexy/" target="_blank" rel="noopener">https://ofuxico.com.br/galerias/de-vestido-mega-transparente-mulher-melao-lanca-sua-sexy/</a></li><li>RD1 — milionária com o OnlyFans cinco meses após a estreia, em 2021 — <a href="https://rd1.com.br/milionaria-gracas-ao-onlyfans-mulher-melao-relata-dificuldade-com-o-trabalho-nao-e-so-ficar-pelada/" target="_blank" rel="noopener">https://rd1.com.br/milionaria-gracas-ao-onlyfans-mulher-melao-relata-dificuldade-com-o-trabalho-nao-e-so-ficar-pelada/</a></li><li>UOL Splash — escolas por onde desfilou e posto de diretora de musas do Salgueiro — <a href="https://www.uol.com.br/splash/noticias/2026/12/11/cintia-dicker-aperta-seios-de-mulher-melao-em-ensaio-de-rua-do-salgueiro.ghtm" target="_blank" rel="noopener">https://www.uol.com.br/splash/noticias/2026/12/11/cintia-dicker-aperta-seios-de-mulher-melao-em-ensaio-de-rua-do-salgueiro.ghtm</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Mulher Melão v1.0 · Site v10.5 — 26/12/2026 02:51</footer>
+<div id="lightbox"><img id="lbImg" alt="Mulher Melão"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "http://pt.wikipedia.org/wiki/Mulher-fruta", "texto": "O apelido não foi escolha dela: quem batizou a personagem de Mulher Melão foi o radialista Tino Júnior, em referência aos seios fartos, na onda das mulheres-fruta do funk."}, {"fonte": "https://pt.wikipedia.org/wiki/Renata_Frisson", "texto": "'Você Quer?' atravessou fronteiras: a música foi dançada pelos atores Sung Kang e Tyrese Gibson e o ator Ashton Kutcher postou o refrão no Twitter depois de uma visita ao Brasil, em 2011."}, {"fonte": "https://virgula.me/musica/maioria-dos-candidatos-musicais-e-humilhada-nas-urnas/?noamp=mobile", "texto": "Na eleição de 2010, candidata a deputada estadual pelo Rio, ela teve apenas 1.631 votos e ficou entre as candidatas famosas menos votadas do país."}, {"fonte": "https://pt.wikipedia.org/wiki/Renata_Frisson", "texto": "Em 26 de dezembro de 2017 ela apagou todas as fotos do Instagram, que já passava de 1 milhão de seguidores, dizendo que queria se dedicar mais à carreira de cantora."}, {"fonte": "https://prmariosampaio.blogspot.com/2012/06/mulher-melao-revela-que-foi-criada-em.html", "texto": "Criada em família evangélica e ex-cantora de coral de igreja, ela contou que as próteses de silicone que a tornaram conhecida, colocadas em 2006, foram um presente da mãe."}, {"fonte": "https://www.tudopop.com/noticias/carnaval/com-menos-silicone-mulher-melao-arrasa-na-sapucai.phtml", "texto": "Em 2022 ela reduziu as próteses de 500 ml para 360 ml e estreou o novo visual como musa de camarote na Sapucaí, com um vestido bem mais comportado que o habitual."}, {"fonte": "https://rd1.com.br/milionaria-gracas-ao-onlyfans-mulher-melao-relata-dificuldade-com-o-trabalho-nao-e-so-ficar-pelada/", "texto": "Cinco meses depois de entrar no OnlyFans, em 2021, ela afirmou já estar milionária com a plataforma — e que o trabalho exige conteúdo diário, roteiro e contato constante com os fãs, muitos deles estrangeiros."}, {"fonte": "https://rd1.com.br/mulher-melao-fala-do-sucesso-em-site-adulto-e-entrega-propostas-para-filme-erotico/", "texto": "Mesmo com o sucesso no conteúdo por assinatura, ela diz ter recusado propostas milionárias para filmes pornográficos: 'Filme de jeito nenhum', declarou no The Noite."}, {"fonte": "https://ofuxico.com.br/carnaval/carnaval-2023-mulher-melao-reforca-o-tapa-sexo-e-ensaia-com-o-corpo-pintado/", "texto": "No ensaio técnico da Mangueira em 2023, de corpo pintado em referência à Bahia do enredo, ela usou brincos de esmeraldas colombianas e diamantes avaliados em R$ 127 mil."}, {"fonte": "https://povonarua.com.br/apos-polemica-no-rio-mulher-melao-faz-fotos-de-biquini-agora-em-trem-dos-eua/", "texto": "Em 2025, depois da polêmica de posar de biquíni num trem da SuperVia no Rio, ela repetiu a foto num trem entre Filadélfia e Nova York, com camisa do Flamengo, provocando a concessionária carioca."}]</script>
+<script type="application/json" id="quiz-data">[{"certa": 0, "opcoes": ["Renata Frisson", "Andressa Soares", "Marcela Porto", "Ellen Cardoso"], "pergunta": "Qual é o nome artístico da Mulher Melão?"}, {"certa": 1, "opcoes": ["Mangueira", "Vila Isabel", "Salgueiro", "Grande Rio"], "pergunta": "Em qual escola ela estreou no Carnaval de 2008, como sereia?"}, {"certa": 2, "opcoes": ["MC Frank", "Danilo Gentili", "Tino Júnior", "David Brazil"], "pergunta": "Quem deu a ela o apelido de Mulher Melão?"}, {"certa": 3, "opcoes": ["Destruidora", "360 Graus", "Novinho de 23", "Você Quer?"], "pergunta": "Qual hit dela explodiu em 2011 com o Pânico na TV?"}, {"certa": 0, "opcoes": ["Passione", "Avenida Brasil", "Salve Jorge", "Amor à Vida"], "pergunta": "Em 2010, ela fez participação em qual novela da Globo?"}, {"certa": 1, "opcoes": ["2019", "2021", "2023", "2017"], "pergunta": "Em que ano ela entrou para o OnlyFans?"}, {"certa": 2, "opcoes": ["Florianópolis", "Joinville", "Balneário Camboriú", "Blumenau"], "pergunta": "De qual cidade catarinense ela é natural?"}, {"certa": 3, "opcoes": ["Rainha de bateria da Mangueira", "Musa da Grande Rio", "Princesa da Gaviões da Fiel", "Diretora de musas do Salgueiro"], "pergunta": "Qual posto ela assumiu para o Carnaval de 2026?"}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.5">
+<script src="sprites.js?v=10.5" defer></script>
+</body>
+</html>

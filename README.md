@@ -1,3 +1,7 @@
+## v10.5 — 26/12/2026 02:51 — XXX: 8 brasileiras
+
+Seção XXX: 8 páginas novas padrão máximo — Rubiane Damasceno, Valentina Ferraz, Ani Rocha, Mulher Jaca, Mulher Melão, Nicole Bahls, Stephanie Silveira e Renata Banhara (84 cartões); Mulher Melão linkada nos rankings (Criadoras #16).
+
 ## v10.4 — 26/12/2026 02:19 — XXX: Simone Peach
 
 Seção XXX: página nova da Simone Peach (tcheca de Praga, também Simone Style), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (76 cartões); busca por "Simone Style" também encontra o cartão.

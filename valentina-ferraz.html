@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Valentina Ferraz — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Valentina Ferraz: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w900" alt="Valentina Ferraz" data-lb="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w1200" data-cap="Biquíni verde-neon e boné entre coqueiros na praia"><figcaption>Biquíni verde-neon e boné entre coqueiros na praia · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Valentina Ferraz</h1>
+<p class="sub">Brasileira · @valentinaferrazreal · criadora adulta e influenciadora, conhecida pelo conteúdo com a mãe Neidoca</p>
+<p>Valentina Ferraz é uma modelo adulta, camgirl e influenciadora brasileira, conhecida pelo arroba @valentinaferrazreal e pelos aliases valentinaeneidoca e valentinawithhermother. A marca da carreira dela é o conteúdo produzido com a mãe, Neide Gomes, a Neidoca — colaboração que virou o nome do perfil dela na Privacy, &#x27;Valentina&amp;neidoca&#x27;. Ela já aparecia em ensaios sensuais públicos em 2020, mantém canal adulto no Telegram desde agosto de 2020 e trabalha com plataformas de assinatura como Privacy e Fansly, além de Instagram (447 mil seguidores em maio de 2026, segundo o AllTheBabes), TikTok e YouTube. Não confundir com Valentina Ferraz Cohen, filha da atriz Carolina Ferraz, que é empresária e não tem relação com conteúdo adulto. Data de nascimento dela não foi localizada em fonte pública confiável; a maioridade é sustentada pela atividade adulta pública contínua desde 2020 em plataformas que exigem verificação de idade.</p>
+<div class="chips"><span class="chip">🌎 brasileira</span><span class="chip">📱 @valentinaferrazreal</span><span class="chip">🎬 ativa desde 2020</span><span class="chip">🔥 morena, 1,65 m</span><span class="chip">👩‍👧 conteúdo com a mãe Neidoca</span><span class="chip">💳 Privacy e Fansly</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>10</b><span>trabalhos de destaque</span></div><div class="stat"><b>447 mil</b><span>seguidores no Instagram (mai/2026)</span></div><div class="stat"><b>14</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Altura</dt><dd>1,65 m (5&#x27;5&quot;), valor consistente nas fichas</dd></div><div><dt>Anos ativa</dt><dd>2020–hoje</dd></div><div><dt>Cabelo e olhos</dt><dd>cabelos pretos longos, olhos castanhos nas fichas e nas fotos</dd></div><div><dt>Colaboração marcante</dt><dd>conteúdo com a mãe Neide Gomes (Neidoca, @neidoca_18), nascida em 18/10/1981 segundo o AllTheBabes</dd></div><div><dt>Estreia pública</dt><dd>2020, já adulta, com ensaios sensuais divulgados pelo DynastySeries</dd></div><div><dt>Maioridade</dt><dd>atividade adulta pública desde 2020 (ensaios DynastySeries de julho/2020, canal adulto no Telegram desde 04/08/2020) e perfis em plataformas de assinatura com verificação de idade (Privacy/Fansly)</dd></div><div><dt>Nacionalidade</dt><dd>brasileira (AllTheBabes/BabeWiki); cidade de nascimento não confirmada</dd></div><div><dt>Nascimento</dt><dd>não localizado em fonte pública confiável — agregadores divergem e inventam dados (ver Curiosidades); não inventado aqui</dd></div><div><dt>Nome de cena</dt><dd>Valentina Ferraz; arroba principal @valentinaferrazreal</dd></div><div><dt>Não confundir</dt><dd>Valentina Ferraz Cohen, filha de Carolina Ferraz, é outra pessoa (empresária, CEO da Cimples) e não faz conteúdo adulto</dd></div><div><dt>Outros nomes</dt><dd>valentinaeneidoca, valentinawithhermother, valentinarealfe (aliases de plataforma catalogados)</dd></div><div><dt>Plataformas</dt><dd>Privacy (perfil Valentina&amp;neidoca), Fansly, Instagram, TikTok, YouTube, Snapchat e Telegram, segundo as fontes e a página de links dela</dd></div><div><dt>Prêmios</dt><dd>nenhum prêmio ou indicação documentado nas fontes consultadas</dd></div><div><dt>Tatuagens</dt><dd>braço direito bastante tatuado (rosas) e piercing no umbigo, visíveis nas fotos públicas — o BabeWiki afirma &#x27;sem tatuagens&#x27;, o que as fotos desmentem; vale o que se vê</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://www.instagram.com/valentinaferrazreal/" target="_blank" rel="noopener">Instagram @valentinaferrazreal</a><a class="btn btn-roxo" href="https://privacy.com.br/checkout/Valentinaferrazreal" target="_blank" rel="noopener">Privacy — Valentina&amp;neidoca</a><a class="btn btn-roxo" href="https://allmylinks.com/valentinaferraz" target="_blank" rel="noopener">AllMyLinks (página de links dela)</a><a class="btn btn-roxo" href="https://www.tiktok.com/@valentinaferrazreal02" target="_blank" rel="noopener">TikTok @valentinaferrazreal02 (via AllMyLinks)</a><a class="btn btn-roxo" href="https://www.youtube.com/channel/UCS19aKeonPIGNlE0sfA74zA" target="_blank" rel="noopener">YouTube (via AllMyLinks)</a><a class="btn btn-roxo" href="https://t.me/ValentinaFerrazReal" target="_blank" rel="noopener">Telegram @ValentinaFerrazReal</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2020</span>Aparece em ensaios públicos</summary><div class="corpo">Os registros públicos mais antigos localizados são de 2020: em julho o DynastySeries divulga o ensaio &#x27;Get Familiar&#x27;, com 15 fotos dela de biquíni, lingerie e roupa fitness, e o ensaio &#x27;Carnival&#x27;, de praia. Em agosto de 2020 começa o histórico público do canal adulto dela no Telegram, @ValentinaFerrazReal. É a estreia documentável: já como criadora adulta, sem passagem por estúdio tradicional localizada.</div></details><details class="era"><summary><span class="anos">2021</span>Ensaio com a mãe Neidoca</summary><div class="corpo">Em janeiro de 2021 o DynastySeries publica o ensaio &#x27;Valentina Ferraz x Neidoca – Marcos Mello&#x27;, creditando o fotógrafo Marcos Mello e os arrobas @valentinaferrazreal e @neidoca_18. A dupla mãe e filha vira a assinatura dela: os aliases valentinaeneidoca e valentinawithhermother e, depois, o perfil conjunto na Privacy nascem dessa colaboração.</div></details><details class="era"><summary><span class="anos">2022–2024</span>Plataformas de assinatura e Instagram</summary><div class="corpo">A carreira se consolida no modelo criadora-influenciadora: conteúdo pago em plataformas de assinatura (Privacy e Fansly são as citadas nas fichas), divulgação no Instagram e presença em TikTok, YouTube e Snapchat reunida na página de links AllMyLinks dela, que também lista uma conta reserva no Instagram. Não há filmografia de estúdio: o trabalho é autoral, vendido por assinatura.</div></details><details class="era"><summary><span class="anos">2025–hoje</span>Presença mantida</summary><div class="corpo">Em maio de 2026 o AllTheBabes registra 447 mil seguidores no Instagram dela, e o perfil da Privacy &#x27;Valentina&amp;neidoca&#x27; segue no ar. O canal do Telegram continua existindo, com postagem registrada em outubro de 2025. Sem entrevistas ou prêmios localizados, a presença pública dela é a das próprias redes e plataformas.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>antes de 2020</b> — Origem não documentada</button><div class="det">Data e cidade de nascimento não localizadas em fonte pública confiável; agregadores divergem e inventam.</div></div><div class="marco"><button><b>jul/2020</b> — Ensaio &#x27;Get Familiar&#x27; no DynastySeries</button><div class="det">15 fotos públicas de praia, piscina, lingerie e fitness com o arroba @valentinaferrazreal.</div></div><div class="marco"><button><b>2020</b> — Ensaio &#x27;Carnival&#x27;</button><div class="det">Segundo ensaio divulgado pelo DynastySeries, em clima de praia e carnaval.</div></div><div class="marco"><button><b>04/08/2020</b> — Canal adulto no Telegram</button><div class="det">Início do histórico público do canal @ValentinaFerrazReal.</div></div><div class="marco"><button><b>jan/2021</b> — Ensaio com Neidoca, por Marcos Mello</button><div class="det">Valentina e a mãe posam juntas; a dupla vira a marca dela.</div></div><div class="marco"><button><b>2022–2024</b> — Assinaturas e redes</button><div class="det">Privacy e Fansly como plataformas pagas; Instagram, TikTok, YouTube e Snapchat reunidos no AllMyLinks.</div></div><div class="marco"><button><b>out/2025</b> — Postagem no Telegram</button><div class="det">Registro mais recente do canal localizado no TGRegister.</div></div><div class="marco"><button><b>mai/2026</b> — 447 mil seguidores no Instagram</button><div class="det">Número registrado pelo AllTheBabes.</div></div><div class="marco"><button><b>2026</b> — Privacy &#x27;Valentina&amp;neidoca&#x27; no ar</button><div class="det">Perfil conjunto com a mãe segue ativo na plataforma brasileira.</div></div><div class="marco"><button><b>hoje</b> — Criadora ativa, sem prêmios</button><div class="det">Sem premiação ou entrevista localizada; presença pública nas próprias redes.</div></div><div class="marco"><button><b>atenção</b> — Não é a filha da Carolina Ferraz</button><div class="det">Valentina Ferraz Cohen é empresária e outra pessoa; a homônima gera confusão nas buscas.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (14 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w1200" data-cap="Biquíni verde-neon e boné entre coqueiros na praia"><figcaption>Biquíni verde-neon e boné entre coqueiros na praia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1jKovo8ww6xC3mFeSglx6vHz0oLfwfAV2&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1jKovo8ww6xC3mFeSglx6vHz0oLfwfAV2&sz=w1200" data-cap="Encostada num coqueiro, biquíni verde e braço tatuado à mostra"><figcaption>Encostada num coqueiro, biquíni verde e braço tatuado à mostra</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LrQndbMwBXZbalEn4uDFAHXFLVpQIxRS&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LrQndbMwBXZbalEn4uDFAHXFLVpQIxRS&sz=w1200" data-cap="Lingerie rosa-choque com detalhes verde-neon, em quarto"><figcaption>Lingerie rosa-choque com detalhes verde-neon, em quarto</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1o362eP24k8-o4PsovvfzC6wqrZojo8Mt&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1o362eP24k8-o4PsovvfzC6wqrZojo8Mt&sz=w1200" data-cap="Macacão fitness colorido em frente a parede de hera"><figcaption>Macacão fitness colorido em frente a parede de hera</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aXcOSipIqd7hWYA4tnT59xcfuaXbZ3JN&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aXcOSipIqd7hWYA4tnT59xcfuaXbZ3JN&sz=w1200" data-cap="Biquíni estampado e óculos laranja na espreguiçadeira da piscina"><figcaption>Biquíni estampado e óculos laranja na espreguiçadeira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1TXXMogno-imrasCkyHm_Ir-_Mc_0nyyS&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1TXXMogno-imrasCkyHm_Ir-_Mc_0nyyS&sz=w1200" data-cap="Tomando sol de biquíni estampado, brinco amarelo"><figcaption>Tomando sol de biquíni estampado, brinco amarelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1t7RjmldmX1Tt4orrAKOS4lfAkZmZOr2t&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1t7RjmldmX1Tt4orrAKOS4lfAkZmZOr2t&sz=w1200" data-cap="Cropped branco, biquíni neon e saia tie-dye, com celular na mão"><figcaption>Cropped branco, biquíni neon e saia tie-dye, com celular na mão</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1FO6OzaviEjDRMDLjExPlRX1bYfCzTo91&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1FO6OzaviEjDRMDLjExPlRX1bYfCzTo91&sz=w1200" data-cap="De costas, lingerie rosa e verde-neon ao lado da cama"><figcaption>De costas, lingerie rosa e verde-neon ao lado da cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1R0U-EBmHy1YEQAau0QFALhEFX6-dJtJs&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1R0U-EBmHy1YEQAau0QFALhEFX6-dJtJs&sz=w1200" data-cap="Biquíni azul sobre tapete vermelho, tatuagem de rosas no braço"><figcaption>Biquíni azul sobre tapete vermelho, tatuagem de rosas no braço</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=14lJ4A_iHFpNUrTuN9vL_mGn7O1ij2NZ4&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=14lJ4A_iHFpNUrTuN9vL_mGn7O1ij2NZ4&sz=w1200" data-cap="Máscara, meia arrastão e salto preto apoiada numa cadeira"><figcaption>Máscara, meia arrastão e salto preto apoiada numa cadeira</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1coDUnmsmzmnCZnsQBC35hMv2X_3WTVjR&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1coDUnmsmzmnCZnsQBC35hMv2X_3WTVjR&sz=w1200" data-cap="Shorts tie-dye e boné azul no jardim, olhando para trás"><figcaption>Shorts tie-dye e boné azul no jardim, olhando para trás</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1eg2NKlN47ZW7j72TcGtyJEqdvIdsumo7&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1eg2NKlN47ZW7j72TcGtyJEqdvIdsumo7&sz=w1200" data-cap="Macacão fitness colorido e boné, foto de baixo para cima"><figcaption>Macacão fitness colorido e boné, foto de baixo para cima</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1SqfA0atYykaYv4D2vpAA95D0cJm5mWef&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1SqfA0atYykaYv4D2vpAA95D0cJm5mWef&sz=w1200" data-cap="Deitada na espreguiçadeira do jardim, mão protegendo os olhos do sol"><figcaption>Deitada na espreguiçadeira do jardim, mão protegendo os olhos do sol</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1FJsuc8eOQrQUTQTTiqFm6CEr2NSqmqhm&sz=w600" alt="Valentina Ferraz" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1FJsuc8eOQrQUTQTTiqFm6CEr2NSqmqhm&sz=w1200" data-cap="Biquíni branco sentada no deque, rio e montanhas ao fundo"><figcaption>Biquíni branco sentada no deque, rio e montanhas ao fundo</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Ensaios públicos">Ensaios públicos</button><button class="filtro" data-filtro="Plataformas">Plataformas</button><button class="filtro" data-filtro="Redes">Redes</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Ensaios públicos"><div><b>Valentina Ferraz @valentinaferrazreal – Get Familiar</b><div class="meta" style="text-align:left">ensaio com 15 fotos: praia, piscina, lingerie e fitness</div></div><div class="meta"><span class="ano">2020</span><br>DynastySeries (divulgação)</div></div><div class="filme" data-grupo="Ensaios públicos"><div><b>Valentina Ferraz @valentinaferrazreal – Carnival</b><div class="meta" style="text-align:left">ensaio de praia/carnaval</div></div><div class="meta"><span class="ano">2020</span><br>DynastySeries (divulgação)</div></div><div class="filme" data-grupo="Plataformas"><div><b>Canal ValentinaFerrazReal no Telegram</b><div class="meta" style="text-align:left">canal adulto @ValentinaFerrazReal, histórico público desde 04/08/2020</div></div><div class="meta"><span class="ano">2020</span><br>Telegram</div></div><div class="filme" data-grupo="Ensaios públicos"><div><b>Valentina Ferraz x Neidoca – Marcos Mello</b><div class="meta" style="text-align:left">ensaio com a mãe Neidoca (@neidoca_18), divulgado pelo DynastySeries</div></div><div class="meta"><span class="ano">2021</span><br>Marcos Mello (fotografia)</div></div><div class="filme" data-grupo="Plataformas"><div><b>Valentina&amp;neidoca na Privacy</b><div class="meta" style="text-align:left">perfil de assinatura conjunto com a mãe, @Valentinaferrazreal</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>Privacy</div></div><div class="filme" data-grupo="Plataformas"><div><b>Perfil no Fansly</b><div class="meta" style="text-align:left">perfil ativo citado pelo BabeWiki; arroba não confirmado nas fontes abertas</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>Fansly</div></div><div class="filme" data-grupo="Redes"><div><b>Instagram @valentinaferrazreal</b><div class="meta" style="text-align:left">447 mil seguidores em maio de 2026 (AllTheBabes); conta reserva @valentinaferraz_2 listada no AllMyLinks</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>Instagram</div></div><div class="filme" data-grupo="Redes"><div><b>TikTok @valentinaferrazreal02</b><div class="meta" style="text-align:left">listado na página de links dela</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>TikTok</div></div><div class="filme" data-grupo="Redes"><div><b>Canal no YouTube</b><div class="meta" style="text-align:left">canal listado na página de links dela</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>YouTube</div></div><div class="filme" data-grupo="Redes"><div><b>Snapchat vferrazreal</b><div class="meta" style="text-align:left">listado na página de links dela</div></div><div class="meta"><span class="ano">sem ano confirmado</span><br>Snapchat</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação foi localizado nas fontes consultadas — declarado, sem inventar. A carreira dela é de criadora em plataformas de assinatura, fora do circuito de premiações de estúdio.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Valentina?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="rubiane-damasceno.html"><img src="https://drive.google.com/thumbnail?id=1iHoBHrcekVS_cOhevLkrC_T-aeaJIf71&sz=w600" alt="Rubiane Damasceno" loading="lazy"><b>Rubiane Damasceno ➜</b></a><a href="ani-rocha.html"><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w600" alt="Ani Rocha" loading="lazy"><b>Ani Rocha ➜</b></a><a href="mulher-jaca.html"><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w600" alt="Mulher Jaca" loading="lazy"><b>Mulher Jaca ➜</b></a><a href="mulher-melao.html"><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w600" alt="Mulher Melão" loading="lazy"><b>Mulher Melão ➜</b></a><a href="nicole-bahls.html"><img src="https://drive.google.com/thumbnail?id=1Vi-5PDCpf5dq0W1x9p6uS4SEG3xcbJSR&sz=w600" alt="Nicole Bahls" loading="lazy"><b>Nicole Bahls ➜</b></a><a href="stephanie-silveira.html"><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w600" alt="Stephanie Silveira" loading="lazy"><b>Stephanie Silveira ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>AllTheBabes — Valentina Ferraz (brasileira, 1,65 m, aliases, conteúdo com a mãe Neide Gomes, 447 mil no Instagram em mai/2026) — <a href="https://allthebabes.com/valentina-ferraz" target="_blank" rel="noopener">https://allthebabes.com/valentina-ferraz</a></li><li>BabeWiki — Valentina Ferraz (Fansly, TikTok/YouTube, colaboração com a mãe; erra ao dizer que não tem tatuagens) — <a href="https://babewiki.com/performer/valentina-ferraz" target="_blank" rel="noopener">https://babewiki.com/performer/valentina-ferraz</a></li><li>AllTheBabes — Neide Gomes/Neidoca (mãe, nascida em 18/10/1981, conteúdo com a filha Valentina) — <a href="https://allthebabes.com/neide-gomes" target="_blank" rel="noopener">https://allthebabes.com/neide-gomes</a></li><li>Privacy — Valentina&amp;neidoca @Valentinaferrazreal (perfil oficial de assinatura) — <a href="https://privacy.com.br/checkout/Valentinaferrazreal" target="_blank" rel="noopener">https://privacy.com.br/checkout/Valentinaferrazreal</a></li><li>DynastySeries — Get Familiar (ensaio de julho/2020, 15 fotos) — <a href="https://dynastyseries.com/valentina-ferraz-valentinaferrazreal-get-familiar/" target="_blank" rel="noopener">https://dynastyseries.com/valentina-ferraz-valentinaferrazreal-get-familiar/</a></li><li>AllMyLinks — Valentina Ferraz (TikTok, conta reserva, Snapchat e YouTube listados por ela) — <a href="https://allmylinks.com/valentinaferraz" target="_blank" rel="noopener">https://allmylinks.com/valentinaferraz</a></li><li>TGRegister — canal @ValentinaFerrazReal (histórico desde 04/08/2020, postagem em out/2025) — <a href="https://tgregister.com/channel/ValentinaFerrazReal" target="_blank" rel="noopener">https://tgregister.com/channel/ValentinaFerrazReal</a></li><li>CARAS — Valentina Ferraz Cohen, filha da Carolina Ferraz (homônima, empresária; não confundir) — <a href="https://caras.com.br/atualidades/qual-e-profissao-da-filha-de-carolina-ferraz-que-acaba-de-se-casar-saiba-o-que-ela-faz-na-vida-profissional.phtml" target="_blank" rel="noopener">https://caras.com.br/atualidades/qual-e-profissao-da-filha-de-carolina-ferraz-que-acaba-de-se-casar-saiba-o-que-ela-faz-na-vida-profissional.phtml</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Valentina Ferraz v1.0 · Site v10.5 — 26/12/2026 02:51</footer>
+<div id="lightbox"><img id="lbImg" alt="Valentina Ferraz"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "https://caras.com.br/atualidades/qual-e-profissao-da-filha-de-carolina-ferraz-que-acaba-de-se-casar-saiba-o-que-ela-faz-na-vida-profissional.phtml", "texto": "O nome gera confusão constante: Valentina Ferraz Cohen, filha da atriz Carolina Ferraz, é empresária (CEO da marca Cimples) e não tem nenhuma relação com a criadora adulta desta página. São duas pessoas diferentes com o mesmo nome."}, {"fonte": "https://allthebabes.com/valentina-ferraz", "texto": "A assinatura dela é produzir conteúdo com a própria mãe, Neide Gomes, a Neidoca — colaboração que as fichas apontam como o traço definidor da carreira dela."}, {"fonte": "https://privacy.com.br/checkout/Valentinaferrazreal", "texto": "A dupla virou marca: o perfil dela na Privacy se chama literalmente 'Valentina&neidoca', no arroba @Valentinaferrazreal."}, {"fonte": "https://allthebabes.com/valentina-ferraz", "texto": "Os aliases dela contam a história: valentinaeneidoca junta o nome dela com o da mãe, e valentinawithhermother é 'Valentina com a mãe dela', em inglês."}, {"fonte": "https://babewiki.com/performer/valentina-ferraz", "texto": "Ficha errada clássica: o BabeWiki afirma que ela não tem tatuagens nem piercings, mas as fotos públicas mostram o braço direito todo tatuado com rosas e piercing no umbigo."}, {"fonte": "https://allthebabes.com/valentina-ferraz", "texto": "Em maio de 2026, o Instagram dela somava 447 mil seguidores segundo o AllTheBabes — audiência de influenciadora, não só de plataforma adulta."}, {"fonte": "https://tgregister.com/channel/ValentinaFerrazReal", "texto": "O canal adulto dela no Telegram, @ValentinaFerrazReal, tem histórico público desde 4 de agosto de 2020, com postagem registrada ainda em outubro de 2025."}, {"fonte": "https://allmylinks.com/valentinaferraz", "texto": "A página de links dela (AllMyLinks) reúne TikTok, YouTube, Snapchat e até uma 'conta reserva' no Instagram, @valentinaferraz_2 — precaução comum de quem já perdeu conta."}, {"fonte": "https://dynastyseries.com/valentina-ferraz-valentinaferrazreal-get-familiar/", "texto": "Os ensaios públicos mais antigos localizados são de julho de 2020, divulgados pelo DynastySeries: 'Get Familiar', com 15 fotos, e 'Carnival', de praia."}, {"fonte": "https://poolio.fun/valentina-ferraz/?from=vxmpiristtt", "texto": "Agregadores inventam dados sobre ela: um site a descreve como '38 anos, de Cagliari, na Sardenha, arquiteta e programadora' e outro como criadora trans de IA em Miami — nada disso bate com as fontes brasileiras e com as fotos. Por isso a data de nascimento não é afirmada nesta página."}]</script>
+<script type="application/json" id="quiz-data">[{"certa": 0, "opcoes": ["@valentinaferrazreal", "@valentinaferrazofc", "@valentina_ferraz_fenix", "@valentinaferrer"], "pergunta": "Qual é o arroba principal da Valentina Ferraz?"}, {"certa": 1, "opcoes": ["Com uma irmã gêmea", "Com a mãe, Neidoca", "Com a Carolina Ferraz", "Sozinha, sempre"], "pergunta": "Com quem ela produz o conteúdo mais conhecido?"}, {"certa": 2, "opcoes": ["Valentina Solo", "Ferraz Real", "Valentina&neidoca", "Neidoca e Filha"], "pergunta": "Como se chama o perfil dela na Privacy?"}, {"certa": 2, "opcoes": ["2015", "2018", "2020", "2024"], "pergunta": "De que ano são os ensaios públicos mais antigos localizados dela?"}, {"certa": 0, "opcoes": ["Marcos Mello", "J. Alex", "Pedro Rolle Jr.", "Jean-Philippe Desrois"], "pergunta": "Quem fotografou o ensaio dela com a mãe divulgado em 2021?"}, {"certa": 2, "opcoes": ["47 mil", "147 mil", "447 mil", "4,47 milhões"], "pergunta": "Quantos seguidores o Instagram dela tinha em maio de 2026, segundo o AllTheBabes?"}, {"certa": 1, "opcoes": ["Tem 1,65 m", "Não tem tatuagens", "É brasileira", "Usa o alias valentinaeneidoca"], "pergunta": "Qual afirmação sobre ela é FALSA nas fichas de agregadores?"}, {"certa": 2, "opcoes": ["A mesma pessoa", "A mãe dela", "Outra pessoa, empresária", "O nome de cena dela"], "pergunta": "Valentina Ferraz Cohen, filha da Carolina Ferraz, é..."}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.5">
+<script src="sprites.js?v=10.5" defer></script>
+</body>
+</html>

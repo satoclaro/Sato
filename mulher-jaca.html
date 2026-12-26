@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mulher Jaca — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Mulher Jaca: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w900" alt="Mulher Jaca" data-lb="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w1200" data-cap="Top amarelo e short jeans, pose de dança — fase Mulher Jaca (foto pequena de época)"><figcaption>Top amarelo e short jeans, pose de dança — fase Mulher Jaca (foto pequena de época) · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Mulher Jaca</h1>
+<p class="sub">Dayane Cristina Soares · dançarina do MC Créu na era das Mulheres Frutas · Sexy Especial em 2008, empresária em Miami e conteúdo adulto hoje</p>
+<p>Mulher Jaca é o nome de cena de Dayane Cristina Soares, carioca também chamada de Dadá Cristina e, depois, Dayane MJ. Prima da Mulher Melancia, ela foi dançarina do MC Créu entre 2006 e 2009, no auge da febre das Mulheres Frutas, e ganhou o apelido pelas coxas grossas e torneadas. Posou para a Sexy Especial em 2008, tentou carreira de cantora entre 2010 e 2014, desfilou pela Unidos de Padre Miguel e lançou linha fitness. Depois abandonou a carreira artística, investiu numa marca própria de jeans, casou-se e mudou-se para Miami. Em 2022 voltou a falar publicamente da época do Créu, denunciando um contrato que chamou de abusivo, e matérias de dezembro de 2026 relatam que hoje produz conteúdo adulto no OnlyFans. A data de nascimento diverge entre fontes (1985 ou 1986), mas a maioridade na estreia é certa nas duas versões.</p>
+<div class="chips"><span class="chip">🌎 brasileira (Rio de Janeiro)</span><span class="chip">🎂 13/02/1985 (diverge: 1986)</span><span class="chip">🎬 dançarina do MC Créu 2006–2009</span><span class="chip">🍈 prima da Mulher Melancia</span><span class="chip">📸 Sexy Especial nº 79 (2008)</span><span class="chip">🏙️ mora em Miami (EUA)</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>15</b><span>trabalhos de destaque</span></div><div class="stat"><b>nº 79</b><span>edição da Sexy Especial</span></div><div class="stat"><b>10</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Nome de cena</dt><dd>Mulher Jaca; também Dadá Cristina e, a partir de 2013, Dayane MJ (MJ = Mulher Jaca)</dd></div><div><dt>Nome real público</dt><dd>Dayane Cristina Soares; a imprensa da época grafa também Daiane Cristina e Dayanne Cristina — grafia varia entre fontes</dd></div><div><dt>Outros nomes</dt><dd>Daiane Jacky / dayanejacky, nome usado no OnlyFans segundo índices da plataforma</dd></div><div><dt>Nascimento</dt><dd>Rio de Janeiro; data diverge: 13 de fevereiro de 1985 (Wikipedia e bases que a copiam) ou 2 de março de 1986 (ficha do Paparazzo de 2008). A idade de 22 anos divulgada no ensaio de 2008 e os 38 anos noticiados em junho de 2024 combinam melhor com 1986</dd></div><div><dt>Idade em 26/12/2026</dt><dd>41 anos (se 1985) ou 40 anos (se 1986) — divergência declarada</dd></div><div><dt>Nacionalidade</dt><dd>brasileira, carioca; mora em Miami, nos Estados Unidos, segundo matérias de 2020 a 2026</dd></div><div><dt>Família pública</dt><dd>prima de Andressa Soares, a Mulher Melancia (a Wikipedia em inglês erra e diz &#x27;filha&#x27;); casou-se em 2017 com Alvaro Gonzalez/Gonzales — fontes divergem se cubano ou americano descendente de porto-riquenhos</dd></div><div><dt>Estreia</dt><dd>2006, como dançarina do MC Créu, aos 20/21 anos — maioridade confirmada nas duas datas de nascimento possíveis</dd></div><div><dt>Anos ativa</dt><dd>2006–2009 dançarina; 2010–2014 cantora; depois empresária (jeans); conteúdo adulto relatado em 2026</dd></div><div><dt>Trabalhos marcantes</dt><dd>palcos e DVD do MC Créu, Paparazzo &#x27;Salada de Frutas&#x27; (2008), Sexy Especial nº 79 (2008), Unidos de Padre Miguel, Cante Se Puder (SBT, 2013), PodVD (2022)</dd></div><div><dt>Empreendimentos</dt><dd>linha fitness com a JelFight (2012) e marca própria de jeans, com retorno estimado/lucro de R$ 1 milhão noticiado em 2017 (fontes divergem entre estimativa e lucro)</dd></div><div><dt>Prêmios</dt><dd>nenhum prêmio pessoal documentado nas fontes consultadas</dd></div><div><dt>Redes oficiais</dt><dd>OnlyFans @dayanejacky confirmado por índices da plataforma com a bio &#x27;Eterna Mulher Jaca&#x27;; Instagram é citado pelas matérias, mas o @ não foi confirmado com segurança e ficou fora</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/dayanejacky" target="_blank" rel="noopener">OnlyFans — @dayanejacky (Daiane Jacky)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">2006–2009</span>Dançarina do MC Créu e a febre das frutas</summary><div class="corpo">Dayane entra para o balé do MC Créu ao lado da prima Andressa, a Mulher Melancia, e da Mulher Moranguinho, na época em que a &#x27;Dança do Créu&#x27; e os apelidos de fruta dominavam o funk carioca. O nome Jaca veio das coxas grossas e torneadas — outra versão, contada na época, diz que o próprio Créu escolheu a fruta porque o bumbum dela era duro como jaca. Ela não teve a mesma repercussão da prima e afirmou publicamente que, por ser negra, via racismo na diferença de tratamento: raramente era chamada para TV e publicidade e se sentia rejeitada pela imprensa. Anos depois, contou que o cachê era de R$ 100 por show no Rio e R$ 200 fora, e que Créu tentou impor um contrato de 40% sobre tudo que as dançarinas fizessem.</div></details><details class="era"><summary><span class="anos">2008–2009</span>Ensaios: Paparazzo e Sexy Especial</summary><div class="corpo">Em 2008 ela faz o ensaio coletivo &#x27;Salada de Frutas&#x27; do Paparazzo, ao lado de Moranguinho, Maçã e Melão, repagina o visual (megahair loiro, silicone e lipoaspiração noticiados na época) e encomenda um ensaio sensual com o fotógrafo João Pedro Sampaio de olho num convite da Playboy, que não se confirmou. O convite que veio foi o da Sexy: a Sexy Especial nº 79, de 2008, primeiro ensaio nu dela, com tema Beyoncé/hip hop, fotos em São Paulo e lançamento autografado numa boate de Copacabana. As fontes divergem sobre o mês da edição (outubro, novembro ou dezembro de 2008).</div></details><details class="era"><summary><span class="anos">2010–2014</span>Cantora, Carnaval e TV</summary><div class="corpo">Fora do balé do Créu, Dayane tenta a carreira solo de cantora de funk entre 2010 e 2014: em 2010 divulga &#x27;Sentada Violenta&#x27; e, em 2012, &#x27;Mamãe passou mel em mim&#x27;, promovida com um ensaio coberta de mel e outdoors na Avenida Brasil. Desfila como destaque pela Unidos de Padre Miguel no Carnaval carioca, lança em 2012 uma linha fitness com a marca JelFight, do P ao GG, participa do Cante Se Puder do SBT em junho de 2013 e, no fim de 2013, tenta se relançar como Dayane MJ, dizendo que queria ser reconhecida pelo próprio nome, com planos de carreira internacional.</div></details><details class="era"><summary><span class="anos">2015–hoje</span>Empresária em Miami e conteúdo adulto</summary><div class="corpo">Dayane abandona a carreira artística, investe numa marca própria de jeans — com retorno de R$ 1 milhão noticiado em 2017 —, casa-se com Alvaro Gonzalez em Miami em 2017 e passa a viver nos Estados Unidos, mostrando rotina de treinos nas redes. Em 2022, durante A Fazenda 14, sai em defesa da Mulher Moranguinho e expõe no PodVD o contrato que chamou de &#x27;super abusivo&#x27; da época do Créu. Em junho de 2024 relata publicamente um AVC aos 38 anos, que atribuiu ao uso contínuo de anticoncepcional, fazendo alerta às mulheres. Matérias de dezembro de 2026 relatam que ela produz conteúdo adulto no OnlyFans, como Daiane Jacky.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>13/02/1985 ou 02/03/1986</b> — Nasce no Rio de Janeiro</button><div class="det">Data diverge entre Wikipedia (1985) e ficha do Paparazzo (1986); maioridade na estreia é certa nas duas.</div></div><div class="marco"><button><b>2006</b> — Entra para o balé do MC Créu</button><div class="det">Ao lado da prima Mulher Melancia, na febre das Mulheres Frutas; apelido pelas coxas torneadas.</div></div><div class="marco"><button><b>2008</b> — Paparazzo e Sexy Especial nº 79</button><div class="det">Ensaio coletivo &#x27;Salada de Frutas&#x27; e primeiro ensaio nu, com tema Beyoncé/hip hop.</div></div><div class="marco"><button><b>2009</b> — Sai do balé do Créu</button><div class="det">Fim do período como dançarina do funkeiro, segundo as fontes biográficas.</div></div><div class="marco"><button><b>2010</b> — Lança-se cantora</button><div class="det">Divulga &#x27;Sentada Violenta&#x27; e inicia a fase solo, que vai até 2014.</div></div><div class="marco"><button><b>2012</b> — Mel, outdoors e linha fitness</button><div class="det">&#x27;Mamãe passou mel em mim&#x27; com ensaio de mel; coleção fitness com a JelFight.</div></div><div class="marco"><button><b>2013</b> — Cante Se Puder e nome Dayane MJ</button><div class="det">Participa do programa do SBT em junho e tenta relançamento internacional no fim do ano.</div></div><div class="marco"><button><b>2017</b> — Jeans, casamento e Miami</button><div class="det">Marca própria com R$ 1 milhão noticiado; casa-se com Alvaro Gonzalez em Miami.</div></div><div class="marco"><button><b>2022</b> — Expõe o contrato do Créu</button><div class="det">No PodVD, defende a Mulher Moranguinho e chama o contrato antigo de &#x27;super abusivo&#x27;.</div></div><div class="marco"><button><b>2024</b> — Relata AVC e faz alerta</button><div class="det">Aos 38 anos, atribui o episódio ao anticoncepcional e alerta outras mulheres.</div></div><div class="marco"><button><b>2026</b> — Conteúdo adulto relatado</button><div class="det">Matérias de dezembro relatam produção no OnlyFans como Daiane Jacky (@dayanejacky).</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (10 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Ykt25pRcYp-Fy-ZLXweJfv9_nvlSDZna&sz=w1200" data-cap="Top amarelo e short jeans, pose de dança — fase Mulher Jaca (foto pequena de época)"><figcaption>Top amarelo e short jeans, pose de dança — fase Mulher Jaca (foto pequena de época)</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1PZ6iGmHVDw4sON4FQ2BwOy27eC12FgNU&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1PZ6iGmHVDw4sON4FQ2BwOy27eC12FgNU&sz=w1200" data-cap="Biquíni vermelho e faixa na cabeça, sorrindo na praia"><figcaption>Biquíni vermelho e faixa na cabeça, sorrindo na praia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Vv_FPJljFhvbY_9ttXki_ztYmQsIIPMa&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Vv_FPJljFhvbY_9ttXki_ztYmQsIIPMa&sz=w1200" data-cap="Top preto, short amarelo estampado e óculos de sol na praia, cabelo loiro longo"><figcaption>Top preto, short amarelo estampado e óculos de sol na praia, cabelo loiro longo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1UVggelyoB6FqJJeKPCAq3CF-FOEPW4gP&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1UVggelyoB6FqJJeKPCAq3CF-FOEPW4gP&sz=w1200" data-cap="Look jeans completo, jaqueta e calça skinny, em caminho de pedras"><figcaption>Look jeans completo, jaqueta e calça skinny, em caminho de pedras</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1sm4u2hcveY_jg3nkxX7R8rL1Ge3ozD15&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1sm4u2hcveY_jg3nkxX7R8rL1Ge3ozD15&sz=w1200" data-cap="Vestido de noiva e véu no casamento em Miami, 2017"><figcaption>Vestido de noiva e véu no casamento em Miami, 2017</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1LLwWO5prTv4TpP66MloyELOXH0cdW6iR&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1LLwWO5prTv4TpP66MloyELOXH0cdW6iR&sz=w1200" data-cap="Treinamento funcional virando pneu gigante, roupa vermelha de academia"><figcaption>Treinamento funcional virando pneu gigante, roupa vermelha de academia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1aZouPjvp3HL6RWSfYi98ds-xqH7HLW1T&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1aZouPjvp3HL6RWSfYi98ds-xqH7HLW1T&sz=w1200" data-cap="Blusa cropped e calça azul estampada na Times Square, Nova York"><figcaption>Blusa cropped e calça azul estampada na Times Square, Nova York</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1r2CiZ9VDh-eMqF2agTwGCbKP34pBhhD_&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1r2CiZ9VDh-eMqF2agTwGCbKP34pBhhD_&sz=w1200" data-cap="Biquíni estampado e saída vermelha de franjas à beira da piscina"><figcaption>Biquíni estampado e saída vermelha de franjas à beira da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1emxKWx4pjduysMavMbu8lJshGaopEVQ_&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1emxKWx4pjduysMavMbu8lJshGaopEVQ_&sz=w1200" data-cap="Alongamento ao ar livre com conjunto listrado de academia"><figcaption>Alongamento ao ar livre com conjunto listrado de academia</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1u02Fc05YcKlPWVu5Vp6eQREMJocd8RAM&sz=w600" alt="Mulher Jaca" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1u02Fc05YcKlPWVu5Vp6eQREMJocd8RAM&sz=w1200" data-cap="Selfie de tranças e argolas douradas, camisa branca"><figcaption>Selfie de tranças e argolas douradas, camisa branca</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Carnaval">Carnaval</button><button class="filtro" data-filtro="Conteúdo adulto">Conteúdo adulto</button><button class="filtro" data-filtro="Ensaio">Ensaio</button><button class="filtro" data-filtro="Entrevista">Entrevista</button><button class="filtro" data-filtro="Funk">Funk</button><button class="filtro" data-filtro="Moda">Moda</button><button class="filtro" data-filtro="Música">Música</button><button class="filtro" data-filtro="Negócios">Negócios</button><button class="filtro" data-filtro="TV">TV</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Funk"><div><b>Dançarina do MC Créu</b><div class="meta" style="text-align:left">balé ao lado de Mulher Melancia e Mulher Moranguinho; cachê de R$ 100 no Rio e R$ 200 fora, segundo ela</div></div><div class="meta"><span class="ano">2006–2009</span><br>MC Créu</div></div><div class="filme" data-grupo="Funk"><div><b>DVD do MC Créu (gravação)</b><div class="meta" style="text-align:left">gravação citada por ela no PodVD em 2022; ano exato não confirmado</div></div><div class="meta"><span class="ano">2006–2009</span><br>MC Créu</div></div><div class="filme" data-grupo="Ensaio"><div><b>Salada de Frutas — Paparazzo</b><div class="meta" style="text-align:left">ensaio coletivo com Moranguinho, Maçã e Melão; ficha traz nascimento em 02/03/1986</div></div><div class="meta"><span class="ano">2008</span><br>Paparazzo (Globo)</div></div><div class="filme" data-grupo="Ensaio"><div><b>Ensaio sensual pré-Playboy</b><div class="meta" style="text-align:left">ensaio sensual encomendado de olho num convite da Playboy, que não se confirmou</div></div><div class="meta"><span class="ano">2008</span><br>João Pedro Sampaio (fotógrafo)</div></div><div class="filme" data-grupo="Ensaio"><div><b>Sexy Especial nº 79 — Mulher Jaca</b><div class="meta" style="text-align:left">primeiro ensaio nu; tema Beyoncé/hip hop; mês diverge entre fontes (out./nov./dez.)</div></div><div class="meta"><span class="ano">2008</span><br>Revista Sexy</div></div><div class="filme" data-grupo="Música"><div><b>Sentada Violenta</b><div class="meta" style="text-align:left">música de trabalho divulgada em março de 2010</div></div><div class="meta"><span class="ano">2010</span><br>—</div></div><div class="filme" data-grupo="Música"><div><b>Sentada Com Rajada (feat. Furacão 2000)</b><div class="meta" style="text-align:left">crédito no AllMusic, sem ano confirmado na fonte</div></div><div class="meta"><span class="ano">s/d</span><br>Furacão 2000</div></div><div class="filme" data-grupo="Carnaval"><div><b>Desfile na Unidos de Padre Miguel</b><div class="meta" style="text-align:left">destaque da escola; ano do desfile diverge entre as fontes</div></div><div class="meta"><span class="ano">2010/2011</span><br>Unidos de Padre Miguel</div></div><div class="filme" data-grupo="Música"><div><b>Mamãe passou mel em mim</b><div class="meta" style="text-align:left">divulgada com ensaio coberta de mel e outdoors na Avenida Brasil</div></div><div class="meta"><span class="ano">2012</span><br>—</div></div><div class="filme" data-grupo="Moda"><div><b>Linha fitness Mulher Jaca</b><div class="meta" style="text-align:left">coleção fitness com o nome dela, do P ao GG</div></div><div class="meta"><span class="ano">2012</span><br>JelFight</div></div><div class="filme" data-grupo="TV"><div><b>Cante Se Puder</b><div class="meta" style="text-align:left">participante em 5 de junho de 2013, com Geisy Arruda e MC Pocahontas</div></div><div class="meta"><span class="ano">2013</span><br>SBT</div></div><div class="filme" data-grupo="Música"><div><b>Dayane MJ (nova fase)</b><div class="meta" style="text-align:left">relançamento com novo nome artístico e planos internacionais</div></div><div class="meta"><span class="ano">2013</span><br>—</div></div><div class="filme" data-grupo="Negócios"><div><b>Marca de jeans Dayane Cristina</b><div class="meta" style="text-align:left">retorno/lucro de R$ 1 milhão noticiado em 2017</div></div><div class="meta"><span class="ano">2017</span><br>marca própria</div></div><div class="filme" data-grupo="Entrevista"><div><b>Entrevista ao PodVD</b><div class="meta" style="text-align:left">expôs o contrato da época do Créu e defendeu a Mulher Moranguinho</div></div><div class="meta"><span class="ano">2022</span><br>PodVD (YouTube)</div></div><div class="filme" data-grupo="Conteúdo adulto"><div><b>Conteúdo adulto — Daiane Jacky</b><div class="meta" style="text-align:left">produção relatada por matérias de dezembro de 2026; perfil @dayanejacky</div></div><div class="meta"><span class="ano">2026</span><br>OnlyFans</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>—</b> — Nenhum prêmio ou indicação pessoal foi localizado nas fontes consultadas — declarado, sem inventar. O sucesso dela foi de mídia popular (funk, Carnaval e revistas), sem premiação registrada.</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Mulher?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="rubiane-damasceno.html"><img src="https://drive.google.com/thumbnail?id=1iHoBHrcekVS_cOhevLkrC_T-aeaJIf71&sz=w600" alt="Rubiane Damasceno" loading="lazy"><b>Rubiane Damasceno ➜</b></a><a href="valentina-ferraz.html"><img src="https://drive.google.com/thumbnail?id=19MbJctp95PaxBeP9k5RxgWR0rleqc_Xz&sz=w600" alt="Valentina Ferraz" loading="lazy"><b>Valentina Ferraz ➜</b></a><a href="ani-rocha.html"><img src="https://drive.google.com/thumbnail?id=12I-Q_kJdxoBIuoyeo50MXyRbIHfiIhNN&sz=w600" alt="Ani Rocha" loading="lazy"><b>Ani Rocha ➜</b></a><a href="mulher-melao.html"><img src="https://drive.google.com/thumbnail?id=1hbmXahgBcn8U7TOy1L8OYv70I9aPYoVv&sz=w600" alt="Mulher Melão" loading="lazy"><b>Mulher Melão ➜</b></a><a href="nicole-bahls.html"><img src="https://drive.google.com/thumbnail?id=1Vi-5PDCpf5dq0W1x9p6uS4SEG3xcbJSR&sz=w600" alt="Nicole Bahls" loading="lazy"><b>Nicole Bahls ➜</b></a><a href="stephanie-silveira.html"><img src="https://drive.google.com/thumbnail?id=1w7Ns94XkLePp1KanpHI1ngE9JiJlasd2&sz=w600" alt="Stephanie Silveira" loading="lazy"><b>Stephanie Silveira ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>Wikipedia — Mulher-fruta (nome, nascimento 13/02/1985, prima da Melancia, 2006–2009, cantora 2010–2014, jeans e casamento) — <a href="http://pt.wikipedia.org/wiki/Mulher-fruta" target="_blank" rel="noopener">http://pt.wikipedia.org/wiki/Mulher-fruta</a></li><li>Observatório dos Famosos — Mulheres Frutas atualmente, dez/2026 (Miami e OnlyFans) — <a href="https://observatoriodosfamosos.com.br/lista/veja-como-estao-as-mulheres-frutas-atualmente" target="_blank" rel="noopener">https://observatoriodosfamosos.com.br/lista/veja-como-estao-as-mulheres-frutas-atualmente</a></li><li>Vírgula — Sexy Especial, 19/09/2008 (ensaio, tema hip hop, bancas em outubro) — <a href="https://virgula.me/famosos/descascando-a-fruta-bmulher-jacab-fotografa-nua-em-sampa/" target="_blank" rel="noopener">https://virgula.me/famosos/descascando-a-fruta-bmulher-jacab-fotografa-nua-em-sampa/</a></li><li>Paparazzo via blog — Salada de Frutas, 2008 (ficha com nascimento 02/03/1986) — <a href="https://donatello-arts.blogspot.com/2008/08/salada-de-frutas-no-paparazzo.html" target="_blank" rel="noopener">https://donatello-arts.blogspot.com/2008/08/salada-de-frutas-no-paparazzo.html</a></li><li>OFuxico — PodVD e contrato do Créu, 2022 (40%, cachês) — <a href="https://ofuxico.com.br/reality-show/a-fazenda/a-fazenda-14-dancarina-expoe-acordo-de-creu-e-moranguinho/" target="_blank" rel="noopener">https://ofuxico.com.br/reality-show/a-fazenda/a-fazenda-14-dancarina-expoe-acordo-de-creu-e-moranguinho/</a></li><li>OFuxico — casamento em Miami, 21/08/2017 — <a href="https://ofuxico.com.br/noticias/mulher-jaca-se-casa-em-restaurante-de-miami/" target="_blank" rel="noopener">https://ofuxico.com.br/noticias/mulher-jaca-se-casa-em-restaurante-de-miami/</a></li><li>OFuxico — treinamento funcional e marca de jeans, 11/04/2017 — <a href="https://ofuxico.com.br/noticias/mulher-jaca-se-dedica-a-treinamento-funcional/" target="_blank" rel="noopener">https://ofuxico.com.br/noticias/mulher-jaca-se-dedica-a-treinamento-funcional/</a></li><li>UOL via Instituto Mulher Brasileira — por onde andam as mulheres-fruta (Miami, Unidos de Padre Miguel) — <a href="https://institutomulherbrasileira.com.br/2020/04/08/por-onde-andam-as-mulheres-fruta/" target="_blank" rel="noopener">https://institutomulherbrasileira.com.br/2020/04/08/por-onde-andam-as-mulheres-fruta/</a></li><li>Área VIP — Cante Se Puder, 05/06/2013 — <a href="https://www.areavip.com.br/televisao/geisy-arruda-participa-do-programa-cante-se-puder/" target="_blank" rel="noopener">https://www.areavip.com.br/televisao/geisy-arruda-participa-do-programa-cante-se-puder/</a></li><li>Mídia Cuiabá/gshow — Mulheres Frutas hoje, dez/2026 (Carnaval e conteúdo adulto) — <a href="https://midiacuiaba.com.br/cuiaba/com-a-volta-de-mulher-melancia-relembre-as-mulheres-frutas-e-saiba-como-estao-hoje/" target="_blank" rel="noopener">https://midiacuiaba.com.br/cuiaba/com-a-volta-de-mulher-melancia-relembre-as-mulheres-frutas-e-saiba-como-estao-hoje/</a></li><li>MundoBoaForma — alerta após AVC aos 38 anos, 2024 — <a href="https://www.mundoboaforma.com.br/ex-mulher-jaca-faz-alerta-ao-sofrer-avc-aos-38-anos/" target="_blank" rel="noopener">https://www.mundoboaforma.com.br/ex-mulher-jaca-faz-alerta-ao-sofrer-avc-aos-38-anos/</a></li><li>AllMusic — Mulher Jaca (Sentada Com Rajada feat. Furacão 2000) — <a href="https://www.allmusic.com/artist/mulher-jaca-mn0004079333" target="_blank" rel="noopener">https://www.allmusic.com/artist/mulher-jaca-mn0004079333</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Mulher Jaca v1.0 · Site v10.5 — 26/12/2026 02:51</footer>
+<div id="lightbox"><img id="lbImg" alt="Mulher Jaca"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "http://pt.wikipedia.org/wiki/Mulher-fruta", "texto": "Ela é prima da Mulher Melancia — e a Wikipedia em inglês erra esse parentesco, chamando Dayane de 'filha' da Melancia. As fontes brasileiras são consistentes: primas, dançando juntas no balé do Créu."}, {"fonte": "https://donatello-arts.blogspot.com/2008/08/salada-de-frutas-no-paparazzo.html", "texto": "A data de nascimento não fecha: a Wikipedia diz 13/02/1985, mas a ficha do Paparazzo de 2008 diz 02/03/1986. Os 22 anos divulgados no ensaio de 2008 e os 38 anos do AVC noticiado em junho de 2024 combinam melhor com 1986."}, {"fonte": "https://ofuxico.com.br/reality-show/a-fazenda/a-fazenda-14-dancarina-expoe-acordo-de-creu-e-moranguinho/", "texto": "O cachê da época de ouro era pequeno: segundo ela, R$ 100 por show no Rio e R$ 200 fora. Depois, Créu teria tentado um contrato de 40% sobre tudo que as dançarinas fizessem, com renovação automática — ela chamou o documento de 'super abusivo'."}, {"fonte": "http://pt.wikipedia.org/wiki/Mulher-fruta", "texto": "Ela denunciou racismo no auge da fama: afirmou que, por ser negra, raramente era chamada para programas de TV e trabalhos publicitários, e que se sentia rejeitada pela imprensa em comparação com a prima Melancia."}, {"fonte": "https://virgula.me/famosos/descascando-a-fruta-bmulher-jacab-fotografa-nua-em-sampa/", "texto": "O ensaio da Sexy Especial foi vendido como ousadia: fotos em São Paulo, dentro de um carro conversível, com tema hip hop — e a revista chegou às bancas em outubro de 2008 segundo o Vírgula, embora catálogos datem a edição nº 79 de novembro/dezembro."}, {"fonte": "https://deividnoticia.blogspot.com/2012/08/mulher-jaca-posa-nua-e-coberta-de-mel.html", "texto": "Para divulgar 'Mamãe passou mel em mim' (2012), ela posou coberta de mel e espalhou as fotos em outdoors na Avenida Brasil. Contou que o mel ficou no corpo por dias e que precisou de ajuda para tirar no banho."}, {"fonte": "https://canaldebelezatvweb.blogspot.com/2012/12/mulher-jaca-lanca-linha-fitness-para.html", "texto": "A linha fitness de 2012 ia do P ao GG — tamanho que ela dizia ser o dela — e incluía um 'tapa-bumbum', espécie de casaquinho para treinar com mais liberdade. Ela se descrevia como 'uma gordinha sem barriga'."}, {"fonte": "https://g2show.blogspot.com/2013/12/mulher-jaca-muda-de-nome-para-lancar.html", "texto": "Em 2013 ela tentou abandonar o apelido de fruta e virar Dayane MJ: 'Quero ser reconhecida pelo meu nome mesmo.' O MJ, porém, era justamente a sigla de Mulher Jaca."}, {"fonte": "https://institutomulherbrasileira.com.br/2020/04/08/por-onde-andam-as-mulheres-fruta/", "texto": "A mudança para Miami começou como intercâmbio: ela contou ao UOL que foi estudar inglês, conheceu o marido lá e se aposentou da carreira artística — 'não estou mais na carreira artística, me aposentei'."}, {"fonte": "https://www.mundoboaforma.com.br/ex-mulher-jaca-faz-alerta-ao-sofrer-avc-aos-38-anos/", "texto": "Em junho de 2024 ela relatou um AVC aos 38 anos durante um treino, com três dias de coma induzido, e fez um alerta público sobre o uso contínuo de anticoncepcional, ao qual atribuiu o episódio."}]</script>
+<script type="application/json" id="quiz-data">[{"pergunta": "Qual é o nome real público da Mulher Jaca?", "opcoes": ["Andressa Soares", "Dayane Cristina Soares", "Ellen Cardoso", "Renata Frisson"], "certa": 1}, {"pergunta": "De qual funkeiro ela foi dançarina entre 2006 e 2009?", "opcoes": ["MC Leozinho", "MC Frank", "MC Créu", "Mr. Catra"], "certa": 2}, {"pergunta": "Qual é o parentesco dela com a Mulher Melancia?", "opcoes": ["Irmã", "Filha", "Prima", "Nenhum"], "certa": 2}, {"pergunta": "Em qual revista saiu o primeiro ensaio nu dela, em 2008?", "opcoes": ["Playboy", "Sexy Especial", "VIP", "Status"], "certa": 1}, {"pergunta": "Por qual escola de samba ela desfilou como destaque?", "opcoes": ["Mangueira", "Grande Rio", "Unidos de Padre Miguel", "Salgueiro"], "certa": 2}, {"pergunta": "Como ela tentou se relançar em 2013?", "opcoes": ["Dayane MJ", "Dadá Funk", "Jaca Pop", "Day Cristina"], "certa": 0}, {"pergunta": "Em qual cidade dos EUA ela passou a morar?", "opcoes": ["Orlando", "Nova York", "Miami", "Las Vegas"], "certa": 2}, {"pergunta": "Segundo ela, quanto era o cachê por show no Rio na época do Créu?", "opcoes": ["R$ 50", "R$ 100", "R$ 500", "R$ 1.000"], "certa": 1}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.5">
+<script src="sprites.js?v=10.5" defer></script>
+</body>
+</html>
