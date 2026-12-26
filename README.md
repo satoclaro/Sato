@@ -1,3 +1,7 @@
+## v10.3 — 26/12/2026 01:37 — XXX: Brandi Bae
+
+Seção XXX: página nova da Brandi Bae (pedida como Brandi Bar e confirmada pelo Fernando), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (75 cartões); busca por "Brandi Bar" também encontra o cartão.
+
 ## v10.2 — 26/12/2026 01:24 — XXX: Logan Sinns, Callie Klein e Violet Monroe
 
 Seção XXX: 3 páginas novas (Logan Sinns — nome de cena da atriz Logan Lace —, Callie Klein e Violet Monroe, pedida como Violeta Monroe), padrão máximo com ficha, história, galeria, quiz e cartões na XXX (74 cartões).

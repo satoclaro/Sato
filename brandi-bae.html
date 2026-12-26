@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brandi Bae — Página Especial | Fernando Sato</title>
+<meta name="description" content="Página especial de Brandi Bae: ficha, história, galeria, trabalhos, prêmios, curiosidades e quiz.">
+<style>
+:root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--amarelo)}
+.topo{position:sticky;top:0;z-index:40;background:rgba(18,7,31,.94);border-bottom:1px solid var(--borda);backdrop-filter:blur(6px)}
+.topo-in{max-width:1080px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:900;letter-spacing:.04em;color:#fff;text-decoration:none}.logo span{color:var(--roxo)}
+.btn{display:inline-block;background:var(--amarelo);color:#241433;font-weight:800;border:0;border-radius:12px;padding:11px 16px;text-decoration:none;cursor:pointer;min-height:46px;font-size:.95rem}
+.btn-roxo{background:var(--cartao2);color:#fff;border:1px solid var(--roxo)}
+.voltar{margin-left:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 14px 48px}
+.hero{display:grid;grid-template-columns:1fr;gap:18px;padding:26px 0 8px}
+@media(min-width:760px){.hero{grid-template-columns:380px 1fr;align-items:center}}
+.hero-foto{margin:0}.hero-foto img{width:100%;max-height:560px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--roxo);display:block;cursor:zoom-in;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.hero-foto figcaption{color:var(--muted);font-size:.85rem;text-align:center;margin-top:6px}
+.selo{display:inline-block;background:var(--roxo2);color:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+h1{margin:8px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;color:var(--amarelo)}
+.sub{color:var(--muted);margin:0 0 14px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--cartao2);border:1px solid var(--borda);border-radius:999px;padding:6px 12px;font-size:.88rem}
+.chip b{color:var(--amarelo)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cartao);border:1px solid var(--borda);border-top:3px solid var(--amarelo);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--amarelo)}.stat span{color:var(--muted);font-size:.85rem}
+.abas{display:flex;gap:8px;overflow-x:auto;padding:14px 2px;position:sticky;top:62px;z-index:30;background:rgba(18,7,31,.92);scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:0 0 auto;background:var(--cartao2);color:#fff;border:1px solid var(--roxo);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.aba.on{background:var(--amarelo);color:#241433;border-color:var(--amarelo)}
+section.bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;padding:20px 16px;margin:16px 0}
+section.bloco>h2{margin:0 0 12px;color:var(--amarelo);font-size:1.45rem}
+.ficha{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:640px){.ficha{grid-template-columns:1fr 1fr;column-gap:28px}}
+.ficha div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--borda)}
+.ficha dt{color:var(--muted)}.ficha dd{margin:0;font-weight:700;text-align:right}
+details.era{background:var(--cartao2);border:1px solid var(--borda);border-radius:14px;margin:10px 0;overflow:hidden}
+details.era summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:1.05rem;list-style:none}
+details.era summary::-webkit-details-marker{display:none}
+details.era summary .anos{color:var(--amarelo);font-size:.9rem;display:block}
+details.era .corpo{padding:0 16px 16px;color:#efe7ff}
+.linha{position:relative;margin:8px 0 0 10px;padding-left:26px;border-left:3px solid var(--roxo)}
+.marco{position:relative;margin:0 0 14px}
+.marco::before{content:"";position:absolute;left:-35px;top:14px;width:15px;height:15px;border-radius:50%;background:var(--amarelo);border:3px solid var(--roxo2)}
+.marco button{width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:1rem}
+.marco button b{color:var(--amarelo)}
+.marco .det{display:none;padding:10px 14px;color:#efe7ff}
+.marco.aberto .det{display:block}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.galeria figure{margin:0}.galeria img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:14px;border:2px solid var(--borda);display:block;cursor:zoom-in}
+.galeria figcaption{color:var(--muted);font-size:.8rem;text-align:center;margin-top:4px}
+.busca{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;font-size:1rem;margin-bottom:10px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filtro{background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;min-height:40px}
+.filtro.on{background:var(--amarelo);color:#241433}
+.filme{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border:1px solid var(--borda);border-radius:12px;margin:8px 0;background:var(--cartao2)}
+.filme>div{min-width:0;overflow-wrap:anywhere}
+.filme b{color:#fff}.filme .meta{color:var(--muted);font-size:.88rem;text-align:right;flex:0 1 auto}
+.filme .ano{color:var(--amarelo);font-weight:800}
+.premio{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borda)}
+.premio .trofeu{font-size:1.4rem}.premio b{color:var(--amarelo)}
+.curio{background:linear-gradient(135deg,var(--cartao2),#3b1d6e);border:1px solid var(--roxo);border-radius:16px;padding:22px 18px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.curio p{font-size:1.12rem;margin:0}
+.curio .fonte{color:var(--muted);font-size:.85rem;margin-top:10px}
+.centro{text-align:center;margin-top:14px}
+.quiz-op{display:block;width:100%;text-align:left;background:var(--cartao2);color:#fff;border:1px solid var(--borda);border-radius:12px;padding:13px 14px;margin:8px 0;cursor:pointer;font-size:1rem;min-height:48px}
+.quiz-op.certa{background:#4c2a85;border-color:var(--amarelo);color:var(--amarelo);font-weight:800}
+.quiz-op.errada{background:#5b1530;border-color:#f472b6}
+.quiz-op:disabled{opacity:.85;cursor:default}
+.placar{font-weight:800;color:var(--amarelo)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.veja{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.veja a{display:block;background:var(--cartao2);border:1px solid var(--borda);border-radius:16px;overflow:hidden;text-decoration:none;color:#fff}
+.veja img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.veja b{display:block;padding:12px 14px;color:var(--amarelo)}
+.fontes{color:var(--muted);font-size:.88rem}.fontes li{margin:5px 0;word-break:break-word}
+footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
+#lightbox{position:fixed;inset:0;background:rgba(5,2,12,.94);z-index:80;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:80vh;border-radius:14px;border:2px solid var(--roxo)}
+#lightbox .cap{color:#fff;margin-top:10px;text-align:center}
+.lb-btns{display:flex;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
+<a class="btn btn-roxo voltar" href="index.html#adm">⬅ Voltar ao site</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<figure class="hero-foto"><img src="https://drive.google.com/thumbnail?id=1AJRmOT31GdL0Py-IJNdxUECRwLaHSsXz&sz=w900" alt="Brandi Bae" data-lb="https://drive.google.com/thumbnail?id=1AJRmOT31GdL0Py-IJNdxUECRwLaHSsXz&sz=w1200" data-cap="Top amarelo e short preto de amarrar, corpo inteiro"><figcaption>Top amarelo e short preto de amarrar, corpo inteiro · toque para ampliar</figcaption></figure>
+<div>
+<span class="selo">⭐ PÁGINA ESPECIAL</span>
+<h1>Brandi Bae</h1>
+<p class="sub">Loira americana da Califórnia · estreia em 2017, indicada ao NightMoves e ao GayVN (pedida como Brandi Bar)</p>
+<p>Brandi Bae é uma atriz adulta e modelo erótica americana, loira platinada de 1,57 m, pedida nesta seção como &#x27;Brandi Bar&#x27; e confirmada pelo Fernando como Brandi Bae. Antes dos filmes, contou em entrevista que foi gerente de vendas da Victoria&#x27;s Secret em Sacramento e dançou por um curto período. Assinou com a East Coast Talents no fim de 2016 e estreou em 2017 pela Devil&#x27;s Film, em &#x27;Big Tit Office Chicks&#x27;, ganhando a capa da caixa logo no começo. O auge veio em 2017–2018, com 71 das 118 cenas catalogadas pelo ThePornDB, trabalhos para Team Skeet, Bang Bros, Reality Kings, Elegant Angel e Evil Angel, e indicações ao Urban X (2017), ao NightMoves de Melhor Revelação (2018), ao GayVN (2019) e ao Spank Bank (2019). Depois o ritmo de lançamentos caiu, com compilações e reedições, e ela passou a manter presença própria em plataformas de assinatura, com OnlyFans verificado. As fichas públicas divergem em data e cidade de nascimento — as divergências estão declaradas na ficha, sem inventar.</p>
+<div class="chips"><span class="chip">🌎 americana (Califórnia)</span><span class="chip">🎂 23 de maio de 1995*</span><span class="chip">🎬 2017–presente</span><span class="chip">🔥 loira platinada, 1,57 m</span><span class="chip">🏆 indicada ao NightMoves 2018 e ao GayVN 2019</span></div>
+</div>
+</div>
+<div class="stats"><div class="stat"><b>20</b><span>trabalhos de destaque</span></div><div class="stat"><b>4</b><span>prêmios/indicações</span></div><div class="stat"><b>15</b><span>fotos na galeria</span></div><div class="stat"><b>8</b><span>perguntas no quiz</span></div></div>
+<nav class="abas"><button class="aba on" data-alvo="ficha">📋 Ficha</button><button class="aba" data-alvo="historia">📖 História</button><button class="aba" data-alvo="linha">🕰️ Linha do tempo</button><button class="aba" data-alvo="galeria">📸 Galeria</button><button class="aba" data-alvo="filmes">🎬 Trabalhos</button><button class="aba" data-alvo="premios">🏆 Prêmios</button><button class="aba" data-alvo="curiosidades">💡 Curiosidades</button><button class="aba" data-alvo="quiz">🧠 Quiz</button></nav>
+
+<section class="bloco" id="ficha"><h2>📋 Ficha completa</h2>
+<dl class="ficha"><div><dt>Altura</dt><dd>1,57 m (5&#x27;2&quot;)</dd></div><div><dt>Anos ativa</dt><dd>2017–presente nos catálogos (algumas fichas citam início em 2016, ano da assinatura com a agência; primeira cena datada em 03/01/2017 no ThePornDB)</dd></div><div><dt>Cabelo e olhos</dt><dd>loiro platinado, olhos castanhos nas fichas</dd></div><div><dt>Estúdios</dt><dd>Devil&#x27;s Film, Team Skeet, Bang Bros, Reality Kings, Elegant Angel, Evil Angel, Aziani, ArchAngel, Naughty America, Girlfriends Films, West Coast Productions, BAM Visions, Gloryhole Secrets, Gangbang Creampie</dd></div><div><dt>Idade em 26/12/2026</dt><dd>31 (pela data de 23/05/1995)</dd></div><div><dt>Local de nascimento</dt><dd>San Francisco, Califórnia, EUA no TMDB e na maioria das fichas; a bio do próprio TMDB e entrevistas citam Sacramento, Califórnia (divergência declarada)</dd></div><div><dt>Medidas (ficha pública)</dt><dd>34DD-24-36 no TMDB; outras fichas trazem 32DD-24-36 (divergência declarada)</dd></div><div><dt>Nacionalidade</dt><dd>americana (ascendência hispânica/latina e europeia, segundo a bio reproduzida pelo TMDB)</dd></div><div><dt>Nascimento</dt><dd>23 de maio de 1995 no TMDB e na maioria das fichas (fichas secundárias divergem: 9 de julho de 1994 e 23 de março de 1995 — divergência declarada)</dd></div><div><dt>Ocupações</dt><dd>atriz adulta, modelo erótica, criadora de conteúdo; antes, gerente de vendas e dançarina por curto período, segundo ela em entrevista</dd></div><div><dt>Peso (ficha pública)</dt><dd>cerca de 55 kg (120 lbs no TMDB)</dd></div><div><dt>Também creditada como</dt><dd>Brandie Bae, Brandy Bae e apenas Brandi em créditos isolados</dd></div><div><dt>Tatuagens</dt><dd>passarinho azul no quadril esquerdo, desenho grande no ombro/braço direito, desenho no antebraço direito e a frase &#x27;Just Breathe&#x27; abaixo do seio direito, segundo ficha pública; piercing no umbigo</dd></div></dl>
+<h3>Redes oficiais</h3><div class="redes"><a class="btn btn-roxo" href="https://onlyfans.com/mssnewbooty" target="_blank" rel="noopener">OnlyFans @mssnewbooty (verificado)</a><a class="btn btn-roxo" href="https://x.com/mssnewbooty" target="_blank" rel="noopener">X (Twitter) @mssnewbooty</a><a class="btn btn-roxo" href="https://www.instagram.com/mssbrandibae/" target="_blank" rel="noopener">Instagram @mssbrandibae (nas fichas atuais; confirmar — a bio do OnlyFans diz não ter Instagram)</a><a class="btn btn-roxo" href="https://www.instagram.com/brandi___bae/" target="_blank" rel="noopener">Instagram @brandi___bae (fichas antigas; confirmar)</a></div>
+</section>
+
+<section class="bloco" id="historia"><h2>📖 História e carreira</h2><details class="era" open><summary><span class="anos">antes de 2016</span>Sacramento, loja e dança</summary><div class="corpo">Segundo contou ao entrevistador Captain Jack (Adult DVD Talk, abril de 2018), Brandi Bae trabalhou como gerente de vendas da Victoria&#x27;s Secret em Sacramento, na Califórnia, e depois dançou por um curto período, o que a aproximou de performers e do setor que ela queria entrar. As fichas públicas colocam o nascimento em 23 de maio de 1995, com divergência de cidade entre San Francisco e Sacramento — ela mesma é associada a Sacramento nas entrevistas.</div></details><details class="era"><summary><span class="anos">2016–2017</span>Assinatura e estreia na Devil&#x27;s Film</summary><div class="corpo">No fim de 2016 ela assinou com a East Coast Talents e estreou em 2017, aos 21 anos, pela Devil&#x27;s Film em &#x27;Big Tit Office Chicks&#x27;; na entrevista ao Porn Corporation, nomeou Tarzan como primeiro parceiro de cena, e ao Captain Jack contou que ganhou a capa da caixa logo no início, um reconhecimento que a animou. Em 2017 já somava 32 cenas catalogadas pelo ThePornDB, incluindo &#x27;Ass Workout 2&#x27; (BAM Visions) e &#x27;Lex&#x27;s Breast Fest 8&#x27;, e foi indicada ao Urban X Awards na categoria Orgasmic Oralist.</div></details><details class="era"><summary><span class="anos">2018–2019</span>Auge, agências e indicações</summary><div class="corpo">2018 foi o ano mais cheio: 39 cenas catalogadas, assinatura com a Nexxxt Level Talent em abril, lançamento de &#x27;Hidden Camera Curves&#x27; pela Team Skeet (com Mandy Muse e Nathan Bronson), primeira convenção Exxxotica em Denver e, em dezembro, acordo de divulgação com a XXX Star PR, com representação da 101 Modeling. Foi indicada ao NightMoves Awards de Melhor Revelação (Best New Starlet) em 2018 e, em 2019, ao GayVN de Melhor Cena Bi por &#x27;We Swing Both Ways 2&#x27; e ao Spank Bank de Boobalicious Babe of the Year. Entre 2017 e 2018 saíram 71 das 118 cenas do catálogo dela no ThePornDB.</div></details><details class="era"><summary><span class="anos">2020–presente</span>Ritmo menor e conteúdo próprio</summary><div class="corpo">A partir de 2020 o volume de lançamentos novos caiu (9 cenas catalogadas em 2020) e parte do que saiu depois são compilações e reedições de material anterior, como &#x27;World of BangBros: Big Tit Interracials&#x27; (2020) e títulos de 2021 no TMDB. Algumas bases dão a carreira de estúdio como encerrada em 2020, mas o catálogo do ThePornDB registra lançamentos até julho de 2025. Em paralelo, ela mantém presença própria em plataformas de assinatura, com OnlyFans verificado em nome de Brandi Bae, e perfis públicos no X e no Instagram citados nas fichas atuais.</div></details></section>
+
+<section class="bloco" id="linha"><h2>🕰️ Linha do tempo <small style="color:var(--muted);font-size:.85rem">(toque num ano)</small></h2>
+<div class="linha"><div class="marco"><button><b>23/05/1995</b> — Nasce na Califórnia, EUA (San Francisco no TMDB; Sacramento nas entrevistas — divergência declarada)</button><div class="det">Data de 23 de maio de 1995 no TMDB e na maioria das fichas; fichas secundárias divergem (09/07/1994, 23/03/1995).</div></div><div class="marco"><button><b>antes de 2016</b> — Gerente de vendas da Victoria&#x27;s Secret em Sacramento; dança por curto período</button><div class="det">Relato dela ao entrevistador Captain Jack, publicado em abril de 2018.</div></div><div class="marco"><button><b>fim de 2016</b> — Assina com a East Coast Talents</button><div class="det">Assinatura relatada nas fichas de carreira; algumas bases contam a atividade desde 2016 por isso.</div></div><div class="marco"><button><b>2017</b> — Estreia pela Devil&#x27;s Film em &#x27;Big Tit Office Chicks&#x27;, aos 21 anos</button><div class="det">Primeiro parceiro: Tarzan, segundo ela. Primeira cena datada do catálogo: 03/01/2017.</div></div><div class="marco"><button><b>2017</b> — Indicada ao Urban X Awards (Orgasmic Oralist)</button><div class="det">Primeira indicação registrada, já no ano de estreia.</div></div><div class="marco"><button><b>04/2018</b> — Assina com a Nexxxt Level Talent; entrevista ao Captain Jack</button><div class="det">No mesmo mês, a Team Skeet lançou &#x27;Hidden Camera Curves&#x27;, com ela, Mandy Muse e Nathan Bronson.</div></div><div class="marco"><button><b>2018</b> — Indicada ao NightMoves de Melhor Revelação (Best New Starlet)</button><div class="det">Lista nacional de indicadas do 26º NightMoves Awards, votação aberta em julho de 2018.</div></div><div class="marco"><button><b>12/2018</b> — Acordo de divulgação com a XXX Star PR</button><div class="det">O anúncio citava a 101 Modeling como representação dela naquele momento.</div></div><div class="marco"><button><b>2019</b> — Indicada ao GayVN e ao Spank Bank</button><div class="det">GayVN de Melhor Cena Bi por &#x27;We Swing Both Ways 2&#x27;; Spank Bank de Boobalicious Babe of the Year.</div></div><div class="marco"><button><b>2020–2021</b> — Lançamentos espaçam; compilações e títulos no TMDB até 2021</button><div class="det">&#x27;A MILF&#x27;s Tale 5&#x27; (Elegant Angel, 2020), &#x27;Bang Bus 77&#x27; (2020), &#x27;Big Tit Creampie 48&#x27; e &#x27;PAWG 2&#x27; (2021).</div></div><div class="marco"><button><b>2025</b> — Catálogo registra lançamento em julho de 2025; OnlyFans verificado ativo</button><div class="det">O ThePornDB lista a cena mais recente em 03/07/2025, possivelmente reedição; o OnlyFans @mssnewbooty consta como verificado.</div></div></div></section>
+
+<section class="bloco" id="galeria"><h2>📸 Galeria (15 fotos)</h2>
+<div class="galeria"><figure><img src="https://drive.google.com/thumbnail?id=1AJRmOT31GdL0Py-IJNdxUECRwLaHSsXz&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1AJRmOT31GdL0Py-IJNdxUECRwLaHSsXz&sz=w1200" data-cap="Top amarelo e short preto de amarrar, corpo inteiro"><figcaption>Top amarelo e short preto de amarrar, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1Pht5BozDestNBg9PYPTKXiSptnDcf5x-&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1Pht5BozDestNBg9PYPTKXiSptnDcf5x-&sz=w1200" data-cap="Maiô vermelho recortado, corpo inteiro"><figcaption>Maiô vermelho recortado, corpo inteiro</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1jyAo_mPXko0raH1aMLoRnCjZqsgZ96OW&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1jyAo_mPXko0raH1aMLoRnCjZqsgZ96OW&sz=w1200" data-cap="Cropped vinho sentada na cama, segurando o cabelo"><figcaption>Cropped vinho sentada na cama, segurando o cabelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1BqCav_oVK7jvorHJNLipQ5wR9aPtzAYg&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1BqCav_oVK7jvorHJNLipQ5wR9aPtzAYg&sz=w1200" data-cap="Top preto e short jeans ajoelhada na cama"><figcaption>Top preto e short jeans ajoelhada na cama</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1npFKbKsBqdkA9WOCdWIpVBieKWdyGp_Q&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1npFKbKsBqdkA9WOCdWIpVBieKWdyGp_Q&sz=w1200" data-cap="Top vermelho e short jeans na calçada"><figcaption>Top vermelho e short jeans na calçada</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=171QNQFmoLrIULtDf4n7lK1fzT4LSKwtT&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=171QNQFmoLrIULtDf4n7lK1fzT4LSKwtT&sz=w1200" data-cap="Lingerie rosa sob palhoça, mãos no cabelo"><figcaption>Lingerie rosa sob palhoça, mãos no cabelo</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1D5UYJqh84eddpn9nGWNKIXngalAuQp5Y&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1D5UYJqh84eddpn9nGWNKIXngalAuQp5Y&sz=w1200" data-cap="Biquíni rosa de salto na escada branca"><figcaption>Biquíni rosa de salto na escada branca</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-XnGTbErNXidGza7CiVn6onqmphjnp-W&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-XnGTbErNXidGza7CiVn6onqmphjnp-W&sz=w1200" data-cap="Biquíni estampado à beira da piscina, de cima"><figcaption>Biquíni estampado à beira da piscina, de cima</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=14JOx521RXtXP1btWPlkWC-LthMqgc41G&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=14JOx521RXtXP1btWPlkWC-LthMqgc41G&sz=w1200" data-cap="Retrato de biquíni de paetês com chicote fino"><figcaption>Retrato de biquíni de paetês com chicote fino</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1-N7yRfgEnJKdfyxegAdg_qiC6Jn6911B&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1-N7yRfgEnJKdfyxegAdg_qiC6Jn6911B&sz=w1200" data-cap="Retrato sorrindo diante de fundo geométrico preto e branco"><figcaption>Retrato sorrindo diante de fundo geométrico preto e branco</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1ffn-E-Hvar6cJwJNhsH47dkMd8Xe_l_z&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1ffn-E-Hvar6cJwJNhsH47dkMd8Xe_l_z&sz=w1200" data-cap="Top preto de babado e short jeans, retrato"><figcaption>Top preto de babado e short jeans, retrato</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1IgZ-yGpQ2i3KL7Ql0sAu7_v0CKx8e5nU&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1IgZ-yGpQ2i3KL7Ql0sAu7_v0CKx8e5nU&sz=w1200" data-cap="Biquíni estampado em pé na borda da piscina"><figcaption>Biquíni estampado em pé na borda da piscina</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1OeFqO5G0XI5sWoNDlADe2K-8pQZsV6DR&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1OeFqO5G0XI5sWoNDlADe2K-8pQZsV6DR&sz=w1200" data-cap="De costas à beira da piscina, meia arrastão"><figcaption>De costas à beira da piscina, meia arrastão</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1pgpatFLdHQzrKU2vAV3ujWIK9HwEmTX-&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1pgpatFLdHQzrKU2vAV3ujWIK9HwEmTX-&sz=w1200" data-cap="Uniforme de líder de torcida com bicicleta rosa"><figcaption>Uniforme de líder de torcida com bicicleta rosa</figcaption></figure><figure><img src="https://drive.google.com/thumbnail?id=1G5OvFK_6rba7cafm6qsKoAbtuInlxtZA&sz=w600" alt="Brandi Bae" loading="lazy" data-lb="https://drive.google.com/thumbnail?id=1G5OvFK_6rba7cafm6qsKoAbtuInlxtZA&sz=w1200" data-cap="Selfie abraçada a pelúcia cinza, rabo de cavalo alto"><figcaption>Selfie abraçada a pelúcia cinza, rabo de cavalo alto</figcaption></figure></div>
+<p style="color:var(--muted);font-size:.88rem">Toque numa foto para ampliar e navegar com as setas.</p></section>
+
+<section class="bloco" id="filmes"><h2>🎬 Trabalhos de destaque</h2>
+<input class="busca" id="buscaFilme" type="search" placeholder="🔎 Buscar título, ano ou estúdio...">
+<div class="filtros"><button class="filtro on" data-filtro="todos">Todos</button><button class="filtro" data-filtro="Anos 2010">Anos 2010</button><button class="filtro" data-filtro="Anos 2020">Anos 2020</button></div>
+<p id="filmeContador" style="color:var(--muted)"></p>
+<div class="filme" data-grupo="Anos 2010"><div><b>Big Tit Office Chicks</b></div><div class="meta"><span class="ano">2017</span><br>Devil&#x27;s Film (estreia, segundo as entrevistas dela)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Ass Workout 2</b></div><div class="meta"><span class="ano">2017</span><br>BAM Visions</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Lex&#x27;s Breast Fest 8</b></div><div class="meta"><span class="ano">2017</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>It&#x27;s a Brotha&#x27; Thing!</b></div><div class="meta"><span class="ano">2017</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>My Stepsister Is Stacked</b></div><div class="meta"><span class="ano">2018</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Big Anal Asses 7</b></div><div class="meta"><span class="ano">2018</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Anal Darlings</b></div><div class="meta"><span class="ano">2018</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Ass Parade 69</b></div><div class="meta"><span class="ano">2018</span><br>Bang Bros (série Ass Parade; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>We Swing Both Ways 2</b></div><div class="meta"><span class="ano">2018</span><br>estúdio não confirmado nas fontes abertas (indicada ao GayVN 2019 por este título)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Boober</b></div><div class="meta"><span class="ano">2018</span><br>Devil&#x27;s Film (série Boober; confirmar)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>#My Ass 4</b></div><div class="meta"><span class="ano">2018</span><br>ArchAngel (primeira cena de dupla penetração, segundo as fichas)</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Sneaky Sex 16</b></div><div class="meta"><span class="ano">2019</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Big Tit Creampie 46</b></div><div class="meta"><span class="ano">2019</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>Bi the Way We&#x27;re Related</b></div><div class="meta"><span class="ano">2019</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2010"><div><b>My Girlfriend&#x27;s Busty Friend 28</b></div><div class="meta"><span class="ano">2019</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Bang Bus 77</b></div><div class="meta"><span class="ano">2020</span><br>Bang Bros (série Bang Bus; confirmar)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>A MILF&#x27;s Tale 5</b></div><div class="meta"><span class="ano">2020</span><br>Elegant Angel (elenco com Raven Bay, Britney Amber, Gia Milana e Violet Myers, segundo a XBIZ)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>World of BangBros: Big Tit Interracials</b></div><div class="meta"><span class="ano">2020</span><br>Bang Bros (compilação)</div></div><div class="filme" data-grupo="Anos 2020"><div><b>Big Tit Creampie 48</b></div><div class="meta"><span class="ano">2021</span><br>estúdio não confirmado nas fontes abertas</div></div><div class="filme" data-grupo="Anos 2020"><div><b>PAWG: Phat Ass White Girls 2</b></div><div class="meta"><span class="ano">2021</span><br>estúdio não confirmado nas fontes abertas</div></div></section>
+
+<section class="bloco" id="premios"><h2>🏆 Prêmios e indicações</h2>
+<div class="premio"><span class="trofeu">🏆</span><div><b>2017</b> — Urban X Awards — Orgasmic Oralist. indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2018</b> — NightMoves Awards — Best New Starlet (Melhor Revelação), lista nacional de indicadas. indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — GayVN Awards — Best Bi Sex Scene, por &#x27;We Swing Both Ways 2&#x27;. indicada</div></div><div class="premio"><span class="trofeu">🏆</span><div><b>2019</b> — Spank Bank Awards (IAFD) — Boobalicious Babe of the Year. indicada</div></div></section>
+
+<section class="bloco" id="curiosidades"><h2>💡 Curiosidades</h2>
+<div class="curio"><p id="curioTexto"></p><p class="fonte" id="curioFonte"></p></div>
+<div class="centro"><p id="curioContador" style="color:var(--muted)"></p>
+<button class="btn" id="btnCurio">🎲 Outra curiosidade</button></div></section>
+
+<section class="bloco" id="quiz"><h2>🧠 Quiz — quanto você conhece Brandi?</h2>
+<div id="quizBox"></div></section>
+
+<section class="bloco"><h2>👀 Veja também</h2><div class="veja"><a href="velicity-von.html"><img src="https://drive.google.com/thumbnail?id=17OYZc1UZy7V34hSNhOuxuZZ-_2emrzDw&sz=w600" alt="Velicity Von" loading="lazy"><b>Velicity Von ➜</b></a><a href="cameron-canada.html"><img src="https://drive.google.com/thumbnail?id=1Di7li5CqCZLywpW20oW1zxpRR7tvbOdY&sz=w600" alt="Cameron Canada" loading="lazy"><b>Cameron Canada ➜</b></a><a href="joyce-oliveira.html"><img src="https://drive.google.com/thumbnail?id=1x74CujVqS0FntqM9o20qAblaenWk5fAw&sz=w600" alt="Joyce Oliveira" loading="lazy"><b>Joyce Oliveira ➜</b></a><a href="belladonna.html"><img src="https://drive.google.com/thumbnail?id=1b9w5eAOJKTODHRTthtxUarb35caIQzar&sz=w600" alt="Belladonna" loading="lazy"><b>Belladonna ➜</b></a><a href="maria-ozawa.html"><img src="https://drive.google.com/thumbnail?id=1gJq2wqe7eUc2zc1h2OQu6BkETKldBuLR&sz=w600" alt="Maria Ozawa" loading="lazy"><b>Maria Ozawa ➜</b></a><a href="mia-khalifa.html"><img src="https://drive.google.com/thumbnail?id=1RRpwW9h6AF4ESUo7KtStyPJZbz8yPWMk&sz=w600" alt="Mia Khalifa" loading="lazy"><b>Mia Khalifa ➜</b></a></div></section>
+
+<section class="bloco"><h2>🔗 Fontes consultadas</h2>
+<ul class="fontes"><li>TMDB — Brandi Bae (nascimento 23/05/1995 San Francisco, bio Sacramento, medidas 34DD-24-36, 1,57 m, 55 kg, filmografia 2017–2021, alias Brandie Bae) — <a href="https://www.themoviedb.org/person/1864863-brandi-bae" target="_blank" rel="noopener">https://www.themoviedb.org/person/1864863-brandi-bae</a></li><li>ThePornSpace — Brandi Bae (ThePornDB: 118 cenas jan/2017–jul/2025, 71 em 2017–2018, redes/estúdios, East Coast Talents fim de 2016, indicações NightMoves/GayVN/Spank Bank) — <a href="https://thepornspace.com/models/brandi-bae/" target="_blank" rel="noopener">https://thepornspace.com/models/brandi-bae/</a></li><li>Brandi-Bae.com — biografia e fotos (Sacramento, Victoria&#x27;s Secret, dança, Devil&#x27;s Film/Tarzan, Nexxxt Level abr/2018, XXX Star PR dez/2018, Exxxotica Denver, interesses) — <a href="https://brandi-bae.com/" target="_blank" rel="noopener">https://brandi-bae.com/</a></li><li>Brandi-Bae.com — perguntas e respostas (primeiro estúdio, agências, Urban X 2017, entrevista Captain Jack abr/2018) — <a href="https://brandi-bae.com/faq/" target="_blank" rel="noopener">https://brandi-bae.com/faq/</a></li><li>EMM Network 27/07/2018 — indicadas ao 26º NightMoves Awards (Brandi Bae em Best New Starlet) — <a href="https://emmnetwork.com/the-26th-annual-nightmoves-awards-weekend-takes-place-october-4-8-in-tampa-fl/" target="_blank" rel="noopener">https://emmnetwork.com/the-26th-annual-nightmoves-awards-weekend-takes-place-october-4-8-in-tampa-fl/</a></li><li>XBIZ via Muck Rack 20/01/2020 — &#x27;A MILF&#x27;s Tale 5&#x27; da Elegant Angel com Raven Bay, Britney Amber, Brandi Bae, Gia Milana e Violet Myers — <a href="https://muckrack.com/sylvia-chrystall/articles" target="_blank" rel="noopener">https://muckrack.com/sylvia-chrystall/articles</a></li><li>Xbrunch — Brandi Bae (nascimento 23/05/1995 San Francisco, ativa desde 2016, primeira cena datada 04/01/2017, estúdios frequentes) — <a href="https://xbrunch.com/star/385226/brandi-bae" target="_blank" rel="noopener">https://xbrunch.com/star/385226/brandi-bae</a></li><li>AllTheBabes — Brandi Bae (tatuagens: passarinho azul, ombro/braço direito, &#x27;Just Breathe&#x27;) — <a href="https://allthebabes.com/brandi-bae" target="_blank" rel="noopener">https://allthebabes.com/brandi-bae</a></li><li>Find Your Model — OnlyFans @mssnewbooty verificado, Los Angeles — <a href="https://find-your-model.com/creator/mssnewbooty/" target="_blank" rel="noopener">https://find-your-model.com/creator/mssnewbooty/</a></li><li>SirenIndex — Brandi Bae (Instagram @mssbrandibae, X @mssnewbooty, OnlyFans) — <a href="https://sirenindex.com/models/brandi-bae" target="_blank" rel="noopener">https://sirenindex.com/models/brandi-bae</a></li></ul>
+<p class="fontes">Informações públicas de bases profissionais e redes oficiais. O que não foi confirmado ficou de fora.</p>
+</section>
+<div class="centro"><a class="btn" href="xxx.html">⬅ Voltar à seção XXX</a>
+<a class="btn btn-roxo" href="xxx-rankings.html">🏆 Ver Rankings XXX</a></div>
+</main>
+<footer>Fernando Sato — Página especial Brandi Bae v1.0 · Site v10.3 — 26/12/2026 01:37</footer>
+<div id="lightbox"><img id="lbImg" alt="Brandi Bae"><p class="cap" id="lbCap"></p>
+<div class="lb-btns"><button class="btn btn-roxo" id="lbPrev">⬅ Anterior</button>
+<button class="btn" id="lbFechar">✖ Fechar</button>
+<button class="btn btn-roxo" id="lbNext">Próxima ➜</button></div></div>
+<script type="application/json" id="curios-data">[{"fonte": "https://www.themoviedb.org/person/1864863-brandi-bae", "texto": "Ela foi pedida nesta seção como 'Brandi Bar': nenhuma atriz adulta verificável tem esse nome exato nas buscas em IAFD, AVN, XBIZ e IMDb; o Fernando confirmou em 26/12/2026 que era a Brandi Bae."}, {"fonte": "https://brandi-bae.com/career-and-representation/", "texto": "Antes dos filmes, foi gerente de vendas da Victoria's Secret em Sacramento e dançou por um curto período, segundo ela mesma ao Captain Jack."}, {"fonte": "https://brandi-bae.com/studios-and-interviews/", "texto": "A primeira cena foi pela Devil's Film, com Tarzan como parceiro, e ela ganhou a capa da caixa logo no começo da carreira."}, {"fonte": "https://brandi-bae.com/faq/", "texto": "O nome artístico junta 'Brandi' com a gíria 'bae', segundo o resumo das entrevistas dela."}, {"fonte": "https://brandi-bae.com/faq/", "texto": "Fora dos sets, citou música e violão, moda, exercício, aprender a cozinhar, doces e filmes como 'Pulp Fiction' e mistérios de assassinato."}, {"fonte": "https://brandi-bae.com/faq/", "texto": "A primeira convenção dela foi a Exxxotica de Denver, onde lembrou da energia do público reconhecendo o nome dela."}, {"fonte": "https://thepornspace.com/models/brandi-bae/", "texto": "O ThePornDB cataloga 118 cenas dela entre janeiro de 2017 e julho de 2025, com mais da metade (71) só em 2017–2018."}, {"fonte": "https://thepornspace.com/models/brandi-bae/", "texto": "Por rede, os maiores volumes são Team Skeet (15 cenas), Bang Bros (14), Reality Kings (10) e Aziani (9), segundo a contagem do catálogo."}, {"fonte": "https://allthebabes.com/brandi-bae", "texto": "Tem a frase 'Just Breathe' tatuada abaixo do seio direito e um passarinho azul no quadril esquerdo, segundo ficha pública."}, {"fonte": "https://emmnetwork.com/the-26th-annual-nightmoves-awards-weekend-takes-place-october-4-8-in-tampa-fl/", "texto": "Algumas fichas secundárias afirmam vitória no NightMoves e indicações ao XBIZ/AVN, mas isso não foi confirmado nas listas oficiais encontradas — aqui vale só o que tem fonte: as 4 indicações acima."}]</script>
+<script type="application/json" id="quiz-data">[{"certa": 1, "opcoes": ["Brandi Love", "Brandi Bar", "Brandy Bae", "Brandi Braids"], "pergunta": "Com qual nome ela foi pedida nesta seção antes da confirmação?"}, {"certa": 2, "opcoes": ["2014", "2016", "2017", "2019"], "pergunta": "Em que ano ela estreou nos filmes adultos?"}, {"certa": 1, "opcoes": ["Bang Bros", "Devil's Film", "Team Skeet", "Elegant Angel"], "pergunta": "Qual estúdio filmou a primeira cena dela?"}, {"certa": 1, "opcoes": ["Professora", "Gerente de vendas da Victoria's Secret", "Enfermeira", "Personal trainer"], "pergunta": "Qual era o trabalho dela antes dos filmes?"}, {"certa": 0, "opcoes": ["1,57 m", "1,65 m", "1,70 m", "1,78 m"], "pergunta": "Qual é a altura dela nas fichas?"}, {"certa": 2, "opcoes": ["Ass Workout 2", "Boober", "We Swing Both Ways 2", "Bang Bus 77"], "pergunta": "Por qual título ela foi indicada ao GayVN 2019?"}, {"certa": 2, "opcoes": ["Cerca de 40", "Cerca de 70", "118", "Mais de 400"], "pergunta": "Quantas cenas o ThePornDB cataloga dela, aproximadamente?"}, {"certa": 0, "opcoes": ["Just Breathe", "Carpe Diem", "Stay Wild", "No Regrets"], "pergunta": "Qual frase ela tem tatuada abaixo do seio direito?"}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// abas: rolam até a seção
+$$('.aba').forEach(b=>b.onclick=()=>{$$('.aba').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.getElementById(b.dataset.alvo).scrollIntoView({behavior:'smooth',block:'start'});});
+// linha do tempo clicável
+$$('.marco button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('aberto'));
+// lightbox
+const fotos=$$('[data-lb]');let lbIdx=0;
+function abrirLb(i){lbIdx=(i+fotos.length)%fotos.length;const f=fotos[lbIdx];
+ $('#lbImg').src=f.dataset.lb;$('#lbCap').textContent=f.dataset.cap||'';$('#lightbox').classList.add('on');}
+fotos.forEach((f,i)=>f.onclick=()=>abrirLb(i));
+$('#lbFechar').onclick=()=>$('#lightbox').classList.remove('on');
+$('#lbPrev').onclick=e=>{e.stopPropagation();abrirLb(lbIdx-1)};
+$('#lbNext').onclick=e=>{e.stopPropagation();abrirLb(lbIdx+1)};
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!$('#lightbox').classList.contains('on'))return;
+ if(e.key==='Escape')$('#lightbox').classList.remove('on');
+ if(e.key==='ArrowLeft')abrirLb(lbIdx-1);if(e.key==='ArrowRight')abrirLb(lbIdx+1);});
+// curiosidades sorteáveis
+const CURIOS=JSON.parse(document.getElementById('curios-data').textContent);let curioAtual=-1;
+function sortearCurio(){if(!CURIOS.length)return;let i;do{i=Math.floor(Math.random()*CURIOS.length)}while(CURIOS.length>1&&i===curioAtual);
+ curioAtual=i;$('#curioTexto').textContent=CURIOS[i].texto;
+ $('#curioFonte').textContent=CURIOS[i].fonte?('Fonte: '+CURIOS[i].fonte):'';
+ $('#curioContador').textContent='Curiosidade '+(i+1)+' de '+CURIOS.length;}
+const btnCurio=$('#btnCurio');if(btnCurio){btnCurio.onclick=sortearCurio;sortearCurio();}
+// filmografia: busca + filtro
+const buscaFilme=$('#buscaFilme');let filtroAtual='todos';
+function semAcento(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filtrarFilmes(){const q=semAcento(buscaFilme?buscaFilme.value:'');let n=0;
+ $$('.filme').forEach(f=>{const okQ=!q||semAcento(f.textContent).includes(q);
+  const okF=filtroAtual==='todos'||f.dataset.grupo===filtroAtual;
+  f.style.display=(okQ&&okF)?'':'none';if(okQ&&okF)n++;});
+ const c=$('#filmeContador');if(c)c.textContent='Mostrando '+n+' título(s)';}
+if(buscaFilme)buscaFilme.oninput=filtrarFilmes;
+$$('.filtro').forEach(b=>b.onclick=()=>{$$('.filtro').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');filtroAtual=b.dataset.filtro;filtrarFilmes();});
+filtrarFilmes();
+// quiz com placar
+const QUIZ=JSON.parse(document.getElementById('quiz-data').textContent);
+let qIdx=0,qPontos=0,qRespondidas=0;
+function mostrarQuiz(){const box=$('#quizBox');if(!QUIZ.length){box.innerHTML='<p>Quiz em breve.</p>';return;}
+ if(qIdx>=QUIZ.length){box.innerHTML='<p class="placar">🏆 Fim do quiz! Você acertou '+qPontos+' de '+QUIZ.length+'.</p>'+
+  '<button class="btn" id="quizDeNovo">Jogar de novo</button>';
+  $('#quizDeNovo').onclick=()=>{qIdx=0;qPontos=0;qRespondidas=0;mostrarQuiz()};return;}
+ const q=QUIZ[qIdx];
+ box.innerHTML='<p class="placar">Pergunta '+(qIdx+1)+' de '+QUIZ.length+' · Pontos: '+qPontos+'</p><h3>'+q.pergunta+'</h3>';
+ q.opcoes.forEach((op,i)=>{const b=document.createElement('button');b.className='quiz-op';b.textContent=op;
+  b.onclick=()=>{$$('.quiz-op').forEach(x=>x.disabled=true);
+   if(i===q.certa){b.classList.add('certa');qPontos++;b.textContent='✅ '+op;}
+   else{b.classList.add('errada');b.textContent='❌ '+op;
+    $$('.quiz-op')[q.certa].classList.add('certa');}
+   qRespondidas++;
+   const prox=document.createElement('button');prox.className='btn';prox.style.marginTop='12px';
+   prox.textContent=qIdx+1>=QUIZ.length?'Ver resultado':'Próxima pergunta ➜';
+   prox.onclick=()=>{qIdx++;mostrarQuiz()};box.appendChild(prox);};
+  box.appendChild(b);});}
+mostrarQuiz();
+</script>
+<link rel="stylesheet" href="sprites.css?v=10.3">
+<script src="sprites.js?v=10.3" defer></script>
+</body>
+</html>
