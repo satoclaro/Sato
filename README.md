@@ -1,3 +1,7 @@
+## v10.4 — 26/12/2026 02:19 — XXX: Simone Peach
+
+Seção XXX: página nova da Simone Peach (tcheca de Praga, também Simone Style), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (76 cartões); busca por "Simone Style" também encontra o cartão.
+
 ## v10.3 — 26/12/2026 01:37 — XXX: Brandi Bae
 
 Seção XXX: página nova da Brandi Bae (pedida como Brandi Bar e confirmada pelo Fernando), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (75 cartões); busca por "Brandi Bar" também encontra o cartão.
