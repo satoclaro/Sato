@@ -1,3 +1,7 @@
+## v11.4 — 26/12/2026 04:15 — XXX: removidos filtros Top 50 e Top 10 Bundas
+
+Correção a pedido do Fernando (print do moto g04s): botões de filtro "Top 50" e "Top 10 Bundas" removidos da grade da XXX, pois carregavam errado. Categorias correspondentes limpas dos cartões; demais filtros, busca, botão Rankings e as listas dos rankings intactos (91 cartões: 82 atrizes + 7 franquias + rankings + funk).
+
 ## v11.3 — 26/12/2026 04:10 — XXX: trabalhos clicáveis (piloto Zerella Skies)
 
 Seção XXX: novo componente compartilhado detalhe-filme.css/js — clicar num trabalho abre o detalhe com capa da frente e do verso (só limpas; verso com nudez fora ou recorte limpo declarado), informações (ano, estúdio, diretor, duração, elenco, sinopse factual) e qual cena ela fez; fechar volta ao mesmo ponto e busca/filtro continuam. Piloto completo na Zerella Skies: 20/20 trabalhos com detalhe honesto (6 frentes limpas/recortes declarados no Drive site/assets/atrizes/zerella-skies/capas/, 0 versos limpos localizados — lacunas declaradas; cenas web e plataformas sem capa de filme, declarado). O mesmo componente serve às franquias (séries/lançamentos). Restam 81 atrizes e 7 franquias para os próximos lotes — inventário: 1.284 itens clicáveis no total (1.194 em atrizes + 90 em franquias).

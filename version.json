@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "26/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "11.3",
- "versao_anterior": "11.2",
+ "versao": "11.4",
+ "versao_anterior": "11.3",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção XXX: trabalhos clicáveis — piloto completo na Zerella Skies (20/20 com detalhe: capa frente/verso só limpas ou lacuna declarada, informações do filme e qual cena ela fez), componente compartilhado detalhe-filme.css/js que também serve às franquias. Próximos lotes: 81 atrizes + 7 franquias (1.284 itens no inventário).",
- "hora": "04:10"
+ "novidade": "Seção XXX: removidos os botões de filtro Top 50 e Top 10 Bundas da grade (carregavam errado), a pedido do Fernando. Demais filtros, busca, botão Rankings e listas dos rankings intactos (91 cartões).",
+ "hora": "04:15"
 }
