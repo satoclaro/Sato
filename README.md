@@ -1,3 +1,7 @@
+## v10.9 — 26/12/2026 03:24 — XXX: Popira (página curta/histórica)
+
+Seção XXX: página curta/histórica declarada da Popira (Michelle Liz, também creditada como Patira), brasileira ativa em 2003–2004 segundo catálogo Xbrunch, creditada como Popira na cena Best In Show do Mike in Brazil (2004) e localizada também em Latina Fever 7 (Peter North). Pedida como “Potira do Mikeinbrazil” e reconhecida pela foto em 26/12/2026; busca “Potira” encontra o cartão. Material escasso declarado: 1 foto limpa conferida no Drive (recorte do rosto; versão inteira com topless descartada), 2 trabalhos com fonte, 4 curiosidades, linha do tempo curta, quiz de 4 perguntas e cartão na XXX (87 cartões: 81 atrizes + 4 franquias + rankings + funk). Ressalva: nenhuma performer creditada exatamente como “Potira” nas bases consultadas; títulos antigos podem ser grafia errada de Popira/Patira. Não está nos rankings.
+
 ## v10.8 — 26/12/2026 03:17 — XXX: Loira da Laje
 
 Seção XXX: página nova da Loira da Laje (Fernanda Abraão), padrão máximo com ficha, 4 eras, 15 trabalhos/plataformas, 10 curiosidades com fonte, linha do tempo, galeria com 13 fotos sem nudez explícita no Drive, quiz de 8 perguntas e cartão na XXX (86 cartões: 80 atrizes + 4 franquias + rankings + funk). Potira não entrou: nome ambíguo entre 3 candidatas, aguardando reconhecimento pelas fotos.
