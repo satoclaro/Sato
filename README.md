@@ -1,3 +1,7 @@
+## v10.7 — 26/12/2026 03:11 — XXX: Rankings direto + drop down no fim
+
+Seção XXX: clicar em Rankings na xxx.html (botão de filtro ou cartão) abre xxx-rankings.html direto, sem cair na tela de filtro com 1 de 85 páginas. No fim da página de rankings, antes do botão Voltar ao site, menu drop down com as 25 listas troca de lista na hora e rola pro começo dela, sincronizado com as abas do topo. Subtítulo da xxx.html corrigido: 79 páginas de atrizes + 4 franquias + rankings + funk (85 no total).
+
 ## v10.6 — 26/12/2026 02:57 — XXX: Kau Martini
 
 Seção XXX: página nova da Kau Martini (@kaumartini, pedida como Kauani Martini e confirmada pelo Fernando pelas fotos), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (85 cartões); busca por "Kauani Martini" também encontra o cartão.

@@ -46,6 +46,7 @@ const XXX_COD = "W3sibm9tZSI6IvCfj4YgUmFua2luZ3MgWFhYIiwidXJsIjoieHh4LXJhbmtpbmd
     b.className = "xxx-filtro" + (c==="Todas" ? " on" : "");
     b.textContent = c;
     b.onclick = ()=>{
+      if(c==="Rankings"){ location.href = "xxx-rankings.html"; return; }
       catAtual = c;
       filtros.querySelectorAll(".xxx-filtro").forEach(x=>x.classList.toggle("on", x===b));
       render();

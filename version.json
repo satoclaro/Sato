@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "26/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "10.6",
- "versao_anterior": "10.5",
+ "versao": "10.7",
+ "versao_anterior": "10.6",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção XXX: página nova da Kau Martini (@kaumartini, pedida como Kauani Martini e confirmada pelas fotos), padrão máximo com ficha, história, galeria, quiz e cartão na XXX (85 cartões); busca por \"Kauani Martini\" também encontra o cartão.",
- "hora": "02:57"
+ "novidade": "Seção XXX: botão Rankings abre os rankings direto (sem cair no filtro de 1 cartão); menu drop down no fim da página de rankings, antes do Voltar ao site, troca entre as 25 listas; subtítulo da XXX corrigido para 79 atrizes (85 páginas no total).",
+ "hora": "03:11"
 }
