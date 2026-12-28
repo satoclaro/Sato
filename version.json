@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.5",
- "versao_anterior": "12.4",
+ "versao": "12.6",
+ "versao_anterior": "12.5",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Música v1.5: vídeo do fliperama animado atrás do título e dos menus dropdown, cabeçalho fixo ao rolar, botão Site principal; vídeo entregue pelo Worker sato-video (o link de download do Drive não tocava no celular).",
- "hora": "19:00"
+ "novidade": "Seção Música v1.6: cabeçalho do tamanho do banner (16:9, até 340px) com vídeo animado atrás do título e dos menus dropdown sem espremer, título e menus fixos ao rolar, botão Site principal.",
+ "hora": "19:05"
 }
