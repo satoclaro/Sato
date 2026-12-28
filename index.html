@@ -16,8 +16,17 @@
 <link rel="stylesheet" href="styles.css?v=7.6">
 <link rel="stylesheet" href="sprites.css?v=9.9">
 <link rel="preconnect" href="https://drive.google.com">
-</head>
-<body>
+<style id="sb-banner-css">
+.sb-banner{position:sticky;top:calc(64px - min(56.25vw,340px));z-index:900;aspect-ratio:16/9;max-height:340px;overflow:hidden;background:#12051f;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.sb-banner video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sb-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,0,25,.05) 40%,rgba(10,0,25,.82) 100%)}
+.sb-banner .sb-row{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}
+.sb-banner .sb-title{font-size:clamp(20px,6vw,34px);font-weight:900;text-shadow:0 2px 10px rgba(0,0,0,.9);line-height:1.1}
+.sb-banner .sb-home{flex:none;background:rgba(20,5,40,.78);color:#fde047;border:1px solid #a855f7;border-radius:999px;padding:8px 13px;font-weight:800;text-decoration:none;font-size:14px}
+.sb-sobre{max-width:900px;margin:24px auto;padding:16px;opacity:.9}
+@media(prefers-reduced-motion:reduce){.sb-banner video{display:none}}
+</style></head>
+<body><header class="sb-banner"><video autoplay muted loop playsinline preload="auto" poster="https://drive.google.com/thumbnail?id=1wX1a7FfUIKy9vmT_r1gOj0kELPRHdaW1&sz=w1280" aria-hidden="true"><source src="https://sato-video.satoclaro78.workers.dev/1Xm7T_Y3CxIrgy02kbNNqOvKvTLQM-P6J.mp4" type="video/mp4"></video><div class="sb-row"><div class="sb-title">Fernando Sato</div><a class="sb-home" href="index.html">← Site principal</a></div></header>
 <a class="pular-conteudo" href="#inicio">Pular para o conteúdo</a>
 <header class="topo">
   <canvas class="raios-luz" aria-hidden="true"></canvas>
@@ -582,7 +591,7 @@
           <button class="btn btn-secundario" id="btnSairAdm">Sair</button>
         </div>
         <div class="grid-blocos">
-          <article class="bloco"><h3>Versão atual</h3><p><strong>Versão 13.8</strong><br>28/12/2026 20:23</p><p class="nota">A cada atualização aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada.</p></article>
+          <article class="bloco"><h3>Versão atual</h3><p><strong>Versão 13.9</strong><br>28/12/2026 20:43</p><p class="nota">A cada atualização aqui, a versão sobe +0.1 e a data/hora do rodapé é atualizada.</p></article>
           <article class="bloco"><h3>Seções</h3><p>8 seções ativas: Games, Galeria, Timão, Trabalho, Download, Links, ADM e Contato, mais as páginas Games (games.html, 283 jogos), Aparelhos (aparelhos.html), Séries (series.html), Filmes (filmes.html), Corinthians (corinthians.html), Zumbi (zumbi.html), Música (musica.html), Prompts Muse (prompts.html), O que assistir hoje (assistir.html), Tradutor técnico (tradutor.html) e Diário de soluções de campo (diario.html), Problemas e Soluções HFC (problemas-hfc.html) e Família (familia.html).</p></article>
           <article class="bloco"><h3>Links</h3><p>53 links na seção Links.<br>5 links na seção Trabalho.<br>2 links pessoais aqui na área secreta.</p></article>
           <article class="bloco bloco-largo"><h3>🔒 Links secretos</h3><div class="lista-links" id="linksSecretos"></div></article>
@@ -677,13 +686,13 @@
 
 <footer class="rodape">
   <div class="container rodape-interno">
-    <p>Fernando Sato - Versão 13.8 - 28/12/2026 20:23</p>
+    <p>Fernando Sato - Versão 13.9 - 28/12/2026 20:43</p>
     <p class="rodape-sub" id="contadorRodape">👀 Visitas: <b id="visitasTotal">…</b> no total • <b id="visitasHoje">…</b> hoje • <b id="onlineAgora">…</b> online agora</p>
     <p class="rodape-sub">Games • Galeria • Timão • Trabalho • Aparelhos • Séries • Filmes • Corinthians • Zumbi • Música • Prompts Muse • O que assistir hoje • Tradutor técnico • Diário de soluções • Problemas HFC • Download • Links • ADM • Contato</p>
   </div>
-<p class="sp-versao">Site v13.8 — 28/12/2026 20:23</p></footer>
+<p class="sp-versao">Site v13.9 — 28/12/2026 20:43</p></footer>
 
-<script src="script.js?v=13.8" defer></script>
+<script src="script.js?v=13.9" defer></script>
 <script>
 // Contador de visitas + online agora (Abacus, gratuito, sem conta, sem dado pessoal)
 (function(){
@@ -714,5 +723,5 @@
 })();
 </script>
 <script src="sprites.js?v=9.9" defer></script>
-</body>
+<script id="sb-layout">(function(){function go(){var banner=document.querySelector('.sb-banner');if(!banner)return;var sobre=document.createElement('section');sobre.className='sb-sobre';sobre.innerHTML='<h2>Sobre esta seção</h2>';var moved=0;document.querySelectorAll('.hero > p,.hero .sub,.hero .lead,.hero .intro,.hero .selo,.hero .stats').forEach(function(el){if(el.closest('.sb-banner'))return;sobre.appendChild(el);moved++;});if(moved){var f=document.querySelector('footer');if(f)f.parentNode.insertBefore(sobre,f);else document.body.appendChild(sobre);}var v=banner.querySelector('video');if(v){function p(){var q=v.play();if(q)q.catch(function(){});}p();v.addEventListener('canplay',p);document.addEventListener('visibilitychange',function(){if(!document.hidden)p();});document.addEventListener('pointerdown',p,{once:true});}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script></body>
 </html>

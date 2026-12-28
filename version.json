@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "13.8",
- "versao_anterior": "13.7",
+ "versao": "13.9",
+ "versao_anterior": "13.8",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Banners animados únicos em loop contínuo sem áudio em Aparelhos, Problemas HFC, Tradutor, Biblioteca Visual, Prompts Muse e Passeio; regra de layout (legenda/contadores no rodapé, busca primeiro) aplicada nelas e em Timão, Anos Saudades, Torres de Games e Assistir.",
- "hora": "20:23"
+ "novidade": "Banners animados únicos em loop contínuo sem áudio na página principal, Seção Zumbi e Top Games (vídeos gerados pela Ludo); Família e Kiwi aguardando versões refeitas a pedido do Fernando.",
+ "hora": "20:43"
 }
