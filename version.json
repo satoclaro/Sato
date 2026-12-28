@@ -1,10 +1,10 @@
 {
  "autor": "Fernando Sato",
- "data": "26/12/2026",
+ "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "11.4",
- "versao_anterior": "11.3",
+ "versao": "11.5",
+ "versao_anterior": "11.4",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção XXX: removidos os botões de filtro Top 50 e Top 10 Bundas da grade (carregavam errado), a pedido do Fernando. Demais filtros, busca, botão Rankings e listas dos rankings intactos (91 cartões).",
- "hora": "04:15"
+ "novidade": "Seção XXX: incluído o Cadastro de Contas Google e Drive na grade (cartão Vercel + cartão reserva Cloudflare, filtro Cadastro), a pedido do Fernando. Grade com 93 cartões.",
+ "hora": "15:40"
 }
