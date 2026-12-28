@@ -87,8 +87,16 @@ a{color:var(--amarelo)}
 <link rel="stylesheet" href="sprites.css?v=9.8">
 <link rel="preconnect" href="https://drive.google.com">
 <style>/* v9.8: busca/filtro rola com a pagina no celular */@media(max-width:640px){.ferramentas{position:static}}</style>
-</head>
-<body>
+<style id="sb-banner-css">
+.sb-banner{position:sticky;top:calc(64px - min(56.25vw,340px));z-index:900;aspect-ratio:16/9;max-height:340px;overflow:hidden;background:#12051f;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.sb-banner video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sb-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,0,25,.05) 40%,rgba(10,0,25,.82) 100%)}
+.sb-banner .sb-row{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}
+.sb-banner .sb-title{font-size:clamp(20px,6vw,34px);font-weight:900;text-shadow:0 2px 10px rgba(0,0,0,.9);line-height:1.1}
+.sb-banner .sb-home{flex:none;background:rgba(20,5,40,.78);color:#fde047;border:1px solid #a855f7;border-radius:999px;padding:8px 13px;font-weight:800;text-decoration:none;font-size:14px}
+@media(prefers-reduced-motion:reduce){.sb-banner video{display:none}}
+</style></head>
+<body><header class="sb-banner"><video autoplay muted loop playsinline preload="auto" poster="https://drive.google.com/thumbnail?id=1f413o141Zt9V5iWw_qXpSJKMhnIvAaZa&sz=w1280" aria-hidden="true"><source src="https://sato-video.satoclaro78.workers.dev/16kUj9nnoJgKOuW3Q0TXmVHF0IK1Ly1cS.mp4" type="video/mp4"></video><div class="sb-row"><div class="sb-title">🍿 O que assistir hoje</div><a class="sb-home" href="index.html">← Site principal</a></div></header>
 <header class="topo">
 <div class="topo-interno">
 <a class="logo" href="index.html">FERNANDO <span>SATO</span></a>
@@ -144,5 +152,5 @@ a{color:var(--amarelo)}
 
 <script src="assistir.js?v=9.8" defer></script>
 <script src="sprites.js?v=9.8" defer></script>
-</body>
+<p style="text-align:center;opacity:.75;font-size:13px;padding:14px">Banner animado em loop contínuo · 28/12/2026 às 19:57 · Site v13.4</p><script>(function(){var v=document.querySelector('.sb-banner video');if(!v)return;function p(){var q=v.play();if(q)q.catch(function(){});}p();v.addEventListener('canplay',p);document.addEventListener('visibilitychange',function(){if(!document.hidden)p();});document.addEventListener('pointerdown',p,{once:true});})();</script></body>
 </html>

@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "13.3",
- "versao_anterior": "13.2",
+ "versao": "13.4",
+ "versao_anterior": "13.3",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Games v2.6 — Lote 3 Street Fighter: fecha a refação dos existentes com os 4 restantes (X-Men vs. Street Fighter 18, Marvel Super Heroes vs. Street Fighter 26, Street Fighter V 46, Street Fighter 6 32 = 122 fichas) no padrão dos Lotes 1-2, elenco completo com ficha na própria página, história/mecânicas/curiosidades, quiz, VS e sorteador; SF6 conferido em dez/2026 (32). Refação completa 26/26; catálogo segue 281 jogos, SF 26.",
- "hora": "19:46"
+ "novidade": "Banners animados em loop contínuo sem corte e sem áudio nos cabeçalhos de Séries, Timão, Anos Saudades, Torres de Games, Filmes e Assistir (960x540 60 fps leves), com botão Site principal e título fixo ao rolar.",
+ "hora": "19:57"
 }
