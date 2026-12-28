@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.7",
- "versao_anterior": "12.6",
+ "versao": "12.8",
+ "versao_anterior": "12.7",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Família v2.1 passada para o ADM: links públicos removidos da página principal (Galeria e Links) e dos menus de Anos Saudades, Em Português e Torres de Games; acesso só pelo cartão Família dentro do painel ADM, com botão voltar ao ADM na página.",
- "hora": "19:12"
+ "novidade": "Seção Games v2.4 — Lote 1 Street Fighter (+7 jogos, catálogo 281, elenco completo 162 fichas, quiz/VS/sorteador), rebaseado sobre a Seção Família v2.1 no ADM.",
+ "hora": "19:15"
 }
