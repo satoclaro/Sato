@@ -1,3 +1,7 @@
+## v11.7 — 28/12/2026 15:56 — XXX: Top 50 Estrangeiras nos rankings
+
+Seção XXX: nova lista Top 50 Estrangeiras em xxx-rankings.html (26ª lista: 24 de atrizes + 2 hentai; 1.200 posições de atrizes, 483 nomes únicos) — só atrizes adultas não-brasileiras, de todos os países (EUA, Austrália, Hungria/Itália, França, Canadá, Líbano, Tchéquia, Itália, Japão, Polônia/Alemanha, Alemanha, Reino Unido, Colômbia e Quênia), mesmo critério editorial das outras listas (fama, prêmios AVN/XBIZ/Hall da Fama, carreira e impacto, com representação dos mercados). Fotos 50/50 reaproveitadas do Drive das outras listas, sem duplicar arquivo; Mia Khalifa, Maria Ozawa e Esperanza Gómez linkadas para as páginas próprias. Aba nova depois de Latinas e drop down "Trocar de lista" com 26 listas, sincronizados; busca funcionando na lista nova.
+
 ## v11.4 — 26/12/2026 04:15 — XXX: removidos filtros Top 50 e Top 10 Bundas
 
 Correção a pedido do Fernando (print do moto g04s): botões de filtro "Top 50" e "Top 10 Bundas" removidos da grade da XXX, pois carregavam errado. Categorias correspondentes limpas dos cartões; demais filtros, busca, botão Rankings e as listas dos rankings intactos (91 cartões: 82 atrizes + 7 franquias + rankings + funk).

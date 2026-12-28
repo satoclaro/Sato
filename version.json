@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "11.6",
- "versao_anterior": "11.5",
+ "versao": "11.7",
+ "versao_anterior": "11.6",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção ADM: incluído o Cadastro de Contas Google e Drive em cartão grande padrão Seção XXX (descrição, chips 84 contas/149 pastas/consumo, botão Abrir Cadastro na Vercel + reserva Cloudflare), a pedido do Fernando.",
- "hora": "15:50"
+ "novidade": "Seção XXX: nova lista Top 50 Estrangeiras nos rankings (26 listas no total) — atrizes adultas não-brasileiras de todos os países, fotos reaproveitadas do Drive, aba e drop down sincronizados, a pedido do Fernando.",
+ "hora": "15:56"
 }
