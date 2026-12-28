@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.6",
- "versao_anterior": "12.5",
+ "versao": "12.7",
+ "versao_anterior": "12.6",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Música v1.6: cabeçalho do tamanho do banner (16:9, até 340px) com vídeo animado atrás do título e dos menus dropdown sem espremer, título e menus fixos ao rolar, botão Site principal.",
- "hora": "19:05"
+ "novidade": "Seção Família v2.1 passada para o ADM: links públicos removidos da página principal (Galeria e Links) e dos menus de Anos Saudades, Em Português e Torres de Games; acesso só pelo cartão Família dentro do painel ADM, com botão voltar ao ADM na página.",
+ "hora": "19:12"
 }
