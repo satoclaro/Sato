@@ -1,3 +1,7 @@
+## v14.0 — 28/12/2026 20:48 — Lote 3 Mega Man: +15 restantes (Games v2.9, catálogo 304)
+
+Seção Games v2.9 com os 15 Mega Man restantes em plataforma já existente: Legends 1/2 e Tron Bonne (PS1), Command Mission (PS2), Battle Network 4.5 (GBA), Medal Operation e Battle Chip Stadium (arcade), Street Fighter X Mega Man, Mega Man DOS 1 e 3, os 4 licenciados de Taiwan (IQ Xuànfēng, Shùxué Xuànfēng, Huángjīn Dìguó e Strategy) e X DiVE (PC). Catálogo 289 → 304, Mega Man 38 → 53 de 99 do levantamento; categoria nova (21) e celular (25) seguem decisão do Fernando, não adicionados. Página completa padrão máximo: capa real, história, elenco completo com ficha na própria página (176 fichas, módulo preguiçoso games-mm-lote3.js), modos/mecânicas/curiosidades, galeria com zoom, GIF real em 6 e slideshow declarado em 9, quiz/VS/sorteador, aviso de trilha não encontrada nos 15. 182 assets novos em `site/assets/mega-man-lote3` no Google Drive, leitura liberada, thumbnails conferidas. Especial Mega Man: match ampliado (rockman/tron bonne), descrição 60 → 75 jogos; artefato da especial segue sem republicar. Merge sobre a v13.9 dos banners animados (home/Zumbi/Top Games), preservados.
+
 ## v13.7 — 28/12/2026 20:11 — Correção Séries: botão voltar ao topo reposto
 
 O shell de Séries não tinha o botão #voltarTopo; o JS lançava erro e não criava o menu drop down de busca/filtros nem os aprimoramentos dos guias. Botão reposto como no artefato v2.0.
