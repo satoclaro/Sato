@@ -80,9 +80,23 @@ footer{border-top:3px solid #a855f7;margin-top:10px;padding:20px 16px 30px;text-
   <div class="busca">
     <label for="busca">Buscar</label>
     <input id="busca" type="search" placeholder="Buscar console… ex.: PS2, Nintendo, Wii" autocomplete="off">
-    <p class="contagem" id="contagem">14 itens</p>
+    <p class="contagem" id="contagem">15 itens</p>
   </div>
   <section class="grade" id="grade" aria-label="Torres de Games">
+    <article class="cartao" data-busca="Linha do Tempo dos Videogames mapa evolucao consoles 1958 2020 OXO Atari NES PlayStation Xbox">
+      <button class="foto" type="button" data-ampliar data-nome="Linha do Tempo dos Videogames (1958 → 2020)" data-grande="https://drive.google.com/thumbnail?id=13x6QOKIrr9a-POwHSiwEVvFEswPTzYn9&sz=w1600" aria-label="Ampliar imagem: Linha do Tempo dos Videogames">
+        <img src="https://drive.google.com/thumbnail?id=13x6QOKIrr9a-POwHSiwEVvFEswPTzYn9&sz=w800" alt="Linha do Tempo dos Videogames, de 1958 (OXO) a 2020 (PS5 e Xbox Series X)" loading="eager">
+      </button>
+      <div class="corpo">
+        <h2>Linha do Tempo dos Videogames</h2>
+        <span class="ano">1958 → 2020</span>
+        <p class="dica">Do OXO (1958) ao PS5 e Xbox Series X (2020), era por era. Toque para ampliar e ler.</p>
+        <div class="acoes">
+          <a class="btn btn-principal" href="games.html">Ver jogos</a>
+          <a class="btn btn-secundario" href="https://drive.google.com/file/d/13x6QOKIrr9a-POwHSiwEVvFEswPTzYn9/view" target="_blank" rel="noopener">Abrir imagem</a>
+        </div>
+      </div>
+    </article>
     <article class="cartao" data-busca="Atari 2600 1977">
       <button class="foto" type="button" data-ampliar data-nome="Atari 2600 (1977)" data-grande="https://drive.google.com/thumbnail?id=1RT36H01spZMqH70Nr7wTkgDLqufEGfRw&sz=w1600" aria-label="Ampliar imagem: torre de jogos do Atari 2600">
         <img src="https://drive.google.com/thumbnail?id=1RT36H01spZMqH70Nr7wTkgDLqufEGfRw&sz=w800" alt="Torre de jogos do Atari 2600" loading="eager">
@@ -273,7 +287,7 @@ footer{border-top:3px solid #a855f7;margin-top:10px;padding:20px 16px 30px;text-
   <img id="lightboxImg" src="" alt="">
   <p class="legenda" id="lightboxLegenda"></p>
 </div>
-<footer>Fernando Sato · v9.0 · 22/12/2026</footer>
+<footer>Fernando Sato · Site v12.4 · 28/12/2026 18:50</footer>
 <script>
 
 var mb=document.getElementById('menuBtn'),menu=document.getElementById('menu');
@@ -298,7 +312,7 @@ function fecharLb(){lb.classList.remove('aberto');lbImg.removeAttribute('src');d
 document.querySelectorAll('[data-ampliar]').forEach(function(b){
  b.addEventListener('click',function(){
   lbImg.src=b.getAttribute('data-grande');
-  lbImg.alt='Torre de jogos do '+b.getAttribute('data-nome');
+  lbImg.alt=b.getAttribute('data-nome');
   lbCap.textContent=b.getAttribute('data-nome');
   lb.classList.add('aberto');document.body.style.overflow='hidden';
   document.getElementById('fecharLightbox').focus();
