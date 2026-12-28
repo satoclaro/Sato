@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.4",
- "versao_anterior": "12.3",
+ "versao": "12.5",
+ "versao_anterior": "12.4",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Fotos de games nas seções respectivas: Linha do Tempo dos Videogames (1958-2020) no topo de Torres de Games (15 itens) e 15 Templates de Desenvolvimento de Jogos em Em Português (17 itens), toque amplia na própria página; 13 traduzidas puladas por já existirem. Seção Especial Super Mario com 2 pôsteres novos em pacote pronto pro builder do artefato (v1.1).",
- "hora": "18:50"
+ "novidade": "Seção Música v1.5: vídeo do fliperama animado atrás do título e dos menus dropdown, cabeçalho fixo ao rolar, botão Site principal; vídeo entregue pelo Worker sato-video (o link de download do Drive não tocava no celular).",
+ "hora": "19:00"
 }
