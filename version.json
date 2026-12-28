@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "13.1",
- "versao_anterior": "13.0",
+ "versao": "13.2",
+ "versao_anterior": "13.1",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Música v1.7: versão música do banner no cabeçalho — palco neon animado com guitarras, bateria, teclado, vinis e notas musicais, câmera travada, 960x540 60 fps leve, atrás do título e dos menus fixos.",
- "hora": "19:30"
+ "novidade": "Seção Games v2.5 — Lote 2 Street Fighter: refação de 15 jogos existentes (Street Fighter, os 5 Street Fighter II, Alpha 1/2/3, III New Generation/2nd Impact/3rd Strike, EX, IV e Super IV) no padrão do Lote 1, elenco completo com ficha na própria página (264 fichas), história/mecânicas/curiosidades, quiz, VS e sorteador; catálogo segue 281 jogos, SF 26. Restante pro Lote 3: X-Men vs. Street Fighter, Marvel Super Heroes vs. Street Fighter, Street Fighter V e Street Fighter 6.",
+ "hora": "19:37"
 }
