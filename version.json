@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.1",
- "versao_anterior": "12.0",
+ "versao": "12.2",
+ "versao_anterior": "12.1",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Música v1.3: vídeo do fliperama (1080p, 60 fps, câmera travada) de background no cabeçalho, em loop, sem áudio.",
- "hora": "18:32"
+ "novidade": "Seção Games: fundo quadriculado de transparência removido de 18 imagens (auditoria de 3.781 imagens; PNG com alfa real, fundo da tela aparece atrás, ex. Ryu e Ken do Street Fighter II Arcade); regra CSS de transparência automática no games.html.",
+ "hora": "18:43"
 }
