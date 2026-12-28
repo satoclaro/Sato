@@ -1,10 +1,10 @@
 {
-  "autor": "Fernando Sato",
-  "data": "28/12/2026",
-  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "13.5",
-  "versao_anterior": "13.4",
-  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Filmes v2.2: entrou Vingadores: Doutor Destino (151 filmes, sem repetir título; TOP 50 intacto), guia completo no padrão máximo, maratona Marvel agora com 6 filmes e quiz de 151 perguntas. 15 assets novos em site/assets/filmes/v22-fotos e v22-gifs no Drive. Banner animado de Filmes da v13.4 preservado. + Banners animados em loop contínuo sem corte e sem áudio nos cabeçalhos de Séries, Timão, Anos Saudades, Torres de Games, Filmes e Assistir (960x540 60 fps leves), com botão Site principal e título fixo ao rolar.",
-  "hora": "19:58"
+ "autor": "Fernando Sato",
+ "data": "28/12/2026",
+ "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
+ "versao": "13.5",
+ "versao_anterior": "13.4",
+ "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
+ "novidade": "Seção Games v2.7 — Lote 1 Mega Man: levantamento completo da franquia (alvo 99 jogos distintos; 30 já existiam, faltam 67) e +2 jogos nomeados por ele no padrão super completo: Mega Man Battle & Chase (PS1, 12 pilotos) e Mega Man Battle Chip Challenge (GBA, 16 fichas), com capa real, história, elenco com ficha na própria página, fases/modos, mecânicas, curiosidades, galeria com zoom, GIF/slideshow declarado, quiz, VS e sorteador. Catálogo 281 -> 283, Mega Man 30 -> 32. Battle Network 1-6 já estavam, sem repetir.",
+ "hora": "19:59"
 }
