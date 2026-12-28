@@ -78,15 +78,25 @@
 
       /* ---------- Topo / navegação ---------- */
       .topbar{
-        position:sticky; top:0; z-index:40;
-        background:color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-        border-bottom:1px solid var(--line);
+        position:sticky; top:calc(118px - min(56.25vw, 340px)); z-index:40;
+        isolation:isolate; overflow:hidden; width:100%;
+        aspect-ratio:16/9; max-height:340px;
+        background:#170d33;
+        border-bottom:3px solid #a855f7;
+        box-shadow:0 10px 30px rgba(0,0,0,.45);
       }
-      .topbar-in{ display:flex; align-items:center; gap:1rem; padding:.55rem 0; flex-wrap:wrap; }
-      .brand{ font-family:"Press Start 2P", monospace; font-size:.72rem; color:var(--ink); white-space:nowrap; text-decoration:none; }
-      .brand b{ color:var(--purple-ink); }
-      .platforms{ display:flex; gap:.45rem; flex-wrap:wrap; margin-left:auto; }
+      .topbar .top-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; pointer-events:none; }
+      .topbar::after{ content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+        background:linear-gradient(180deg, rgba(13,6,24,.10), rgba(13,6,24,.34) 55%, rgba(13,6,24,.85)); }
+      @media (prefers-reduced-motion: reduce){ .topbar .top-video{ display:none; } }
+      .topbar-in{ height:100%; display:flex; flex-direction:column; justify-content:flex-end; align-items:stretch; gap:.5rem; padding:.75rem 0; box-sizing:border-box; }
+      .top-row{ display:flex; align-items:center; justify-content:space-between; gap:.5rem; }
+      .brand{ font-family:"Press Start 2P", monospace; font-size:.95rem; color:#fff; white-space:nowrap; text-decoration:none; text-shadow:0 3px 12px rgba(0,0,0,.95); gap:.4em; background:rgba(13,6,24,.82); border:1.5px solid #a855f7; border-radius:999px; padding:.55rem .8rem !important; }
+      .brand b{ color:#facc15; }
+      .back-site{ display:inline-flex; align-items:center; background:rgba(13,6,24,.88); color:#facc15; border:2px solid #facc15; border-radius:999px; padding:.5rem .9rem; font-weight:900; text-decoration:none; white-space:nowrap; }
+      .platforms{ display:flex; gap:.45rem; flex-wrap:nowrap; overflow-x:auto; padding-bottom:.15rem; scrollbar-width:none; }
+      .platforms::-webkit-scrollbar{ display:none; }
+      .platforms .chip{ flex:0 0 auto; background:rgba(13,6,24,.88); color:#fff; border-color:#a855f7; }
       .chip{
         display:inline-flex; align-items:center; gap:.4rem;
         padding:.45rem .85rem; border-radius:999px; border:1.5px solid var(--line);
@@ -95,9 +105,9 @@
       }
       .chip:hover{ transform:translateY(-1px); color:var(--ink); }
       .chip.active{ background:var(--purple-strong); border-color:var(--purple-strong); color:#fff; }
-      .platform-select{ display:none; margin-left:auto; font:inherit; font-weight:700; font-size:.9rem;
-        padding:.45rem .6rem; border-radius:.7rem; border:1.5px solid var(--line);
-        background:var(--panel); color:var(--ink); max-width:52vw; }
+      .platform-select{ display:none; width:100%; font:inherit; font-weight:700; font-size:.95rem;
+        padding:.65rem .7rem; border-radius:.7rem; border:1.5px solid #a855f7;
+        background:rgba(13,6,24,.92); color:#fff; }
       @media (max-width:760px){
         .platforms{ display:none; }
         .platform-select{ display:block; }
@@ -604,9 +614,9 @@
       }
       @media (max-width:560px){
         .wrap{ width:calc(100% - 1.5rem); }
-        .topbar-in{ gap:.6rem; flex-wrap:nowrap; }
-        .brand{ font-size:.6rem; }
-        .platform-select{ flex:1; min-width:0; max-width:none; }
+        .topbar-in{ gap:.5rem; }
+        .brand{ font-size:.78rem; }
+        .platform-select{ flex:none; min-width:0; max-width:none; }
         .home-hero{ padding:2rem 0 2.4rem; }
         .searchbar{ flex-direction:column; align-items:stretch; }
         .searchbar input{ flex:none; width:100%; height:3.25rem; }
@@ -653,7 +663,7 @@
       @media (max-width: 860px){
         .hero-grid, .grid-2, .mission-panel, .cabinet-row{ grid-template-columns:1fr; }
         .cabinet-row .framed{ max-width:300px; margin-inline:auto; }
-        .brand{ font-size:.62rem; }
+        .brand{ font-size:.82rem; }
         section{ padding-top:2.4rem; }
         .armor-lab{ grid-template-columns:1fr; justify-items:center; text-align:center; }
         .armor-meter{ justify-content:center; }
@@ -739,8 +749,12 @@
 
     <!-- ===== Navegação da Seção Games ===== -->
     <div class="topbar">
+      <video class="top-video" id="topVideo" autoplay muted loop playsinline preload="auto" poster="https://drive.google.com/thumbnail?id=1NSFfZUQFLqOkwiTshj2xqwCQSX3TQuSe&sz=w1280" aria-hidden="true" tabindex="-1"><source src="https://sato-video.satoclaro78.workers.dev/1GdinSTADvtW_m47nUVM8cS61w15y08eP.mp4" type="video/mp4"></video>
       <div class="wrap topbar-in">
-        <a class="brand" href="#/">SEÇÃO <b>GAMES</b></a>
+        <div class="top-row">
+          <a class="brand" href="#/">SEÇÃO <b>GAMES</b></a>
+          <a class="back-site" href="index.html">← Site principal</a>
+        </div>
         <nav class="platforms" aria-label="Plataformas da seção Games">
           <a class="chip chip-special" href="#/especiais" data-nav="especiais">★ Jogos Especiais</a>
           <a class="chip chip-special" href="top-games.html">🏆 Top Games</a>
@@ -781,6 +795,7 @@
         </select>
       </div>
     </div>
+    <script>(function(){var v=document.getElementById("topVideo");if(!v)return;function play(){try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}play();v.addEventListener("canplay",play);document.addEventListener("visibilitychange",function(){if(!document.hidden)play();});["touchstart","click"].forEach(function(e){document.addEventListener(e,play,{once:true,passive:true});});})();</script>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <!-- ===== VISÃO: INÍCIO DA SEÇÃO GAMES ===== -->
@@ -1560,7 +1575,7 @@
           <a href="https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Ghouls-n-Ghosts--756118.html" target="_blank" rel="noopener">Nintendo — Super Ghouls 'n Ghosts</a>
           <a href="https://www.arcadearchives.com/en/title/aca-434/" target="_blank" rel="noopener">Arcade Archives — Prehistoric Isle (Hamster)</a>
         </div>
-        <p class="version">Seção Games v2.3 · Atualizada em 28/12/2026 às 18:43</p>
+        <p class="version">Seção Games v2.5 · Atualizada em 28/12/2026 às 19:19 — cabeçalho do tamanho do banner com vídeo animado atrás do título e dos menus, fixo ao rolar</p>
       </div>
     <p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 
