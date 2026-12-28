@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Galeria de Funk — Seção XXX | Fernando Sato</title>
-<meta name="description" content="Galeria de funk: 240 vídeos, 25 por página.">
+<meta name="description" content="Galeria de funk: 4.074 vídeos, 25 por página.">
 <style>
 :root{--roxo:#a855f7;--roxo2:#7e22ce;--fundo:#12071f;--cartao:#1e0f3d;--cartao2:#2a1450;--borda:#4c2a85;--amarelo:#facc15;--texto:#f7f2ff;--muted:#d8c9f5}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 420px at 85% -80px,rgba(168,85,247,.4),transparent 60%),radial-gradient(700px 380px at -10% 240px,rgba(250,204,21,.13),transparent 60%),var(--fundo);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;overflow-x:hidden}
@@ -40,7 +40,9 @@ h1{margin:8px 0 4px;font-size:clamp(1.9rem,7vw,3rem);color:var(--amarelo)}
 .pag-num.on{background:var(--amarelo);color:#241433}
 #player{position:fixed;inset:0;background:rgba(5,2,12,.96);z-index:80;display:none;flex-direction:column;align-items:center;justify-content:center;padding:14px}
 #player.on{display:flex}
-#player iframe{width:100%;max-width:900px;height:70vh;border:2px solid var(--roxo);border-radius:14px;background:#000}
+#player video{width:100%;max-width:900px;max-height:70vh;border:2px solid var(--roxo);border-radius:14px;background:#000}
+.ir-pagina input{width:92px;padding:11px;border-radius:12px;border:1px solid var(--roxo);background:#160a2b;color:#fff;min-height:46px}
+#playerErro{color:var(--amarelo);min-height:1.4em;margin:4px 0}
 #player .cap{color:#fff;margin:12px 0;text-align:center}
 footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9rem}
 </style>
@@ -72,14 +74,16 @@ footer{text-align:center;color:var(--muted);padding:26px 14px 40px;font-size:.9r
 <div class="grade" id="grade"></div>
 <nav class="paginacao" id="paginacao"></nav>
 </main>
-<footer>Fernando Sato — Galeria de Funk v1.1 · Site v9.5 — 23/12/2026 20:35</footer>
+<footer>Fernando Sato — Galeria de Funk v2.0 · Site v12.9 — 28/12/2026 19:20</footer>
 <div id="player">
-<iframe id="playerFrame" title="Player de vídeo" allow="autoplay; fullscreen" allowfullscreen></iframe>
+<video id="playerVideo" controls autoplay playsinline preload="metadata"></video>
 <p class="cap" id="playerCap"></p>
+<p id="playerErro"></p>
+<p><a class="btn btn-roxo" id="playerDrive" href="#" target="_blank" rel="noopener">Abrir no Drive</a></p>
 <button class="btn" id="playerFechar">✖ Fechar e voltar</button>
 </div>
 
-<script src="funk.js?v=9.5" defer></script>
+<script src="funk.js?v=12.9" defer></script>
 <script src="sprites.js?v=9.8" defer></script>
 </body>
 </html>

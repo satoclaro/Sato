@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.8",
- "versao_anterior": "12.7",
+ "versao": "12.9",
+ "versao_anterior": "12.8",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Games v2.4 — Lote 1 Street Fighter (+7 jogos, catálogo 281, elenco completo 162 fichas, quiz/VS/sorteador), rebaseado sobre a Seção Família v2.1 no ADM.",
- "hora": "19:15"
+ "novidade": "Galeria de Funk da XXX do ADM: 240 para 4.074 vídeos únicos (3.834 novos das pastas do Drive, sem duplicar), 25 por página, player pelo Worker sato-video.",
+ "hora": "19:20"
 }
