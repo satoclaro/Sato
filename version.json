@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.9",
- "versao_anterior": "12.8",
+ "versao": "13.0",
+ "versao_anterior": "12.9",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Games v2.5: cabeçalho do tamanho do banner (16:9) com vídeo do fliperama animado atrás do título e dos menus de plataforma, fixo ao rolar, botão Site principal — igual à Seção Música.",
- "hora": "19:20"
+ "novidade": "Seção Games v2.4 — Lote 1 Street Fighter: +7 jogos (Ultra Street Fighter IV, EX Plus, EX2, EX2 Plus, EX3, Super Gem Fighter Mini Mix e Super Puzzle Fighter II Turbo), catálogo 274 -> 281, elenco completo com ficha na própria página (162 fichas), quiz, VS e sorteador nos jogos novos.",
+ "hora": "19:21"
 }

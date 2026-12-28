@@ -1,5 +1,5 @@
 /* Trilhas sonoras da Seção Games — correção v9.2 (23/12/2026), contagem atualizada no Lote 1 SF
-   206 de 274 jogos com trilha conferida; 68 sem fonte confiável.
+   206 de 281 jogos com trilha conferida; 75 sem fonte confiável (os 7 novos do Lote 1 Street Fighter mostram o aviso honesto).
    Causa do defeito: o link uc?export=download do Drive não entrega streaming
    confiável para <audio> no celular. Agora o MP3 vem pelo Worker sato-trilhas
    (Cloudflare do Fernando), que entrega audio/mpeg com Range; reserva direta
