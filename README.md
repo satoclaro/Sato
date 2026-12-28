@@ -1,3 +1,7 @@
+## v13.5 — 28/12/2026 19:58 — Filmes v2.2: Vingadores: Doutor Destino (151 filmes)
+
+Filmes v2.2 com 151 filmes (entrou Vingadores: Doutor Destino, sem repetir título; seção TOP 50 intacta), guia completo no padrão máximo, maratona Marvel com 6 filmes e quiz de 151 perguntas. JS pesado fora do HTML (filmes.js defer, lazy). 15/15 assets novos em `site/assets/filmes/v22-fotos` e `v22-gifs` no Google Drive; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes (v13.4) preservado.
+
 ## v11.7 — 28/12/2026 15:56 — XXX: Top 50 Estrangeiras nos rankings
 
 Seção XXX: nova lista Top 50 Estrangeiras em xxx-rankings.html (26ª lista: 24 de atrizes + 2 hentai; 1.200 posições de atrizes, 483 nomes únicos) — só atrizes adultas não-brasileiras, de todos os países (EUA, Austrália, Hungria/Itália, França, Canadá, Líbano, Tchéquia, Itália, Japão, Polônia/Alemanha, Alemanha, Reino Unido, Colômbia e Quênia), mesmo critério editorial das outras listas (fama, prêmios AVN/XBIZ/Hall da Fama, carreira e impacto, com representação dos mercados). Fotos 50/50 reaproveitadas do Drive das outras listas, sem duplicar arquivo; Mia Khalifa, Maria Ozawa e Esperanza Gómez linkadas para as páginas próprias. Aba nova depois de Latinas e drop down "Trocar de lista" com 26 listas, sincronizados; busca funcionando na lista nova.
