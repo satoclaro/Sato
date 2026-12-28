@@ -2308,13 +2308,30 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
           });
           bindCoins(genericPage);
           bindStarts(genericPage);
+          /* Lote 3 SF: elenco completo preguiçoso, fecha a refação (4 restantes) */
+          if(["arcade/x-men-vs-street-fighter", "arcade/marvel-super-heroes-vs-street-fighter", "ps4/street-fighter-v", "ps5/street-fighter-6"].indexOf(game.plat + '/' + game.id) >= 0){
+            var montarSF3 = function(){ if(window.SFLote3){ window.SFLote3.mount(genericPage, game); } };
+            if(window.SFLote3){ montarSF3(); }
+            else{
+              var sc3 = document.createElement('script');
+              sc3.src = 'games-sf-lote3.js?v=13.3';
+              sc3.onload = montarSF3;
+              sc3.onerror = function(){
+                var aviso3 = document.createElement('section');
+                aviso3.className = 'wrap';
+                aviso3.innerHTML = '<div class="card"><p>Não consegui carregar o elenco completo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                genericPage.appendChild(aviso3);
+              };
+              document.head.appendChild(sc3);
+            }
+          }
           /* Lote 2 SF: elenco completo preguiçoso, refação de 15 jogos existentes */
           if(["arcade/street-fighter", "arcade/street-fighter-ii", "arcade/street-fighter-ii-champion-edition", "arcade/street-fighter-ii-turbo-hyper-fighting", "arcade/super-street-fighter-ii", "arcade/super-street-fighter-ii-turbo", "arcade/street-fighter-alpha", "arcade/street-fighter-alpha-2", "arcade/street-fighter-alpha-3", "arcade/street-fighter-iii-new-generation", "arcade/street-fighter-iii-2nd-impact", "arcade/street-fighter-iii-3rd-strike", "arcade/street-fighter-ex", "ps3/street-fighter-iv", "ps3/super-street-fighter-iv"].indexOf(game.plat + '/' + game.id) >= 0){
             var montarSF2 = function(){ if(window.SFLote2){ window.SFLote2.mount(genericPage, game); } };
             if(window.SFLote2){ montarSF2(); }
             else{
               var sc2 = document.createElement('script');
-              sc2.src = 'games-sf-lote2.js?v=13.2';
+              sc2.src = 'games-sf-lote2.js?v=13.3';
               sc2.onload = montarSF2;
               sc2.onerror = function(){
                 var aviso2 = document.createElement('section');
@@ -2331,7 +2348,7 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
             if(window.SFLote1){ montarSF(); }
             else{
               var sc = document.createElement('script');
-              sc.src = 'games-sf-lote1.js?v=13.2';
+              sc.src = 'games-sf-lote1.js?v=13.3';
               sc.onload = montarSF;
               sc.onerror = function(){
                 var aviso = document.createElement('section');
