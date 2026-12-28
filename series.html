@@ -284,6 +284,7 @@ html{scroll-padding-top:150px}
 .sentai-item.destaque{border-color:var(--amarelo);background:rgba(250,204,21,.12)}
 .sentai-item a{color:var(--amarelo);font-weight:700}
 .sentai-selo{display:inline-block;background:var(--amarelo);color:#1a0533;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:800;opacity:1}
+.legenda-rodape{max-width:860px;margin:28px auto 6px;text-align:center}.legenda-rodape h2{color:var(--amarelo,#facc15);font-size:1.25rem;margin:0 0 8px}.legenda-rodape p{margin:0 auto}.legenda-rodape .stats{margin:20px 0 6px;text-align:center}
 </style>
 <link rel="stylesheet" href="sprites.css?v=9.8">
 <link rel="preconnect" href="https://drive.google.com">
@@ -302,14 +303,6 @@ html{scroll-padding-top:150px}
 <header class="hero">
   <span class="tag">Seção do site do Fernando</span>
   <h1>Séries, Animes, Animações, Tokusatsu <span>&amp; Super Sentai</span></h1>
-  <p>Guia completo das 43 obras favoritas: ícone e GIF animado de cada uma, pôsteres, galerias ampliadas, elenco com foto de cada ator/dublador, temporadas clicáveis (toque numa temporada e ela abre na hora) com os principais personagens e as fotos da obra dentro de cada temporada, e episódios expansíveis com foto, nome, sinopse, duração, data de exibição e nota (5.701 fotos e 6.431 sinopses nos 9.084 episódios do guia) — além de mini-quiz em cada guia, curiosidades, frases, prêmios, onde ver no Brasil, ranking, linha do tempo, quiz geral e sorteador com roleta.</p>
-  <div class="stats">
-    <div class="stat"><b data-contador="43">0</b><span>obras no guia</span></div>
-    <div class="stat"><b>21 + 9 + 6 + 5 + 2</b><span>séries, animes, animações, tokusatsu e Super Sentai</span></div>
-    <div class="stat"><b data-contador="9084" data-prefixo="+">0</b><span>episódios com guia</span></div>
-    <div class="stat"><b data-contador="43">0</b><span>GIFs animados</span></div>
-  </div>
-<div class="marquee" id="marquee" aria-label="Pôsteres das 43 obras"></div>
 </header>
 
 <div class="toolbar">
@@ -328,6 +321,7 @@ html{scroll-padding-top:150px}
     <button class="chip amarelo" data-filtro="finalizada">✔ Finalizadas</button>
   </div>
 </div>
+<div class="marquee" id="marquee" aria-label="Pôsteres das 43 obras"></div>
 
 <h2 class="sec">🎲 O que assistir <span>hoje?</span></h2>
 <p class="sub">Não sabe o que ver? Escolha o clima (ou deixe em “qualquer”) e toque no botão. O sorteador escolhe uma das 43 obras e sugere por onde começar.</p>
@@ -467,7 +461,17 @@ html{scroll-padding-top:150px}
 
 <footer>
   <p>Dados de temporadas, episódios e streaming conferidos em dezembro de 2026 — catálogos mudam, confirme no aplicativo da plataforma. Títulos de episódios no idioma original e datas da exibição original; sinopses de episódios traduzidas e resumidas em português a partir da base pública TVmaze; notas são médias do público. Pôsteres e fotos meramente ilustrativos, direitos dos respectivos estúdios. Recortes desta versão: Shin-chan com guia de 1992–2025 e Doraemon (série de 2005) até out/2026, sem sinopses de episódio na base pública; Ranma ½ com o clássico completo e as temporadas 1–2 do remake; Cavaleiros do Zodíaco com o clássico + Hades; Turma da Mônica até 2021 na base usada; Ultraman, Ultraseven e Maskman completos, sem foto oficial de episódio na base — nesses casos o episódio aberto mostra o pôster com aviso. Nesta versão entraram Prison Break, Lupin (Netflix), O Gambito da Rainha, Fringe, Heroes (+ Reborn), Dexter (+ New Blood, Pecado Original e Ressurreição, com a 2ª temporada em exibição) e os cinco spin-offs restantes de The Walking Dead — Um Novo Universo, Contos, Dead City (encerrada nas 3 temporadas), Daryl Dixon (4ª e última temporada em 21/02/2027) e The Ones Who Live — completando as 7 séries do universo, com painel da franquia, ordens para assistir, conexões e webisódios. Round 6 já estava na seção e não foi repetido. Nesta versão entraram Sintonia (série brasileira da Netflix, 5 temporadas e 32 episódios, com o filme Nando Entre Dois Mundos nos extras) e Inuyasha (clássico de 167 episódios + O Ato Final + Yashahime, 241 episódios no guia), ambos com foto e sinopse em todos os episódios. Central do Brasil foi pedido junto, mas é filme e já está na seção Filmes desde 16/12/2026 — não foi duplicado aqui.</p>
-  <p><strong>Fernando Sato - Versão 1.9 - 23/12/2026 18:55</strong></p>
+  <div class="legenda-rodape">
+    <h2>Sobre esta seção</h2>
+    <p>Guia completo das 43 obras favoritas: ícone e GIF animado de cada uma, pôsteres, galerias ampliadas, elenco com foto de cada ator/dublador, temporadas clicáveis (toque numa temporada e ela abre na hora) com os principais personagens e as fotos da obra dentro de cada temporada, e episódios expansíveis com foto, nome, sinopse, duração, data de exibição e nota (5.701 fotos e 6.431 sinopses nos 9.084 episódios do guia) — além de mini-quiz em cada guia, curiosidades, frases, prêmios, onde ver no Brasil, ranking, linha do tempo, quiz geral e sorteador com roleta.</p>
+  <div class="stats">
+    <div class="stat"><b data-contador="43">0</b><span>obras no guia</span></div>
+    <div class="stat"><b>21 + 9 + 6 + 5 + 2</b><span>séries, animes, animações, tokusatsu e Super Sentai</span></div>
+    <div class="stat"><b data-contador="9084" data-prefixo="+">0</b><span>episódios com guia</span></div>
+    <div class="stat"><b data-contador="43">0</b><span>GIFs animados</span></div>
+  </div>
+  </div>
+  <p><strong>Fernando Sato - Versão 2.0 - 28/12/2026 20:09</strong></p>
 <p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
@@ -480,7 +484,7 @@ html{scroll-padding-top:150px}
   <p class="lb-contador" id="lightboxContador"></p>
 </div>
 
-<script src="series.js?v=9.8" defer></script>
+<script src="series.js?v=13.6" defer></script>
 <a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
 <script src="sprites.js?v=9.8" defer></script>
 

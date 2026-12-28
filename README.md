@@ -1,3 +1,7 @@
+## v13.6 — 28/12/2026 20:09 — Layout: legenda/contadores no rodapé, busca no topo (Filmes v2.3 + Séries v2.0)
+
+Regra de layout do Fernando (28/12/2026) aplicada em Filmes v2.3 e Séries v2.0: texto da legenda da seção e campos/contadores de quantidade no rodapé (Séries em "Sobre esta seção"), página começando pelo título + campo de busca, faixa de pôsteres de Séries depois da busca. Conteúdo igual (151 filmes, Doutor Destino, TOP 50; 43 obras). Home corrigida: 150 -> 151 filmes. Banners animados (sb-banner/sato-video), menus e botão Site principal preservados. Nenhum asset novo; JS inalterado, só ?v= atualizado.
+
 ## v13.5 — 28/12/2026 19:58 — Filmes v2.2: Vingadores: Doutor Destino (151 filmes)
 
 Filmes v2.2 com 151 filmes (entrou Vingadores: Doutor Destino, sem repetir título; seção TOP 50 intacta), guia completo no padrão máximo, maratona Marvel com 6 filmes e quiz de 151 perguntas. JS pesado fora do HTML (filmes.js defer, lazy). 15/15 assets novos em `site/assets/filmes/v22-fotos` e `v22-gifs` no Google Drive; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes (v13.4) preservado.
