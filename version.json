@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "12.2",
- "versao_anterior": "12.1",
+ "versao": "12.3",
+ "versao_anterior": "12.2",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Seção Games: fundo quadriculado de transparência removido de 18 imagens (auditoria de 3.781 imagens; PNG com alfa real, fundo da tela aparece atrás, ex. Ryu e Ken do Street Fighter II Arcade); regra CSS de transparência automática no games.html.",
- "hora": "18:43"
+ "novidade": "Seção Música v1.4: cabeçalho no topo do tamanho do banner (16:9, até 340px), com vídeo leve do fliperama animado em loop (960x540, 60 fps, 1,2 MB), sem áudio.",
+ "hora": "18:45"
 }
