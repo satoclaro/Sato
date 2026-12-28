@@ -2,9 +2,9 @@
   "autor": "Fernando Sato",
   "data": "28/12/2026",
   "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "13.6",
-  "versao_anterior": "13.5",
+  "versao": "13.7",
+  "versao_anterior": "13.6",
   "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Regra de layout do Fernando aplicada em Filmes (v2.3) e Séries (v2.0): legenda da seção e campos/contadores de quantidade foram para o rodapé (Séries em 'Sobre esta seção') e a página começa pelo título + campo de busca (faixa de pôsteres de Séries depois da busca). Conteúdo igual: 151 filmes com Vingadores: Doutor Destino e TOP 50, 43 obras em Séries. Home corrigida de 150 para 151 filmes (colisão dos dois v13.5). Banners animados preservados. + Seção Games v2.7 — Lote 1 Mega Man: levantamento completo da franquia (alvo 99 jogos distintos; 30 já existiam, faltam 67) e +2 jogos nomeados por ele no padrão super completo: Mega Man Battle & Chase (PS1, 12 pilotos) e Mega Man Battle Chip Challenge (GBA, 16 fichas), com capa real, história, elenco com ficha na própria página, fases/modos, mecânicas, curiosidades, galeria com zoom, GIF/slideshow declarado, quiz, VS e sorteador. Catálogo 281 -> 283, Mega Man 30 -> 32. Battle Network 1-6 já estavam, sem repetir.",
-  "hora": "20:09"
+  "novidade": "Correção em Séries: botão voltar ao topo que faltava no shell foi reposto — sem ele o JS parava no meio e o menu drop down da busca/filtros não era criado. + Regra de layout do Fernando aplicada em Filmes (v2.3) e Séries (v2.0): legenda da seção e campos/contadores de quantidade foram para o rodapé (Séries em 'Sobre esta seção') e a página começa pelo título + campo de busca (faixa de pôsteres de Séries depois da busca). Conteúdo igual: 151 filmes com Vingadores: Doutor Destino e TOP 50, 43 obras em Séries. Home corrigida de 150 para 151 filmes (colisão dos dois v13.5). Banners animados preservados. + Seção Games v2.7 — Lote 1 Mega Man: levantamento completo da franquia (alvo 99 jogos distintos; 30 já existiam, faltam 67) e +2 jogos nomeados por ele no padrão super completo: Mega Man Battle & Chase (PS1, 12 pilotos) e Mega Man Battle Chip Challenge (GBA, 16 fichas), com capa real, história, elenco com ficha na própria página, fases/modos, mecânicas, curiosidades, galeria com zoom, GIF/slideshow declarado, quiz, VS e sorteador. Catálogo 281 -> 283, Mega Man 30 -> 32. Battle Network 1-6 já estavam, sem repetir.",
+  "hora": "20:11"
 }

@@ -1,3 +1,7 @@
+## v13.7 — 28/12/2026 20:11 — Correção Séries: botão voltar ao topo reposto
+
+O shell de Séries não tinha o botão #voltarTopo; o JS lançava erro e não criava o menu drop down de busca/filtros nem os aprimoramentos dos guias. Botão reposto como no artefato v2.0.
+
 ## v13.6 — 28/12/2026 20:09 — Layout: legenda/contadores no rodapé, busca no topo (Filmes v2.3 + Séries v2.0)
 
 Regra de layout do Fernando (28/12/2026) aplicada em Filmes v2.3 e Séries v2.0: texto da legenda da seção e campos/contadores de quantidade no rodapé (Séries em "Sobre esta seção"), página começando pelo título + campo de busca, faixa de pôsteres de Séries depois da busca. Conteúdo igual (151 filmes, Doutor Destino, TOP 50; 43 obras). Home corrigida: 150 -> 151 filmes. Banners animados (sb-banner/sato-video), menus e botão Site principal preservados. Nenhum asset novo; JS inalterado, só ?v= atualizado.
