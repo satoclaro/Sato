@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "29/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "15.4",
- "versao_anterior": "15.3",
+ "versao": "15.5",
+ "versao_anterior": "15.4",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Informações do site no dashboard (pedido do Fernando em 29/12/2026 00:15): seção nova com versão atual, 123 páginas HTML, 212 arquivos/42 MB no repositório, os 3 hosts de backup (Vercel cópia fiel, Lovable reconstrução, Cloudflare espelho) + GitHub Pages principal, e o tamanho dos assets conferido em 29/12 (Drive 18.004 arquivos/2,15 GB usados pelo site; pastas de assets 18.719/2,56 GB com backups/ZIPs; total ≈2,19 GB; 4.037 vídeos de funk em outras contas fora da conta). Resto do dashboard mantido.",
- "hora": "00:17"
+ "novidade": "Telas título, Lote 3, na Seção Games v3.9: Mega Drive, Nintendo (NES) e PlayStation 2 integrados no mesmo padrão dos Lotes 1 e 2 — 78 telas título da versão certa da fonte libretro-thumbnails Named_Titles, baixadas e conferidas uma a uma em folhas de contato (Mega Drive 28 de 28, NES 27 de 27, PS2 23 de 23, nenhum faltante neste lote), arte inteira na proporção original, toque amplia na própria página, legenda com jogo, plataforma, ano e arquivo da fonte. Correções de versão conferidas nas alternativas: Super Mario Bros.: The Lost Levels com a tela original japonesa de 1986 do Famicom Disk System (o levantamento tinha a tela do Super Mario Bros. 2 americano, que é outro jogo), Dr. Mario Japan/USA, Pro Evolution Soccer europeu em inglês, Mega Man: The Wily Wars europeu original, Golden Axe III Japan (En) e Mega Man X7 europeu (o arquivo USA da fonte mostrava o logo japonês Rockman X7); sem USA na fonte declarados na legenda (FIFA 98, Golden Axe III e RockBoard só Japão/Europa, PES 1 e 2 europeus, Wily Wars europeu). Total: 236 de 339 jogos com tela título (158 dos Lotes 1 e 2 + 78 deste lote); restam 45 achadas aguardando lote (GBA 17, N64 13, PC 9, Atari 2600 4, Dreamcast 2) e 58 faltantes declarados sem gameplay/menu/gerada (PC 12 só DOS na fonte, PS3 20, PS4 13, PS5 4, Xbox 360 3, Arcade 6). 78 assets em site/assets/telas-titulo-lote3 no Drive; módulo preguiçoso games-telas-titulo-lote3.js.",
+ "hora": "00:23"
 }
