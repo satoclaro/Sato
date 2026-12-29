@@ -2402,6 +2402,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
           });
           bindCoins(genericPage);
           bindStarts(genericPage);
+          /* Caixas The Cover Project Lote 1: PS1 (35) + piloto Battletoads, preguiçoso */
+          if(game.plat === 'ps1' || (game.plat + '/' + game.id) === 'nes/battletoads'){
+            var montarCaixa = function(){ if(window.CaixasLote1){ window.CaixasLote1.mount(genericPage, game); } };
+            if(window.CaixasLote1){ montarCaixa(); }
+            else{
+              var scCaixa = document.createElement('script');
+              scCaixa.src = 'games-caixas-lote1.js?v=14.7';
+              scCaixa.onload = montarCaixa;
+              scCaixa.onerror = function(){
+                var avisoCaixa = document.createElement('section');
+                avisoCaixa.className = 'wrap';
+                avisoCaixa.innerHTML = '<div class="card"><p>Não consegui carregar a caixa do jogo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                genericPage.appendChild(avisoCaixa);
+              };
+              document.head.appendChild(scCaixa);
+            }
+          }
           /* Lote 1 Mega Man: elenco completo preguiçoso (Battle & Chase + Battle Chip Challenge) */
           if(['ps1/mega-man-battle-chase','gba/mega-man-battle-chip-challenge'].indexOf(game.plat + '/' + game.id) >= 0){
             var montarMM = function(){ if(window.MMLote1){ window.MMLote1.mount(genericPage, game); } };
