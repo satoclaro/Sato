@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "29/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "15.3",
- "versao_anterior": "15.2",
+ "versao": "15.4",
+ "versao_anterior": "15.3",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Caixas The Cover Project, Lote 3, na Seção Games v3.8: Nintendo (NES), PlayStation 2 e Nintendo 64 integrados no mesmo padrão dos Lotes 1 e 2 — 58 caixas com frente/lombada/verso sem cortar as bordas, toque amplia na própria página e caixa 3D girando com pausa (NES 24 de 27, mais o piloto Battletoads que já tinha caixa boa; PS2 21 de 23; N64 13 de 13, frente e verso girados para ficar de pé porque a caixa original é deitada), 4 faltantes declarados sem arte genérica (NES: Wily & Right's RockBoard: That's Paradise, Super Mario Bros.: The Lost Levels; PS2: Grand Theft Auto III, Grand Theft Auto: San Andreas). Total com os Lotes 1 e 2: 141 caixas achadas integradas + 1 piloto Battletoads nos 339 jogos; restam 39 achadas aguardando lote (GBA 12, PS3 12, Atari 2600 4, PS4 4, PC 3, Xbox 360 2, Dreamcast 2) e 158 faltantes no levantamento (94 Arcade sem categoria no TCP + 64 não achadas). 174 assets em site/assets/caixas-coverproject-lote3 no Drive; módulo preguiçoso games-caixas-lote3.js.",
- "hora": "00:13"
+ "novidade": "Informações do site no dashboard (pedido do Fernando em 29/12/2026 00:15): seção nova com versão atual, 123 páginas HTML, 212 arquivos/42 MB no repositório, os 3 hosts de backup (Vercel cópia fiel, Lovable reconstrução, Cloudflare espelho) + GitHub Pages principal, e o tamanho dos assets conferido em 29/12 (Drive 18.004 arquivos/2,15 GB usados pelo site; pastas de assets 18.719/2,56 GB com backups/ZIPs; total ≈2,19 GB; 4.037 vídeos de funk em outras contas fora da conta). Resto do dashboard mantido.",
+ "hora": "00:17"
 }
