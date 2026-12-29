@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "15.1",
- "versao_anterior": "15.0",
+ "versao": "15.2",
+ "versao_anterior": "15.1",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Caixas The Cover Project, Lote 2, na Seção Games v3.6: Super Nintendo e Mega Drive integrados no mesmo padrão do Lote 1 (PS1) — 52 caixas com frente/lombada/verso sem cortar as bordas, toque amplia na própria página e caixa 3D girando com pausa (SNES 28 de 35, Mega Drive 24 de 28), 11 faltantes declarados sem arte genérica (SNES: Krusty's Fun House, TMNT IV: Turtles in Time, Super Formation Soccer II, Super Formation Soccer 94, Mega Man & Bass, Super Mario World 2: Yoshi's Island, Mario & Wario; Mega Drive: QuackShot, FIFA: Road to World Cup 98, Golden Axe III, Mega Man: The Wily Wars). Total com o Lote 1: 83 caixas achadas + 1 piloto Battletoads nos 339 jogos. 156 assets em site/assets/caixas-coverproject-lote2 no Drive; módulo preguiçoso games-caixas-lote2.js. Restante: NES 24+1 já tem/2, PS2 21/2, N64 13/0, GBA 12/5, PS3 12/8, Atari 4/0, PS4 4/9, PC 3/18, Xbox 360 2/1, Dreamcast 2/0, PS5 0/4, Arcade 0/94.",
- "hora": "23:29"
+ "novidade": "Telas título, Lote 2, na Seção Games v3.7: Super Nintendo e PlayStation 1 integrados no mesmo padrão do Lote 1 (Arcade) — 70 telas título da versão certa da fonte libretro-thumbnails Named_Titles, baixadas e conferidas uma a uma em folhas de contato (SNES 35 de 35, PS1 35 de 35, nenhum faltante neste lote; Super Metroid e Mario Paint trocados pela versão Japan/USA da fonte), arte inteira na proporção original, toque amplia na própria página, legenda com jogo, plataforma, ano e arquivo da fonte. Total: 158 de 339 jogos com tela título (88 Arcade + 70); restam 123 achadas aguardando lote (Mega Drive 28, NES 27, PS2 23, GBA 17, N64 13, PC 9, Atari 2600 4, Dreamcast 2) e 58 faltantes declarados sem gameplay/menu/gerada (PC 12 só DOS na fonte, PS3 20, PS4 13, PS5 4, Xbox 360 3, Arcade 6). 70 assets em site/assets/telas-titulo-lote2 no Drive; módulo preguiçoso games-telas-titulo-lote2.js.",
+ "hora": "23:58"
 }
