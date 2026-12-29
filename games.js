@@ -2940,6 +2940,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
                   document.head.appendChild(scCaixa2);
                 }
               }
+              /* Caixas The Cover Project Lote 3: NES (27, piloto Battletoads no Lote 1) + PS2 (23) + N64 (13), preguiçoso */
+              if(game.plat === 'nes' || game.plat === 'ps2' || game.plat === 'n64'){
+                var montarCaixa3 = function(){ if(window.CaixasLote3){ window.CaixasLote3.mount(paginaJogo, game); } };
+                if(window.CaixasLote3){ montarCaixa3(); }
+                else{
+                  var scCaixa3 = document.createElement('script');
+                  scCaixa3.src = 'games-caixas-lote3.js?v=15.3';
+                  scCaixa3.onload = montarCaixa3;
+                  scCaixa3.onerror = function(){
+                    var avisoCaixa3 = document.createElement('section');
+                    avisoCaixa3.className = 'wrap';
+                    avisoCaixa3.innerHTML = '<div class="card"><p>Não consegui carregar a caixa do jogo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                    paginaJogo.appendChild(avisoCaixa3);
+                  };
+                  document.head.appendChild(scCaixa3);
+                }
+              }
               showView('game'); setNav(game.plat);
               document.title = game.t + ' (' + game.y + ') — Seção Games';
               return;
