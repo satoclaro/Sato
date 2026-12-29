@@ -1,10 +1,10 @@
 {
-  "autor": "Fernando Sato",
-  "data": "28/12/2026",
-  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
-  "versao": "14.2",
-  "versao_anterior": "14.1",
-  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
-  "novidade": "Filmes v2.4: entrou Não Feche os Olhos (Come True), 152 filmes sem repetir título (Top Gang 1 e 2 já estavam e foram pulados), guia completo no padrão máximo, TOP 50 intacto, legenda/contadores no rodapé e busca no topo. 14 assets novos em site/assets/filmes/v24-fotos e v24-gifs no Drive. Banner animado de Filmes preservado. + Blackthorne (SNES, 1994) na Seção Games v3.0: +1 no Super Nintendo, catálogo 304 → 305, página padrão máximo com elenco completo de 15 fichas, 17 fases com senhas, GIF real, quiz/VS/sorteador e aviso honesto de trilha não encontrada. Lote 3 Mega Man na Seção Games v2.9: +15 jogos restantes em plataforma existente (Legends 1/2, Tron Bonne, Command Mission, Battle Network 4.5, Medal Operation, Battle Chip Stadium, Street Fighter X Mega Man, DOS 1 e 3, 4 licenciados de Taiwan e X DiVE), catálogo 289 → 304, Mega Man 38 → 53 de 99 do levantamento; restam categoria nova e celular, decisão do Fernando. Banners animados únicos em loop contínuo sem áudio na página principal, Seção Zumbi e Top Games (vídeos gerados pela Ludo); Família e Kiwi aguardando versões refeitas a pedido do Fernando.",
-  "hora": "21:09"
+ "autor": "Fernando Sato",
+ "data": "28/12/2026",
+ "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
+ "versao": "14.3",
+ "versao_anterior": "14.2",
+ "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
+ "novidade": "Lote 1 Super Mario na Seção Games v3.1: levantamento completo de 222 jogos (principal, Kart, Party, RPG, esportes e derivadas Donkey Kong/Yoshi/Wario) e +16 em plataforma existente (arcade DK/Mario Bros., NES Lost Levels/SMB2/Wrecking Crew/Dr. Mario, SNES Mario Paint/DKC2/Yoshi Island/Mario RPG, N64 Party/Paper/Tennis, GBA Super Circuit/Superstar Saga/Mario vs. DK), catálogo 305 → 321, Mario 7 → 23; faltam 50 em plataforma existente, 141 de categoria nova e 8 de celular (decisão do Fernando). Filmes v2.4: entrou Não Feche os Olhos (Come True), 152 filmes sem repetir título (Top Gang 1 e 2 já estavam e foram pulados), guia completo no padrão máximo, TOP 50 intacto, legenda/contadores no rodapé e busca no topo. 14 assets novos em site/assets/filmes/v24-fotos e v24-gifs no Drive. Banner animado de Filmes preservado. + Blackthorne (SNES, 1994) na Seção Games v3.0: +1 no Super Nintendo, catálogo 304 → 305, página padrão máximo com elenco completo de 15 fichas, 17 fases com senhas, GIF real, quiz/VS/sorteador e aviso honesto de trilha não encontrada. Lote 3 Mega Man na Seção Games v2.9: +15 jogos restantes em plataforma existente (Legends 1/2, Tron Bonne, Command Mission, Battle Network 4.5, Medal Operation, Battle Chip Stadium, Street Fighter X Mega Man, DOS 1 e 3, 4 licenciados de Taiwan e X DiVE), catálogo 289 → 304, Mega Man 38 → 53 de 99 do levantamento; restam categoria nova e celular, decisão do Fernando. Banners animados únicos em loop contínuo sem áudio na página principal, Seção Zumbi e Top Games (vídeos gerados pela Ludo); Família e Kiwi aguardando versões refeitas a pedido do Fernando.",
+ "hora": "21:23"
 }
