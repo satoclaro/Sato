@@ -1,3 +1,7 @@
+## v14.2 — 28/12/2026 21:09 — Filmes v2.4: Não Feche os Olhos / Come True (152 filmes)
+
+Filmes v2.4 com 152 filmes (entrou Não Feche os Olhos / Come True, sem repetir título; Top Gang 1 e 2 já estavam e foram pulados; seção TOP 50 intacta), guia completo no padrão máximo e quiz de 152 perguntas. Legenda/contadores no rodapé, busca no topo. JS pesado fora do HTML (filmes.js defer, lazy). 14/14 assets novos em `site/assets/filmes/v24-fotos` e `v24-gifs` no Google Drive; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes preservado.
+
 ## v14.1 — 28/12/2026 20:55 — Blackthorne no SNES (Games v3.0, catálogo 305)
 
 Seção Games v3.0 com Blackthorne (Super Nintendo, setembro de 1994, Blizzard/Interplay; na Europa, Blackhawk) — a versão clássica escolhida entre SNES/DOS/32X/Mac/GBA, sem duplicar em PC nem GBA. Catálogo 304 → 305. Página padrão máximo: capa real de Jim Lee, história de Tuul, elenco completo de 15 fichas com ficha na própria página (módulo preguiçoso games-blackthorne.js; Thoros, Onehand, Spider Mines, Rock Beasts e Trip Guns sem imagem conferida, declarado), 4 áreas/17 fases com senhas SNES, mecânicas de cobertura/tiro para trás/itens, curiosidades, galeria com zoom, GIF real de gameplay (18 quadros, 880 KB), quiz/VS/sorteador e aviso honesto "Trilha sonora não encontrada para este jogo" (206 com trilha de 305). 25 assets novos em `site/assets/blackthorne` no Google Drive, leitura liberada. Blackthorne não estava no Top Games do SNES, então sem selo de ranking.
