@@ -2906,6 +2906,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
                   document.head.appendChild(scTT);
                 }
               }
+              /* Caixas The Cover Project Lote 2: SNES (35) + Mega Drive (28), preguiçoso */
+              if(game.plat === 'snes' || game.plat === 'megadrive'){
+                var montarCaixa2 = function(){ if(window.CaixasLote2){ window.CaixasLote2.mount(paginaJogo, game); } };
+                if(window.CaixasLote2){ montarCaixa2(); }
+                else{
+                  var scCaixa2 = document.createElement('script');
+                  scCaixa2.src = 'games-caixas-lote2.js?v=15.1';
+                  scCaixa2.onload = montarCaixa2;
+                  scCaixa2.onerror = function(){
+                    var avisoCaixa2 = document.createElement('section');
+                    avisoCaixa2.className = 'wrap';
+                    avisoCaixa2.innerHTML = '<div class="card"><p>Não consegui carregar a caixa do jogo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                    paginaJogo.appendChild(avisoCaixa2);
+                  };
+                  document.head.appendChild(scCaixa2);
+                }
+              }
               showView('game'); setNav(game.plat);
               document.title = game.t + ' (' + game.y + ') — Seção Games';
               return;
