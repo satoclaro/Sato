@@ -2807,6 +2807,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
               document.head.appendChild(scRev1);
             }
           }
+          /* Refação Mega Man Lote 1: elenco completo preguiçoso (11 originais NES/SNES) */
+          if(["nes/mega-man", "nes/mega-man-2", "nes/mega-man-3", "nes/mega-man-4", "nes/mega-man-5", "nes/mega-man-6", "snes/mega-man-7", "snes/mega-man-bass", "snes/mega-man-x", "snes/mega-man-x2", "snes/mega-man-x3"].indexOf(game.plat + '/' + game.id) >= 0){
+            var montarMMR1 = function(){ if(window.MMRefacao1){ window.MMRefacao1.mount(genericPage, game); } };
+            if(window.MMRefacao1){ montarMMR1(); }
+            else{
+              var scMMR1 = document.createElement('script');
+              scMMR1.src = 'games-mega-man-refacao-lote1.js?v=16.8';
+              scMMR1.onload = montarMMR1;
+              scMMR1.onerror = function(){
+                var avisoMMR1 = document.createElement('section');
+                avisoMMR1.className = 'wrap';
+                avisoMMR1.innerHTML = '<div class="card"><p>Não consegui carregar o elenco completo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                genericPage.appendChild(avisoMMR1);
+              };
+              document.head.appendChild(scMMR1);
+            }
+          }
           /* Blackthorne SNES: elenco completo preguiçoso */
           if(game.plat + '/' + game.id === 'snes/blackthorne'){
             var montarBT = function(){ if(window.BlackthorneElenco){ window.BlackthorneElenco.mount(genericPage, game); } };
