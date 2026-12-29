@@ -2974,6 +2974,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
                   document.head.appendChild(scCaixa3);
                 }
               }
+              /* Caixas The Cover Project Lote 4 (fecha as achadas): GBA+PS3+Atari+PS4+PC+Xbox360+Dreamcast+PS5+Arcade, preguiçoso */
+              if(['gba','ps3','atari2600','ps4','pc','xbox360','dreamcast','ps5','arcade'].indexOf(game.plat) >= 0){
+                var montarCaixa4 = function(){ if(window.CaixasLote4){ window.CaixasLote4.mount(paginaJogo, game); } };
+                if(window.CaixasLote4){ montarCaixa4(); }
+                else{
+                  var scCaixa4 = document.createElement('script');
+                  scCaixa4.src = 'games-caixas-lote4.js?v=15.6';
+                  scCaixa4.onload = montarCaixa4;
+                  scCaixa4.onerror = function(){
+                    var avisoCaixa4 = document.createElement('section');
+                    avisoCaixa4.className = 'wrap';
+                    avisoCaixa4.innerHTML = '<div class="card"><p>Não consegui carregar a caixa do jogo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                    paginaJogo.appendChild(avisoCaixa4);
+                  };
+                  document.head.appendChild(scCaixa4);
+                }
+              }
               showView('game'); setNav(game.plat);
               document.title = game.t + ' (' + game.y + ') — Seção Games';
               return;
