@@ -2,9 +2,9 @@
  "autor": "Fernando Sato",
  "data": "28/12/2026",
  "regra": "A cada atualização, subir +0.1 e atualizar data/hora no rodapé, no painel ADM e aqui.",
- "versao": "14.9",
- "versao_anterior": "14.8",
+ "versao": "15.0",
+ "versao_anterior": "14.9",
  "publicado_em": "https://satoclaro.github.io/Sato/ (repositório satoclaro/Sato)",
- "novidade": "Página principal: grafite Guizzi visível de novo no cabeçalho (menu não cobre mais a imagem).",
- "hora": "23:05"
+ "novidade": "Telas título, Lote 1, na Seção Games v3.5: levantamento jogo a jogo dos 339 na fonte libretro-thumbnails (281 achadas, 0 já tinham seção de tela título, 58 faltantes: PC 12, PS3 20, PS4 13, PS5 4, Xbox 360 3, Arcade 6) e integração da maior categoria, Arcade: 88 telas título do gabinete original conferidas uma a uma, inteiras na proporção original, toque amplia na própria página, 6 faltantes declarados (Rally-X, Virtua Striker, Daytona USA, Daytona USA 2: Battle on the Edge, Rockman EXE The Medal Operation, Rockman EXE Battle Chip Stadium) sem gameplay/menu/gerada. 88 assets em site/assets/telas-titulo-lote1 no Drive; módulo preguiçoso games-telas-titulo-lote1.js. Restante: NES 27/27, SNES 35/35, Mega Drive 28/28, PS1 35/35, PS2 23/23, GBA 17/17, N64 13/13, Atari 4/4, Dreamcast 2/2, PC 9/21 achadas aguardando próximos lotes.",
+ "hora": "23:12"
 }

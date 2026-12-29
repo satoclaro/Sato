@@ -2880,11 +2880,31 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
               backCatBtn.textContent = '← Galeria ' + p.name;
               gameCrumb.innerHTML = p.name + ' › <b>' + game.t + '</b>';
               document.querySelectorAll('.game-page').forEach(function(pg){ pg.hidden = true; });
+              var paginaJogo;
               if(FEATURED[game.plat + '/' + game.id] && document.getElementById('page-' + game.id)){
-                document.getElementById('page-' + game.id).hidden = false;
+                paginaJogo = document.getElementById('page-' + game.id);
+                paginaJogo.hidden = false;
               } else {
                 renderGeneric(game);
+                paginaJogo = genericPage;
                 genericPage.hidden = false;
+              }
+              /* Telas titulo Lote 1: Arcade (88 achadas + 6 faltantes), preguicoso */
+              if(game.plat === 'arcade'){
+                var montarTT = function(){ if(window.TelasTituloLote1){ window.TelasTituloLote1.mount(paginaJogo, game); } };
+                if(window.TelasTituloLote1){ montarTT(); }
+                else{
+                  var scTT = document.createElement('script');
+                  scTT.src = 'games-telas-titulo-lote1.js?v=15.0';
+                  scTT.onload = montarTT;
+                  scTT.onerror = function(){
+                    var avisoTT = document.createElement('section');
+                    avisoTT.className = 'wrap';
+                    avisoTT.innerHTML = '<div class="card"><p>Não consegui carregar a tela título agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                    paginaJogo.appendChild(avisoTT);
+                  };
+                  document.head.appendChild(scTT);
+                }
               }
               showView('game'); setNav(game.plat);
               document.title = game.t + ' (' + game.y + ') — Seção Games';
