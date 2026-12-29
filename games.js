@@ -2824,6 +2824,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
               document.head.appendChild(scMMR1);
             }
           }
+          /* Refação Mega Man Lote 2: elenco completo preguiçoso (19 originais restantes, fecha os 30) */
+          if(["ps1/mega-man-8", "ps3/mega-man-9", "ps3/mega-man-10", "ps4/mega-man-11", "ps1/mega-man-x4", "ps1/mega-man-x5", "ps1/mega-man-x6", "ps2/mega-man-x7", "ps2/mega-man-x8", "gba/mega-man-zero", "gba/mega-man-zero-2", "gba/mega-man-zero-3", "gba/mega-man-zero-4", "gba/mega-man-battle-network", "gba/mega-man-battle-network-2", "gba/mega-man-battle-network-3", "gba/mega-man-battle-network-4", "gba/mega-man-battle-network-5", "gba/mega-man-battle-network-6"].indexOf(game.plat + '/' + game.id) >= 0){
+            var montarMMR2 = function(){ if(window.MMRefacao2){ window.MMRefacao2.mount(genericPage, game); } };
+            if(window.MMRefacao2){ montarMMR2(); }
+            else{
+              var scMMR2 = document.createElement('script');
+              scMMR2.src = 'games-mega-man-refacao-lote2.js?v=16.9';
+              scMMR2.onload = montarMMR2;
+              scMMR2.onerror = function(){
+                var avisoMMR2 = document.createElement('section');
+                avisoMMR2.className = 'wrap';
+                avisoMMR2.innerHTML = '<div class="card"><p>Não consegui carregar o elenco completo agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                genericPage.appendChild(avisoMMR2);
+              };
+              document.head.appendChild(scMMR2);
+            }
+          }
           /* Blackthorne SNES: elenco completo preguiçoso */
           if(game.plat + '/' + game.id === 'snes/blackthorne'){
             var montarBT = function(){ if(window.BlackthorneElenco){ window.BlackthorneElenco.mount(genericPage, game); } };
