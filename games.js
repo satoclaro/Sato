@@ -2940,6 +2940,23 @@ Object.assign(MEDIA, {"ps3/ultra-street-fighter-iv": {"img": "https://drive.goog
                   document.head.appendChild(scTT3);
                 }
               }
+              /* Telas titulo Lote 4 (fecha as achadas): GBA (17) + N64 (13) + PC (9+12 faltantes) + Atari (4) + Dreamcast (2) + faltantes PS3/PS4/PS5/Xbox360, preguicoso */
+              if(['gba','n64','pc','atari2600','dreamcast','ps3','ps4','ps5','xbox360'].indexOf(game.plat) >= 0){
+                var montarTT4 = function(){ if(window.TelasTituloLote4){ window.TelasTituloLote4.mount(paginaJogo, game); } };
+                if(window.TelasTituloLote4){ montarTT4(); }
+                else{
+                  var scTT4 = document.createElement('script');
+                  scTT4.src = 'games-telas-titulo-lote4.js?v=15.7';
+                  scTT4.onload = montarTT4;
+                  scTT4.onerror = function(){
+                    var avisoTT4 = document.createElement('section');
+                    avisoTT4.className = 'wrap';
+                    avisoTT4.innerHTML = '<div class="card"><p>Não consegui carregar a tela título agora. <button class="btn btn-red" type="button" onclick="location.reload()">Tentar de novo</button></p></div>';
+                    paginaJogo.appendChild(avisoTT4);
+                  };
+                  document.head.appendChild(scTT4);
+                }
+              }
               /* Caixas The Cover Project Lote 2: SNES (35) + Mega Drive (28), preguiçoso */
               if(game.plat === 'snes' || game.plat === 'megadrive'){
                 var montarCaixa2 = function(){ if(window.CaixasLote2){ window.CaixasLote2.mount(paginaJogo, game); } };
