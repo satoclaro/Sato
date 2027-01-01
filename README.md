@@ -1,3 +1,7 @@
+## v17.7 — 01/01/2027 18:41 — Filmes v2.5: MonsterVerse, Godzilla Minus, Deadpool e mais (168 filmes)
+
+Filmes v2.5 com 168 filmes (entraram 16, nenhum pulado: MonsterVerse 5, Godzilla Minus One/Zero, Eu, Robô, Guerra Mundial Z, Extermínio, Zumbilândia, Invasão Zumbi, Deadpool 1–3 e Homem de Ferro 1; seção TOP 50 intacta), guia completo no padrão máximo e quiz de 168 perguntas. Legenda/contadores no rodapé, busca no topo. JS pesado fora do HTML (filmes.js defer, lazy). 202/202 assets novos em `site/assets/filmes/v25-fotos` e `v25-gifs` no Google Drive; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes preservado.
+
 ## v17.3 — 29/12/2026 03:53 — Séries v2.1: From, Lost, Loki, WandaVision e What If...? (48 obras)
 
 Séries v2.1 com 48 obras (entraram From (Origem), Lost, Loki, WandaVision e What If...?, sem repetir título; Breaking Bad já estava e foi pulado), guia completo no padrão máximo. Legenda/contadores no rodapé, busca no topo. JS pesado fora do HTML (series.js defer, lazy). 321/321 assets novos únicos em `site/assets/series/v21-fotos` e `v21-gifs` no Google Drive; página só com thumbnails do Drive. GIFs das cinco obras novas montados a partir de cenas oficiais. Banner animado do cabeçalho de Séries preservado.
