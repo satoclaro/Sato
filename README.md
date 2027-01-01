@@ -1,3 +1,7 @@
+## v17.8 — 01/01/2027 19:05 — Filmes v2.6 leve: seções expandir/recolher (168 filmes)
+
+Filmes v2.6: as 7 seções grandes começam fechadas (expandir/recolher) e só montam ao abrir, página inicial curta e leve no celular; busca abre a seção do resultado. 168 filmes, TOP 50 e quiz intactos. Legenda/contadores no rodapé, busca no topo. JS externo (filmes.js defer). Nenhum asset novo; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes preservado.
+
 ## v17.7 — 01/01/2027 18:41 — Filmes v2.5: MonsterVerse, Godzilla Minus, Deadpool e mais (168 filmes)
 
 Filmes v2.5 com 168 filmes (entraram 16, nenhum pulado: MonsterVerse 5, Godzilla Minus One/Zero, Eu, Robô, Guerra Mundial Z, Extermínio, Zumbilândia, Invasão Zumbi, Deadpool 1–3 e Homem de Ferro 1; seção TOP 50 intacta), guia completo no padrão máximo e quiz de 168 perguntas. Legenda/contadores no rodapé, busca no topo. JS pesado fora do HTML (filmes.js defer, lazy). 202/202 assets novos em `site/assets/filmes/v25-fotos` e `v25-gifs` no Google Drive; página só com thumbnails do Drive. Banner animado do cabeçalho de Filmes preservado.

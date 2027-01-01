@@ -211,6 +211,21 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .top50-ficha h4{margin:0 0 6px;color:var(--amarelo)}
 .top50-ficha p{margin:0;color:var(--texto)}
 .top50-vazio{display:none;color:var(--muted);padding:8px 2px}
+/* v2.6 secoes expandir/recolher: fechadas por padrao, conteudo so monta ao abrir */
+.secao{margin:16px 0;border:1px solid var(--linha);border-radius:18px;background:rgba(29,16,48,.55);padding:0 16px}
+.secao>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:15px 2px;min-height:58px}
+.secao>summary::-webkit-details-marker{display:none}
+.secao>summary h2.sec{margin:0;font-size:1.32rem;flex:1;line-height:1.2}
+.secao .dica{color:var(--muted);font-size:.8rem;white-space:nowrap}
+.secao .seta{color:var(--amarelo);font-size:1.25rem;line-height:1;transition:transform .25s ease}
+.secao[open]{padding-bottom:18px;border-color:var(--roxo)}
+.secao[open] .seta{transform:rotate(180deg)}
+.secao .fecha{display:none}
+.secao[open] .fecha{display:inline}
+.secao[open] .abre{display:none}
+.secao>summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px;border-radius:10px}
+@media(max-width:480px){.secao{padding:0 12px}.secao[open]{padding-bottom:14px}.secao>summary h2.sec{font-size:1.18rem}}
+@media(prefers-reduced-motion:reduce){.secao .seta{transition:none}}
 </style>
 <link rel="stylesheet" href="sprites.css?v=9.8">
 <link rel="preconnect" href="https://drive.google.com">
@@ -241,13 +256,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </nav>
 </div>
 
-<h2 class="sec" id="filmes">Os <span>168 filmes</span></h2>
+<p class="sub" style="margin:14px 2px 0">Toque numa seção para abrir — cada uma só carrega quando você abre.</p>
+
+<details class="secao" id="filmes"><summary><h2 class="sec">Os <span>168 filmes</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub" id="contador"></p>
 <div class="grid" id="grid"></div>
 <p class="vazio" id="vazio">Nenhum filme bate com essa busca/filtro. Limpe a busca para ver todos.</p>
 <div id="guias"></div>
+</details>
 
-<h2 class="sec" id="sorteador">🎲 Que filme assistir <span>hoje?</span></h2>
+<details class="secao" id="sorteador"><summary><h2 class="sec">🎲 Que filme assistir <span>hoje?</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub">Escolha o clima da noite e deixe o sorteador decidir.</p>
 <div class="painel">
 <div class="chips" id="climas">
@@ -262,8 +280,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <p style="margin:16px 0 0"><button class="btn amarelo" id="sortear">Sortear filme</button></p>
 <div id="sorteado"></div>
 </div>
+</details>
 
-<h2 class="sec" id="ranking">🏆 Ranking <span>comparativo</span></h2>
+<details class="secao" id="ranking"><summary><h2 class="sec">🏆 Ranking <span>comparativo</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub">Ordene os 168 filmes do jeito que quiser. Notas são médias aproximadas do IMDb; bilheterias mundiais em dólares, valores aproximados de época (sem correção de inflação).</p>
 <div class="painel">
 <div class="chips" id="rankBtns">
@@ -275,9 +294,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </div>
 <div id="rankingLista" style="margin-top:10px"></div>
 </div>
+</details>
 
-
-<h2 class="sec" id="top50">🏆 TOP <span>50</span></h2>
+<details class="secao" id="top50"><summary><h2 class="sec">🏆 TOP <span>50</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub">Os 50 maiores filmes no geral e os 50 maiores de cada categoria — 21 rankings, 1.050 posições. Ordem editorial baseada em listas consagradas (Sight and Sound, AFI, BFI e, no Cinema Brasileiro, Abraccine) e nas notas aproximadas do IMDb mostradas em cada filme. Toque num filme com selo <b>📖 Na seção</b> para abrir o guia completo dele; os demais abrem a ficha resumida.</p>
 <div class="painel">
 <div class="top50-controls">
@@ -288,13 +307,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="top50-lista" id="top50Lista"></div>
 <p class="top50-vazio" id="top50Vazio">Nenhum filme deste Top 50 bate com essa busca.</p>
 </div>
+</details>
 
-<h2 class="sec" id="linha">🕰️ Linha do <span>tempo</span></h2>
+<details class="secao" id="linha"><summary><h2 class="sec">🕰️ Linha do <span>tempo</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub">Do Psicose de Hitchcock, em 1960, ao Doutor Destino de 2026.</p>
 <div class="painel"><div class="timeline" id="timeline"></div></div>
+</details>
 
-<h2 class="sec" id="maratonas">🍿 Sugestões de <span>maratona</span></h2>
-<div class="maratona">
+<details class="secao" id="maratonas"><summary><h2 class="sec">🍿 Sugestões de <span>maratona</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
+<template id="tplMaratonas"><div class="maratona">
 <article><h3>🔫 Noite John Wick (4 filmes)</h3><p>1 → 2 → 3 → 4, na ordem. São 8h24 de ação coreografada. Comece cedo: o 4 sozinho tem 2h49.</p></article>
 <article><h3>🏜️ Estrada sem fim</h3><p>Mad Max (1979) → Mad Max 2 (1981) → Estrada da Fúria (2015). Veja a evolução do orçamento: de US$ 350 mil para US$ 150 milhões.</p></article>
 <article><h3>🤖 Ficção que mudou o cinema</h3><p>Blade Runner (1982) → O Enigma de Outro Mundo (1982) → O Exterminador do Futuro (1984) → T2 (1991). Quatro pedras fundamentais em duas noites.</p></article>
@@ -327,20 +348,27 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <article><h3>🦇 Universo Snyder</h3><p>Batman vs Superman: A Origem da Justiça e depois a Liga da Justiça de Zack Snyder, com Transformers para abrir a noite de destruição em escala gigante.</p></article>
 <article><h3>🦔 Trilogia Sonic</h3><p>Sonic: O Filme (2020) → Sonic 2 (2022) → Sonic 3 (2024), um atrás do outro: são 5h31 com Tails, Knuckles e Shadow entrando um por filme. Para ver com as crianças e terminar no mais sério dos três.</p></article>
 <article><h3>🪽 Distopia burocrática</h3><p>Brazil - O Filme (1985) e depois Blade Runner (1982): o futuro de papelada, dutos e chuva de Terry Gilliam e o de neon e replicantes de Ridley Scott. Dois clássicos dos anos 80 que previram o mundo dos formulários e da vigilância — termine cantarolando “Aquarela do Brasil”.</p></article>
+<article><h3>🌙 Pesadelos que vazam</h3><p>A Hora do Pesadelo (1984) → Não Feche os Olhos (2020): Freddy Krueger atacando pelo sonho nos anos 80 e a figura de olhos brilhantes da paralisia do sono nos anos 2020. São 3h16 — veja de luz apagada e durma se conseguir.</p></article>
 <article><h3>🎮 Terror de videogame</h3><p>Resident Evil: O Hóspede Maldito (2002) e Terror em Silent Hill (2006) na mesma noite: a Colmeia da Umbrella e a cidade de cinzas, os dois clássicos que provaram que jogo de terror também assusta no cinema.</p></article>
-</div>
+<article><h3>🦖 Maratona MonsterVerse (5 filmes)</h3><p>Godzilla (2014) → Kong: A Ilha da Caveira (2017) → Godzilla II: Rei dos Monstros (2019) → Godzilla vs. Kong (2021) → Godzilla e Kong: O Novo Império (2024). São 9h45 de titãs: divida em dois dias e termine no Rio de Janeiro. De sobremesa, Godzilla Minus One e Minus Zero mostram o rei pelo olhar japonês.</p></article>
+<article><h3>🧟 Maratona zumbi</h3><p>Extermínio (2002) → Guerra Mundial Z (2013) → Invasão Zumbi (2016) → Zumbilândia (2009) para fechar rindo. Infectados que correm, pirâmide humana, trem coreano e tiro duplo: o gênero inteiro em quatro filmes.</p></article>
+<article><h3>⚔️ Trilogia Deadpool</h3><p>Deadpool (2016) → Deadpool 2 (2018) → Deadpool & Wolverine (2024), um por noite. Na terceira, prepare o lenço e a playlist: *NSYNC, Madonna e o Wolverine de uniforme amarelo.</p></article>
+</div></template><div id="maratonasBox"></div>
+</details>
 
-<h2 class="sec" id="quiz">❓ Quiz: você conhece <span>esses filmes?</span></h2>
+<details class="secao" id="quiz"><summary><h2 class="sec">❓ Quiz: você conhece <span>esses filmes?</span></h2><span class="dica"><span class="abre">Toque para abrir</span><span class="fecha">Toque para fechar</span></span><span class="seta" aria-hidden="true">▾</span></summary>
 <p class="sub">168 perguntas, uma por filme. Toque numa alternativa para responder — o gabarito comentado aparece na hora.</p>
-<p id="placar">Placar: 0 de 0 respondidas</p>
+<p id="placar">Placar: 0 acertos de 0 respondidas</p>
 <div id="quizLista"></div>
 <p><button class="btn ghost" id="quizReset">Reiniciar quiz</button></p>
 
-<p class="nota-rodape">Onde assistir: Vingadores: Doutor Destino está nos cinemas do Brasil desde 16/12/2026, ainda sem data confirmada no streaming (conferido em 28/12/2026); os demais filmes da Marvel e de Star Wars estão no Disney+; Obsessão está no Prime Video desde 14/11/2026, A Hora do Mal na HBO Max e Claro tv+, e O Silêncio dos Inocentes nos canais MGM+ e Universal+ do Prime Video (conferido em dezembro de 2026). Para os demais, o catálogo dos streamings muda toda hora — confira no JustWatch ou na busca do seu streaming; aluguel/compra digital costuma estar no Prime Video e na Apple TV. Orçamentos, bilheterias e notas são valores aproximados amplamente divulgados.</p>
+</details>
+
+<p class="nota-rodape">Onde assistir: os cinco filmes do MonsterVerse (Godzilla, Kong: A Ilha da Caveira, Godzilla II, Godzilla vs. Kong e O Novo Império) e Extermínio e Zumbilândia estão na HBO Max; Godzilla Minus One está na Netflix e Godzilla Minus Zero ainda está nos cinemas, sem data de streaming confirmada; Eu, Robô, a trilogia Deadpool e Homem de Ferro estão no Disney+; Guerra Mundial Z está no Paramount+ e no Mercado Play; Invasão Zumbi está na Netflix e no Prime Video (conferido em 01/01/2027). Não Feche os Olhos (Come True) está na assinatura do Prime Video e grátis com anúncios no Runtime (conferido em 18/12/2026); Vingadores: Doutor Destino está nos cinemas do Brasil desde 16/12/2026, ainda sem data confirmada no streaming (conferido em 28/12/2026); os demais filmes da Marvel e de Star Wars estão no Disney+; Obsessão está no Prime Video desde 14/11/2026, A Hora do Mal na HBO Max e Claro tv+, e O Silêncio dos Inocentes nos canais MGM+ e Universal+ do Prime Video (conferido em dezembro de 2026). Para os demais, o catálogo dos streamings muda toda hora — confira no JustWatch ou na busca do seu streaming; aluguel/compra digital costuma estar no Prime Video e na Apple TV. Orçamentos, bilheterias e notas são valores aproximados amplamente divulgados.</p>
 <footer>
 <p class="legenda-secao">Os 168 filmes escolhidos, cada um com ícone próprio, GIF animado da cena icônica, principais personagens com foto e descrição, elenco com mini-bio, galeria de cenas e bastidores, mini-quiz de 3 perguntas, ficha técnica, sinopse, bilheteria, prêmios, curiosidades, frase icônica e final explicado (com aviso de spoiler). Toque no pôster para ampliar e em <b>Abrir guia</b> para expandir.</p>
 <div class="stats"><span><b data-conta="168">0</b> filmes</span><span><b data-conta="168">0</b> GIFs animados</span><span><b data-conta="925">0</b> personagens principais com foto</span><span><b data-conta="1008">0</b> fotos de cenas e bastidores</span><span><b>1960–2026</b> 66 anos de cinema</span><span>Quiz de <b>168</b> perguntas + mini-quiz em cada guia</span></div>
-<p class="versao">Fernando Sato - Versão 2.5 - 01/01/2027 18:41</p><p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
+<p class="versao">Fernando Sato - Versão 2.6 - 01/01/2027 19:05</p><p class="sp-versao">Sprites pixel v7.0 — 21/12/2026 01:45</p></footer>
 </div>
 
 <button id="voltarTopo" aria-label="Voltar ao topo">↑</button>
@@ -350,7 +378,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="lb-nav"><button class="btn ghost" id="lbPrev" aria-label="Foto anterior">◀ Anterior</button><button class="btn amarelo" id="lightboxFechar">Fechar</button><button class="btn ghost" id="lbNext" aria-label="Próxima foto">Próxima ▶</button></div>
 </figure>
 
-<script src="filmes.js?v=17.7" defer></script>
+<script src="filmes.js?v=17.8" defer></script>
 <a href="index.html" aria-label="Voltar para o site" style="position:fixed;left:14px;bottom:14px;z-index:9999;background:#a855f7;color:#fff;font:700 15px system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);border:2px solid #facc15">← Site</a>
 <script src="sprites.js?v=9.8" defer></script>
 
